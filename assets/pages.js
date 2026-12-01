@@ -413,7 +413,7 @@ function amount(x, butce) {
 function kolonlar(root, goal, groups, butce, acik, kilit = new Set()) {
   const total = groups.reduce((a, g) => a + g.items.length, 0);
   if (!total) return `<div class="empty"><h2>Bu filtreyle destek kalmadı.</h2><p>Filtrelerden birini kapatınca sütunlar yeniden dolar.</p></div>`;
-  const col = { ok: "var(--ok)", mid: "var(--mid)", none: "var(--line)", no: "var(--no)" };
+  const col = { ok: "var(--ok)", kontrol: "var(--seal)", mid: "var(--mid)", none: "var(--line)", no: "var(--no)" };
   const ILK = 5;
   return `<div class="k-ozet"><b>${esc(root)}</b><span>${esc(goal)}</span><span>${total} fırsat · ${groups.length} kurum</span></div>
     <div class="kolonlar mm-anim" role="list">${groups.map((g, gi) => {
@@ -595,7 +595,7 @@ P.sonuclar = async () => {
   if (!p || !p.olcek) { $("#res").innerHTML = `<div class="empty"><h2>Önce işletmeni tanıyalım.</h2><p>Üç kısa adımda sana uygun destekleri çıkaralım.</p><a class="btn seal" ${link("bul")}>Uygunluk testine başla</a></div>`; return; }
   $("#notice").innerHTML = sampleNotice(d);
   const rows = d.destekler.map(x => ({ x, c: D.check(x, p) })).sort((a, b) => b.c.score - a.c.score);
-  const fit = rows.filter(r => r.c.level === "ok"), mid = rows.filter(r => r.c.level === "mid");
+  const fit = rows.filter(r => r.c.level === "ok"), mid = rows.filter(r => r.c.level === "mid" || r.c.level === "kontrol");
   const secim = D.LS.get("secim");
   const hedefN = all => all.filter(r => !(p.amaclar || []).length || (r.x.amac || []).some(a => p.amaclar.includes(a))).length;
   const hedefli = (p.amaclar || []).length > 0;
@@ -670,9 +670,10 @@ P.sonuclar = async () => {
     $("#liste").hidden = false;
     // Liste de başlıktaki sayıyla tutarlı olsun: hedefine uymayanlar ve şartına "Hayır" dediklerin gösterilmez
     const gorunur = r => hedefeUy(r) && (misafir || sartDurum(r.x) !== "hayir");
-    const fitL = fit.filter(gorunur), midL = mid.filter(gorunur), gizli = fit.length + mid.length - fitL.length - midL.length;
+    const fitL = fit.filter(gorunur), kontrolL = mid.filter(r => r.c.level === "kontrol" && gorunur(r)), midL = mid.filter(r => r.c.level === "mid" && gorunur(r)), gizli = fit.length + mid.length - fitL.length - kontrolL.length - midL.length;
     const satir = r => kilit.has(r.x.id) ? `<li class="item kilitli-satir"><button type="button" data-kilit="1"><span aria-hidden="true">${esc(r.x.ad)}</span><span class="k-kilit">🔒 Hesap açınca görünür</span></button></li>` : itemRow(r.x, r.c);
     $("#liste").innerHTML = (fitL.length ? `<h2 style="margin:18px 0 4px">Uygun olabilir</h2><ul class="list">${fitL.map(satir).join("")}</ul>` : "") +
+      (kontrolL.length ? `<h2 style="margin:28px 0 4px">Kontrol et</h2><p class="muted small">Resmi metinde bizim otomatik değerlendiremediğimiz bir şart var (ör. yüksek bir alt sınır, yaş şartı ya da kurumlara yönelik çağrı). Elemedik; ayrıntıda şartı görüp karar verebilirsin.</p><ul class="list">${kontrolL.map(satir).join("")}</ul>` : "") +
       (midL.length ? `<h2 style="margin:28px 0 4px">Kısmen uygun</h2><p class="muted small">Bir koşulu karşılamıyorsun ama yakınsın. Ayrıntıya bakarak ne gerektiğini görebilirsin.</p><ul class="list">${midL.map(satir).join("")}</ul>` : "") +
       (gizli ? `<p class="small muted" style="margin-top:18px">${(p.amaclar || []).length ? `Hedefinle ilgisi olmayan${misafir ? "" : " veya şartına “Hayır” dediğin"}` : "Şartına “Hayır” dediğin"} ${gizli} destek bu listede yok. Hepsini <a ${link("destekler")}>Tüm destekler</a> sayfasında görebilirsin.</p>` : "");
   }
@@ -694,6 +695,32 @@ P.sonuclar = async () => {
 };
 
 /* ---------- Destek ayrıntısı ---------- */
+/* Nereye, nasıl başvurulur: kurumun kendi program sayfası + başvuru sistemi + resmi özet formu */
+function basvuruKutusu(x) {
+  const b = x.basvuru || {}, sis = D.basvuruSistemi(x);
+  const yer = (x.resmi?.bolumler || []).find(k => /^Başvuru yeri/i.test(k.baslik))?.metin || "";
+  const ks = b.kurum_sayfasi, platform = x.resmi?.sayfa;
+  const dugmeler = [];
+  if (ks) dugmeler.push(`<a class="btn seal" href="${esc(ks.url)}" target="_blank" rel="noopener">${esc(x.kurum)} sayfasında aç ↗</a>`);
+  const anaSayfa = u => { try { return new URL(u).pathname.replace(/\/+$/, "") === ""; } catch { return false; } };
+  const cevrimiciYok = /online başvuru yapılama|çevrim ?içi başvuru yapılama/i.test(yer);
+  if (sis.kaynak !== "sayfa" && sis.url && (!ks || sis.url !== ks.url) && !cevrimiciYok && !(ks && sis.kaynak === "metin" && anaSayfa(sis.url)))
+    dugmeler.push(`<a class="btn ${ks || b.sekil === "otomatik" ? "ghost" : "seal"}" href="${esc(sis.url)}" target="_blank" rel="noopener">${esc(sis.kaynak === "metin" && anaSayfa(sis.url) ? x.kurum + " sitesi" : sis.ad)} ↗</a>`);
+  if (!dugmeler.length && b.online && b.online !== platform)
+    dugmeler.push(`<a class="btn seal" href="${esc(b.online)}" target="_blank" rel="noopener">Kurumun sitesine git ↗</a>`);
+  const not = b.sekil === "otomatik" ? `<p class="bk-not ok">Bu destek için ayrıca başvuru gerekmiyor: şartları sağlıyorsan kurumun sistemi otomatik uygular.</p>`
+    : b.sekil === "kurum" && !ks ? `<p class="bk-not">Başvuru çevrim içi değil; aşağıda yazan birime belgelerle yapılıyor.</p>` : "";
+  const kisa = yer.length > 260 ? yer.slice(0, 260).replace(/\s+\S*$/, "") + "…" : yer;
+  return `<section class="basvuru-kutu" aria-labelledby="bk-baslik">
+    <h2 id="bk-baslik">Nereye, nasıl başvurulur?</h2>
+    ${not}
+    ${kisa ? `<blockquote class="bk-yer"><span class="small muted">Resmi metinde “Başvuru yeri”:</span>${D.terim(kisa)}</blockquote>` : ""}
+    ${dugmeler.length ? `<div class="actions">${dugmeler.join("")}</div>` : `<p class="small muted">Kurumun bu program için ayrı bir başvuru sayfası bulamadık. Ayrıntılar aşağıdaki resmi özet formunda.</p>`}
+    ${ks ? `<p class="small muted bk-kaynak">Bu sayfayı ${esc(x.kurum)} sitesinde programın adıyla birebir eşleştirdik; ${new Date(ks.kontrol).toLocaleDateString("tr-TR")} tarihinde açıldığını kontrol ettik.</p>` : ""}
+    ${platform ? `<p class="small bk-kaynak"><a href="${esc(platform)}" target="_blank" rel="noopener">Bakanlığın resmi özet bilgi formu ↗</a></p>` : ""}
+  </section>`;
+}
+
 P.destek = async () => {
   const x = await D.byId(params().get("id")); const p = await Store.profile();
   if (!x) { $("#detay").innerHTML = `<div class="empty"><h2>Bu destek bulunamadı.</h2><p>Kaldırılmış veya süresi dolmuş olabilir.</p><a class="btn" ${link("destekler")}>Tüm desteklere dön</a></div>`; return; }
@@ -712,6 +739,7 @@ P.destek = async () => {
         <div><dt>Son başvuru</dt><dd>${tarihli(x) ? new Date(x.son_basvuru).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" }) : x.sayfa ? "Kurumun sayfasına bak" : "Sürekli / çağrıya bağlı"}</dd></div>
       </dl>
       <p style="font-size:17px">${esc(x.ozet)}</p>
+      ${x.resmi ? basvuruKutusu(x) : ""}
       <div id="ilk-adim"></div>
       <div id="hazir-kutu"></div>
       ${x.sayfa ? `<section class="sec resmi" id="kurum-bolum"><h2>Kurumun sayfasından</h2>
@@ -729,7 +757,7 @@ P.destek = async () => {
           : `<p><a href="${esc(x.resmi.sayfa)}" target="_blank" rel="noopener">${esc(x.resmi.kaynak)}</a> bu program için özet bilgi formu yayımlamıyor. Kimlerin başvurabileceğini ve şartları ${x.resmi.belgeler.length ? "aşağıdaki resmi belgelerden" : "kurumun sayfasından"} kontrol et; bu desteğin uygunluk değerlendirmesi yalnızca ölçek, il ve hedefe göre yapıldı.</p>`}
         </div>${x.resmi.belgeler.length ? `<h3>Resmi belgeler</h3><ul class="docs">${x.resmi.belgeler.map(d => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.ad)}</a></li>`).join("")}</ul>` : ""}</section>` : ""}
       <section class="sec"><h2>${p ? "Sana uygunluk" : "Başvuru koşulları"}</h2>
-        <ul class="fit">${c.r.map(r => `<li class="${r.ok ? "y" : "n"}">${esc(r.t)}</li>`).join("")}${x.resmi || x.sayfa ? "" : (x.kosullar || []).map(k => `<li class="q">${esc(k)}</li>`).join("")}</ul>
+        <ul class="fit">${c.r.map(r => `<li class="${r.ok ? "y" : r.kontrol ? "q" : "n"}">${esc(r.t)}</li>`).join("")}${x.resmi || x.sayfa ? "" : (x.kosullar || []).map(k => `<li class="q">${esc(k)}</li>`).join("")}</ul>
         ${x.resmi || x.sayfa ? `<p class="small muted">Ölçek ve tür bilgisi metinden otomatik okundu. Kesin şartlar için yukarıdaki metni ve kurumun sayfasını esas al.</p>` : ""}
         ${!p ? `<p class="small muted">Uygunluğunu görmek için <a ${link("bul")}>uygunluk testini</a> yap.</p>` : ""}</section>
       ${(x.belgeler || []).length ? `<section class="sec"><h2>Hazırlaman gereken belgeler</h2><ul>${x.belgeler.map(b => `<li>${esc(b)}</li>`).join("")}</ul></section>` : ""}

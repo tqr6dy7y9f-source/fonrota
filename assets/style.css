@@ -445,3 +445,18 @@ footer.site .alt-baglanti a{font-weight:600;color:var(--seal-ink)}
 .belge span{min-width:0;overflow-wrap:anywhere;font-size:13.5px}
 .belge-yukle{display:inline-block;margin-top:8px;cursor:pointer}
 #belge-sonuc{margin-top:8px}
+
+/* Destek sayfası: nereye, nasıl başvurulur */
+.basvuru-kutu{margin:22px 0 8px;padding:20px 22px;border:1.5px solid var(--seal);border-radius:16px;background:var(--seal-soft)}
+.basvuru-kutu h2{font-size:20px;margin:0 0 10px}
+.basvuru-kutu .actions{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 4px}
+.bk-yer{margin:10px 0 0;padding:10px 14px;border-left:3px solid var(--seal);background:var(--surface);border-radius:0 10px 10px 0;font-size:15px;line-height:1.5}
+.bk-yer span{display:block;margin-bottom:2px}
+.bk-not{margin:0 0 8px;font-weight:600;font-size:15px}
+.bk-not.ok{color:var(--ok)}
+.bk-kaynak{margin:8px 0 0}
+.bk-kaynak a{color:var(--ink);font-weight:600}
+@media (max-width:560px){.basvuru-kutu{padding:16px}.basvuru-kutu .actions .btn{flex:1 1 100%;justify-content:center;text-align:center}}
+
+/* "Kontrol et": sistemin emin olamadığı şart; destek elenmez */
+.t-kontrol{background:var(--seal-soft);color:var(--seal-ink);border:1px dashed var(--seal)}

@@ -1,0 +1,1921 @@
+{
+ "KOSGEB": [
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler",
+   "metin": "Diğer Destekler"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi",
+   "metin": "Girişimci Destek Programı"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9200/kapasite-gelistirme-destek-programi",
+   "metin": "Kapasite Geliştirme Destek Programı"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9206/kuresel-rekabetcilik-destek-programi",
+   "metin": "Küresel Rekabetçilik Destek Programı"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi",
+   "metin": "KOBİ Dijital Dönüşüm Destek Programı"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi",
+   "metin": "YÖNDE - Yönderlik ve Değerlendirme Destek Programı"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9224/istihdami-koruma-destek-programi",
+   "metin": "İstihdamı Koruma Destek Programı"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi",
+   "metin": "Teknoloji Merkezi Destek Programı"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9327/sektorel-gelisim-merkezi-segem-destek-programi",
+   "metin": "Sektörel Gelişim Merkezi (SEGEM) Destek Programı"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9414/yapay-zek-kredisi",
+   "metin": "Yapay Zekâ Kredisi"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9022/yesil-sanayi-destek-programi",
+   "metin": "Yeşil Sanayi Destek Programı"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/180/nereden-baslamaliyim",
+   "metin": "Nereden Başlamalıyım?"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/8535/kosgeb-temsilcilik-ofisi-bilgileri",
+   "metin": "TEMSİLCİLİKLER"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9378/girisim-sermayesi-yatirim-fonlari-yatirimlari",
+   "metin": "Girişim Sermayesi Yatırım Fonları Yatırımları devamı için"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/6492/stratejik-urun-destek-programi",
+   "metin": "Stratejik Ürün Destek Programı devamı için"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9145/1501-tubitak-sanayi-arge-projeleri-destekleme-programi",
+   "metin": "1501 - TÜBİTAK Sanayi Ar-Ge Projeleri Destekleme Programı devamı için"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9146/1507-tubitak-kobi-arge-baslangic-destek-programi",
+   "metin": "1507 - TÜBİTAK KOBİ Ar-Ge Başlangıç Destek Programı devamı için"
+  },
+  {
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/6530/yururlukten-kaldirilan-destekler",
+   "metin": "Yürürlükten Kaldırılan Destekler devamı için"
+  }
+ ],
+ "Kredi Garanti Fonu (KGF)": [
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/",
+   "metin": "Anasayfa"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/hakkimizda/tarihce",
+   "metin": "Tarihçe"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/hakkimizda/ortaklik-yapisi",
+   "metin": "Ortaklık Yapısı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/hakkimizda/misyon-vizyon",
+   "metin": "Misyon & Vizyon"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/hakkimizda/yonetim-kurulu",
+   "metin": "Yönetim Kurulu"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/hakkimizda/icra-kurulu",
+   "metin": "İcra Kurulu"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/hakkimizda/ust-yonetim",
+   "metin": "Üst Yönetim"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/hakkimizda/organizasyon-semasi",
+   "metin": "Organizasyon Şeması"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/vakifbank-kadin-isletme-destek-kredisi",
+   "metin": "Vakıfbank Kadın İşletme Destek Kredisi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/vakifbank-kadin-istihdamini-artirma-taahhutlu-kredi",
+   "metin": "Vakıfbank Kadın İstihdamını Artırma Taahhütlü Kredi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/vakifbank-kadin-ve-genc-girisimci-kredisi",
+   "metin": "Vakıfbank Kadın Ve Genç Girişimci Kredisi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/vakifbank-kadin-kooperatifleri-destek-kredisi",
+   "metin": "Vakıfbank Kadın Kooperatifleri Destek Kredisi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/vakifbank-kadin-istihdamini-koruma-taahhutlu-kredi-destek-programi",
+   "metin": "Vakıfbank Kadın İstihdamını Koruma Taahhütlü Kredi Destek Programı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/ziraat-bankasi-osb-yesil-kredi-paketi",
+   "metin": "Ziraat Bankası OSB Yeşil Kredi Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/aile-ve-nufus-10-yilina-ozel-kadin-girisimci-kredisi",
+   "metin": "Aile Ve Nüfus 10 Yılına Özel Kadın Girişimci Kredisi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/diplomali-serbest-meslek-sahipleri-kredi-paketi",
+   "metin": "Diplomalı Serbest Meslek Sahipleri Kredi Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/firat-rotasi-turizm-destek-kredi-projesi",
+   "metin": "Fırat Rotası Turizm Destek Kredi Projesi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/sifir-atik-ve-dongusel-deger-finansmani-destek-paketi",
+   "metin": "Sıfır Atık Ve Döngüsel Değer Finansmanı Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/medikal-sektoru-destek-paketi-projesi",
+   "metin": "Medikal Sektörü Destek Paketi Projesi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/halkbank-mesleki-egitim-kredisi-destek-paketi",
+   "metin": "Halkbank Mesleki Eğitim Kredisi Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/halk-bankasi-sahis-isletmeleri-destek-kredisi-projesi",
+   "metin": "Halkbank Şahıs İşletmeleri Destek Kredisi Projesi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/halk-bankasi-genciz-kredisi-programi-destek-paketi",
+   "metin": "Halkbank Gençiz Kredisi Programı Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/ziraat-bankasi-kadin-ve-genc-girisimci-destek-paketi",
+   "metin": "Ziraat Bankası Kadın Ve Genç Girişimci Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/ziraat-katilim-bankasi-katilim-finans-destek-paketi",
+   "metin": "Ziraat Katılım Bankası Katılım Finans Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/vakifbank-basin-ilan-kurumu-destek-paketi",
+   "metin": "Vakıfbank Basın İlan Kurumu Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/istihdam-taahhutlu-kobi-finansman-destek-programi",
+   "metin": "İstihdam Taahhütlü Kobi Finansman Destek Programı-II (BMZ II)"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/ziraat-bankasi-yesil-ihracat-kredisi-destek-paketii",
+   "metin": "Ziraat Bankası Yeşil İhracat Kredisi Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/halkbank-ilk-adim-kredisi-projesi",
+   "metin": "Halkbank İlk Adım Kredisi Projesi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/halkbank-genc-isi-kredisi-projesi",
+   "metin": "Halkbank Genç İşi Kredisi Projesi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/vakifbank-hukuk-burosu-destek-paketi",
+   "metin": "Vakıfbank Hukuk Bürosu Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/tobb-nefes-kredisi-2026-destek-programi",
+   "metin": "TOBB Nefes Kredisi 2026 Destek Programı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/dijital-kefalet-destek-programi",
+   "metin": "Dijital Kefalet Destek Programı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/tarim-kefalet-destek-programi",
+   "metin": "Tarım Kefalet Destek Programı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-kooperatif-destek-paketi",
+   "metin": "KGF Kooperatif Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/savunma-sanayi-i-tedari-kci-destek-programi",
+   "metin": "KGF Savunma Sanayii Tedarikçi Destek Programı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-genel-destek-programi",
+   "metin": "KGF Genel Destek Programı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/ozkaynak",
+   "metin": "KGF Özkaynak Kefalet Programı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/dogrudan-krediler/kosgeb-geri-odemeli-destekleri",
+   "metin": "KOSGEB Geri Ödemeli Destekleri"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/dogrudan-krediler/tubitak-transfer-odemeleri",
+   "metin": "TÜBİTAK Transfer Ödemeleri"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/gecmis-programlar/ykb-teknoloji-gelistirme-bolgeleri-kredisi-projesi",
+   "metin": "YKB Teknoloji Geliştirme Bölgeleri Kredisi Projesi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/gecmis-programlar/kosgeb-kobi-finansman-destek-programi",
+   "metin": "KOSGEB KOBİ Finansman Destek Programı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/gecmis-programlar/kgf-destek-kredisi-2-2-donem",
+   "metin": "KGF Destek Kredisi 2 (2.Dönem)"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/gecmis-programlar/kgf-destek-kredisi-2",
+   "metin": "KGF Destek Kredisi 2"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/gecmis-programlar/cosme-2020",
+   "metin": "COSME 2020"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/gecmis-programlar/cosme",
+   "metin": "COSME"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/gecmis-programlar/kgf-destek-kredisi",
+   "metin": "KGF Destek Kredisi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/gecmis-programlar/eximbank-kredileri",
+   "metin": "EximBank Kredileri"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/aktif-destek-paketleri-2025/turizm-destek-paketi-2026",
+   "metin": "Turizm Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/aktif-destek-paketleri-2025/turyib-programi-destek-paketi",
+   "metin": "TURYIB Programı Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/aktif-destek-paketleri-2025/yatirim-isletme-destek-paketi",
+   "metin": "Yatırım-İşletme Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/aktif-destek-paketleri-2025/2024-dijital-donusum-destek-paketi",
+   "metin": "2024 Dijital Dönüşüm Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/aktif-destek-paketleri-2025/i-hracat-destek-paketi",
+   "metin": "İhracat Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/aktif-destek-paketleri-2025/turwib-programi-destek-paketi",
+   "metin": "TURWIB Programı Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/aktif-destek-paketleri-2025/tkyb-kredi-destek-paketi",
+   "metin": "TKYB Kredi Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/yesil-donusum-ve-enerji-verimliligi-destek-paketi",
+   "metin": "Yeşil Dönüşüm Ve Enerji Verimliliği Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/6-subat-depremleri-yatirim-destek-paketi",
+   "metin": "6 Şubat Depremleri Yatırım Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/6-subat-depremleri-i-sletme-destek-paketi",
+   "metin": "6 Şubat Depremleri İşletme Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/tarimsal-ureti-me-enerji-fi-nansman-destek-paketi",
+   "metin": "Tarımsal Üretime Enerji Finansman Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/imalata-dayali-ithal-ikamesi-destek-paketi",
+   "metin": "İmalata Dayalı İthal İkamesi̇ Destek Paketi̇"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/ilave-istihdam-destek-paketi",
+   "metin": "İlave İsti̇hdam Destek Paketi̇"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/i-nsaat-hi-zmetleri-fi-nansman-destek-paketi",
+   "metin": "İnşaat Hizmetleri Finansman Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/cay-alimi-destek-paketi",
+   "metin": "Çay Alımı Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/ihracat-destek-paketi",
+   "metin": "İhracat Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/soguk-hava-unitesi-ve-frigorifik-araclar-destek-paketi",
+   "metin": "Soğuk Hava Üni̇tesi̇ Ve Fri̇gori̇fi̇k Araçlar Destek Paketi̇"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/opex-kredi-destek-paketi",
+   "metin": "Opex Kredi Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/cek-odeme-destek-paketi",
+   "metin": "Çek Ödeme Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/tobb-nefes-kredisi-2020-destek-paketi",
+   "metin": "Tobb Nefes Kredisi 2020 Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/ekonomi-deger-kredisi",
+   "metin": "Ekonomi Değer Kredisi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/is-e-devam-destek-paketi",
+   "metin": "İş’e Devam Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/temel-ihtiyac-destek-kredisi-paketi",
+   "metin": "Temel İhtiyaç Destek Kredisi Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/turkiye-kalkinma-ve-yatirim-bankasi-kredi-destek-paketi",
+   "metin": "Türkiye Kalkınma Ve Yatırım Bankası Kredi Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/eximbank-kredi-destek-paketi",
+   "metin": "Eximbank Kredi Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/eximbank-stok-finansman-kredi-destek-paketi",
+   "metin": "Eximbank Stok Finansman Kredi Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/kucuk-isletme-can-suyu-kredisi",
+   "metin": "Küçük İşletme Can Suyu Kredisi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/kobi-deger-kredisi-ii",
+   "metin": "KOBİ Değer Kredisi II"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/kobi-deger-kredisi-i",
+   "metin": "KOBİ Değer Kredisi I"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/hazine-muestesarl-g-fonu-200-milyar-tl",
+   "metin": "Hazine Fonu (200 MİLYAR TL)"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/hazine-mustesarligi-fonu-50-milyar-tl",
+   "metin": "Hazine Fonu (52,5 MİLYAR TL)"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/hazine-mustesarligi-fonu-35-milyar-tl",
+   "metin": "Hazine Fonu (32,5 MİLYAR TL)"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/finansman-destegi-programi",
+   "metin": "Finansman Desteği Programı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/2021-nefes-kredisi",
+   "metin": "2021 Nefes Kredisi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/turizm-destek-paketi",
+   "metin": "Turizm Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/mikro-isletmeler-destek-paketi",
+   "metin": "Mikro İşletmeler Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/i-sletme-gi-derleri-destek-paketi",
+   "metin": "İşletme Giderleri Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/yatirim-proje-finansmani-destek-paketi",
+   "metin": "Yatırım-Proje Finansmanı Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/i-malat-sanayii-destek-paketii",
+   "metin": "İmalat Sanayii Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/bolgesel-odakli-kobi-destek-paketi",
+   "metin": "Bölgesel Odaklı Kobi Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/doviz-kazandirici-faaliyetleri-destek-paketi",
+   "metin": "Döviz Kazandırıcı Faaliyetleri Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/girisimci-destek-paketi",
+   "metin": "Girişimci Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/kadin-girisimci-destek-paketi",
+   "metin": "Kadın Girişimci Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/teknoloji-destek-paketi",
+   "metin": "Teknoloji Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/dijital-donusum-destek-paketi",
+   "metin": "Dijital Dönüşüm Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/egi-ti-m-destek-paketi",
+   "metin": "Eğitim Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/eyt-destek-paketi",
+   "metin": "EYT Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/isletme-harcamalari-destek-paketi",
+   "metin": "İşletme Harcamaları Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/gecmis-programlar/yatirim-destek-paketi",
+   "metin": "Yatırım Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/kosgeb-destekli-kefaletler/refinansman-ve-yapilandirma-kefalet-programi",
+   "metin": "Refinansman Ve Yapılandırma Kefalet Programı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/kosgeb-destekli-kefaletler/girisimci-destek-programi-kredi-faiz-programi",
+   "metin": "Girişimci Destek Programı Kredi Faiz Programı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/kosgeb-destekli-kefaletler/refinansman-kefalet-programi",
+   "metin": "Refinansman Kefalet Programı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/kosgeb-destekli-kefaletler/kapasite-gelistirme-destek-paketi",
+   "metin": "Kapasite Geliştirme Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/kosgeb-destekli-kefaletler/kuresel-rekabetcilik-destek-paketi",
+   "metin": "Küresel Rekabetçilik Destek Paketi"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/urunlerimiz/kosgeb-destekli-kefaletler/istihdam-koruma-destek-programi",
+   "metin": "İstihdam Koruma Destek Programı"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/kefalet-isleyisi/surec",
+   "metin": "Kefalet Süreçleri"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/kefalet-isleyisi/vadeler-ve-limitler",
+   "metin": "Vadeler ve Limitler"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/kefalet-isleyisi/kefalet-verdigimiz-kurum-ve-kuruluslar/kefalet-verdigimiz-finans-kuruluslari",
+   "metin": "Finans Kuruluşları"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/kefalet-isleyisi/kefalet-verdigimiz-kurum-ve-kuruluslar/kefalet-verdigimiz-kurumlar",
+   "metin": "Kurumlar"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/sikca-sorulan-sorular",
+   "metin": "Sıkça Sorulan Sorular"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/faaliyet-raporlari",
+   "metin": "Faaliyet Raporları"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kaynaklarimiz/kgf-ozkaynaklari",
+   "metin": "KGF Özkaynakları"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kaynaklarimiz/hazine-fonu",
+   "metin": "Hazine Fonu"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kaynaklarimiz/yurt-disi-fonlar",
+   "metin": "Yurt Dışı Fonlar"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/kisisel-verilerin-islenmesine-dair-genel-aydinlatma-metni",
+   "metin": "Kişisel Verilerin İşlenmesine Dair Genel Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/anket-katilimcilari-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Anket Katılımcıları İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/calisan-adaylari-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Çalışan Adayları İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/calisanlar-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Çalışanlar İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/gayrimenkul-menkul-alicilari-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Gayrimenkul/Menkul Alıcıları İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/kredi-veren-calisanlari-ve-yetkilileri-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Kredi Veren Çalışanları Ve Yetkilileri İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/potansiyel-yararlanicilar-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Potansiyel Yararlanıcılar İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/risk-grubu-i-cin-kisisel-verilerin-i-slenmesine-i-liskin-aydinlatma-metni",
+   "metin": "Risk Grubu İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/stajyer-adaylari-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Stajyer Adayları İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/stajyerler-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Stajyerler İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/tedarikciler-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Tedarikçiler İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/telefon-gorusmeleri-kaydi-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Telefon Görüşmeleri Kaydı İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/yararlanicilar-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Yararlanıcılar İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/yararlanicilara-teminat-verenler-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Yararlanıcılara Teminat Verenler İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/yararlanicilara-teminat-verenlerin-esleri-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Yararlanıcılara Teminat Verenlerin Eşleri İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/yedieminler-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Yedieminler İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kisisel-verilerin-korunmasi/aydinlatma-metinleri/ziyaretciler-ve-kapali-devre-kamera-sistemi-cctv-kullanimi-icin-kisisel-verilerin-islenmesine-iliskin-aydinlatma-metni",
+   "metin": "Ziyaretçiler Ve Kapalı Devre Kamera Sistemi (Cctv) Kullanımı İçin Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/yasal-duzenlemeler",
+   "metin": "Yasal Düzenlemeler"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bilgi-merkezi/kgf-bilgi-guvenligi-politikasi-5-2",
+   "metin": "KGF Bilgi Güvenliği Politikası"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/duyuru-haber/kgf-den-haberler",
+   "metin": "KGF'den Haberler"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/bize-ulasin/kurumsal-iletisim",
+   "metin": "Kurumsal İletişim"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/kosgeb-geri-odemeli-destekleri-icin-kefalet",
+   "metin": "|♦ KOSGEB DESTEKLERİ İÇİN"
+  },
+  {
+   "url": "https://www.kgf.com.tr/index.php/tr/tubitak-transfer-odemeleri-icin-kefalet",
+   "metin": "|♦ TÜBİTAK DESTEKLERİ İÇİN"
+  }
+ ],
+ "SGK": [
+  {
+   "url": "https://www.sgk.gov.tr/ana-sayfa/lang",
+   "metin": "Sosyal Güvenlik Kurumu"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/",
+   "metin": "Ana Sayfa"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/birimler",
+   "metin": "Birimler"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/il-mudurlukleri",
+   "metin": "İl Müdürlükleri"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/istatistik/index/6863b1e8-c384-4f46-90c6-511dac2376d2",
+   "metin": "İstatistikler"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/diger/sss/cd8eb02c-9cf0-4fba-b732-c7a59bb7c7e0/",
+   "metin": "S.S.S."
+  },
+  {
+   "url": "https://www.sgk.gov.tr/iletisim",
+   "metin": "İletişim"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/MerkezTeskilati/Bakanimiz/4f5c86da-03b8-4e6e-9d71-ffd471bd695b/",
+   "metin": "Bakanımız"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/MerkezTeskilati/Baskanimiz/1a71e361-f488-4b9b-a45b-7be1cd02b5b4/",
+   "metin": "Başkanımız"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/MerkezTeskilati/YonetimKurulu/1adf67fe-b3cf-42ff-8781-6d30747893af/",
+   "metin": "Yönetim Kurulumuz"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/MerkezTeskilati/BaskanYardimcilari/cdbd7bae-54d9-4213-b960-5f3dfb8251f4/",
+   "metin": "Başkan Yardımcılarımız"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/MerkezTeskilati/EtikKomisyonu/352bd955-c842-4428-914a-3211c3a25028/",
+   "metin": "Etik Komisyonu"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/MerkezTeskilati/OrganizasyonSemasi/3f3e58be-41c8-4d67-921e-2c34cc916c8f/",
+   "metin": "Organizasyon Şeması"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Hakkimizda/Index/c4953319-ea98-439f-89e0-4b1cdddbed55/",
+   "metin": "Hakkımızda"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Hakkimizda/Tarihce/499b004e-6920-4e5a-9b05-a0453f56a0dc/",
+   "metin": "Tarihçe"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Politikalar/Kurumsal/b55336ad-0af5-4e78-a7c5-79734c4c476f/",
+   "metin": "Kurumsal Politikalar"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Politikalar/Ulusal/5bba1eb1-0526-4195-9a57-4c7cd4a03212/",
+   "metin": "Ulusal Politikalar"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Politikalar/BilgiGuvenligi/9011c708-487e-4beb-ae4f-f48c9e6555fd/",
+   "metin": "Bilgi Güvenliği Politikası"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/YayinveProjeler/Yayinlar/7f65e722-ba64-48df-a5ca-c60336c2fbc5/",
+   "metin": "Yayınlarımız"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/YayinveProjeler/Projeler/f8d944bc-f896-4fa8-8579-ae7b565c1a3c/",
+   "metin": "Projelerimiz"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/YayinveProjeler/Dergi/583c7c0f-8ebb-42c0-9993-6609d60660db/",
+   "metin": "Dergilerimiz"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Istatistik/Index/6863b1e8-c384-4f46-90c6-511dac2376d2/",
+   "metin": "İstatistik"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Content/Post/e3925600-052f-4216-96ab-c63d3a665c21/Bilgi-Edinme-Basvuru-2022-05-11-04-32-07",
+   "metin": "Bilgi Edinme"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Diger/KurumsalKimlik/6fc33231-9d0e-4b8c-8cbe-60fc5bc79932/",
+   "metin": "Kurumsal Kimlik"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Diger/EFatura/660d32c5-e71f-458a-afac-197688f4f080/",
+   "metin": "E-Fatura"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Diger/IhalelerSatisIlanlari/2b910808-7147-4683-ad1f-71ef4339bc64/",
+   "metin": "İhaleler ve Satış İlanları"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Diger/Sss/cd8eb02c-9cf0-4fba-b732-c7a59bb7c7e0/",
+   "metin": "Sıkça Sorulan Sorular"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Diger/FormveDilekceler/fed1b24a-9610-4ec1-8a4c-2d51dbb6db2c/",
+   "metin": "Form ve Dilekçeler"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Diger/VerilenHizmetler/9ccfe145-b696-465c-8005-7557a71520bc/",
+   "metin": "Verilen Hizmetler"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Diger/ETebligat/fc00dd1e-1218-4f6f-b098-f8488c1c5e49/",
+   "metin": "E-Tebligat"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Birimler/Index/ee387551-0c84-437a-ae82-02f98589cd41/",
+   "metin": "BİRİMLER"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Content/Post/c72966f7-2801-41d8-811a-8c6471ec2dab/Sigortalilik-Kapsami-2022-09-12-01-50-48",
+   "metin": "ÇALIŞAN VE İŞVEREN"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Content/Post/c48be498-1e9c-4465-b7cd-fdfe15784589/Emekli-Kavrami-2022-05-15-05-14-44",
+   "metin": "EMEKLİLİK"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Content/Post/b8664248-0ed2-4d28-ae80-89df691fd21d/Ilave-Ucret-2022-05-14-09-21-06",
+   "metin": "GSS"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/Sgd/",
+   "metin": "Sgd"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/content/post/C72966F7-2801-41D8-811A-8C6471EC2DAB/Sigortalilik-Kapsami-2022-09-12-01-50-48",
+   "metin": "Çalışan ve İşveren Çalışan ve İşveren Hakkında Bilmek İstedikleriniz"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/content/post/24A62093-24CA-4A18-81E1-F79300B94A49/Emekli-Kavrami-2022-05-15-05-12-26",
+   "metin": "Emeklilik Emeklilik Hakkında Bilmek İstedikleriniz"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/content/post/B8664248-0ED2-4D28-AE80-89DF691FD21D/Ilave-Ucret-2022-05-14-09-21-06",
+   "metin": "Genel Sağlık Sigortası Genel Sağlık Sigortası Hakkında Bilmek İstedikleriniz"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/duyuru/detay/Sosyal-Guvenlik-Denetmen-Yardimciligi-Giris-Sinavi-Sonuclarina-Iliskin-Duyuru-2026-11-30-05-05-52",
+   "metin": "30 Kasım 2026 Sosyal Güvenlik Denetmen Yardımcılığı Giriş Sınavı Sonuçlarına İlişkin Duyuru PERSONEL DAİRE BAŞKANLIĞI"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/duyuru/detay/Saglik-Bakanliginca-3359-Sayili-Saglik-Hizmetleri-Temel-Kanununun-Ek-1inci-Maddesi-Geregi-2026-Yili-3-Donem-Ilk-Defa-ve-Yeniden-Kurumumuza-2026-11-30-11-36-27",
+   "metin": "30 Kasım 2026 Sağlık Bakanlığınca 3359 Sayılı Sağlık Hizmetleri Temel Kanunu’nun Ek 1’inci Maddesi Gereği 2026 Yıl... PERSONEL DAİRE BAŞKANLIĞI"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/duyuru/detay/Turkiye---Almanya-Danisma-Gunleri-Adana-01-02-03-Aralik-2026-2026-11-26-09-46-55",
+   "metin": "26 Kasım 2026 Türkiye - Almanya Danışma Günleri, Adana, 01-02-03 Aralık 2026 EMEKLİLİK HİZMETLERİ GENEL MÜDÜRLÜĞÜ"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/duyuru/detay/Bedeli-Odenecek-Ilaclar-Listesinde-Yapilan-Duzenlemeler-Hakkinda-Duyuru-202646-2026-11-25-06-57-45",
+   "metin": "25 Kasım 2026 Bedeli Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler Hakkında Duyuru 2026/46 GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/duyuru/detay/Gorevde-Yukselme-Yazili-Sinavina-Katilmaya-Hak-Kazanan-Personele-Iliskin-Duyuru-2026-11-24-01-47-02",
+   "metin": "24 Kasım 2026 Görevde Yükselme Yazılı Sınavına Katılmaya Hak Kazanan Personele İlişkin Duyuru PERSONEL DAİRE BAŞKANLIĞI"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/duyuru/detay/Sosyal-Guvenlik-Kurumu-Mufettis-Yardimciligi-Giris-Sinavi-Duyurusu-2026-11-23-09-54-59",
+   "metin": "19 Kasım 2026 Sosyal Güvenlik Kurumu Müfettiş Yardımcılığı Giriş Sınavı Duyurusu REHBERLİK VE TEFTİŞ BAŞKANLIĞI"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/duyuru",
+   "metin": "Tüm Duyurular"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/haber/detay/SGK-Baskani-Elitas-Kamu-Kaynaklarinin-Korunmasi-Temel-Sorumlulugumuz-2026-11-27-07-34-17",
+   "metin": "27 Kasım 2026 BAŞKANLIK SGK Başkanı Elitaş, “Kamu Kaynaklarının Korunması Temel Sorumluluğumuz” Devamını Oku"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/haber/detay/Kirgiz-Cumhuriyeti-Saglik-Bakanligi-Heyetinden-SGKya-Ziyaret-2026-11-26-08-52-25",
+   "metin": "26 Kasım 2026 BAŞKANLIK Kırgız Cumhuriyeti Sağlık Bakanlığı Heyetinden SGK’ya Ziyaret Devamını Oku"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/haber/detay/Sosyal-Guvenlik-Kurumu-ve-Polonya-Sosyal-Sigortalar-Kurumu-Arasinda-Mutabakat-Zapti-Imzalandi-2026-11-18-05-12-41",
+   "metin": "18 Kasım 2026 BAŞKANLIK Sosyal Güvenlik Kurumu ve Polonya Sosyal Sigortalar Kurumu Arasında Mutabakat Zaptı İmzalandı Devamını Oku"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/haber/detay/Filistin-Emeklilik-Kurumu-Heyetinden-SGKya-Ziyaret-2026-11-12-07-23-24",
+   "metin": "Devamını Oku"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/haber/detay/Tacikistan-Cumhuriyeti-Sosyal-Sigortalar-ve-Emeklilik-Ajansi-Heyeti-SGKyi-Ziyaret-Etti-2026-11-11-09-20-06",
+   "metin": "Devamını Oku"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/haber",
+   "metin": "Diğer Haberler"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/content/post/E3925600-052F-4216-96AB-C63D3A665C21/Bilgi-Edinme-Basvuru-2022-05-11-04-32-07",
+   "metin": "Bilgi Edinme Basvuru 2022 05 11 04 32 07"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/diger/efatura/660d32c5-e71f-458a-afac-197688f4f080/",
+   "metin": "660d32c5 e71f 458a afac 197688f4f080"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/istatistik/index/6863b1e8-c384-4f46-90c6-511dac2376d2/",
+   "metin": "6863b1e8 c384 4f46 90c6 511dac2376d2"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/iletisim/merkezbirimleri",
+   "metin": "Birimler"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/iletisim/alo170form",
+   "metin": "Alo 170"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/kvkk",
+   "metin": "KVKK"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/aydinlatmametni",
+   "metin": "Aydınlatma Metni"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/yasaluyari",
+   "metin": "Yasal Uyarı"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/rss",
+   "metin": "RSS"
+  },
+  {
+   "url": "https://www.sgk.gov.tr/siteharitasi",
+   "metin": "Site Haritası"
+  }
+ ],
+ "Sanayi ve Teknoloji Bakanlığı": [],
+ "Ticaret Bakanlığı": [
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri",
+   "metin": "İhracat Destekleri Bakanlığımızca sunulan ihracat desteklerine yönelik mevzuat ve detaylı bilgilere buradan erişebilirsiniz."
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/e-ihracat-destekleri",
+   "metin": "E-İhracat Destekleri Bakanlığımızca sunulan e-ihracat desteklerine yönelik mevzuat ve detaylı bilgilere buradan erişebilirsiniz."
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/hizmet-sektoru-destekleri",
+   "metin": "Hizmet Sektörü Destekleri Bakanlığımızca sunulan hizmet sektörü desteklerine yönelik mevzuat ve detaylı bilgilere buradan erişebilirsiniz."
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys",
+   "metin": "Ticaret Bakanlığı Destek Yönetim Sistemi (DYS) İhracat Genel Müdürlüğü | Destek Sistemleri Yönetim ve Geliştirme Daire Başkanlığı"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler",
+   "metin": "Destekler"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/ihracat-destekleri-sunumlari-ve-egitim-videolari",
+   "metin": "İhracat Destekleri Sunumları ve Eğitim Videoları"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler",
+   "metin": "5973 Sayılı İhracat Destekleri Hakkında Karara İlişkin Genelgeler"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karar-destek-ust-limitleri",
+   "metin": "5973 Sayılı İhracat Destekleri Hakkında Karar Destek Üst Limitleri"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/ozel-statulu-sirketler",
+   "metin": "Özel Statülü Şirketler"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/prefinansman-modeli-ve-ige",
+   "metin": "Prefinansman Modeli ve İGE"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/mulga-karar-teblig-bazinda-destek-mevzuati",
+   "metin": "(Mülga) Karar/Tebliğ Bazında Destek Mevzuatı"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/kep-ve-e-imza-usulu-hakkinda",
+   "metin": "KEP ve E-İmza Usulü Hakkında Belgeler sadece mevzuatta belirtilen başvuru mercii kuruluşun KEP adresine iletilmelidir! KEP ve elektronik imza ile ilgili sorunlarınızı bu hizmetleri aldığınız kuruluşlara iletmelisiniz."
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/e-ihracat-destekleri/e-ihracat-arama-konferansi",
+   "metin": "E-İhracat Arama Konferansı (26-28 Nisan 2024)"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/e-ihracat-destekleri/e-ihracat-organizasyonlari",
+   "metin": "E-İhracat Organizasyonları"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/e-ihracat-destekleri/e-ihracat-destekleri-sunumlari-ve-egitim-videolari",
+   "metin": "E-İhracat Destekleri Sunumları ve Eğitim Videoları"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/e-ihracat-destekleri/karara-iliskin-genelge",
+   "metin": "Karara İlişkin Genelge"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/e-ihracat-destekleri/genelge-ekleri",
+   "metin": "Genelge Ekleri ve Destek Üst Limitleri"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/e-ihracat-destekleri/e-ihracat-konsorsiyumu",
+   "metin": "E-İhracat Konsorsiyumu"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/e-ihracat-destekleri/kilavuzlar",
+   "metin": "Kılavuzlar"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/hizmet-sektoru-destekleri/duyurular",
+   "metin": "Duyurular Uluslararası Hizmet Ticareti Genel Müdürlüğü ve hizmet sektörleri DYS başvurularına ilişkin duyurulara buradan erişebilirsiniz."
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/hizmet-sektoru-destekleri/sunumlar",
+   "metin": "Sunumlar"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/hizmet-sektoru-destekleri/hizmet-sektorlerinin-desteklenmesine-iliskin-genelge-ve-ekleri",
+   "metin": "Hizmet Sektörlerinin Desteklenmesine İlişkin Genelge ve Ekleri"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/hizmet-sektoru-destekleri/yurt-disi-lojistik-dagitim-aglari-programina-iliskin-genelge-ve-ekleri",
+   "metin": "Yurt Dışı Lojistik Dağıtım Ağları Programına İlişkin Genelge ve Ekleri"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/hizmet-sektoru-destekleri/yurt-disi-etkinlik-organizatorlerinin-yetkilendirilmesi-ve-degerlendirilmesi-ile-gozlemcilerin-secimi-ve-gorevlerine-iliskin-genelge-ve-ekleri",
+   "metin": "Yurt Dışı Etkinlik Organizatörlerinin Yetkilendirilmesi ve Değerlendirilmesi İle Gözlemcilerin Seçimi ve Görevlerine İlişkin Genelge ve Ekleri"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/hizmet-sektoru-destekleri/mulga-mevzuat",
+   "metin": "Mülga Mevzuat"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys/ihracat-akademisi",
+   "metin": "İhracat Akademisi İhracat Akademisi, Ticaret Bakanlığı ve Yükseköğretim Kurulu arasında imzalanan İş Birliği Protokolü çerçevesinde, dış ticaret alanında yetişmiş insan kaynağının niteliğini geliştirmek ve bu eğitim faaliyetlerinde üniversitelerin birikimlerinden istifade etmek amacıyla hayata geçirilmiştir"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys/dys-kilavuzlari-ve-dikkat-edilecek-hususlar",
+   "metin": "DYS Kılavuzları ve Dikkat Edilecek Hususlar Destek Yönetim Sistemi Sıkça Sorulan Sorular | Kılavuzlar | Sunumlar"
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys/desteklere-yonelik-soru-ve-sorunlariniz-icin-iletisim-adresleri",
+   "metin": "Desteklere Yönelik Soru ve Sorunlarınız İçin İletişim Adresleri Desteklerin içeriğine, kapsamına ve inceleme süreçlerine yönelik bildirimlerin ilgili incelemeci birimlere iletilmesi gerekir. Destek türlerine göre ilgili birimlerin iletişim adreslerine aşağıda yer verilmiştir. Teknik sorun ve tespitleriniz için Destek Yönetim Sistemi e-posta adreslerinden, desteklere yönelik genel bilgilendirme, içerik, kapsam ve başvuruların aşamalarına yönelik bilgi talepleri için aşağıda yer verilen ilgili mercilerden destek alabilirsiniz."
+  },
+  {
+   "url": "https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys/resmi-gazetede-yayimlanan-belge-listeleri-d1-d3-h1",
+   "metin": "Resmi Gazetede Yayımlanan Belge Listeleri (D1, D3, H1) Dahilde İşleme İzin Belgeleri (D1), Yurt İçi Satış ve Teslim Belgeleri (D3), Hariçte İşleme İzin Belgeleri (H1)"
+  }
+ ],
+ "TÜBİTAK": [
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi",
+   "metin": "Sanayi"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/akademik/uluslararasi-destek-programlari",
+   "metin": "Uluslararası Programlar"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari",
+   "metin": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-programlar",
+   "metin": "Uluslararası Programlar"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi",
+   "metin": "1501 - TÜBİTAK Sanayi Ar-Ge Projeleri Destekleme Programı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1503-proje-pazarlari-destekleme-programi",
+   "metin": "1503 - Proje Pazarları Destekleme Programı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1505-universite-sanayi-isbirligi-destek-programi",
+   "metin": "1505 - Üniversite-Sanayi İşbirliği Destek Programı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi",
+   "metin": "1507 - TÜBİTAK KOBİ Ar-Ge Başlangıç Destek Programı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi",
+   "metin": "1511 - TÜBİTAK Öncelikli Alanlar Araştırma Teknoloji Geliştirme ve Yenilik P. D. P.(Teknoloji Odaklı Sanayi Hamlesi Programı)"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1513-teknoloji-transfer-ofisleri-destekleme-programi",
+   "metin": "1513 - Teknoloji Transfer Ofisleri Destekleme Programı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1514-girisim-sermayesi-destekleme-programi-tech-investr",
+   "metin": "1514 - Girişim Sermayesi Destekleme Programı (Tech-InvesTR)"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1515-oncul-ar-ge-laboratuvarlari-destekleme-programi",
+   "metin": "1515 - Öncül Ar-Ge Laboratuvarları Destekleme Programı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1601-yenilik-girisimcilik-alanlarinda-kapasite-artirilmasina-yonelik-dp",
+   "metin": "1601 - Yenilik Girişimcilik Alanlarında Kapasite Artırılmasına Yönelik D.P."
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1602-tubitak-patent-destek-programi",
+   "metin": "1602 - TÜBİTAK Patent Destek Programı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1612-bigg-1asama-uygulayici-kurulus-cagrisi",
+   "metin": "1612 - BiGG - 1.Aşama Uygulayıcı Kuruluş Çağrısı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1613-teknoloji-transferi-profesyoneli-cagrisi",
+   "metin": "1613 - Teknoloji Transferi Profesyoneli Çağrısı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1701-ar-ge-proje-degerlendirme-ve-izleme-cagrisi",
+   "metin": "1701-Ar-Ge Proje Değerlendirme ve İzleme Çağrısı | TÜBİTAK | Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (tubitak.gov.tr)"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1702-patent-tabanli-teknoloji-transferi-destekleme-cagrisi",
+   "metin": "1702 - Patent Tabanlı Teknoloji Transferi Destekleme Çağrısı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1707-siparise-dayali-ar-ge-projeleri-icin-kobi-destekleme-cagrisi",
+   "metin": "1707 - Siparişe Dayalı Ar-Ge Projeleri için KOBİ Destekleme Çağrısı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1711-yapay-zeka-ekosistem-cagrisi",
+   "metin": "1711 - Yapay Zekâ Ekosistem Çağrısı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1812-yatirim-tabanli-girisimcilik-destek-programi-bigg-yatirim",
+   "metin": "1812 - Yatırım Tabanlı Girişimcilik Destek Programı (BiGG Yatırım)"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi",
+   "metin": "1831 - Yeşil İnovasyon Teknoloji Mentörlük Çağrısı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1832-sanayide-yesil-donusum-cagrisi",
+   "metin": "1832 - Sanayide Yeşil Dönüşüm Çağrısı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1833-sayem-yesil-donusum-cagrisi",
+   "metin": "1833 - SAYEM Yeşil Dönüşüm Çağrısı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1509-tubitak-uluslararasi-sanayi-ar-ge-projeleri-destekleme-programi",
+   "metin": "1509 - TÜBİTAK Uluslararası Sanayi Ar-Ge Projeleri Destekleme Programı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1709-eureka-eurostars",
+   "metin": "1709 – EUREKA-EUROSTARS"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1719-eureka-network-cagrilari",
+   "metin": "1719 Eureka Network Çağrıları"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/eureka-seyahat-destegi",
+   "metin": "Eureka Seyahat Desteği"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/eurostars-koordinatorluk-destegi-programi",
+   "metin": "Eurostars Koordinatörlük Desteği Programı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/ufuk-avrupa-programi",
+   "metin": "Ufuk Avrupa Programı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/akademik/uluslararasi-destek-programlari/1071-uluslararasi-isbirligi-projeleri-destek-programi",
+   "metin": "1071 - Uluslararası İşbirliği Projeleri Destek Programı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/akademik/uluslararasi-destek-programlari/ufuk-avrupa-programi",
+   "metin": "Ufuk Avrupa Programı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1512 Girişimcilik Destek Programı - BiGG - 1.Aşama Uygulayıcı Kuruluş Çağrısı (2022)",
+   "metin": "1512 Girişimcilik Destek Programı - BiGG - 1.Aşama Uygulayıcı Kuruluş Çağrısı (2022)"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/Mentor Arayüzü Çağrısı (BİGG+) 2019",
+   "metin": "Mentor Arayüzü Çağrısı (BİGG+) 2019"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/Katip Çelebi-Newton Fonu Sanayi- kademi Ortaklığı Programı (Industry-Academy Partnership",
+   "metin": "Katip Çelebi-Newton Fonu Sanayi- kademi Ortaklığı Programı (Industry-Academy Partnership Programme-IAPP) Çağrısı (2018)"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/Teknoloji Transfer Ofislerine Yönelik Hazırlık Çağrısı (2017)",
+   "metin": "Teknoloji Transfer Ofislerine Yönelik Hazırlık Çağrısı (2017)"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/Teknoloji Transfer Ofislerine Yönelik Hazırlık Çağrısı (2016)",
+   "metin": "Teknoloji Transfer Ofislerine Yönelik Hazırlık Çağrısı (2016)"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/Teknoloji Geliştirme Bölgelerinde TTO Kurulum ve Kapasite Artırımının Sağlanması Çağrısı (2016)",
+   "metin": "Teknoloji Geliştirme Bölgelerinde TTO Kurulum ve Kapasite Artırımının Sağlanması Çağrısı (2016)"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1512 Teknogirişim Sermaye Desteği Programı 1.Aşama Uygulayıcı Kuruluş Çağrısı (2016)",
+   "metin": "1512 Teknogirişim Sermaye Desteği Programı 1.Aşama Uygulayıcı Kuruluş Çağrısı (2016)"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/Teknoloji Transfer Ofislerine Yönelik Hazırlık Çağrısı (2015)",
+   "metin": "Teknoloji Transfer Ofislerine Yönelik Hazırlık Çağrısı (2015)"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/Özel Sektörde Doktoralı Personel İstihdamının Desteklenmesi Çağrısı ",
+   "metin": "Özel Sektörde Doktoralı Personel İstihdamının Desteklenmesi Çağrısı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/Mentor Eğiticisi Çağrısı (2015)",
+   "metin": "Mentor Eğiticisi Çağrısı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/Üniversitelerde Girişimcilik Sertifika Programı Çağrısı",
+   "metin": "Üniversitelerde Girişimcilik Sertifika Programı Çağrısı"
+  },
+  {
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/Teknoloji Transfer Ofislerine Yönelik Hazırlık Çağrısı",
+   "metin": "Teknoloji Transfer Ofislerine Yönelik Hazırlık Çağrısı"
+  }
+ ],
+ "Türk Eximbank": [
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler",
+   "metin": "Krediler"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alacak-sigortasi",
+   "metin": "Alacak Sigortası"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/dijital-bankacilik",
+   "metin": "Dijital Bankacılık"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alici-kredileri",
+   "metin": "Alıcı Kredileri"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/dis-ticaret",
+   "metin": "Dış Ticaret"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/reeskont-kredisi",
+   "metin": "Reeskont Kredisi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/sevk-sonrasi-reeskont-kredileri",
+   "metin": "Sevk Sonrası Reeskont Kredileri"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/ihracata-hazirlik-kredisi",
+   "metin": "İhracata Hazırlık Kredisi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/sevk-oncesi-ihracat-kredisi",
+   "metin": "Sevk Öncesi İhracat Kredisi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/e-ihracat-destek-kredisi",
+   "metin": "E-İhracat Destek Kredisi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/ihracata-yonelik-isletme-sermayesi-kredisi",
+   "metin": "İhracata Yönelik İşletme Sermayesi Kredisi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/ihracata-yonelik-yatirim-kredisi",
+   "metin": "İhracata Yönelik Yatırım Kredisi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/marka-kredisi",
+   "metin": "Marka Kredisi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/finansal-kiralama-sirketlerine-yonelik-krediler",
+   "metin": "Finansal Kiralama İşlemlerine Yönelik Kredi Programı"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/ibrd-yesil-ihracat-destek-kredisi",
+   "metin": "IBRD Yeşil İhracat Destek Kredisi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/avrupa-yatirim-bankasi-ayb-kredisi",
+   "metin": "Avrupa Yatırım Bankası Kredisi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/ige-ozkaynak-kefaleti-progami",
+   "metin": "İGE Kefalet Paketleri"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/tim-wings-programi",
+   "metin": "TİM Wings Programı"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/bankacilik-hizmetleri-sozlesmesi",
+   "metin": "Bankacılık Hizmetleri Sözleşmesi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kredi-basvuru-evrak-seti",
+   "metin": "Kredi Başvuru Evrak Seti"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alacak-sigortasi/orta-ve-uzun-vadeli-alacak-sigortasi",
+   "metin": "Orta ve Uzun Vadeli Alacak Sigortası"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alacak-sigortasi/orta-ve-uzun-vadeli-alacak-sigortasi/spesifik-ihracat-kredi-sigortasi",
+   "metin": "Spesifik İhracat Kredi Sigortası"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alacak-sigortasi/orta-ve-uzun-vadeli-alacak-sigortasi/sevk-oncesi-ihracat-kredi-sigortasi",
+   "metin": "Sevk Öncesi İhracat Kredi Sigortası"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alacak-sigortasi/kisa-vadeli-alacak-sigortasi",
+   "metin": "Kısa Vadeli Alacak Sigortası"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alacak-sigortasi/formlar-ve-e-sube-kilavuzlari",
+   "metin": "Formlar ve E-Şube Kılavuzları"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/dijital-bankacilik/mobil-bankacilik",
+   "metin": "Mobil Bankacılık"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/dijital-bankacilik/sikca-sorulan-sorular",
+   "metin": "Sıkça Sorulan Sorular"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/dijital-bankacilik/guvenlik-duyurulari",
+   "metin": "Güvenlik Duyuruları"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/dijital-bankacilik/dijital-bankacilikta-riskler",
+   "metin": "Dijital Bankacılıkta Riskler"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/dijital-bankacilik/sozlesme-ve-formlar",
+   "metin": "Sözleşme ve Formlar"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alici-kredileri/uluslararasi-ticaretin-finansmani",
+   "metin": "Uluslararası Ticaretin Finansmanı"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alici-kredileri/ulusarasi-ticaretin-finansmani/yurtici-bankalar-alici-kredileri",
+   "metin": "Yurt İçi Bankalar Alıcı Kredileri"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alici-kredileri/ulusarasi-ticaretin-finansmani/yurtdisi-bankalar-alici-kredileri",
+   "metin": "Yurt Dışı Bankalar Alıcı Kredileri"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alici-kredileri/ulusarasi-ticaretin-finansmani/devlet-garantili-alici-kredileri",
+   "metin": "Devlet Garantili Alıcı Kredileri"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alici-kredileri/uluslararasi-proje-kredileri",
+   "metin": "Uluslararası Proje Kredileri"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alici-kredileri/ulke-limitleri-listesi",
+   "metin": "Ülke Limitleri Listesi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alici-kredileri/niyet-mektubu",
+   "metin": "Niyet Mektubu"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alici-kredileri/ornek-islemler",
+   "metin": "Örnek İşlemler"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/dis-ticaret/yurtdisi-teminat-mektuplari",
+   "metin": "Yurtdışı Teminat Mektupları"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/dis-ticaret/dis-ticaret-hizmetleri",
+   "metin": "Dış Ticaret Hizmetleri"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/dis-ticaret/dis-ticaret-finansmani",
+   "metin": "Dış Ticaret Finansmanı"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/finansmanlar",
+   "metin": "Finansmanlar"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/alacak-sigortasi",
+   "metin": "Alacak Sigortası"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/katilim-finans",
+   "metin": "Katılım Finans"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/finansmanlar/katilim-esasli-ihracat-finansmanlari",
+   "metin": "Katılım Esaslı İhracat Finansmanları"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/katilim-bankaciligi-urunleri/katilim-finans-yatirim-kredisi",
+   "metin": "Murabaha (Kar Beyanı ile Satım) Finansmanı"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/faizsiz-bankacilik-urunleri/eser-istisna-finansmani",
+   "metin": "Eser (İstisna) Finansmanı"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/faizsiz-bankacilik-urunleri/ihracat-destek-finansmani",
+   "metin": "İhracat Destek Finansmanı"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/faizsiz-bankacilik-urunleri/icare-finansmani",
+   "metin": "İcare Finansmanı"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/faizsiz-bankacilik-urunleri/isticrar-finansmani",
+   "metin": "İsticrar (Açık Hesaplı Satım) Finansmanı"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/finansmanlar/araci-banka-ihracat-finansmanlari",
+   "metin": "Aracı Banka İhracat Finansmanları"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/katilim-bankaciligi-urunleri/sevk-oncesi-ihracat-kredisi-katilim-bankasi",
+   "metin": "Katılım Esaslı Sevk Öncesi İhracatın Finansmanı (SÖİF)"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/faizsiz-bankacilik-urunleri/katilim-bankalari-araciligiyla-ihracat-destek-finansmani",
+   "metin": "Katılım Bankaları Aracılığıyla İhracat Destek Finansmanı"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/katilim-bankaciligi-urunleri/katilim-bankalari-finansal-kiralama-islemlerine-yonelik-kredi-programi",
+   "metin": "Katılım Esaslı Finansal Kiralama Finansmanı"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/musteri-bilgilendirme-formlari",
+   "metin": "Müşteri Bilgilendirme Formları"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/katilim-bankaciligi-urunleri/katilim-esasli-alacak-sigortasi",
+   "metin": "Katılım Esaslı Alacak Sigortası (KEAS)"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/alacak-sigortasi/katilim-eseasli-yurt-ici-alacak-sigortasi-keyas",
+   "metin": "Katılım Eseaslı Yurt içi Alacak Sigortası (KEYAS)"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/faizsiz-bankacilik-faaliyet-icazet-belgeleri",
+   "metin": "Katılım Finans Faaliyet İcazet Belgesi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/faizsiz-bankacilik-urunleri-icazet-belgeleri",
+   "metin": "Katılım Finans Ürünleri İcazet Belgesi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik",
+   "metin": "Detaylı Bilgi"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/sevk-sonrasi-reeskont-kredileri/kisa-vadeli-ihracat-kredi-sigortası-kapsaminda-sevk-sonrasi-reeskont-kredisi",
+   "metin": "Krediyi İncele"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/ihracat-alacaklari-iskonto-programi",
+   "metin": "İhracat Alacakları İskonto Programı"
+  },
+  {
+   "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alici-kredileri/ulusarasi-ticaretin-finansmani/ihracat-alacaklari-iskonto-programi",
+   "metin": "İhracat Alacakları İskonto Programı"
+  }
+ ],
+ "İŞKUR": [
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/bilgi-sayfalari/turkiye-is-kurumu-cerez-politikasi/",
+   "metin": "Türkiye İş Kurumu Çerez Politikası"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/",
+   "metin": "ANA SAYFA"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/en/",
+   "metin": "EN"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/bakan/",
+   "metin": "Bakan"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/teskilat-yapisi/genel-mudur-samet-gunes/",
+   "metin": "Genel Müdür"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/teskilat-yapisi/",
+   "metin": "Teşkilat Şeması"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/yonetim-kurulu/",
+   "metin": "Yönetim Kurulu"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/tarihce/",
+   "metin": "Tarihçe"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/etik-komisyonu/",
+   "metin": "Etik Komisyonu"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/kurumsal-kimlik/",
+   "metin": "Kurumsal Kimlik"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/ihaleler/",
+   "metin": "İhaleler"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/raporlar/",
+   "metin": "Raporlar"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/istatistikler/",
+   "metin": "En Çok Aranan İstatistikler"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/protokol/",
+   "metin": "Protokol"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/yayinlar/",
+   "metin": "Yayınlar"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/ic-kontrol/",
+   "metin": "İç Kontrol"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/uluslararasi-iliskiler-ve-projeler/",
+   "metin": "Uluslararası İlişkiler ve Projeler"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/bilgi-sayfalari/aktif-isgucu-dokumanlari/",
+   "metin": "Aktif İşgücü Dökümanları"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/bilgi-sayfalari/bilgi-guvenligi-yonetim-sistemi/",
+   "metin": "Bilgi Güvenliği Yönetim Sistemi"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/bilgi-sayfalari/temiz-masa-temiz-ekran-politikasi/",
+   "metin": "Temiz Masa Temiz Ekran Politikası"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/bilgi-sayfalari/iso-27001-sertifikasi/",
+   "metin": "ISO 27001 Sertifikası"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/bilgi-sayfalari/hizmet-standartlari/",
+   "metin": "Hizmet Standartları"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/bilgi-sayfalari/bilgi-guvenligi-farkindalik-dokumanlarimiz/",
+   "metin": "Bilgi Güvenliği Farkındalık Dokümanlarımız"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal-bilgi/kvkk/",
+   "metin": "KVKK"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal/bilgi-sayfalari/zorunlu-arabuluculuk-komisyonu/",
+   "metin": "Zorunlu Arabuluculuk Komisyonu"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/kurumsal-bilgi/bilgi-edinme/",
+   "metin": "Bilgi Edinme"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/sikca-sorulan-sorular/",
+   "metin": "Sıkça Sorulan Sorular"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/il-mudurlukleri/",
+   "metin": "İl Müdürlükleri"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/kayit/",
+   "metin": "Kayıt"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/is-arama/",
+   "metin": "İş Arama"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/mesleki-egitim-kurslari/",
+   "metin": "Mesleki Eğitim Kursları"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/isbasi-egitim-programlari/",
+   "metin": "İşbaşı Eğitim Programları"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/engelli-ve-eski-hukumlu-projeleri/",
+   "metin": "Engelli ve Eski Hükümlü Projeleri"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/calisanlarin-mesleki-egitimi/",
+   "metin": "Çalışanların Mesleki Eğitimi"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/toplum-yararina-programlar-typ/",
+   "metin": "Toplum Yararına Programlar (TYP)"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/isgucu-uyum-programi/",
+   "metin": "İşgücü Uyum Programı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/iskur-genclik-programi/",
+   "metin": "İŞKUR Gençlik Programı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/engelsiz-isgucu-uyum-programi/",
+   "metin": "Engelsiz İşgücü Uyum Programı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/nitelikli-isgucu-yetistirme-programi/",
+   "metin": "Nitelikli İşgücü Yetiştirme Programı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/uretim-surecine-katilim-programi/",
+   "metin": "Üretim Sürecine Katılma Programı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/issizlik-sigortasi/issizlik-odenegi/",
+   "metin": "İşsizlik Ödeneği"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/issizlik-sigortasi/is-kaybi-tazminati/",
+   "metin": "İş Kaybı Tazminatı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/issizlik-sigortasi/ucret-garanti-fonu/",
+   "metin": "Ücret Garanti Fonu"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/issizlik-sigortasi/yarim-calisma-odenegi/",
+   "metin": "Yarım Çalışma Ödeneği"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/issizlik-sigortasi/nakdi-ucret-destegi-pandemi/",
+   "metin": "Nakdi Ücret Desteği (Pandemi)"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/issizlik-sigortasi/nakdi-ucret-destegi-ohal/",
+   "metin": "Nakdi Ücret Desteği (OHAL)"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/is-ve-meslek-danismanligi/is-arayan-danismanligi/",
+   "metin": "İş Arayan Danışmanlığı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/is-ve-meslek-danismanligi/meslek-danismanligi/",
+   "metin": "Meslek Danışmanlığı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/is-ve-meslek-danismanligi/is-kulupleri/",
+   "metin": "İş Kulüpleri"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/is-ve-meslek-danismanligi/engelli-is-koclugu/",
+   "metin": "Engelli İş Koçluğu"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/kayit/",
+   "metin": "Kayıt"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/isveren-danismanligi/",
+   "metin": "İşveren Danışmanlığı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/eleman-arama/",
+   "metin": "Eleman Arama"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/kisa-calisma-odenegi/genel-bilgiler/",
+   "metin": "Genel Bilgiler"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/kisa-calisma-odenegi/basvuru-icin-gerekli-belgeler/",
+   "metin": "Başvuru İçin Gerekli Belgeler"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/yurtdisi-istihdam/",
+   "metin": "Yurtdışı İstihdam"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/isgucu-cizelgesi/",
+   "metin": "İşgücü Çizelgesi"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/mesleki-egitim-kurslari/",
+   "metin": "Mesleki Eğitim Kursları"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/isbasi-egitim-programlari/",
+   "metin": "İşbaşı Eğitim Programları"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/nitelikli-isgucu-yetistirme-programi/",
+   "metin": "Nitelikli İşgücü Yetiştirme Programı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/kadin-istihdami-icin-pozitif-ayrimcilik-projesi/",
+   "metin": "Kadın İstihdamı İçin Pozitif Ayrımcılık Projesi"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/uretim-surecine-katilim-programi/",
+   "metin": "Üretim Sürecine Katılma Programı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/tesvikler/kadin-genc-ve-mesleki-yeterlilik-belgesi-olanlarin-tesviki/",
+   "metin": "Kadın, Genç ve Mesleki Yeterlilik Belgesi Olanların Teşviki"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/tesvikler/issizlik-odenegi-alanlara-yonelik-tesvik/",
+   "metin": "İşsizlik Ödeneği Alanlara Yönelik Teşvik"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/tesvikler/asgari-ucret-destegi/",
+   "metin": "Asgari Ücret Desteği"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/engelli-istihdami/",
+   "metin": "Engelli İstihdamı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/ozel-istihdam-burolari/basvuru-bilgileri/",
+   "metin": "Başvuru Bilgileri"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/ozel-istihdam-burolari/tarim-aracilari/",
+   "metin": "Tarım Aracıları"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/iletisim/?q=66",
+   "metin": "İLETİŞİM"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/en",
+   "metin": "EN"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/issizlik-sigortasi/",
+   "metin": "Popüler İşsizlik Sigortası"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/",
+   "metin": "Popüler Kurum Dışı Kamu İşçi Alımı İlanı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/",
+   "metin": "Kamu Memur Alımı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/isveren/tesvikler/",
+   "metin": "Teşvikler"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/hizmetler",
+   "metin": "Tüm Hizmetleri Görüntüle →"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/haberler",
+   "metin": "Tümü"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/haberler/guc-bolgesel-kariyer-fuari-mersin-de-gerceklestirildi/",
+   "metin": "GÜÇ Bölgesel Kariyer Fuarı Mersin’de Gerçekleştirildi 29.11.2026 - Pazar"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/haberler/genel-mudur-gunes-mersin-calisma-ve-is-kurumu-il-mudurlugunu-ziyaret-etti/",
+   "metin": "Genel Müdür Güneş, Mersin Çalışma ve İş Kurumu İl Müdürlüğünü Ziyaret Etti 26.11.2026 - Perşembe"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/haberler/guc-bolgesel-kariyer-fuari-nin-ilki-kahramanmaras-ta-gerceklestirildi/",
+   "metin": "GÜÇ Bölgesel Kariyer Fuarı'nın İlki Kahramanmaraş’ta Gerçekleştirildi 12.11.2026 - Perşembe"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/haberler/2026-yili-ekim-ayi-istatistik-bulteni-yayimlandi/",
+   "metin": "2026 Yılı Ekim Ayı İstatistik Bülteni Yayımlandı 09.11.2026 - Pazartesi"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/haberler/bakan-isikhan-guneydogu-avrupa-ulkeleri-kamu-istihdam-kurumlari-birligi-2026-yonetici-ve-uzman-konferanslari-programi-na-katildi/",
+   "metin": "Bakan Işıkhan, Güneydoğu Avrupa Ülkeleri Kamu İstihdam Kurumları Birliği 2026 Yönetici ve Uzman Konferansları Programı’na Katıldı 23.10.2026 - Cuma"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/haberler/bakan-isikhan-in-katilimiyla-iskur-il-mudurleri-istisare-toplantisi-gerceklestirildi/",
+   "metin": "Bakan Işıkhan’ın Katılımıyla İŞKUR İl Müdürleri İstişare Toplantısı Gerçekleştirildi 23.10.2026 - Cuma"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/haberler/2026-yili-eylul-ayi-istatistik-bulteni-yayimlandi/",
+   "metin": "2026 Yılı Eylül Ayı İstatistik Bülteni Yayımlandı 09.10.2026 - Cuma"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/haberler/iskur-ve-ato-isgucu-piyasasinin-ihtiyaclarini-gorustu/",
+   "metin": "İŞKUR ve ATO, İşgücü Piyasasının İhtiyaçlarını Görüştü 01.10.2026 - Perşembe"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/haberler/genel-mudur-yardimcisi-isik-yozgat-calisma-ve-is-kurumu-il-mudurlugunu-ziyaret-etti/",
+   "metin": "Genel Müdür Yardımcısı Işık, Yozgat Çalışma ve İş Kurumu İl Müdürlüğünü Ziyaret Etti 21.09.2026 - Pazartesi"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/haberler/bakan-isikhan-in-tesrifleriyle-iskur-ve-havelsan-arasinda-kovan-protokolu-imzalandi/",
+   "metin": "Bakan Işıkhan’ın Teşrifleriyle İŞKUR ve HAVELSAN Arasında KOVAN Protokolü İmzalandı 16.09.2026 - Çarşamba"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/haberler/",
+   "metin": "Tümü"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-pozitif-ten-haberler/bakan-isikhan-in-tesrifleriyle-iskur-ile-vakifbank-arasinda-is-birligi-protokolu-imzalandi/",
+   "metin": "Bakan Işıkhan’ın Teşrifleriyle İŞKUR ile VakıfBank Arasında İş Birliği Protokolü İmzalandı 04.08.2026 - Salı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-pozitif-ten-haberler/kadem-heyeti-iskur-u-ziyaret-etti/",
+   "metin": "KADEM Heyeti İŞKUR’u Ziyaret Etti 04.08.2025 - Pazartesi"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-pozitif-ten-haberler/bakan-isikhan-is-pozitif-tanitim-programi-ve-fuar-acilisi-na-katildi/",
+   "metin": "Bakan Işıkhan, İş Pozitif Tanıtım Programı ve Fuar Açılışı’na Katıldı 09.03.2025 - Pazar"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-pozitif-ten-haberler/spk-ile-iskur-arasinda-finansal-okuryazarligin-yayginlastirilmasina-yonelik-isbirligi-protokolu-imzalandi/",
+   "metin": "SPK ile İŞKUR arasında Finansal Okuryazarlığın Yaygınlaştırılmasına Yönelik İşbirliği Protokolü İmzalandı 20.01.2025 - Pazartesi"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-pozitif-ten-haberler/is-pozitif-tanitim-programi-mugla-da-duzenlendi/",
+   "metin": "İş Pozitif Tanıtım Programı Muğla’da Düzenlendi 18.08.2024 - Pazar"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-pozitif-ten-haberler/is-pozitif-tanitim-programi-sivas-ta-duzenlendi/",
+   "metin": "İş Pozitif Tanıtım Programı Sivas’ta Düzenlendi 10.08.2024 - Cumartesi"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-pozitif-ten-haberler/kadin-gucu-projesi-buyumeye-devam-ediyor/",
+   "metin": "“Kadın Gücü Projesi” Büyümeye Devam Ediyor 29.05.2024 - Çarşamba"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-pozitif-ten-haberler/aksaray-da-is-pozitif-tanitim-programi-duzenlendi/",
+   "metin": "Aksaray’da İş Pozitif Tanıtım Programı Düzenlendi 10.05.2024 - Cuma"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-pozitif-ten-haberler/is-pozitif-programi-kapsaminda-iki-protokol-daha-imzalandi/",
+   "metin": "İş Pozitif Programı Kapsamında İki Protokol Daha İmzalandı 08.05.2024 - Çarşamba"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-pozitif-ten-haberler/sahalarda-is-pozitif-pankartlari-acildi/",
+   "metin": "Sahalarda İş Pozitif Pankartları Açıldı 30.04.2024 - Salı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-pozitif-ten-haberler/",
+   "metin": "Tümü"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/illerden-haberler/sirnak-ta-istihdam-garantili-mesleki-egitim-kursu-baslatildi/",
+   "metin": "Şırnak’ta İstihdam Garantili Mesleki Eğitim Kursu Başlatıldı 30.11.2026 - Pazartesi"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/illerden-haberler/bolu-da-isbasi-egitim-programi-basladi/",
+   "metin": "Bolu’da İşbaşı Eğitim Programı Başladı 13.11.2026 - Cuma"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/illerden-haberler/adana-da-mesleki-egitim-kursu-baslatildi/",
+   "metin": "Adana’da Mesleki Eğitim Kursu Başlatıldı 02.11.2026 - Pazartesi"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/illerden-haberler/iskur-destegiyle-hayvancilik-alaninda-kendi-isletmesini-kurdu/",
+   "metin": "İŞKUR Desteğiyle Hayvancılık Alanında Kendi İşletmesini Kurdu 15.10.2026 - Perşembe"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/illerden-haberler/istanbul-da-isbasi-egitim-programi-duzenlendi/",
+   "metin": "İstanbul’da İşbaşı Eğitim Programı Düzenlendi 18.09.2026 - Cuma"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/illerden-haberler/ankara-da-yardimci-eczaci-mesleki-egitim-kursu-baslatildi/",
+   "metin": "Ankara’da Yardımcı Eczacı Mesleki Eğitim Kursu Başlatıldı 03.09.2026 - Perşembe"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/illerden-haberler/iskur-destegiyle-girisimcilik-hayalini-gercege-donusturdu/",
+   "metin": "İŞKUR Desteğiyle Girişimcilik Hayalini Gerçeğe Dönüştürdü 01.09.2026 - Salı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/illerden-haberler/batman-da-isbasi-egitim-programi-duzenlendi/",
+   "metin": "Batman’da İşbaşı Eğitim Programı Düzenlendi 18.08.2026 - Salı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/illerden-haberler/ordu-da-isbasi-egitim-programi-baslatildi/",
+   "metin": "Ordu’da İşbaşı Eğitim Programı Başlatıldı 28.07.2026 - Salı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/illerden-haberler/osmaniye-de-isbasi-egitim-programi-duzenlendi/",
+   "metin": "Osmaniye’de İşbaşı Eğitim Programı Düzenlendi 21.07.2026 - Salı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/illerden-haberler/",
+   "metin": "Tümü"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/videolar/",
+   "metin": "Tümü"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/duyurular/",
+   "metin": "Tümü"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-3/",
+   "metin": "27 Kas Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınava Girmeye Hak Kazananlar Hakkında Duyuru"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-1/",
+   "metin": "21 Kas Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınava Girmeye Hak Kazananlar Hakkında Duyuru"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/duyurular/2026-6-donemi-engelli-ve-eski-hukumlu-proje-basvurulari-basladi/",
+   "metin": "04 Kas 2026/6. Dönemi Engelli Ve Eski Hükümlü Proje Başvuruları Başladı!"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
+   "metin": "18 Eki Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/duyurular/2026-5-donemi-engelli-ve-eski-hukumlu-proje-basvurulari-basladi/",
+   "metin": "04 Eyl 2026/5. Dönemi Engelli Ve Eski Hükümlü Proje Başvuruları Başladı!"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/duyurular/dns-guvenlik-cozumu-alimi-sonuc-ilani/",
+   "metin": "26 Ağu Dns Güvenlik Çözümü Alımı Sonuç İlanı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/duyurular/ihale-sonuc-bildirimi-siem-log-yonetimi-cozumu-lisansi-alimi-ihalesi/",
+   "metin": "17 Ağu İhale Sonuç Bildirimi - (Sıem (Log Yönetimi) Çözümü Lisansı Alımı İhalesi)"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/duyurular/dns-guvenlik-cozumu-alimi-ihalesi-zeyilname-no-1-yayinlanmistir-zeyilname-duyuru-eklerinde-yer-almaktadir/",
+   "metin": "14 Ağu Dns Güvenlik Çözümü Alımı İhalesi (Zeyilname No.1 Yayınlanmıştır.)"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/duyurular/izmir-calisma-ve-is-kurumu-ihale-duyurusu/",
+   "metin": "31 Tem İzmir Çalışma Ve İş Kurumu İl Müdürlüğü Binası Tadilat Ve Onarım İşleri İhale Duyurusu"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/duyurular/siem-log-yonetimi-cozumu-lisansi-alimi/",
+   "metin": "31 Tem “Sıem (Log Yönetimi) Çözümü Lisansı Alımı”"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/duyurular/cankaya-hizmet-merkezi-bt-ekipman-alimi-ihale-sonuc-bildirimi/",
+   "metin": "29 Tem Çankaya Hizmet Merkezi Bt Ekipman Alımı İhale Sonuç Bildirimi"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/duyurular/kurumumuz-2024-2028-stratejik-plani-guncellenmistir/",
+   "metin": "27 Tem Kurumumuz 2024-2028 Stratejik Planı Güncellenmiştir"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/yayinlarimiz/",
+   "metin": "Tümü"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/",
+   "metin": "Aktif İşgücü Programları"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/is-arayan/is-ve-meslek-danismanligi/",
+   "metin": "İş ve Meslek Danışmanlığı"
+  },
+  {
+   "url": "https://www.iskur.gov.tr/ozel-istihdam-burolari/ozel-istihdam-burolari/",
+   "metin": "Özel İstihdam Büroları"
+  }
+ ]
+}

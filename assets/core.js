@@ -431,6 +431,31 @@ const KITLE_AD = { isbirligi: "işbirliği kuruluşları (TİM, TOBB, OSB, ihrac
   kamu: "kamu kurumları, üniversiteler, dernek ve vakıflar", argemerkezi: "Ar-Ge/tasarım merkezi veya teknopark firmaları", tarim: "tarım sektörü", bilisim: "bilişim sektörü" };
 function kitleMetni(x) { const s = new Set([...(alanSektor(x) || []), ...(hedefKitle(x) || [])]); return s.size ? [...s].map(k => KITLE_AD[k] || k).join("; ") : ""; }
 
+/* "Kontrol et" notları: resmi "Kimler yararlanabilir?" metninde, sistemin emin olamadığı ama atlanmaması
+   gereken şartlar. Bunlar desteği ELEMEZ; yalnızca "Kontrol et" diye işaretler ve şartı gösterir. */
+function kimMetni(x) {
+  const b = (x.resmi?.bolumler || []).find(k => /^Kimler/i.test(k.baslik));
+  return b ? b.metin : (x.sayfa?.metin || "").slice(0, 1500);
+}
+function cumleBul(t, re) { const m = t.match(re); if (!m) return ""; const i = t.lastIndexOf("\n", m.index) + 1, j = t.indexOf("\n", m.index); let c = t.slice(i, j < 0 ? undefined : j).replace(/^[•\-\s]+/, "").trim(); return c.length > 200 ? c.slice(0, 200).replace(/\s+\S*$/, "") + "…" : c; }
+const K_KURUM = /yükseköğretim kurum|üniversitelerde|teknoloji transfer(i)? (ofis|faaliyet|profesyonel)|uygulayıcı kuruluş|kamu kurum(?:ları)?\s+(?:ve|ile)|müşteri kurum/i;
+const K_KURUM_AD = /uygulayıcı kuruluş|teknoloji transferi profesyoneli|kapasite artırılması|kamu kurumları/i;
+const K_FIRMA = /şirket|firma|işletme|kobi|girişimci|sanayici|ihracatçı|işveren/i;
+const K_ESIK = /(asgari|en az)\s*\(?[A-Z]*\)?\s*[\d.,]+\s*(milyar|milyon)|[\d.,]+\s*(milyar|milyon)\s*(TL|ABD doları|dolar|avro|euro)?\s*(ve )?üzeri/i;
+const K_YAS = /\d{2}\s*yaşını\s*doldur/i;
+const K_BUYUK = /büyük ölçekli (kuruluş|işletme|firma)/i;
+const K_ARASTIRMACI = /yürütücü ve araştırmacı/i;
+function kontrolNotlari(x, p) {
+  const t = kimMetni(x), n = [];
+  if (!p || !t && !K_KURUM_AD.test(x.ad)) return n;
+  if (p.isletmeTipi !== "kamu" && (K_KURUM_AD.test(x.ad) || K_KURUM.test(t) && !K_FIRMA.test(t)))
+    n.push("Bu çağrı üniversite, kamu kurumu veya uygulayıcı kuruluşlara yönelik görünüyor; şirketlerin başvurup başvuramayacağını resmi metinden kontrol et.");
+  if (K_ARASTIRMACI.test(t)) n.push("Başvuru proje ekibi (yürütücü ve araştırmacılar) üzerinden yapılıyor: " + cumleBul(t, K_ARASTIRMACI));
+  if (K_ESIK.test(t)) n.push("Yüksek bir alt sınır var: " + cumleBul(t, K_ESIK));
+  if (K_YAS.test(t)) n.push("Yaş şartı var: " + cumleBul(t, K_YAS));
+  if (p.olcek !== "buyuk" && K_BUYUK.test(t)) n.push("Metin büyük ölçekli kuruluşları öne çıkarıyor: " + cumleBul(t, K_BUYUK));
+  return n;
+}
 function check(x, p) {
   const r = []; if (!p) return { level: "none", r, score: 0 };
   const yil = new Date().getFullYear();
@@ -438,17 +463,27 @@ function check(x, p) {
   if (p.sektorler && p.sektorler.length) r.push({ hard: true, ok: x.sektor.includes("tumu") || x.sektor.some(s => p.sektorler.includes(s)), t: "Sektör: " + x.sektor.map(s => SEKTOR[s] || s).join(", ") });
   if (p.il) r.push({ hard: true, ok: x.il.includes("tumu") || x.il.includes(p.il), t: "Bölge: " + (x.il.includes("tumu") ? "Türkiye geneli" : x.il.join(", ")) });
   if (x._muteahhit && !hedefKitle(x)) r.push({ hard: true, kitle: true, ok: (p.sektorler || []).includes("insaat") || (p.ozelDurum || []).some(d => d === "muteahhit" || d === "gemi"), t: "Kimler başvurabilir: müteahhitlik veya gemi inşa firmaları" });
-  if (x._uretim && p.sektorler && p.sektorler.length) r.push({ hard: true, kitle: true, ok: p.sektorler.some(s => URETEN_SEKTOR.includes(s)), t: "Faaliyet: mal veya ürün üreten işletmeler (imalat, tarım, enerji, yazılım)" });
+  if (x._uretim && p.sektorler && p.sektorler.length) {
+    const uretici = p.sektorler.some(s => URETEN_SEKTOR.includes(s));
+    // Metin üreticilerin yanında ihracatçıları da sayıyorsa (ör. "ihracatçılar ve imalatçılar") emin değiliz: eleme, kontrol ettir
+    if (!uretici && /ihracatçı/i.test(kimMetni(x))) r.push({ hard: false, kontrol: true, ok: false, t: "Metin üretici/imalatçı işletmeleri ve ihracatçıları sayıyor; senin faaliyetinin kapsama girip girmediğini resmi metinden kontrol et." });
+    else r.push({ hard: true, kitle: true, ok: uretici, t: "Faaliyet: mal veya ürün üreten işletmeler (imalat, tarım, enerji, yazılım)" });
+  }
   if (x.firma_yasi_max && num(p.kurulusYili)) r.push({ hard: true, ok: yil - num(p.kurulusYili) <= x.firma_yasi_max, t: `İşletmenin en fazla ${x.firma_yasi_max} yıllık olması` });
   if (x.ihracat_gerekli) r.push({ hard: false, ok: !!p.ihracat, t: "İhracat yapıyor olmak" });
-  if (p.isletmeTipi && kitleMetni(x)) r.push({ hard: true, ok: kitleUyar(x, p), kitle: true, t: "Kimler başvurabilir: " + kitleMetni(x) });
+  if (p.isletmeTipi && kitleMetni(x)) {
+    const uyar = kitleUyar(x, p), calisanYok = !String(p.calisan ?? "").trim();
+    if (!uyar && calisanYok && (hedefKitle(x) || new Set()).has("isveren")) r.push({ hard: false, kontrol: true, ok: false, t: "Sigortalı çalışanı olan işverenlere yönelik; çalışan sayını girmediğin için kontrol et." });
+    else r.push({ hard: true, ok: uyar, kitle: true, t: "Kimler başvurabilir: " + kitleMetni(x) });
+  }
   if (p.borcYok === false) r.push({ hard: false, ok: false, t: "Vergi ve SGK borcu olmaması (çoğu destekte şart)" });
-  const hardFail = r.some(c => c.hard && !c.ok), softFail = r.some(c => !c.hard && !c.ok);
-  const level = !r.length ? "none" : hardFail ? "no" : softFail ? "mid" : "ok";
+  kontrolNotlari(x, p).forEach(t => r.push({ hard: false, kontrol: true, ok: false, t }));
+  const hardFail = r.some(c => c.hard && !c.ok), softFail = r.some(c => !c.hard && !c.ok && !c.kontrol), kontrol = r.some(c => c.kontrol);
+  const level = !r.length ? "none" : hardFail ? "no" : softFail ? "mid" : kontrol ? "kontrol" : "ok";
   const overlap = (x.amac || []).filter(a => (p.amaclar || []).includes(a)).length;
-  return { level, r, score: ({ ok: 100, mid: 60, none: 40, no: 0 })[level] + overlap * 12 + (x.il.includes("tumu") ? 0 : 6) };
+  return { level, r, score: ({ ok: 100, kontrol: 70, mid: 60, none: 40, no: 0 })[level] + overlap * 12 + (x.il.includes("tumu") ? 0 : 6) };
 }
-const LEVEL_TAG = { ok: `<span class="tag t-ok">Uygun olabilir</span>`, mid: `<span class="tag t-mid">Kısmen uygun</span>`, no: `<span class="tag t-no">Uygun değil</span>`, none: "" };
+const LEVEL_TAG = { ok: `<span class="tag t-ok">Uygun olabilir</span>`, kontrol: `<span class="tag t-kontrol">Kontrol et</span>`, mid: `<span class="tag t-mid">Kısmen uygun</span>`, no: `<span class="tag t-no">Uygun değil</span>`, none: "" };
 function daysLeft(s) { return s ? Math.ceil((new Date(s + "T23:59") - new Date()) / 864e5) : null; }
 
 /* ---------- Kural tabanlı iş fikri analizi (yapay zekâ yoksa) ---------- */
@@ -653,7 +688,7 @@ function ozChart({ hibe, oz, kdv, ay }) {
 /* ---------- Bildirimler: yeni ve uygun destekleri bul ---------- */
 async function checkNew() {
   const u = await Store.user(); const p = await Store.profile(); if (!u || !p) return 0;
-  const d = await data(); const fit = d.destekler.filter(x => ["ok", "mid"].includes(check(x, p).level)).map(x => x.id);
+  const d = await data(); const fit = d.destekler.filter(x => ["ok", "kontrol", "mid"].includes(check(x, p).level)).map(x => x.id);
   if (!Store.demo) return (await Store.list("notifs")).filter(n => !n.read).length; // sunucu (notify.py) üretir
   let seen = LS.get("seen"); const notifs = LS.get("notifs", []);
   if (!seen) { LS.set("seen", fit); return notifs.filter(n => !n.read).length; }
@@ -713,6 +748,7 @@ function basvuruSistemi(x) {
   // Başvuru yeri metnindeki bağlantı (genelge/PDF değil)
   const l = (yer.match(/https?:\/\/[^\s,;)]+|www\.[^\s,;)]+/g) || []).map(u => u.replace(/[.]+$/, "")).find(u => !/\.(pdf|docx?)$/i.test(u));
   if (l) return { ad: "Kurumun başvuru sayfası", url: /^http/.test(l) ? l : "https://" + l, giris: "", kaynak: "metin" };
+  if (x.basvuru.kurum_sayfasi) return { ad: "Kurumun program sayfası", url: x.basvuru.kurum_sayfasi.url, giris: "", kaynak: "kurum" };
   return { ad: "Kurumun sayfası", url: x.sayfa?.url || x.basvuru.online || x.url, giris: "", kaynak: "sayfa" };
 }
 

@@ -51,9 +51,15 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/8a987028-c221-4223-956c-2456561968e8",
+    "online": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9224/istihdami-koruma-destek-programi",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null,
+    "kurum_sayfasi": {
+     "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9224/istihdami-koruma-destek-programi",
+     "baslik": "İstihdamı Koruma Destek Programı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -115,9 +121,15 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/c887bbd5-0246-4986-9fd6-49eecdd85480",
+    "online": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9022/yesil-sanayi-destek-programi",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null,
+    "kurum_sayfasi": {
+     "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9022/yesil-sanayi-destek-programi",
+     "baslik": "Yeşil Sanayi Destek Programı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -181,7 +193,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/052cc3c7-77e2-4056-b8fb-389c1449051d",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -243,9 +256,15 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/0a207d3a-3895-44e5-8552-819c368b69e9",
+    "online": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null,
+    "kurum_sayfasi": {
+     "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi",
+     "baslik": "Girişimci Destek Programı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -507,7 +526,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/56f4e239-e710-4dcf-9c3b-31b14d56e8ed",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -571,7 +591,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/5b1ab195-31fb-4999-89c4-20b6a3f884be",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -679,7 +700,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/87175d4c-e7e0-47f6-91c8-de1f3e4cac12",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -775,7 +797,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/8a1cb3cb-ec59-42ab-b45d-3dcb5b8a55ff",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -839,7 +862,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/ee93eb7d-dcf0-44f8-8c5c-f3c0ed2769d7",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -907,7 +931,8 @@
     "formlar": [],
     "adimlar": [
      "2008/85 sayılı Genelgede belirtilen belgelerin işyerinin bağlı olduğu Sosyal Güvenlik İl Müdürlüğüne/Sosyal Güvenlik Merkezine verilmesi gerekmektedir."
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1013,7 +1038,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/1ab67b2c-eb6b-4261-a0ec-f60ffa6adb36",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1102,7 +1128,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/821ba676-5f59-48bc-8c96-4826bc915e25",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1166,7 +1193,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/9606be0e-71fe-4381-a623-5697b8b28854",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3353,7 +3381,8 @@
     "formlar": [],
     "adimlar": [
      "Başvurular e-Devlet üzerinden yapılmaktadır."
-    ]
+    ],
+    "sekil": "e-devlet"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3444,7 +3473,8 @@
     "adimlar": [
      "Kültür varlıklarına ilişkin sponsorluk faaliyetleri Kültür Varlıkları ve Müzeler Genel Müdürlüğü, Emlak Dairesi Başkanlığı tarafından yürütülmektedir.",
      "Telefon: 0 (312) 470 63 76"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4244,9 +4274,15 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/1cb09bf3-1c63-41be-96e3-ff0cabbc0a7e",
+    "online": "https://www.ticaret.gov.tr/destekler/e-ihracat-destekleri",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null,
+    "kurum_sayfasi": {
+     "url": "https://www.ticaret.gov.tr/destekler/e-ihracat-destekleri",
+     "baslik": "E-İhracat Destekleri Bakanlığımızca sunulan e-ihracat desteklerine yönelik mevzuat ve detaylı bilgilere buradan erişebilirsiniz.",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4311,7 +4347,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/1e49211f-8389-4928-ab28-a1c233b67b3a",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4409,7 +4446,8 @@
     "adimlar": [
      "193, 5520 ve 5746 sayılı kanunlarla sağlanan Ar-Ge indiriminden yararlanmak için T.C. Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığına başvuru yapılır. TÜBİTAK’a başvuru yapılmaz.",
      "Maliye Bakanlığı Gelir İdaresi Başkanlığı, mükellef tarafından başvurusu yapılmış Ar-Ge İndirimine konu projenin, Ar-Ge faaliyeti olup olmadığına ilişkin değerlendirmesini yapmak üzere TÜBİTAK’a gönderir."
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4501,9 +4539,15 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/220e65de-d957-4b50-9a43-afe2abbde3b5",
+    "online": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null,
+    "kurum_sayfasi": {
+     "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi",
+     "baslik": "YÖNDE - Yönderlik ve Değerlendirme Destek Programı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4570,11 +4614,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/22fe7e4e-6045-4343-827f-b16223f2defc",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4660,11 +4705,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/266b42e1-7454-4222-9ce9-8bb462e6b35d",
+    "online": "https://www.sgk.gov.tr",
     "formlar": [],
     "adimlar": [
      "Şartları sağlayan sigortalılar için www.sgk.gov.tr web adresi üzerinden “e- SGK/İşveren/İşveren Sistemi/İşveren/Teşvikler ve Tanımlar/Teşvikten Faydalanılacak Sigortalı Tanımlama” menüleri seçilerek tanımlama işlemi yapılaması mümkün bulunmaktadır."
-    ]
+    ],
+    "sekil": "sistem"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4776,11 +4822,17 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/2ab98c68-451d-4ea8-84f2-bd9c879e59f6",
+    "online": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/finansal-kiralama-sirketlerine-yonelik-krediler",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum",
+    "kurum_sayfasi": {
+     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/finansal-kiralama-sirketlerine-yonelik-krediler",
+     "baslik": "Finansal Kiralama İşlemlerine Yönelik Kredi Programı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4869,11 +4921,17 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/2d26e987-4262-448b-99e6-99d290944325",
+    "online": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/reeskont-kredisi",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum",
+    "kurum_sayfasi": {
+     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/reeskont-kredisi",
+     "baslik": "Reeskont Kredisi",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5161,7 +5219,8 @@
     "adimlar": [
      "İşyerinin, teşvikten yararlanılacak takvim yılından önceki üç yıl süreyle bu Tebliğin 4.",
      "maddesinde aranılan tüm şartları sağlayıp sağlamadığı kurum sistemi tarafından otomatik olarak kontrol edilecektir. Teşvikten yararlanmak isteyen işverenler için başvuru şartı bulunmamaktadır. Sosyal Güvenlik İl Müdürlükleri/Sosyal Güvenlik Merkezlerine herhangi bir belge ibraz edilmesine gerek yoktur."
-    ]
+    ],
+    "sekil": "otomatik"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5457,9 +5516,15 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/45f05725-b25f-49aa-a7dd-c8444c810761",
+    "online": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9327/sektorel-gelisim-merkezi-segem-destek-programi",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null,
+    "kurum_sayfasi": {
+     "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9327/sektorel-gelisim-merkezi-segem-destek-programi",
+     "baslik": "Sektörel Gelişim Merkezi (SEGEM) Destek Programı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5531,7 +5596,8 @@
     "formlar": [],
     "adimlar": [
      "Teşvikten yararlanma şartlarını yerine getirenler için herhangi bir başvuru alınmaksızın sistem tarafından 5 puanlık prim teşviki uygulanmaktadır."
-    ]
+    ],
+    "sekil": "otomatik"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5741,7 +5807,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/4795c846-f108-4261-ad16-13dafeba34d7",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5818,11 +5885,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/479b35fa-d1b5-4a89-ab48-ca6689a2b229",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6133,9 +6201,15 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/4c625408-9b61-43be-9483-4f766a896063",
+    "online": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null,
+    "kurum_sayfasi": {
+     "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi",
+     "baslik": "KOBİ Dijital Dönüşüm Destek Programı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6203,7 +6277,8 @@
     "formlar": [],
     "adimlar": [
      "Teşvik kapsamına giren sigortalıların e-Bildirge giriş ekranlarında yer alan “Engelli ve İşsizlik Teşvik Yönetimi” ekranından sisteme kodlanması gerekmektedir."
-    ]
+    ],
+    "sekil": "sistem"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6308,7 +6383,8 @@
       "kaynak": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/2-vap_basvuru_dosyasi_ve_ekleri.docx"
      }
     ],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6405,7 +6481,8 @@
     "formlar": [],
     "adimlar": [
      "Uygun firmalarda başvuru şartı aranmayacaktır."
-    ]
+    ],
+    "sekil": "otomatik"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6800,7 +6877,8 @@
     "formlar": [],
     "adimlar": [
      "İl Kültür ve Turizm Müdürlükleri aracılığıyla Kültür Varlıkları ve Müzeler Genel Müdürlüğü, Restorasyon Daire Başkanlığına başvurulmaktadır."
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6890,11 +6968,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/5921d965-fb66-4af1-a922-67e201bba0d4",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6980,7 +7059,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/596980c3-b112-4398-8b20-6a51b6a340fc",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7054,7 +7134,8 @@
     "adimlar": [
      "Görevlendirilecek kurumun ilan edilmesi beklenmektedir. Bununla birlikte genel anlamda yapılacak duyuruyu takiben başvuruların Radyo ve Televizyon Üst Kurulu Genel Evrak Birimine yapılması mümkündür.",
      "Telefon: 0 (312) 297 50 00"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7144,11 +7225,17 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/5cfe291c-49f4-4600-ae42-919ca13d8519",
+    "online": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/katilim-bankaciligi-urunleri/katilim-finans-yatirim-kredisi",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum",
+    "kurum_sayfasi": {
+     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/katilim-bankaciligi-urunleri/katilim-finans-yatirim-kredisi",
+     "baslik": "Murabaha (Kar Beyanı ile Satım) Finansmanı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7333,7 +7420,8 @@
     "formlar": [],
     "adimlar": [
      "Başvuru şartı bulunmamaktadır."
-    ]
+    ],
+    "sekil": "otomatik"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7540,11 +7628,17 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/683ee88e-c0d7-419a-bb0c-3cfbbbf2ee6e",
+    "online": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/ihracata-yonelik-yatirim-kredisi",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum",
+    "kurum_sayfasi": {
+     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/ihracata-yonelik-yatirim-kredisi",
+     "baslik": "İhracata Yönelik Yatırım Kredisi",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7725,11 +7819,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/6982f936-ab42-4e8d-9537-af23dcf26a2b",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7815,11 +7910,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/6bc8450a-0e24-4d8c-92e6-2295041fec43",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7910,7 +8006,8 @@
     "formlar": [],
     "adimlar": [
      "e-Devlet hesabı üzerinden İnteraktif Vergi Dairesi’ne veya direkt olarak İnteraktif Vergi Dairesi adresine giriş yaparak vergi dairesine ve SGK’ya dilekçe oluşturulmalıdır. Genç girişimcilerin kazanç istisnasından faydalandığına dair belgeyi bağlı bulunduğu vergi dairesinden alarak Sosyal Güvenlik İl Müdürlüklerine/Sosyal Güvenlik Merkezlerine müracaat etmeleri gerekmektedir."
-    ]
+    ],
+    "sekil": "e-devlet"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8114,11 +8211,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/740d8e1d-fba0-4cfc-916c-df48636eac4d",
+    "online": "https://tubitak.gov.tr",
     "formlar": [],
     "adimlar": [
      "SAYEM çağrısına başvuru yapmayı düşünen kurum/kuruluşların PRODİS başvurusu öncesinde sayem.basvuru@tubitak.gov.tr adresine e-posta atarak TÜBİTAK SAYEM sorumluları ile iletişime geçmesi önerilmektedir. Platformların oluşması ve gelişmesine katkı sağlanması hedeflenmektedir."
-    ]
+    ],
+    "sekil": "sistem"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8226,11 +8324,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/74491580-2515-4962-98e5-a4fd31b6e659",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8323,7 +8422,8 @@
     "formlar": [],
     "adimlar": [
      "Başvurular, Proje ve Destek Sistemi (EDSİS) üzerinden yapılmaktadır. Bütünleşik Bilgi Sistemi’ne üye olmanız gerekmektedir."
-    ]
+    ],
+    "sekil": "sistem"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8415,7 +8515,8 @@
     "adimlar": [
      "Başvuru, Kültür Varlıkları ve Müzeler Genel Müdürlüğüne yapılmaktadır.",
      "Telefon: 0 (312) 470 63 72"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8620,7 +8721,8 @@
     "formlar": [],
     "adimlar": [
      "Başvuru şartı bulunmamaktadır."
-    ]
+    ],
+    "sekil": "otomatik"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8822,11 +8924,17 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/8561cc8d-26dd-4720-ba29-8c2c2bc4990b",
+    "online": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1515-oncul-ar-ge-laboratuvarlari-destekleme-programi",
     "formlar": [],
     "adimlar": [
      "TÜBİTAK TEYDEB Öncelikli Teknoloji Alanları Destekleme Grubu - 1515@tubitak.gov.tr Tel: (312) 298 95 15"
-    ]
+    ],
+    "sekil": null,
+    "kurum_sayfasi": {
+     "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1515-oncul-ar-ge-laboratuvarlari-destekleme-programi",
+     "baslik": "1515 - Öncül Ar-Ge Laboratuvarları Destekleme Programı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8926,11 +9034,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/878f0f16-727e-44d6-88ab-3dec72bc3b14",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9425,7 +9534,8 @@
     "formlar": [],
     "adimlar": [
      "İl Çevre ve Şehircilik Müdürlükleri"
-    ]
+    ],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9523,7 +9633,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/91c37357-a562-44e2-88f2-b17660e48ef3",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9601,7 +9712,8 @@
     "formlar": [],
     "adimlar": [
      "Tehlikeli ve çok tehlikeli sınıfta yer alan işyerlerine sahip işverenler, iş sağlığı ve güvenliği desteğinden yararlanmak için işyerlerinin tescil edildiği ünitelere tebliğde yer alan ek-1’de belirtilen başvuru formu ile müracaat ederler."
-    ]
+    ],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9699,11 +9811,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/9bbb98cc-fed0-4cbc-92e6-5875102469e7",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9794,7 +9907,8 @@
     "formlar": [],
     "adimlar": [
      "Başvuru şartı bulunmamaktadır."
-    ]
+    ],
+    "sekil": "otomatik"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10133,11 +10247,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/a5569b5f-0cc2-446f-a9e0-2b8513a011c8",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10452,11 +10567,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/abddf672-5d01-4f2c-857b-e2fb52b0ecd9",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10642,11 +10758,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/b195854f-d2bf-43ee-821e-4a4a6d575ef2",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11097,11 +11214,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/bac4d7f4-1d00-4490-9256-1a004d696333",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11185,9 +11303,15 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/c10fbf7c-d245-4696-a3f4-242fd96032c9",
+    "online": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9206/kuresel-rekabetcilik-destek-programi",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null,
+    "kurum_sayfasi": {
+     "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9206/kuresel-rekabetcilik-destek-programi",
+     "baslik": "Küresel Rekabetçilik Destek Programı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11357,7 +11481,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/c75f8085-705d-4440-8267-163497c395ac",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11421,7 +11546,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/ccf28787-ae3a-4f5c-9af4-1daf86ca6589",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11502,11 +11628,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/ce593411-7890-4dcc-b682-d300e3f3a512",
+    "online": "https://uidb-pbs.tubitak.gov.tr",
     "formlar": [],
     "adimlar": [
      "TÜBİTAK, Ulusal proje başvuruları, uidb-pbs.tubitak.gov.tr internet adresi üzerinden yalnızca elektronik imza (e-imza) kullanılarak yapılabilmektedir."
-    ]
+    ],
+    "sekil": "sistem"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11596,11 +11723,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/d00a5b2f-7a9d-4695-9375-2c567c70de9e",
+    "online": "https://www.sgk.gov.tr",
     "formlar": [],
     "adimlar": [
      "Şartları sağlayan sigortalılar için www.sgk.gov.tr web adresi üzerinden “e-SGK/İşveren/İşveren Sistemi/İşveren/Teşvikler ve Tanımlar/Teşvikten Faydalanılacak Sigortalı Tanımlama” menüleri seçilerek tanımlama işlemi yapılaması mümkün bulunmaktadır."
-    ]
+    ],
+    "sekil": "sistem"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11701,11 +11829,17 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/d0597974-a28b-497b-b584-933d093456a8",
+    "online": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/sevk-oncesi-ihracat-kredisi",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum",
+    "kurum_sayfasi": {
+     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/sevk-oncesi-ihracat-kredisi",
+     "baslik": "Sevk Öncesi İhracat Kredisi",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11804,11 +11938,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/d14c839c-1c0f-47e6-93ab-74b5ef596c2c",
+    "online": "https://www.kgf.com.tr",
     "formlar": [],
     "adimlar": [
      "Doğrudan kefalet sistemi kapsamındaki kefaletler için başvurular KGF’ye; PGS ve PLS kapsamındaki kefaletler içinse başvurular, kredinin talep edildiği KGF ortağı olan aracı bankalara yapılmaktadır. KGF resmi internet sitesi www.kgf.com.tr"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11900,11 +12035,17 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/d5b7898e-5caa-42f9-9e12-7a8cedea82f2",
+    "online": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/sevk-sonrasi-reeskont-kredileri",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum",
+    "kurum_sayfasi": {
+     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/sevk-sonrasi-reeskont-kredileri",
+     "baslik": "Sevk Sonrası Reeskont Kredileri",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12098,7 +12239,8 @@
     "formlar": [],
     "adimlar": [
      "“Kültür Yatırım” veya “Kültür Girişim” belgelerinin işyerinin bağlı olduğu Sosyal Güvenlik İl Müdürlüğüne/Sosyal Güvenlik Merkezine verilmesi gerekmektedir."
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12418,7 +12560,8 @@
     "formlar": [],
     "adimlar": [
      "Kültür ve Turizm Bakanlığı, Yatırım ve İşletmeler Genel Müdürlüğü"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12621,7 +12764,8 @@
     "formlar": [],
     "adimlar": [
      "Orman İşletme Müdürlükleri"
-    ]
+    ],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12717,9 +12861,15 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/e033ed4e-297a-4cbb-975a-1fd45d62b40f",
+    "online": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null,
+    "kurum_sayfasi": {
+     "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi",
+     "baslik": "Teknoloji Merkezi Destek Programı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12784,7 +12934,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/e1c64f7e-99db-4240-9614-67d8c709c60a",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12876,9 +13027,15 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/e2d7a435-14c7-4cda-88ac-af657ca79e35",
+    "online": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/ihracata-yonelik-isletme-sermayesi-kredisi",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null,
+    "kurum_sayfasi": {
+     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/ihracata-yonelik-isletme-sermayesi-kredisi",
+     "baslik": "İhracata Yönelik İşletme Sermayesi Kredisi",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12960,7 +13117,7 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/e2e07cef-6986-4aad-a8ec-baac04b85427",
+    "online": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi",
     "formlar": [
      {
       "ad": "Ek-1 işletme beyanı",
@@ -12978,7 +13135,13 @@
     "adimlar": [
      "KOBİ, uzman desteği alacağı Çözüm Ortağını belirledikten sonra başvurusunu TÜBİTAK’a sunabilecektir. Başvurular çevrimiçi olarak PRODİS üzerinden gönderilecektir.",
      "Bilgi için: yesilsanayi.mentor@tubitak.gov.tr"
-    ]
+    ],
+    "sekil": "sistem",
+    "kurum_sayfasi": {
+     "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi",
+     "baslik": "1831 - Yeşil İnovasyon Teknoloji Mentörlük Çağrısı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13428,7 +13591,8 @@
     "formlar": [],
     "adimlar": [
      "Başvuru E-TUYS üzerinden yatırım teşvik belgesi müracaatı yapılır. Yatırım teşvik belgesi tamamlama vizesi onayını takip eden ilk aydan itibaren destek kullanılmaya başlanır."
-    ]
+    ],
+    "sekil": "sistem"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13538,11 +13702,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/ec76bcf6-2887-4a06-80a2-eaa0571b85cd",
+    "online": "https://www.sgk.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurular için genellikle www.sgk.gov.tr web adresi üzerinden “e-SGK/İşveren/İşveren Sistemi/İşveren/Teşvikler ve Tanımlar/Teşvikten Faydalanılacak Sigortalı Tanımlama” menüleri seçilerek tanımlama işlemi yapılması gerekmekte olup bazı durumlarda doğrudan işyerinin bağlı olduğu Sosyal Güvenlik İl Müdürlüğüne/Sosyal Güvenlik Merkezine müracaat edilmesi gerekmektedir."
-    ]
+    ],
+    "sekil": "sistem"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13726,12 +13891,18 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/eeac8332-3ee2-40ee-8fa3-b1f2bba3f9e1",
+    "online": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1602-tubitak-patent-destek-programi",
     "formlar": [],
     "adimlar": [
      "Patent iş birliği Anlaşmasına uygun olarak yapılan patent başvurular Türk Patent ve Marka Kurumuna, Uluslararası İnceleme Raporu Desteği ve Uluslararası Tescil Ödülü için TÜBİTAK, TEYDEB Teknoloji Transfer Mekanizmaları Destekleme Grubuna başvuru yapılabilir.",
      "E-Posta: 1602@tubitak.gov.tr"
-    ]
+    ],
+    "sekil": null,
+    "kurum_sayfasi": {
+     "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1602-tubitak-patent-destek-programi",
+     "baslik": "1602 - TÜBİTAK Patent Destek Programı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13834,11 +14005,17 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/ef00dc39-bab5-4127-8a55-44612adfbb44",
+    "online": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/marka-kredisi",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum",
+    "kurum_sayfasi": {
+     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/marka-kredisi",
+     "baslik": "Marka Kredisi",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13925,11 +14102,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/efb89ac8-194a-4025-932f-46877528a5a6",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -14017,11 +14195,17 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/efc2d75d-ac19-4bd0-aeae-418e45a0c4a6",
+    "online": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/ihracata-hazirlik-kredisi",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum",
+    "kurum_sayfasi": {
+     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/ihracata-hazirlik-kredisi",
+     "baslik": "İhracata Hazırlık Kredisi",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -14108,11 +14292,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/f0015114-7875-4d30-bc0b-ca351e2aef5c",
+    "online": "https://www.eximbank.gov.tr",
     "formlar": [],
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -14209,7 +14394,8 @@
     ],
     "adimlar": [
      "Tarım ve Orman Bakanlığı, Tarım ve Orman İl/İlçe Müdürlükleri"
-    ]
+    ],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -14312,7 +14498,8 @@
     "formlar": [],
     "adimlar": [
      "Bakanlık yurtdışı temsilciliklerine yapılır. Bakanlık yurtdışı temsilciliğinin bulunmadığı ülkelerde yapılan harcamalara ilişkin yurtdışı ödemeleri, faaliyetin yapıldığı ülkeye akredite olan Bakanlık yurtdışı temsilciliklerince yapılır."
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -14398,7 +14585,8 @@
     "form": null,
     "online": "https://yatirimadestek.gov.tr/program/f5f1d3a3-8129-496b-a24f-aa076d510107",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "sekil": null
    },
    "kredi": null,
    "kaynak": "platform",
@@ -14576,7 +14764,8 @@
     "formlar": [],
     "adimlar": [
      "Başvurular, Bilimsel Proje Sistemi (PROSİS) üzerinden yapılmaktadır. Bütünleşik Bilgi Sistemi’ne üye olmanız gerekmektedir."
-    ]
+    ],
+    "sekil": "sistem"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -14670,11 +14859,17 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/f8540d98-0268-47dc-938a-f5d5a6d142fc",
+    "online": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1503-proje-pazarlari-destekleme-programi",
     "formlar": [],
     "adimlar": [
      "TÜBİTAK. Online başvuru yapılamamaktadır."
-    ]
+    ],
+    "sekil": "sistem",
+    "kurum_sayfasi": {
+     "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1503-proje-pazarlari-destekleme-programi",
+     "baslik": "1503 - Proje Pazarları Destekleme Programı",
+     "kontrol": "2026-12-01"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -14858,11 +15053,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/fc85b4fe-7999-4a9d-a911-feb369ca3769",
+    "online": "https://telifhaklari.gov.tr",
     "formlar": [],
     "adimlar": [
      "Telif Hakları Genel Müdürlüğü, Proje ve Eğitim Daire Başkanlığı Telefon: 0 (312) 470 68 14 E-posta: proje@telifhaklari.gov.tr"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -14948,11 +15144,12 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/fe5df282-63c6-441a-b20a-3dbe6618440e",
+    "online": "https://yigm.ktb.gov.tr",
     "formlar": [],
     "adimlar": [
      "Yatırım İşletmeler Genel Müdürlüğü, Kültür Merkezleri Daire Başkanlığı yigm.ktb.gov.tr Telefon: 0 (312) 470 71 25 – 470 71 24"
-    ]
+    ],
+    "sekil": "kurum"
    },
    "kredi": null,
    "kaynak": "platform",
