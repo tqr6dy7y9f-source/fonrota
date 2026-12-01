@@ -360,7 +360,10 @@ def main():
     print(duzeltme.uygula(list(items.values())), "elle doğrulanmış düzeltme uygulandı")
 
     today = date.today().isoformat()
-    active = [i for i in items.values() if not i.get("son_basvuru") or i["son_basvuru"] >= today]
+    # Elle incelenip yanlış/eksik bulunan kayıtlar (arşiv sayfaları, yürürlükten kalkmış bilgiler, burslar) hiç yayımlanmaz
+    haric_yol = Path(__file__).resolve().parent / "haric.json"
+    haric = {h["id"] for h in json.loads(haric_yol.read_text(encoding="utf-8"))} if haric_yol.exists() else set()
+    active = [i for i in items.values() if (not i.get("son_basvuru") or i["son_basvuru"] >= today) and i["id"] not in haric]
 
     # Kaynaklara ulaşılamazsa eski veriyi silme
     if not active and OUT.exists():

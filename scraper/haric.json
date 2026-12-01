@@ -1,0 +1,11 @@
+[
+ {"id": "trakyaka-8856997d", "ad": "Proje Teklif Çağrısı (Trakya KA)", "neden": "Açık çağrı yok; sayfa eski yılların arşiv listesi."},
+ {"id": "trakyaka-49b84e06", "ad": "Doğrudan Faaliyet Desteği Programı (Trakya KA)", "neden": "Açık çağrı yok; sayfa eski yılların arşiv listesi."},
+ {"id": "geka-fdeb7c18", "ad": "Aydın Yatırım Teşvikleri (GEKA)", "neden": "Sayfa yürürlükten kalkmış 2012/3305 sayılı teşvik sistemini anlatıyor."},
+ {"id": "geka-f8387ec5", "ad": "Denizli Yatırım Teşvikleri (GEKA)", "neden": "Sayfa yürürlükten kalkmış 2012/3305 sayılı teşvik sistemini anlatıyor."},
+ {"id": "geka-2b41c588", "ad": "Muğla Yatırım Teşvikleri (GEKA)", "neden": "Sayfa yürürlükten kalkmış 2012/3305 sayılı teşvik sistemini anlatıyor."},
+ {"id": "eximbank-6261ccdb", "ad": "Alıcı Kredileri (Eximbank)", "neden": "Tek bir program değil, kategori sayfası."},
+ {"id": "bakka-bbe8ecf2", "ad": "Sosyal Gelişmeyi Destekleme Programı (BAKKA)", "neden": "Kurumun sayfasından program metni alınamıyor."},
+ {"id": "tubitak-7d7ffcea", "ad": "Mentorluk Desteği Programı (TÜBİTAK)", "neden": "Lisans öğrencilerine yönelik burs; işletme desteği değil."},
+ {"id": "yd-e2d7a435", "ad": "İhracata Yönelik İşletme Sermayesi Kredisi (platform kaydı)", "neden": "Platformdaki özet formu okunamıyor, platform kaydı boş; doğru anlatım çıkarılamıyor."}
+]
