@@ -13,7 +13,7 @@ araştırmacı programları atlanır. İlan sayfasındaki başvuru formu PDF'ler
 indirilir; site bu formları kullanıcının bilgileriyle doldurur.
 Yeni eklenen ilanların id'leri new_ids.json'a yazılır (notify.py bildirim gönderir).
 """
-import hashlib, json, re, time
+import copy, hashlib, json, re, time
 from datetime import date, datetime
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
@@ -218,6 +218,42 @@ def page_text(soup):
     return "\n".join(parts)
 
 
+GURULTU = re.compile(r"nav|menu|footer|header|breadcrumb|sidebar|cookie|kvkk|social|share|modal|search|banner|slider|related", re.I)
+
+
+def ana_metin(soup, en_fazla=2500):
+    """page_text menü/alt bilgi yazısı döndürdüğünde: metnin en yoğun olduğu kapsayıcıyı bulup oradaki
+    paragraf ve maddeleri DEĞİŞTİRMEDEN alır. soup'un bir kopyası üzerinde çalışır."""
+    soup = copy.copy(soup)
+    for t in soup(["script", "style", "nav", "header", "footer", "aside", "form", "noscript", "iframe"]):
+        t.decompose()
+    for t in soup.find_all(True):
+        if t.attrs is None: continue
+        kim = " ".join([t.get("id") or ""] + (t.get("class") or []))
+        if kim and GURULTU.search(kim) and t.name not in ("body", "html", "main", "article"):
+            t.decompose()
+    puan = {}
+    for el in soup.find_all(["p", "li", "h2", "h3", "h4", "td"]):
+        t = " ".join(el.get_text(" ").split())
+        if len(t) < 25: continue
+        kap = el.find_parent(["article", "main", "section", "div"]) or soup.body
+        if kap is None: continue
+        puan.setdefault(id(kap), [kap, 0])[1] += len(t)
+    if not puan:
+        return ""
+    kap = max(puan.values(), key=lambda v: v[1])[0]
+    while kap.parent is not None and kap.parent.name not in ("body", "html", "[document]") and len(kap.get_text(" ", strip=True)) < 400:
+        kap = kap.parent
+    parts, n = [], 0
+    for el in kap.find_all(["p", "li", "h2", "h3", "h4"]):
+        if el.find(["p", "li"]): continue
+        t = " ".join(el.get_text(" ").split())
+        if len(t) < 3 or t in parts: continue
+        parts.append(("• " if el.name == "li" else "") + t); n += len(t)
+        if n > en_fazla: break
+    return "\n".join(parts)
+
+
 def parse_item(title, url, src):
     if any(w in low(title) for w in HARIC) or not eleme.is_program(title, None, date.today().isoformat()):
         return None
@@ -229,10 +265,15 @@ def parse_item(title, url, src):
     text = " ".join(soup.get_text(" ").split())
     t = low(title + " " + text)
     metin = page_text(soup)
+    zayif = len(metin) < 300                      # menü/alt bilgi yazısı geldi: asıl içerik bölümünü bul
+    if zayif:
+        metin = ana_metin(soup) or metin
     tur = tur_bul(title, metin)
     oran = ratios(metin)
     paras = [p.get_text(" ", strip=True) for p in soup.find_all("p")]
     ozet = next((p for p in paras if len(p) > 80), text[:300])[:300]
+    if zayif:
+        ozet = next((l.lstrip("• ") for l in metin.split("\n") if len(l) > 80), ozet)[:300]
     if any(w in low(title + " " + text[:400]) for w in HARIC) and "işletme" not in t:
         return None
     item_id = src["id"] + "-" + hashlib.md5(url.encode()).hexdigest()[:8]

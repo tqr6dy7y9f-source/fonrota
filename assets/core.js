@@ -73,6 +73,9 @@ async function data() {
   d.destekler = d.destekler.filter(x => !(x.olcek || []).every(o => o === "arastirmaci" || o === "girisimci"));
   // Programın gerçekte kime yönelik olduğu metninden çıkarılır (platform çoğu programa sektör yazmıyor)
   d.destekler = d.destekler.filter(x => !ogrenciBursu(x));
+  // Son başvuru tarihi geçen destekler hiç gösterilmez (haftalık güncelleme veriden de siler; arada geçenler burada düşer)
+  const bugun = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);  // yerel tarih, YYYY-AA-GG
+  d.destekler = d.destekler.filter(x => !x.son_basvuru || x.son_basvuru >= bugun);
   d.destekler.forEach(faaliyetUygula);
   _data = d; return d;
 }
@@ -338,14 +341,16 @@ const TEMEL_BELGE = ["Vergi levhası", "İmza sirküleri", "Ticaret sicil gazete
 function hedefKitle(x) {
   const ham = x.resmi && (x.resmi.bolumler.find(b => b.baslik.startsWith("Kimler")) || {}).metin;
   if (!ham) return null;
-  const k = ham.replace(/I/g, "ı").replace(/İ/g, "i").toLowerCase();
+  // Kuruluş adları ("İhracatçılar Birliği", "İhracatçılar Meclisi") hedef kitle sanılmasın
+  const k = ham.replace(/I/g, "ı").replace(/İ/g, "i").toLowerCase()
+    .replace(/(türkiye )?ihracatçı(lar|ları)? (birliği|birlikleri|meclisi)|ihracatçılar birlik/g, " ");
   const K = new Set();
   const var_ = (...w) => w.some(s => k.includes(s));
   // "İşbirliği kuruluşları (TİM, TOBB, ihracatçı birlikleri, OSB...)" ile başlayan programlara yalnızca bu kuruluşlar başvurur
   if (/^[•\s]*(i̇|i)şbirliği kuruluşlar|^[•\s]*iş birliği kuruluşlar/.test(k)) return new Set(["isbirligi"]);
   if (var_("işbirliği kuruluş", "iş birliği kuruluş")) K.add("isbirligi");
   if (var_("çiftçi", "yetiştirici", "üretici belgesi", "hayvan bilgi sistemi", "su ürünleri bilgi sistemi", "orman köylü", "üretici örgüt", "tarımsal amaçlı örgüt")) K.add("ciftci");
-  if (var_("özel sektör işveren")) K.add("isveren");
+  if (var_("özel sektör işveren", "istihdam eden işveren")) K.add("isveren");
   if (var_("ihracatçı", "ihracata yönelik", "imalatçı-ihracatçı", "döviz kazandırıcı", "ihracat yapan", "ihraç", "döviz karşılığı", "yurt dışında yerleşiklere")) K.add("ihracatci");
   if (var_("serbest bölge")) K.add("serbest");
   if (var_("müteahhit")) K.add("muteahhit");
@@ -355,9 +360,9 @@ function hedefKitle(x) {
   if (var_("gemi inşa")) K.add("gemi");
   if (var_("dış ticaret sermaye", "sektörel dış ticaret")) K.add("dts");
   if (var_("kooperatif")) K.add("kooperatif");
-  if (var_("kamu kurum", "üniversite", "yükseköğretim", "belediye", "araştırmacı", "doktora", "eğitim ve araştırma hastane", "köy tüzel", "dernek", "vakıf")) K.add("kamu");
+  if (var_("kamu kurum", "yükseköğretim", "belediye", "araştırmacı", "doktora", "eğitim ve araştırma hastane", "köy tüzel", "dernek", "vakıf") || /üniversite(?!\s*(öğrenci|mezun))/.test(k)) K.add("kamu");
   // Genel ifade varsa (ör. "Şirketler", "gerçek veya tüzel kişiler", "firma") her işletme de başvurabilir
-  if (/(^|[\s•,;])(şirketler|tüzel firmalar)\b/.test(k) || var_("gerçek veya tüzel kişi", "gerçek ve tüzel kişi", "sermaye şirket", "özel kuruluş", "özel sektör kuruluş", "kobi", "sanayi kuruluş", "ticari faaliyette bulunan şirket", "yerleşik şirket", "yerleşik firma", "firmalar başvurabilir", "tasarımcı şirket", "gelir ve kurumlar vergisi mükellef")) K.add("genel");
+  if (/(^|[\s•,;])(şirketler|tüzel firmalar)\b/.test(k) || var_("gerçek veya tüzel kişi", "gerçek ve tüzel kişi", "sermaye şirket", "özel kuruluş", "özel sektör kuruluş", "kobi", "sanayi kuruluş", "ticari faaliyette bulunan şirket", "yerleşik şirket", "yerleşik firma", "firmalar başvurabilir", "tasarımcı şirket", "gelir ve kurumlar vergisi mükellef", "en az biri işletme", "tüzel kişi statüsündeki firma")) K.add("genel");
   return K.size && !K.has("genel") ? K : null;
 }
 /* Programın faaliyet türü. Resmi platform programların neredeyse hiçbirine sektör yazmadığı için
@@ -439,12 +444,14 @@ function kimMetni(x) {
 }
 function cumleBul(t, re) { const m = t.match(re); if (!m) return ""; const i = t.lastIndexOf("\n", m.index) + 1, j = t.indexOf("\n", m.index); let c = t.slice(i, j < 0 ? undefined : j).replace(/^[•\-\s]+/, "").trim(); return c.length > 200 ? c.slice(0, 200).replace(/\s+\S*$/, "") + "…" : c; }
 const K_KURUM = /yükseköğretim kurum|üniversitelerde|teknoloji transfer(i)? (ofis|faaliyet|profesyonel)|uygulayıcı kuruluş|kamu kurum(?:ları)?\s+(?:ve|ile)|müşteri kurum/i;
-const K_KURUM_AD = /uygulayıcı kuruluş|teknoloji transferi profesyoneli|kapasite artırılması|kamu kurumları/i;
+const K_KURUM_AD = /uygulayıcı kuruluş|teknoloji transferi profesyoneli|kapasite artırılması|kamu kurumları|teknoloji merkezi destek/i;
+const K_IMALAT = /C[-–\s]*İmalat sektöründe/i;
 const K_FIRMA = /şirket|firma|işletme|kobi|girişimci|sanayici|ihracatçı|işveren/i;
 const K_ESIK = /(asgari|en az)\s*\(?[A-Z]*\)?\s*[\d.,]+\s*(milyar|milyon)|[\d.,]+\s*(milyar|milyon)\s*(TL|ABD doları|dolar|avro|euro)?\s*(ve )?üzeri/i;
 const K_YAS = /\d{2}\s*yaşını\s*doldur/i;
 const K_BUYUK = /büyük ölçekli (kuruluş|işletme|firma)/i;
 const K_ARASTIRMACI = /yürütücü ve araştırmacı/i;
+const K_FIRMA_YAS = /\d+\s*[-–]\s*\d+\s*yaş aralığındaki işletme/i;
 function kontrolNotlari(x, p) {
   const t = kimMetni(x), n = [];
   if (!p || !t && !K_KURUM_AD.test(x.ad)) return n;
@@ -453,6 +460,8 @@ function kontrolNotlari(x, p) {
   if (K_ARASTIRMACI.test(t)) n.push("Başvuru proje ekibi (yürütücü ve araştırmacılar) üzerinden yapılıyor: " + cumleBul(t, K_ARASTIRMACI));
   if (K_ESIK.test(t)) n.push("Yüksek bir alt sınır var: " + cumleBul(t, K_ESIK));
   if (K_YAS.test(t)) n.push("Yaş şartı var: " + cumleBul(t, K_YAS));
+  if (K_IMALAT.test(t) && (p.sektorler || []).length && !p.sektorler.includes("imalat")) n.push("Yalnızca imalat sektöründeki (NACE C) işletmeler başvurabiliyor: " + cumleBul(t, K_IMALAT));
+  if (K_FIRMA_YAS.test(t)) n.push("İşletmenin kuruluş yaşına bağlı şart var: " + cumleBul(t, K_FIRMA_YAS));
   if (p.olcek !== "buyuk" && K_BUYUK.test(t)) n.push("Metin büyük ölçekli kuruluşları öne çıkarıyor: " + cumleBul(t, K_BUYUK));
   return n;
 }

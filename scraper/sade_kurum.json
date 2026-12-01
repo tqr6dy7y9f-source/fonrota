@@ -1,6 +1,6 @@
 {
  "kosgeb-ba79ca0b": {
-  "amac": "İşletmelerin yapay zekâ teknolojilerini iş süreçlerinde kullanmasını, dijital kapasitesini ve üretim yetkinliğini geliştirmesini sağlamak.",
+  "amac": "İşletmelerin yapay zekâ teknolojilerini iş süreçlerinde kullanmasını, dijital kapasitesini ve üretim yetkinliğini geliştirmek.",
   "kim": [
    "KOBİ olmak (gerçek veya tüzel kişi)",
    "KOSGEB sistemine kayıtlı olmak ve işletme beyanının güncel olması",
@@ -9,14 +9,15 @@
   ],
   "hepsi": true,
   "tutar": [
-   "Faizsiz ve komisyonsuz kredi; işletme başına en fazla 5.000.000 TL.",
-   "Toplam vade 24 ay: ilk 12 ay ödeme yok, sonra dört ayda bir olmak üzere 4 eşit taksit.",
+   "Faizsiz ve komisyonsuz kredi; işletme başına toplam en fazla 5.000.000 TL.",
+   "Teminat mektubu karşılığında en fazla 500.000 TL limit tanımlanır; onaylı ücretsiz hizmet kullanım limiti varsa bu kadar ilave limit eklenebilir.",
+   "Toplam vade 24 ay: ilk 12 ay ödeme yok, sonra dört ayda bir 4 eşit taksit.",
    "Bankadan kesin teminat mektubu getirmek zorunludur.",
    "Kredi yalnızca KOSGEB’in listesindeki hizmet sağlayıcılardan alınan hizmetlere harcanabilir."
   ],
   "nerede": "KOSGEB bilgi sistemi (kosgeb.gov.tr) veya e-Devlet üzerinden online başvuru; uygunluk sistemce otomatik kontrol edilir.",
   "parmak": {
-   "uzunluk": 3479,
+   "uzunluk": 3697,
    "bas": "Teknoloji ve yenilik odaklı işletmelerin yapay zekâ teknolojilerini iş süreçleri"
   }
  },
@@ -193,6 +194,152 @@
   "parmak": {
    "uzunluk": 2049,
    "bas": "• Ajans Destekleri Mali Destekler Teknik Destekler\n• Sosyal Gelişmeyi Destekleme"
+  }
+ },
+ "eximbank-b08cd2a7": {
+  "amac": "AB’nin Sınırda Karbon Düzenleme Mekanizması (CBAM) kapsamındaki sektörlerde çalışan ihracatçıların yeşil dönüşüm yatırımlarını orta ve uzun vadeli krediyle finanse etmek.",
+  "kim": [
+   "CBAM Faz 1 ve Faz 2 sektörlerinde (demir-çelik, hidrojen, gübre, alüminyum, elektrik, çimento gibi) faaliyet gösteren ihracatçılar",
+   "APEC çevresel ürün listesine uygun yeşil ürün üreten ihracatçılar"
+  ],
+  "tutar": [
+   "Firma başına başvuru üst limiti 20 milyon avro; kesin limiti Eximbank firma bazında belirler.",
+   "Kullanım alanları: yenilenebilir enerji, enerji verimliliği, su verimliliği, hammadde verimliliği ve yeşil taşımacılık yatırımları.",
+   "Kredi kadar ihracat veya döviz kazandırıcı hizmet geliri 24 ay içinde (vade daha uzunsa vade sonuna kadar) gerçekleştirilmelidir.",
+   "Kesin teminat mektubu karşılığında kullandırılır; faiz/kâr payı vade, tutar ve para birimine göre belirlenir."
+  ],
+  "nerede": "Türk Eximbank’a başvurulur; talepler bankanın çevresel, sosyal ve jeolojik risk değerlendirmesinden geçer.",
+  "parmak": {
+   "uzunluk": 1972,
+   "bas": "IBRD Yeşil İhracat Destek Kredisi nedir?\nBankamız, IBRD garantisiyle temin edile"
+  }
+ },
+ "eximbank-e1713d64": {
+  "amac": "İhracatçı orta ölçekli işletmelerin yenilenebilir enerji ve enerji verimliliği gibi yeşil dönüşüm yatırımlarını, Avrupa Yatırım Bankası fonuyla orta ve uzun vadeli krediyle finanse etmek.",
+  "kim": [
+   "Türkiye’de kurulmuş ve yerleşik olmak",
+   "250 ile 3.000 arasında çalışanı bulunmak",
+   "İhracatçı, imalatçı-ihracatçı, ihracata yönelik mal üreten imalatçı ya da hizmet ihracatçısı olmak"
+  ],
+  "hepsi": true,
+  "tutar": [
+   "Firma başına başvuru üst limiti 12,5 milyon avro; kesin limiti Eximbank firma bazında belirler.",
+   "Kredi kadar ihracat veya döviz kazandırıcı hizmet geliri 24 ay içinde (vade daha uzunsa vade sonuna kadar) gerçekleştirilmelidir.",
+   "Kesin teminat mektubu karşılığında kullandırılır; vade ve faiz oranları Eximbank’ın sitesinde yayımlanır."
+  ],
+  "nerede": "Türk Eximbank’a başvurulur; talepler bankanın çevresel, sosyal ve jeolojik risk değerlendirmesinden geçer.",
+  "not": "Bu kredi 250–3.000 çalışanlı işletmeler içindir; daha küçük işletmeler yararlanamaz.",
+  "parmak": {
+   "uzunluk": 1904,
+   "bas": "Avrupa Yatırım Bankası Kredisi Nedir?\nAvrupa Yatırım Bankası (AYB) tarafından sa"
+  }
+ },
+ "eximbank-e2762321": {
+  "amac": "Kadın ihracatçıların finansmana erişimini ve ihracat kapasitesini artırmak (Eximbank, TİM, TSE ve İGE iş birliğiyle yürütülen sertifikasyon programı).",
+  "kim": [
+   "TSE K 645 kriterlerine göre Kadın Girişimci Belgesi almaya hak kazanmış ihracatçı firmalar"
+  ],
+  "tutar": [
+   "Hibe değil, kredi: Eximbank’ın en uygun TL faiz oranlarıyla 3 yıla kadar vadeli kredi.",
+   "Firma limiti Eximbank tarafından firma bazında belirlenir.",
+   "Kredi kadar ihracat veya döviz kazandırıcı hizmet geliri 24 ay içinde (vade daha uzunsa vade sonuna kadar) gerçekleştirilmelidir."
+  ],
+  "nerede": "Önce TSE’den Kadın Girişimci Belgesi alınır; TİM WINGS bilgi talep ve kayıt formu doldurulur; ayrıntı için Eximbank şubeleri veya İhracat Destek Hizmetleri Merkezi.",
+  "parmak": {
+   "uzunluk": 1580,
+   "bas": "TIM WINGS Programı Nedir?\nTIM WINGS (Women International Networking and Global S"
+  }
+ },
+ "eximbank-bd2fdf4a": {
+  "amac": "İhracatçının belirli bir vadeli satışından doğacak alacağını, alıcının ödememe riskine karşı Türk Eximbank sigortasıyla güvenceye almak.",
+  "kim": [
+   "Vadeli ihracat yapan ve satışını sigortalatmak isteyen ihracatçı firmalar"
+  ],
+  "tutar": [
+   "Bu bir kredi ya da hibe değil, alacak sigortasıdır; poliçe tanzim ücreti ödenir (güncel ücretler başvuru formunun son sayfasında)."
+  ],
+  "nerede": "Başvuru formu ve ekleri (imza sirküleri, son üç yılın tasdikli bilanço ve gelir tabloları, varsa satış sözleşmesi; 500.000 ABD dolarını aşan satışlarda alıcının bağımsız denetimli mali tabloları) Türk Eximbank’a gönderilir. Vadesi 24 ay ve üzeri işlemlerde çevresel ve sosyal etki bilgi formu da istenir.",
+  "not": "Kurumun sayfası bu ürün için yalnızca başvuru belgelerini listeliyor; sigorta kapsamı ve oranları için Eximbank’a danış.",
+  "parmak": {
+   "uzunluk": 2420,
+   "bas": "Gerekli Belgeler\nSpesifik İhracat Kredi Sigortası programından yararlanmak istey"
+  }
+ },
+ "eximbank-738703eb": {
+  "amac": "Yurt dışındaki projelerde Türk müteahhitlerin ve Türk mal/hizmet ihracatının, proje alıcısına Eximbank kredisi sağlanarak finanse edilmesi.",
+  "kim": [
+   "Krediyi proje sahibi ülkedeki borçlu (bakanlık, kurum, kuruluş ya da banka) kullanır ve doğrudan Eximbank’a başvurur",
+   "Türk müteahhit (yüklenici) süreçte proje alıcısıyla birlikte yer alır; ödemeler yüklenicinin Türkiye’deki hesabına yapılır"
+  ],
+  "tutar": [
+   "Kredi tutarı, fizibilite raporundaki Türk mal ve hizmet içeriğine göre belirlenir.",
+   "Proje tamamlanana kadar 6 ayda bir yalnızca faiz ödenir; anapara, tamamlanmadan en geç 6 ay sonra başlayarak 6 ayda bir eşit taksitlerle ödenir."
+  ],
+  "nerede": "Yüklenici veya proje alıcısı Eximbank ile iletişime geçer; başvuru mektubu, sözleşme ve fizibilite raporuyla borçlu tarafından yapılır. Başvurunun sözleşme imzalanmadan önce yapılması tavsiye edilir.",
+  "not": "Yurt içindeki bir KOBİ’nin kendi adına başvurduğu bir kredi değildir; yurt dışı müteahhitlik projeleri içindir.",
+  "parmak": {
+   "uzunluk": 2371,
+   "bas": "Nasıl Yapılır?\nBaşvurudan kredi kullandırımına kadar 7 aşamadan oluşan süreci in"
+  }
+ },
+ "eximbank-9db40df6": {
+  "amac": "İhracatçıların, ihracata yönelik üretim yapanların ve döviz kazandıran hizmet firmalarının finansman ihtiyacını faizsiz bankacılık ilkelerine uygun olarak karşılamak.",
+  "kim": [
+   "Türkiye’de yerleşik dış ticaret sermaye şirketleri (DTSŞ) ve sektörel dış ticaret şirketleri (SDTŞ)",
+   "İhracatçılar ve imalatçı-ihracatçılar",
+   "İhracatçı aracılığıyla ihraç kaydıyla nihai mal üreten imalatçılar",
+   "Serbest bölgede üretim veya alım-satım ruhsatı olan ve üçüncü ülkelere satış yapan firmalar",
+   "Döviz kazandırıcı hizmetlerde: belgeli turizm işletmeleri ve A grubu seyahat acenteleri, uluslararası nakliyat firmaları, yurt dışına müşavirlik/yazılım/mühendislik hizmeti veren firmalar, yabancılara sağlık hizmeti veren kuruluşlar"
+  ],
+  "tutar": [
+   "Faizsiz (katılım esaslı) finansmandır; fon kaynağının koşullarına uygunluk aranır."
+  ],
+  "nerede": "Türk Eximbank’a başvurulur.",
+  "parmak": {
+   "uzunluk": 2633,
+   "bas": "İhracat Destek Finansmanı Nedir?\nİhracata yönelik nihai mal üreten imalatçıların"
+  }
+ },
+ "oran-d54a4f64": {
+  "amac": "Kayseri, Sivas ve Yozgat’ta kırsal kalkınma, alternatif turizm ve yerel/coğrafi işaretli ürünler alanındaki çalışmalara eğitim ve danışmanlık desteği vermek (2026 Anadoludakiler-Kırsal Kalkınma Teknik Destek Programı).",
+  "kim": [
+   "Valilikler, kaymakamlıklar, il özel idareleri ve belediyeler",
+   "Mahalli idare birlikleri",
+   "Üniversiteler",
+   "En az 3 ay önce kurulmuş sivil toplum kuruluşları",
+   "Birlikler ve kooperatifler",
+   "Diğer kamu kurum ve kuruluşları (bölge, il ve ilçe müdürlükleri)"
+  ],
+  "tutar": [
+   "Doğrudan para verilmez: Ajans eğitimi ya da danışmanlığı kendisi veya hizmet alımıyla sağlar (destek oranı %100).",
+   "Eğitim talepleri için en fazla 300.000 TL (KDV dahil, en fazla 3 ay); danışmanlık talepleri için en fazla 500.000 TL (KDV dahil, en fazla 6 ay).",
+   "Programın toplam bütçesi 9.000.000 TL."
+  ],
+  "nerede": "Kalkınma Ajansları Yönetim Sistemi (KAYS) üzerinden.",
+  "il_metin": "Kayseri, Sivas, Yozgat (TR72 bölgesi)",
+  "not": "Şirketler bu programa başvuramaz; kamu kurumları, belediyeler, üniversiteler, STK’lar, birlikler ve kooperatifler başvurabilir.",
+  "parmak": {
+   "uzunluk": 2536,
+   "bas": "Orta Anadolu Kalkınma Ajansı tarafından Bölgedeki yerel aktörlerin bölgesel kalk"
+  }
+ },
+ "mevka-1faf4813": {
+  "amac": "ENHANCER PRO projesi kapsamında Konya ve Karaman’da büyüme odaklı mikro işletmelerin ve orta ölçekli işletmelerin kapasite, pazar ve istihdam olanaklarını hibeyle desteklemek (proje, geçici/uluslararası koruma altındakiler ile ev sahibi toplulukların iş hayatına katılımını hedefliyor).",
+  "kim": [
+   "Hızlandırma Hibe Programı: büyüme odaklı mikro işletmeler",
+   "Orta Ölçekli İşletme Hibe Programı: orta ölçekli işletmeler"
+  ],
+  "tutar": [
+   "Hızlandırma Hibe Programı: proje başına en az 40.000, en fazla 60.000 avro (program bütçesi 5 milyon avro).",
+   "Orta Ölçekli İşletme Hibe Programı: proje başına en az 70.000, en fazla 100.000 avro; proje süresi 8–12 ay (program bütçesi 10 milyon avro)."
+  ],
+  "ne_zaman": "Her iki programda son başvuru tarihi 22 Aralık 2026.",
+  "nerede": "Mevlana Kalkınma Ajansı ve ICMPD; ayrıntılı başvuru rehberi için ajansın sitesine bakın.",
+  "il_metin": "Konya, Karaman",
+  "not": "Bu bilgiler ajansın tanıtım haberinden alındı; uygunluk şartlarının tamamı başvuru rehberinde yer alır.",
+  "parmak": {
+   "uzunluk": 3970,
+   "bas": "MEVKA ve ICMPD İş Birliğiyle ENHANCER PRO Hibe Programları Konya’da Tanıtıldı\nMe"
   }
  }
 }

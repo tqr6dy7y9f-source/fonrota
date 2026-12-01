@@ -73,7 +73,7 @@ function ilListesi(t) {
   const iller = D.ILLER.filter(i => new RegExp(`(^|[\\s,;(])${i}([\\s,;.)]|$)`).test(t));
   return iller.length >= 8 ? iller : null;
 }
-function maddeler(t) { return String(t).split(/\n|•/).map(s => s.trim()).filter(s => s.length > 2); }
+function maddeler(t) { return String(t).split(/\n|•/).map(s => s.trim().replace(/^[-–]\s+/, "")).filter(s => s.length > 2); }
 /* Kurum sitesinden alınan serbest metni bölümlere ayır: soru-cevap başlıkları ve anahtar kelimelerle */
 function kurumParcala(metin) {
   const satir = String(metin).split(/\n|•/).map(s => s.trim()).filter(Boolean)
@@ -103,7 +103,7 @@ function kurumSade(x, p) {
 }
 function sadeHTML(x, p, parca) {
   const B = baslik => (x.resmi.bolumler.find(b => b.baslik.startsWith(baslik)) || {}).metin || "";
-  const { kim, des, donem, yer, amac: amacK, hepsi, el, not, ilMetin } = parca || { kim: maddeler(B("Kimler")), des: maddeler(B("Desteklenen")), donem: maddeler(B("Başvuru dönemi")), yer: maddeler(B("Başvuru yeri")) };
+  const { kim, des, donem, yer, amac: amacK, hepsi, el, not, ilMetin } = parca || { kim: maddeler(B("Kimler")), des: maddeler(B("Desteklenen") || B("Program açıklaması")), donem: maddeler(B("Başvuru dönemi")), yer: maddeler(B("Başvuru yeri")) };
   if (!kim.length && !des.length) return "";
   const kisalt = (s, n = 260) => s.length > n ? s.slice(0, n).replace(/\s+\S*$/, "") + "…" : s;
   const il = ilListesi(des.join(" ") + " " + kim.join(" "));
@@ -717,7 +717,7 @@ function basvuruKutusu(x) {
     ${kisa ? `<blockquote class="bk-yer"><span class="small muted">Resmi metinde “Başvuru yeri”:</span>${D.terim(kisa)}</blockquote>` : ""}
     ${dugmeler.length ? `<div class="actions">${dugmeler.join("")}</div>` : `<p class="small muted">Kurumun bu program için ayrı bir başvuru sayfası bulamadık. Ayrıntılar aşağıdaki resmi özet formunda.</p>`}
     ${ks ? `<p class="small muted bk-kaynak">Bu sayfayı ${esc(x.kurum)} sitesinde programın adıyla birebir eşleştirdik; ${new Date(ks.kontrol).toLocaleDateString("tr-TR")} tarihinde açıldığını kontrol ettik.</p>` : ""}
-    ${platform ? `<p class="small bk-kaynak"><a href="${esc(platform)}" target="_blank" rel="noopener">Bakanlığın resmi özet bilgi formu ↗</a></p>` : ""}
+    ${platform ? `<p class="small bk-kaynak"><a href="${esc(platform)}" target="_blank" rel="noopener">${x.resmi.metin_kaynagi === "platform-kaydi" ? "Bakanlığın program sayfası" : "Bakanlığın resmi özet bilgi formu"} ↗</a></p>` : ""}
   </section>`;
 }
 
@@ -747,10 +747,10 @@ P.destek = async () => {
         <div data-panel="sade">${kurumSade(x, p)}</div>` : ""}<div data-panel="resmi">
         <p class="small muted">Bu program Bakanlığın Destekler Platformu’nda yok; bilgiler <a href="${esc(x.sayfa.url)}" target="_blank" rel="noopener">${esc(x.sayfa.kaynak)} sayfasından</a> otomatik alındı ve <strong>değiştirilmeden</strong> gösteriliyor. Başvuru tarihleri ve şartlar için kurumun sayfasını mutlaka kontrol et. Son kontrol: ${new Date(x.sayfa.kontrol).toLocaleDateString("tr-TR")}.</p>
         ${x.sayfa.metin ? `<div class="resmi-metin">${D.terim(x.sayfa.metin)}</div>` : ""}</div></section>` : ""}
-      ${x.resmi ? `<section class="sec resmi" id="resmi-bolum"><h2>Resmi özet bilgi formu</h2>
+      ${x.resmi ? `<section class="sec resmi" id="resmi-bolum"><h2>${x.resmi.metin_kaynagi === "platform-kaydi" ? "Resmi program bilgisi" : "Resmi özet bilgi formu"}</h2>
         ${x.resmi.bolumler.length && sadeHTML(x, p) ? `<div class="seg gorunum" role="tablist" aria-label="Metin görünümü"><button type="button" role="tab" data-gorunum="sade">Sade anlatım</button><button type="button" role="tab" data-gorunum="resmi">Resmi metin (değiştirilmemiş)</button></div>
         <div data-panel="sade">${sadeHTML(x, p)}</div>` : ""}
-        <div data-panel="resmi">${x.resmi.bolumler.length ? `<p class="small muted">Aşağıdaki metin <a href="${esc(x.resmi.sayfa)}" target="_blank" rel="noopener">${esc(x.resmi.kaynak)}</a> sayfasındaki özet bilgi formundan <strong>değiştirilmeden</strong> alınmıştır.${x.resmi.guncelleme ? ` Kaynağın güncellenme tarihi: ${new Date(x.resmi.guncelleme).toLocaleDateString("tr-TR")}.` : ""} Son kontrol: ${new Date(x.resmi.kontrol).toLocaleDateString("tr-TR")}.</p>`
+        <div data-panel="resmi">${x.resmi.bolumler.length ? `<p class="small muted">Aşağıdaki metin <a href="${esc(x.resmi.sayfa)}" target="_blank" rel="noopener">${esc(x.resmi.kaynak)}</a> ${x.resmi.metin_kaynagi === "platform-kaydi" ? "sayfasındaki program kaydından (bu program için özet bilgi formu yayımlanmıyor)" : "sayfasındaki özet bilgi formundan"} <strong>değiştirilmeden</strong> alınmıştır.${x.resmi.guncelleme ? ` Kaynağın güncellenme tarihi: ${new Date(x.resmi.guncelleme).toLocaleDateString("tr-TR")}.` : ""} Son kontrol: ${new Date(x.resmi.kontrol).toLocaleDateString("tr-TR")}.</p>`
           + x.resmi.bolumler.map(b => `<h3>${esc(b.baslik)}</h3><div class="resmi-metin">${D.terim(b.metin)}</div>`).join("")
           : x.dogrulama ? `<p class="small muted"><a href="${esc(x.resmi.sayfa)}" target="_blank" rel="noopener">${esc(x.resmi.kaynak)}</a> bu program için özet bilgi formu yayımlamıyor. Kapsam aşağıda resmi belgeden (<a href="${esc(x.dogrulama.url)}" target="_blank" rel="noopener">${esc(x.dogrulama.belge)}</a>) <strong>değiştirilmeden</strong> alınmıştır. Son kontrol: ${new Date(x.dogrulama.kontrol).toLocaleDateString("tr-TR")}.</p>`
             + x.dogrulama.bolumler.map(b => `<h3>${esc(b.baslik)}</h3><div class="resmi-metin">${D.terim(b.metin)}</div>`).join("")

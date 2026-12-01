@@ -24,6 +24,9 @@ jobs:
         continue-on-error: true
       - name: Kaynakları tara
         run: python scraper/scrape.py
+      - name: Özet formu olmayan programlara platform kaydındaki resmi metni ekle
+        run: python scraper/platform_aciklama.py
+        continue-on-error: true
       - name: Kurumların kendi program sayfalarını bul (başvuru bağlantıları)
         run: python scraper/kurum_sayfalari.py
         continue-on-error: true

@@ -3,76 +3,6 @@
  "ornek": false,
  "destekler": [
   {
-   "id": "yd-8a987028",
-   "ad": "İstihdamı Koruma Destek Programı",
-   "kurum": "KOSGEB",
-   "url": "https://yatirimadestek.gov.tr/program/8a987028-c221-4223-956c-2456561968e8",
-   "tur": "hibe",
-   "ust_limit": null,
-   "destek_orani": null,
-   "geri_odemeli": false,
-   "oran_metin": null,
-   "amac": [
-    "istihdam"
-   ],
-   "olcek": [
-    "mikro",
-    "kucuk",
-    "orta",
-    "buyuk"
-   ],
-   "sektor": [
-    "tumu"
-   ],
-   "il": [
-    "tumu"
-   ],
-   "son_basvuru": "2026-11-30",
-   "ozet": "İstihdamı Koruma Destek Programı",
-   "firma_yasi_max": null,
-   "ihracat_gerekli": false,
-   "kosullar": [],
-   "belgeler": [],
-   "alanlar": [
-    "firmaUnvani",
-    "vkn",
-    "vergiDairesi",
-    "yetkili",
-    "telefon",
-    "eposta",
-    "adres",
-    "il",
-    "kurulusYili",
-    "sirketTuru",
-    "naceKodu",
-    "calisan",
-    "ciro"
-   ],
-   "basvuru": {
-    "yontem": "online",
-    "form": null,
-    "online": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9224/istihdami-koruma-destek-programi",
-    "formlar": [],
-    "adimlar": [],
-    "sekil": null,
-    "kurum_sayfasi": {
-     "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9224/istihdami-koruma-destek-programi",
-     "baslik": "İstihdamı Koruma Destek Programı",
-     "kontrol": "2026-12-01"
-    }
-   },
-   "kredi": null,
-   "kaynak": "platform",
-   "resmi": {
-    "kaynak": "T.C. Sanayi ve Teknoloji Bakanlığı – Destekler Platformu",
-    "sayfa": "https://yatirimadestek.gov.tr/program/8a987028-c221-4223-956c-2456561968e8",
-    "guncelleme": "2026-11-04",
-    "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
-   }
-  },
-  {
    "id": "yd-c887bbd5",
    "ad": "Yeşil Sanayi Destek Programı",
    "kurum": "KOSGEB",
@@ -138,8 +68,22 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/c887bbd5-0246-4986-9fd6-49eecdd85480",
     "guncelleme": "2026-11-17",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "KOSGEB Yeşil Sanayi Destek Programı, küçük ve orta ölçekli işletmelerin (KOBİ) yeşil dönüşümünü verimli bir şekilde gerçekleştirmelerine katkı sağlamayı amaçlamaktadır. Dünya Bankası desteğiyle KOSGEB, TÜBİTAK ve Sanayi ve Teknoloji Bakanlığı ortaklığında yürütülen bu proje, KOBİ'lerin yenilenebilir enerji, kaynak verimliliği, atık yönetimi ve döngüsel ekonomi gibi alanlardaki faaliyetlerini desteklemektedir. KOSGEB tarafından sağlanan destekler geri ödemeli niteliktedir ve özellikle imalatçı KOBİ'lerin çevresel sürdürülebilirlik, rekabetçilik ve kaynak verimliliği kapasitelerini geliştirmeyi hedefler.\n\nProgram, sanayide döngüsel ekonomi ve yenilenebilir enerji kapasitesinin artırılması, verimliliğin yükseltilmesi, yeşil büyüme odaklı ürünlerin üretilmesi ve ulusal/uluslararası rekabetçiliğin geliştirilmesi açısından kritik öneme sahiptir. KOSGEB'in odağında, ülkemizin yenilenebilir enerji potansiyelinin değerlendirilmesi, çevre dostu teknolojilerin kullanımına yönelik farkındalığın artırılması ve enerji maliyetlerinin azaltılmasına yönelik kapasite geliştirme faaliyetleri bulunmaktadır.\n\nDestek programı kapsamında Temiz ve Döngüsel Ekonomi için Sanayinin Mobilize Edilmesi bileşeni ile enerji verimliliği, su verimliliği, hammadde verimliliği, sürdürülebilir atık geri dönüşümü, endüstriyel simbiyoz ve döngüsel ekonomi gibi alanlardaki yatırımlar teşvik edilmektedir. Üretimde enerji ve su tüketiminin azaltılması, atık yönetimi, makine modernizasyonu ve ürün yaşam döngüsü yönetimi temiz ve döngüsel ekonomi kavramları çerçevesinde önceliklendirilmektedir."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "- Küçük ve Orta Ölçekli İşletme (KOBİ) olmak\n- İmalatçı KOBİ olmak\n- Sanayi sektöründe faaliyet göstermek"
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "T.C. Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı\nHacı Bayram Mah. İstanbul Cad. No: 32\n06050 Ulus / Altındağ / ANKARA\n0 312 595 28 00 (pbx)\n0 312 368 07 15\n444 1 567"
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -203,8 +147,22 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/052cc3c7-77e2-4056-b8fb-389c1449051d",
     "guncelleme": "2026-04-03",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Bu Tebliğin amacı; tarımsal üretimde suyun etkin ve verimli kullanılmasını sağlamak için geliştirilen tasarruflu tarımsal sulama tekniklerinin üreticiler tarafından kullanımının yaygınlaştırılarak daha kaliteli ve pazar isteklerine uygun üretim yapılmasını sağlamak ve kırsal alanda üreticilerin gelir düzeyini artırmak amacıyla tasarruflu tarımsal sulama sistemlerinin desteklenmesine ilişkin usul ve esasları belirlemektir. Bu Tebliğ, Kırsal Kalkınma Yatırım Programı çerçevesinde tasarruflu tarımsal sulama sistemlerine yönelik yatırımlar için yapılacak hibe ödemelerine ilişkin usul ve esasları kapsar."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "Başvuru sahibinin, Bakanlık kayıt sistemlerine kayıtlı olması ve ödemenin yapıldığı tarihten itibaren beş yıl boyunca kayıtlı olma halinin devam etmesi gerekir. Kolektif, limited ve anonim şirket şeklinde kurulmuş olan şirketler, ana sözleşmelerinde tarımsal üretim yapabileceklerinin belirtilmesi şartı ile tüzel kişi olarak başvurabilir. Gerçek kişiler yatırım yapacakları arazinin kendilerine ait olması veya en az beş yıl süreyle noter onaylı kira sözleşmesi sunmaları halinde, kiralık araziler için başvuru yapabilirler. Sulama kooperatifleri, tarımsal kalkınma kooperatifleri, tarım kredi kooperatifleri ve sulama birlikleri ana sözleşmelerinde tarımsal üretim yapabileceklerinin yer alması ve kendilerine ait arazilerde veya on yıl ve üzeri noter onaylı kira sözleşmesi bulunması şartıyla kamu arazilerinde, tüzel kişi olarak başvuru yapabilirler. Tüzel kişiler, başvuruları ile birlikte, onaylanmış ve Türkiye Ticaret Sicili Gazetesinde yayımlanmış en son ana sözleşmelerini sunmak zorundadır. Daha önce bireysel sulamaya ilişkin hibe desteği alınan yer için bu Tebliğ kapsamında tekrar başvuru yapılamaz. Ancak parselin bir kısmı için daha önce hibe desteği alınması halinde, parselin kalan kısmı için başvuru yapılabilir. Faydalanıcılar, hibeye esas proje tutarının hibe desteği verilecek oran dışında kalan katkı payını ve ayni katkıyı kendi öz kaynaklarından temin etmekle yükümlüdür. Başvuran tüzel kişiler idari ve mali açıdan kamudan bağımsız olmalıdır. Tüzel kişilerin idari ve mali açıdan kamudan bağımsız olduklarına dair taahhütnameyi, gerçek kişilerin ise kamu hizmeti yapmadıklarına dair taahhütnameyi başvuru ekinde sunmaları gerekir. Kamu görevlileri ve kamu kurum ve kuruluşları ile kamu kaynaklarından finansman sağlayan veya bağlantısı olan gerçek veya tüzel kişiler yararlanamaz. Daha önce yürürlüğe konulan destekleme tebliğleri kapsamında hibe sözleşmesi imzalayan faydalanıcılardan yükümlülüklerini yerine getirmemesi sebebiyle son üç yıl içinde sözleşmesi feshedilenler hibe desteği kapsamında değerlendirilmez. Başvuru sırasında ve sözleşme yapılmadan önce başvuru sahibinin iflas etmiş veya projenin tasfiye halinde olması, başvuru sahibinin kısıtlı veya malvarlığının mahkemece idare ediliyor olması, iş veya faaliyetlerini askıya almış olması, malvarlığıyla alakalı tedbir kararı veya bu doğrultuda açılmış bir dava bulunması hallerinde hibe başvurusu reddedilir. Faydalanıcının; kamu haklarından mahrum olması veya hırsızlık, dolandırıcılık, güveni kötüye kullanma, görevi kötüye kullanma, rüşvet, irtikap, nitelikli zimmet, sahtecilik, ihaleye fesat karıştırma, hileli iflas suçlarının birinden veya Terörle Mücadele Kanunu kapsamına giren suçlardan ve organize veya örgütlü suçlardan dolayı hüküm giymiş bulunması, milli güvenliğe tehdit oluşturduğu tespit edilen terör örgütlerine aidiyeti, iltisaklı veya irtibatı olması veya tutuklu bulunması durumunda başvuru reddedilir."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "Genel Müdürlük: Tarım Reformu Genel Müdürlüğü. İl müdürlüğü: Bakanlık tarım ve orman il müdürlüğü. Veri giriş sistemi: “www.tarimorman.gov.tr” internet adresi üzerinden ulaşılır."
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -273,8 +231,22 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/0a207d3a-3895-44e5-8552-819c368b69e9",
     "guncelleme": "2026-11-25",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "KOSGEB Girişimci Destek Programı, ülkemizin stratejik öncelikleri doğrultusunda belirlenen sektörlerde yeni kurulan işletmelerin sürdürülebilirliğini sağlamayı amaçlamaktadır. Program, İş Kurma Desteği, İş Geliştirme Desteği ve İş Geliştirme Faiz/Kâr Payı Desteği olmak üzere üç ana bileşenden oluşmaktadır.\n\nİş Kurma Desteği, dijital şirketlere platform giderleri için geri ödemesiz destek ve belirli niteliklere sahip (genç, kadın, engelli vb.) girişimcilere performans gideri olarak 8 brüt asgari ücrete kadar geri ödemesiz destek sunar. İş Geliştirme Desteği ise personel, makine-teçhizat, kalıp, yazılım ve hizmet alımı giderleri için 2.250.000 TL'ye kadar geri ödemeli destek sağlar.\n\nİş Geliştirme Faiz/Kâr Payı Desteği, kadın veya genç girişimcilerin iş geliştirme desteği jüri/kurul puanının 50 ve üzerinde olması durumunda 1.000.000 TL'ye kadar işletme sermayesi kredisi için faiz/kâr payı oranının %50'sini karşılar. Program özellikle belirli sektörlerde faaliyet gösteren, belirli yaş aralıklarındaki işletmeleri ve dezavantajlı gruplardan gelen girişimcileri hedeflemektedir."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "- İş Kurma Desteği için KOSGEB tarafından desteklenen sektörlerde faaliyet gösteren 0-1 yaş aralığındaki işletme olması gerekir.\n- İş Geliştirme Desteği için NACE koduna göre C-İmalat, 61-Telekomünikasyon, 62-Bilgisayar programlama, danışmanlık ve ilgili faaliyetler, 63-Bilişim altyapısı, veri işleme, barındırma ve diğer bilgi hizmeti faaliyetleri, 72-Bilimsel araştırma ve geliştirme faaliyetleri sektörlerinde faaliyet gösteren 0-3 yaş aralığındaki işletme olması gerekir.\n- İşletmenin teknogirişim rozeti sahibi olması durumunda iş geliştirme desteğinde yıl şartı aranmaz.\n- İş Geliştirme Faiz/Kar Payı Desteği için işletmenin, iş geliştirme desteği kurul puanının 50 ve üzerinde olması, girişimcisinin kadın ve genç olması gerekir.\n- KOSGEB Veri Tabanında kayıtlı, aktif durumda ve İşletme Beyanının güncel olması gerekir.\n- 16.12.2024 tarihi ve sonrasında kurulan işletmeler, diğer başvuru koşullarını taşımak kaydıyla, “kuruluş tarihinden itibaren 1 yıl içinde başvuru yapma” şartı aranmaksızın 31.12.2026 tarihine kadar iş kurma desteğine başvurabilirler.\n- İşletmeniz 0-1 yaş aralığında ise hem iş kurma desteğinden hem de iş geliştirme desteğinden birlikte yararlanabilirsiniz.\n- İşletmeniz 1-3 yaş aralığında ise sadece iş geliştirme desteğinden yararlanabilirsiniz.\n- Başkasıyla ortak şirket kuran girişimcinin destek programı başvurusunda bulunduğu işletmedeki ortaklık payı en az %50 olmalı, destek programı süresinde girişimcinin ortaklık payı %50’nin altına düşemez ve girişimci işletmeyi münferiden temsile yetkili olmalıdır.\n- İşletmenin Sanayi ve Teknoloji Bakanlığınca belirlenen dijital şirket tanımına uygun olması durumunda iş kurma desteği için, teknogirişim rozeti sahibi olması durumunda ise iş kurma, iş geliştirme ve iş geliştirme faiz/kar payı desteği için girişimcinin %50 ortaklık payı şartı aranmaz.\n- Bir işletme, iş geliştirme desteği ile iş geliştirme faiz/kar payı desteğinden aynı anda yararlanamaz.\n- SGK veya vergi borcu olması durumunda; öncelikle borç tutarı destek tutarından mahsup edilerek ilgili kurum/kuruluşun banka hesabına, varsa kalan tutar, işletmenizin banka/ödeme ve elektronik para kuruluşları hesabına destek ödemesi olarak aktarılır.\n- Hizmet sağlayıcıya ödeme yapılabilmesi için işletmenizin ilgili mevzuatta belirtilen limitler üzerinde SGK borcu ve/veya vergi borcu olmamalıdır ve işletmeye ait katkı payı, vergi ve benzeri farkların hizmet sağlayıcıya ödenmiş veya akreditif hesabına yatırılmış olması gerekir."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "Adres: Hacı Bayram Mah. İstanbul Cad. No: 32 06050 Ulus / Altındağ / ANKARA\nTelefon: 0 312 595 28 00 (pbx), 0 312 368 07 15, 444 1 567"
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -536,8 +508,22 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/56f4e239-e710-4dcf-9c3b-31b14d56e8ed",
     "guncelleme": "2026-03-24",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Sivil Toplumla İlişkiler Genel Müdürlüğü tarafından yürütülen proje destek programları kapsamında, sivil toplum kuruluşlarının başvuru süreçlerine ilişkin usul ve esasların belirlenmesi, başvuruların değerlendirilmesi, izlenmesi ve sonuçlandırılmasına yönelik temel ilke ve kuralların ortaya konması amacıyla hazırlanmıştır. Her yıl bütçe imkânları doğrultusunda derneklerce hazırlanan projelere mali destek sağlamaktadır."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "5253 sayılı Dernekler Kanunu ve 4721 sayılı Türk Medeni Kanunu hükümlerine göre kurulan dernekler, federasyon ve konfederasyonlar aranan şartları sağladıkları takdirde başvuruda bulunabilirler. Başvuru yapacak dernekte aranacak şartlar: 5072 sayılı Dernek ve Vakıfların Kamu Kurum ve Kuruluşları ile İlişkilerine Dair Kanun kapsamındaki derneklerden olmaması, Anayasa ve kanunlarla yasaklanmış veya konusu suç teşkil eden faaliyetlerde bulunmamış olması, İlk genel kurul toplantısını yapmış ve zorunlu organlarını oluşturmuş olması, Tüzüğünde belirtilen amacının, toplumun ihtiyaç ve sorunlarını çözmeye ve toplumsal gelişmeye katkıda bulunmaya yönelik olması, Hakkında feshe ilişkin devam eden bir dava olmaması gerekir. Mevcut yöneticilerinin dernek iş ve işlemlerinden herhangi bir adli ceza alıp almadığı, Yönerge kapsamında daha önce alınan yardımların amacına ve mevzuata uygun kullanılıp kullanılmadığı ve projenin yürütülmesini etkileyebilecek diğer hususlar da değerlendirmede dikkate alınabilir. Kimler başvuru yapamaz: İlk genel kurul toplantısını yapmayan ve zorunlu organlarını oluşturmayan dernekler, Derneklerin şube ve temsilcilikleri, Mevcut proje dönemindeki başvurusu değerlendirme aşamasında olan dernekler, Bakanlık tarafından desteklenen projesi devam eden dernekler, Bir önceki yıla ait beyannamesini bildirmemiş olan dernekler."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "www.siviltoplum.gov.tr"
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -601,7 +587,16 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/5b1ab195-31fb-4999-89c4-20b6a3f884be",
     "guncelleme": "2026-11-23",
     "kontrol": "2026-11-30",
-    "bolumler": [],
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Robot teknolojileri, imalattan lojistiğe, sağlıktan tarıma kadar geniş bir yelpazede dönüşüm oluşturma kapasitesine sahip stratejik öncelikli alanlardan biridir. Yapay zekâ, sensör füzyonu ve otonomi gibi yetkinliklerle akıllı, uyarlanabilir ve karar verebilir sistemlere dönüşen robot teknolojileri, küresel ileri robotik pazarının hızla büyümesini sağlamaktadır. Bu eğilim, robotik teknolojilerinde yerli ve milli yetkinlik oluşturmanın ekonomik rekabet gücü, teknoloji bağımsızlığı ve kritik altyapı güvenliği açısından önemini ortaya koymaktadır.\n\nBu çağrı, Türkiye'nin ileri teknolojili insansı robot geliştirme yetkinliğinin artırılmasını ve bu alanda nitelikli insan kaynağı geliştirilmesini hedeflemektedir. Ayrıca kritik alt bileşenlerde yerlileşmenin sağlanması, sanayi tesislerinde görev yapabilecek çok amaçlı, özgün ve yerli insansı robot teknolojilerinin geliştirilmesi amaçlanmaktadır. Üniversite, girişimler, sanayi işletmeleri ve araştırma merkezlerinin rekabet öncesi işbirliği içinde ticarileşebilir insansı robot geliştirmesi, stratejik alanlarda dışa bağımlılığın azaltılması ve yüksek katma değerli ekosistemlerin oluşturulması da çağrının diğer hedefleridir.\n\nÇağrı kapsamında imalat sanayinde üretim hatlarına doğrudan entegre olabilen, karmaşık montaj, lojistik ve hassas işleme görevlerini üstlenebilecek uyarlanabilir, yüksek yetkinlikte özgün insansı robotların ve bu robotlarda gereksinim duyulan kritik alt bileşenlerin tasarım, prototip üretim, test, doğrulama ve gerçek operasyonel üretim ortamlarında kullanım süreçlerine yönelik Rekabet Öncesi İşbirliği Projeleri desteklenecektir."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "- Projede görev alacak en az iki Proje Ortağı bulunmalıdır.\n- Başvuru sahibi proje ortakları; sanayi uygulamalarında kullanılacak insansı robot ile belirlenen kritik teknoloji ve alt bileşenleri geliştirecek veya kullanacak en az biri işletme olmak üzere işletme, üniversite ve/veya araştırma kuruluşundan oluşmalıdır.\n- Proje başvurusunda, Portalde yayımlanan şablona uygun olarak hazırlanan Proje İş Planı sunulması gerekmektedir.\n- Projede yer alan Ar-Ge çalışmaları, TÜBİTAK tarafından yayınlanan teknoloji hazırlık seviyesi dokümanında tanımlanan THS-3 ile THS-5 arasında yer alan aşamalardan başlamalı ve en az THS-8 seviyesine kadar gelinmesi sağlanmalıdır.\n- Proje kapsamında geliştirilecek teknolojiler veya bileşenler, uluslararası güvenlik ve kalite standartları ile regülasyonlara uygun olmalıdır.\n- Proje kapsamında geliştirilecek insansı robot tipinin belirlenen kullanım amacına (sanayi) uygun olarak tasarlanması ve en az 3 kritik teknoloji veya bileşenin proje kapsamında geliştirilmesi gerekmektedir.\n- Projenin başarıyla tamamlanabilmesi için asgari olarak Ek-1’de belirtilen teknik özelliklere sahip ön seri en az 5 adet prototip insansı robot üretilmelidir.\n- Ek-1’de belirtilen özelliklerin ve teknik kriterlerin karşılandığı bağımsız akredite laboratuvarlar tarafından ilgili standartlar kapsamında belgelendirilmiş olmalı ve/veya standarda tabi olmayan hususlar Bakanlıkça görevlendirilen izleyiciler tarafından doğrulanmalıdır.\n- Geliştirilecek robotun Proje İş Planı’nda belirtilen sanayide kullanım senaryolarını “gerçek operasyonel üretim ortamı”nda gerçekleştirdiği gösterilmeli/kanıtlanmalıdır.\n- Proje ortaklarından birinin toplam proje bütçesindeki payı %85’i geçmemelidir.\n- Proje Ortakları arasında, ürünün detaylı teknik özelliklerinin, proje kapsamında karşılıklı sorumlulukların ve fikri mülkiyet haklarının paylaşımına dair hususların yer aldığı İşbirliği Anlaşması taraflar arasında muvazaaya mahal vermeyecek şekilde imzalanacaktır."
+     }
+    ],
     "belgeler": [
      {
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/usul_ve_esaslar-rekabet_oncesi_isbirligi_projeleri_destegi.pdf",
@@ -619,7 +614,8 @@
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/teblig-rekabet_oncesi_isbirligi_projeleri_destegigelir_vergisi_stopaji.pdf",
       "ad": "teblig-rekabet_oncesi_isbirligi_projeleri_destegigelir_vergisi_stopaji.pdf"
      }
-    ]
+    ],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -710,7 +706,12 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/87175d4c-e7e0-47f6-91c8-de1f3e4cac12",
     "guncelleme": "2026-03-18",
     "kontrol": "2026-11-30",
-    "bolumler": [],
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Destek programının amacı, görece az gelişmiş bölgelerdeki yatırım ortamını canlandırarak istihdam, üretim ve ihracatın artırılması ve bölgeler arası gelişmişlik farklılıklarının azaltılmasına yönelik yatırımların desteklenmesi olup yapılacak değerlendirme sonucunda uygun görülen yatırımlara aşağıda belirtilen teşvikler sağlanacaktır."
+     }
+    ],
     "belgeler": [
      {
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/karar_cazibe_merkezleri_destek_programi.pdf",
@@ -728,7 +729,8 @@
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/etuyskullanimkilavuzu.pdf",
       "ad": "etuyskullanimkilavuzu.pdf"
      }
-    ]
+    ],
+    "metin_kaynagi": "platform-kaydi"
    },
    "dogrulama": {
     "belge": "Cazibe Merkezleri Programı Kapsamında Yatırımların Desteklenmesi Hakkında Karar",
@@ -807,8 +809,22 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/8a1cb3cb-ec59-42ab-b45d-3dcb5b8a55ff",
     "guncelleme": "2026-04-21",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Bu Tebliğin amacı; mikro, küçük ve orta ölçekli işletmelerin desteklenmesi ile kırsal alanda alternatif gelir kaynaklarının oluşturulması, kırsal ekonomik altyapının güçlendirilmesi, tarımsal faaliyetler için geliştirilen yeni teknolojilerin üreticiler tarafından kullanımının yaygınlaştırılması, veri temelli üretim ve akıllı tarım uygulamalarının desteklenmesi, yürütülmekte olan kırsal kalkınma çalışmalarının etkinliklerinin artırılması ve yeni teknoloji içeren kırsal kalkınma yatırımlarının desteklenmesine ilişkin usul ve esasları belirlemektir. Bu Tebliğ, Kırsal Kalkınma Yatırım Programı çerçevesinde tarımsal amaçlı örgütler, kadın ve genç girişimciler öncelikli olmak üzere gerçek ve tüzel kişilerin tarıma dayalı faaliyetlerine yönelik uygulayacakları yatırımlar ve dijitalleşme, yapay zekâ tabanlı karar destek sistemleri, sensör sistemleri, akıllı tarım teknolojileri ve tarımsal platform çözümleri gibi konularda yapılacak yatırımlar için yapılacak hibe ödemelerine ilişkin hususları kapsar."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "Kırsal Kalkınma Yatırım Programı çerçevesinde tarımsal amaçlı örgütler, kadın ve genç girişimciler öncelikli olmak üzere gerçek ve tüzel kişiler başvurabilir. Mikro, küçük ve orta ölçekli işletmeler desteklenir. Genç girişimci: Başvuru tarihi itibarıyla 18 yaşını doldurmuş, 41 yaşından gün almamış gerçek kişidir."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "null"
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -872,8 +888,22 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/ee93eb7d-dcf0-44f8-8c5c-f3c0ed2769d7",
     "guncelleme": "2026-10-27",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Türkiye ve İspanya arasındaki iş birliğini güçlendirmek ve her iki ülkedeki firmaların ortak Ar-Ge faaliyetlerini EUREKA Network aracı kapsamında desteklemek amacıyla Türkiye ve İspanya İkili Çağrısı açılmıştır.\n\nBu çağrı, tüm tematik ve uygulama alanlarında Ar-Ge projelerini kapsamakla birlikte özellikle akıllı üretim ve endüstriyel dijitalleşme, enerji ve akıllı altyapılar, akıllı mobilite, insansız hava araçları ve lojistik, tarım-gıda gibi alanlar önerilmektedir.\n\nEUREKA Programı'nın amaçlarına paralel olarak, ticarileşme potansiyeli yüksek, pazara yönelik ürün, süreç ve hizmetlerin geliştirildiği projeler 1509 - TÜBİTAK Uluslararası Sanayi Ar-Ge Projeleri programı kapsamında desteklenecektir."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "- Türkiye’de sermaye şirketi statüsündeki bir firma, İspanya'dan en az bir firma ile birlikte doğrudan proje başvurusunda bulunabilir.\n- Üniversiteler ve araştırma enstitüleri doğrudan başvuru yapamayacak, ancak projelerde hizmet sağlayıcı olarak yer alabileceklerdir.\n- Çağrıya ülkemizden sermaye şirketi statüsündeki firmalar başvuruda bulunabilir.\n- Proje başvuruları 1509–Uluslararası Sanayi Ar-Ge Projeleri Destekleme Programı kuralları çerçevesinde yürütülecektir."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "Dr. Emine Elif Ocakcı\neureka@tubitak.gov.tr\n1509@tubitak.gov.tr"
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -1048,7 +1078,20 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/1ab67b2c-eb6b-4261-a0ec-f60ffa6adb36",
     "guncelleme": "2026-03-24",
     "kontrol": "2026-11-30",
-    "bolumler": [],
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Bu program, Ar-Ge ve yenilik projeleri veya sözleşme çerçevesinde siparişe dayalı olarak yürütülen Ar-Ge ve yenilik faaliyetlerini gerçekleştirmek amacıyla kurulan Ar-Ge Merkezlerini ve tasarım projeleri veya sözleşme çerçevesinde siparişe dayalı olarak yürütülen tasarım faaliyetlerini gerçekleştirmek amacıyla kurulan Tasarım Merkezlerini desteklemektedir."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "Kanuni veya iş merkezi Türkiye’de bulunan sermaye şirketleri (bir şirket birden çok sayıda Ar-Ge ve/veya Tasarım Merkezi kurabilir.) Ar-Ge Merkezleri için en az 15 (belirli sektörler için 30) tam zaman eşdeğer Ar-Ge personeli, Tasarım Merkezleri için ise en az 10 tam zaman eşdeğer tasarım personeli istihdam etme şartı aranır."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "T.C. Sanayi ve Teknoloji Bakanlığı | Yatırıma Destek Platformu | www.yatirimadestek.gov.tr, https://agtm.sanayi.gov.tr/"
+     }
+    ],
     "belgeler": [
      {
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/kanun-arge_merkezleri_destegi.pdf",
@@ -1074,7 +1117,8 @@
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/kilavuz-arge_merkezleri_destegi.pdf",
       "ad": "kilavuz-arge_merkezleri_destegi.pdf"
      }
-    ]
+    ],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -1138,8 +1182,18 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/821ba676-5f59-48bc-8c96-4826bc915e25",
     "guncelleme": "2026-03-15",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "GÜÇ; gençlerimizin kalıcı, kayıtlı ve nitelikli istihdam içine girmesini sağlayan, işsizliği azaltan, ülkemizin rekabet gücünü büyüten kapsamlı bir Genç İstihdam Hamlesi’dir. Eğitimden istihdama, stajdan ilk işe, meslek lisesinden üniversiteye kadar gençlerimizin hayatına dokunan bütüncül bir yönlendirme ve gelişim çerçevesidir."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "• Ulusal Staj Programı kapsamında stajyer istihdam eden işverenler\n• Meslek lisesi ve meslek yüksekokulu son sınıf öğrencileri\n• Ne eğitimde ne istihdamda olan gençler (NEET gençler)\n• 18-25 yaş arası ilk işine girecek tüm gençler\n• Üniversite öğrencileri"
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -1203,7 +1257,20 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/9606be0e-71fe-4381-a623-5697b8b28854",
     "guncelleme": "2026-03-24",
     "kontrol": "2026-11-30",
-    "bolumler": [],
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Teknoloji Geliştirme Bölgeleri (TGB), yüksek/ileri teknoloji kullanan ya da yeni teknolojilere yönelik firmaların, üniversite veya Ar-Ge merkezlerinin imkânlarından faydalanarak teknoloji veya yazılım ürettikleri/geliştirdikleri, teknolojik buluşları ticari ürün, yöntem veya hizmet haline dönüştürmek için faaliyet gösterdikleri alanlardır. Bu teşvik programı, TGB'lerde yer alan işletmeler ve girişimciler için çeşitli vergisel avantajlar ve destekler sunar. Programın amacı, Ar-Ge, tasarım ve yazılım geliştirme odaklı projeleri ve teknolojik ürün üretimi yatırımları olan işletmeleri ve girişimcileri destekleyerek bölgenin kalkınmasına katkıda bulunmaktır."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "1. Ar-Ge, Tasarım ve Yazılım geliştirme odaklı projeleri olan İşletmeler.\n2. Bir projesi olan ve henüz gelir ve kurumlar vergisine tabi bir işletme kurmamış Girişimciler.\n3. Teknolojik Ürün Üretimi Yatırımcıları."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "www.yatirimadestek.gov.tr"
+     }
+    ],
     "belgeler": [
      {
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/teblig-arge_merkezleri_destegidamga_vergisi.pdf",
@@ -1221,7 +1288,8 @@
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/teblig-arge_merkezleri_destegigelir_vergisi_stopaji.pdf",
       "ad": "teblig-arge_merkezleri_destegigelir_vergisi_stopaji.pdf"
      }
-    ]
+    ],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -1284,7 +1352,25 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "İşletmelerin yapay zekâ teknolojilerini iş süreçlerinde kullanmasını, dijital kapasitesini ve üretim yetkinliğini geliştirmek.",
+    "kim": [
+     "KOBİ olmak (gerçek veya tüzel kişi)",
+     "KOSGEB sistemine kayıtlı olmak ve işletme beyanının güncel olması",
+     "Başvuru tarihinde geçerli bir Teknogirişim Rozeti’ne sahip olmak",
+     "GO Dijital Cüzdan hesabı bulunmak"
+    ],
+    "hepsi": true,
+    "tutar": [
+     "Faizsiz ve komisyonsuz kredi; işletme başına toplam en fazla 5.000.000 TL.",
+     "Teminat mektubu karşılığında en fazla 500.000 TL limit tanımlanır; onaylı ücretsiz hizmet kullanım limiti varsa bu kadar ilave limit eklenebilir.",
+     "Toplam vade 24 ay: ilk 12 ay ödeme yok, sonra dört ayda bir 4 eşit taksit.",
+     "Bankadan kesin teminat mektubu getirmek zorunludur.",
+     "Kredi yalnızca KOSGEB’in listesindeki hizmet sağlayıcılardan alınan hizmetlere harcanabilir."
+    ],
+    "nerede": "KOSGEB bilgi sistemi (kosgeb.gov.tr) veya e-Devlet üzerinden online başvuru; uygunluk sistemce otomatik kontrol edilir."
+   }
   },
   {
    "id": "kosgeb-9ac0d2af",
@@ -2020,7 +2106,7 @@
     "kaynak": "Türk Eximbank",
     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alici-kredileri",
     "kontrol": "2026-11-30",
-    "metin": "Bankamızın Yatırım Hizmet ve Faaliyet İzinleri"
+    "metin": "Uluslararası Proje Kredileri\nTürkiye’de yerleşik müteahhitler tarafından gerçekleştirilen projeler ve Türkiye’de yerleşik gemi inşa firmaları tarafından inşa edilen gemiler kapsamında Türk...\nYurt İçi Bankalar Alıcı Kredileri\nYurt içi Bankalar Alıcı Kredileri programımız kapsamında, yurt içinde yerleşik bankaların yurt dışı şube, iştirak ve muhabir bankaları aracılığıyla alıcı...\nYurt Dışı Bankalar Alıcı Kredileri\nBankamız tarafından kredi limiti tahsis edilmiş yurt dışında yerleşik muteber bankalar aracılığıyla, ülkemizden mal ve/veya hizmet ithal etmek isteyen yabancı...\nDevlet Garantili Alıcı Kredileri\nDevlet Garantili Alıcı Kredileri programımız kapsamında, ülkemizden ithalat yapmayı planlayan yabancı kamu kurumlarına, devlet garantisi altında alıcı kredisi...\nSize Nasıl Yardımcı Olabiliriz?"
    },
    "alanlar": [
     "firmaUnvani",
@@ -2083,7 +2169,7 @@
     "kaynak": "Türk Eximbank",
     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/ibrd-yesil-ihracat-destek-kredisi",
     "kontrol": "2026-11-30",
-    "metin": "Bankamızın Yatırım Hizmet ve Faaliyet İzinleri"
+    "metin": "IBRD Yeşil İhracat Destek Kredisi nedir?\nBankamız, IBRD garantisiyle temin edilen fonla, Avrupa Birliği'nin 2026 yılında devreye alacağı Sınırda Karbon Düzenleme Mekanizması (CBAM) çerçevesinde, demir-çelik, hidrojen, gübre, alüminyum, elektrik, çimento gibi sektörlerde faaliyet gösteren ihracatçılarımızın olası olumsuz etkilerden korunmasına yönelik yeşil dönüşüm yatırımlarına, orta ve uzun vadeli finansman desteği sağlayan bir kredi programıdır.\nHangi firmalar için uygun?\n• 2026 yılında Avrupa Birliği tarafından uygulamaya alınacak olan Sınırda Karbon Düzenleme Mekanizması (CBAM) kapsamında, Faz 1 ve Faz 2 aşamalarında yer alan sektörlerde faaliyet gösteren ihracatçı firmalar,\n• Yeşil ürün üreten ihracatçılar (APEC çevresel ürün listesine uygun olanlar),\nBaşvuru tutarı ve limiti ne kadar?\n• Firma limitleri Bankamızca yapılacak tahsis çalışması kapsamında firma bazında belirlenmektedir. Her bir firma için başvuru üst limiti 20 milyon EUR 'dur.\nKrediler hangi alanlarda kullanılabilir?\n• Yenilenebilir Enerji Projeleri,\n• Enerji Verimliliği Projeleri,\n• Su Verimliliği Projeleri,\n• Kaynak (Hammadde) Verimliliği Projeleri,\n• Yeşil Taşımacılık Yatırımları,\nTaahhüt Vadesi nedir?\nKredi konusu ihracat veya döviz kazandırıcı hizmet taahhüdü, kredi kullanım tarihinden itibaren 24 ay içerisinde gerçekleştirilen ihracatla veya döviz kazandırıcı hizmet gelirleriyle kapatılır. Kredi vadesinin 24 aydan daha uzun olması durumunda taahhüt vadesi kredi vadesi ile aynı olacaktır.\nTeminat Koşulları nelerdir?\n• Kesin Teminat Mektubu,\nkarşılığında kullandırılır.\nVadesi ne kadar?\nVade seçenekleri, internet sitemizde faiz/kar payı oranları ile birlikte yayınlanmaktadır.\nMaliyeti nedir?\nKredilere uygulanacak faiz/kar payı oranları; kredi vadesi, kredi tutarı ve para birimine göre belirlenmektedir.\nFaiz ve kar payı oranları için tıklayınız .\n*İlgili kaynak kapsamındaki kredi talepleri Bankamız Çevresel, Sosyal ve Jeolojik Risk değerlendirmesine tabi tutulmaktadır."
    },
    "alanlar": [
     "firmaUnvani",
@@ -2107,7 +2193,21 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "AB’nin Sınırda Karbon Düzenleme Mekanizması (CBAM) kapsamındaki sektörlerde çalışan ihracatçıların yeşil dönüşüm yatırımlarını orta ve uzun vadeli krediyle finanse etmek.",
+    "kim": [
+     "CBAM Faz 1 ve Faz 2 sektörlerinde (demir-çelik, hidrojen, gübre, alüminyum, elektrik, çimento gibi) faaliyet gösteren ihracatçılar",
+     "APEC çevresel ürün listesine uygun yeşil ürün üreten ihracatçılar"
+    ],
+    "tutar": [
+     "Firma başına başvuru üst limiti 20 milyon avro; kesin limiti Eximbank firma bazında belirler.",
+     "Kullanım alanları: yenilenebilir enerji, enerji verimliliği, su verimliliği, hammadde verimliliği ve yeşil taşımacılık yatırımları.",
+     "Kredi kadar ihracat veya döviz kazandırıcı hizmet geliri 24 ay içinde (vade daha uzunsa vade sonuna kadar) gerçekleştirilmelidir.",
+     "Kesin teminat mektubu karşılığında kullandırılır; faiz/kâr payı vade, tutar ve para birimine göre belirlenir."
+    ],
+    "nerede": "Türk Eximbank’a başvurulur; talepler bankanın çevresel, sosyal ve jeolojik risk değerlendirmesinden geçer."
+   }
   },
   {
    "id": "eximbank-e1713d64",
@@ -2144,7 +2244,7 @@
     "kaynak": "Türk Eximbank",
     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/avrupa-yatirim-bankasi-ayb-kredisi",
     "kontrol": "2026-11-30",
-    "metin": "Bankamızın Yatırım Hizmet ve Faaliyet İzinleri"
+    "metin": "Avrupa Yatırım Bankası Kredisi Nedir?\nAvrupa Yatırım Bankası (AYB) tarafından sağlanan fon kapsamında, ihracatçı firmaların yenilenebilir enerji ve enerji verimliliği alanındaki yeşil dönüşüm yatırımlarının finansmanına yönelik olarak sunulan, orta ve uzun vadeli bir kredi programıdır.\nProgram kapsamında; işletmelerin AYB kriterlerine uygun ve Türkiye Yeşil Taksonomisi kapsamında yer alan çevresel faaliyetlere yönelik yenilenebilir enerji üretimi, enerji verimliliğinin artırılması ve işletmelerin yeşil dönüşüm süreçlerine katkı sağlayacak uygun yatırımlarının finanse edilmesi amaçlanmaktadır.\nKimler yararlanabilir?\nFinansman programı kapsamında;\n• Türkiye Cumhuriyeti kanunlarına göre kurulmuş ve Türkiye’de yerleşik,\n• 250 ile 3.000 arasında çalışanı bulunan,\n• İhracatçı, imalatçı-ihracatçı veya ihracata yönelik mal üreten imalatçı ya da hizmet ihracatçısı niteliğine sahip\norta ölçekli işletmeler değerlendirilmektedir.\nBaşvuru tutarı ve limiti ne kadar?\nFirma limitleri Bankamızca yapılacak tahsis çalışması kapsamında firma bazında belirlenmektedir.\nHer bir firma için başvuru üst limiti 12,5 milyon EUR'dur.\nTaahhüt Vadesi nedir?\nKredi konusu ihracat veya döviz kazandırıcı hizmet taahhüdü, kredi kullanım tarihinden itibaren 24 ay içerisinde gerçekleştirilecek ihracat veya döviz kazandırıcı hizmet gelirleriyle kapatılır.\nKredi vadesinin 24 aydan uzun olması halinde ise söz konusu taahhüt, kredi vadesi sonuna kadar gerçekleştirilecek ihracat veya döviz kazandırıcı hizmet gelirleriyle kapatılır.\nTeminat Koşulları nelerdir?\nKesin Teminat Mektubu karşılığında kullandırılır.\nVade ve Faiz Oranı nedir?\nKrediye ilişkin vade seçenekleri ve güncel faiz/kar payı oranları, internet sitemizde güncel olarak yayımlanmaktadır.\nFaiz ve kar payı oranları için tıklayınız.\n*İlgili kaynak kapsamındaki kredi talepleri Bankamız Çevresel, Sosyal ve Jeolojik Risk değerlendirmesine tabi tutulmaktadır."
    },
    "alanlar": [
     "firmaUnvani",
@@ -2168,14 +2268,30 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "İhracatçı orta ölçekli işletmelerin yenilenebilir enerji ve enerji verimliliği gibi yeşil dönüşüm yatırımlarını, Avrupa Yatırım Bankası fonuyla orta ve uzun vadeli krediyle finanse etmek.",
+    "kim": [
+     "Türkiye’de kurulmuş ve yerleşik olmak",
+     "250 ile 3.000 arasında çalışanı bulunmak",
+     "İhracatçı, imalatçı-ihracatçı, ihracata yönelik mal üreten imalatçı ya da hizmet ihracatçısı olmak"
+    ],
+    "hepsi": true,
+    "tutar": [
+     "Firma başına başvuru üst limiti 12,5 milyon avro; kesin limiti Eximbank firma bazında belirler.",
+     "Kredi kadar ihracat veya döviz kazandırıcı hizmet geliri 24 ay içinde (vade daha uzunsa vade sonuna kadar) gerçekleştirilmelidir.",
+     "Kesin teminat mektubu karşılığında kullandırılır; vade ve faiz oranları Eximbank’ın sitesinde yayımlanır."
+    ],
+    "nerede": "Türk Eximbank’a başvurulur; talepler bankanın çevresel, sosyal ve jeolojik risk değerlendirmesinden geçer.",
+    "not": "Bu kredi 250–3.000 çalışanlı işletmeler içindir; daha küçük işletmeler yararlanamaz."
+   }
   },
   {
    "id": "eximbank-e2762321",
    "ad": "TİM Wings Programı",
    "kurum": "Türk Eximbank",
    "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/tim-wings-programi",
-   "tur": "hibe",
+   "tur": "kredi",
    "ust_limit": null,
    "destek_orani": null,
    "oran_metin": null,
@@ -2204,7 +2320,7 @@
     "kaynak": "Türk Eximbank",
     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/tim-wings-programi",
     "kontrol": "2026-11-30",
-    "metin": "Bankamızın Yatırım Hizmet ve Faaliyet İzinleri"
+    "metin": "TIM WINGS Programı Nedir?\nTIM WINGS (Women International Networking and Global Sales), Türk Eximbank, Türkiye Ihracatçılar Meclisi (TIM), Türk Standardları Enstitüsü (TSE) ve Ihracatı Geliştirme A.Ş. (IGE) iş birliğiyle kadın ihracatçıların finansmana erişimini ve ihracat kapasitelerini desteklemek amacıyla yürütülen bir sertifikasyon programıdır.\nKimler Yararlanabilir?\nTSE K 645 Kadın Girişimci Belgelendirme Kriterleri kapsamında Kadın Girişimci Belgesi almaya hak kazanan ihracatçı firmalar, TIM WINGS Programı kapsamında sunulan finansman imkânlarından yararlanabilmektedir.\nTaahhüt Vadesi nedir?\nKredi konusu ihracat veya döviz kazandırıcı hizmet taahhüdü, kredi kullanım tarihinden itibaren 24 ay içerisinde gerçekleştirilecek ihracat veya döviz kazandırıcı hizmet gelirleriyle kapatılır.\nKredi vadesinin 24 aydan uzun olması halinde ise söz konusu taahhüt, kredi vadesi sonuna kadar gerçekleştirilecek ihracat veya döviz kazandırıcı hizmet gelirleriyle kapatılır.\nFirma limiti nedir?\nFirma limitleri Bankamızca yapılacak tahsis çalışması kapsamında firma bazında belirlenmektedir.\nVade ve Faiz Oranı nedir?\nKadın Girişimci Belgesi’ne sahip ihracatçı firmalara, TL cinsinden kullandırımlarda Bankamızın en uygun TL faiz oranlarıyla, 3 yıla kadar vadeli kredi imkânı sunulmaktadır. Güncel faiz oranları için tıklayınız.\nTIM WINGS Bilgi Talep Formu ve Kayıt Formu için tıklayınız .\nKadın girişimci belgelendirme başvurusu TSE Web Başvurusu için tıklayınız .\nDetaylı bilgi için en yakın Şubemizi ziyaret edebilir ya da İhracat Destek Hizmetleri Merkezi'mizi arayabilirsiniz."
    },
    "alanlar": [
     "firmaUnvani",
@@ -2233,7 +2349,19 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "Kadın ihracatçıların finansmana erişimini ve ihracat kapasitesini artırmak (Eximbank, TİM, TSE ve İGE iş birliğiyle yürütülen sertifikasyon programı).",
+    "kim": [
+     "TSE K 645 kriterlerine göre Kadın Girişimci Belgesi almaya hak kazanmış ihracatçı firmalar"
+    ],
+    "tutar": [
+     "Hibe değil, kredi: Eximbank’ın en uygun TL faiz oranlarıyla 3 yıla kadar vadeli kredi.",
+     "Firma limiti Eximbank tarafından firma bazında belirlenir.",
+     "Kredi kadar ihracat veya döviz kazandırıcı hizmet geliri 24 ay içinde (vade daha uzunsa vade sonuna kadar) gerçekleştirilmelidir."
+    ],
+    "nerede": "Önce TSE’den Kadın Girişimci Belgesi alınır; TİM WINGS bilgi talep ve kayıt formu doldurulur; ayrıntı için Eximbank şubeleri veya İhracat Destek Hizmetleri Merkezi."
+   }
   },
   {
    "id": "eximbank-bd2fdf4a",
@@ -2262,7 +2390,7 @@
     "tumu"
    ],
    "son_basvuru": null,
-   "ozet": "Spesifik İhracat Kredi Sigortası programının amacı ihracatçılarımızın tek bir satış sözleşmesine bağlı olarak ve azami vadesi OECD düzenlemelerine paralel olarak değerlendirilecek ihracatlarından doğacak alacaklarını, ticari ve politik risklere karşı teminat altına almak ve teminat altına alınan ihr",
+   "ozet": "Spesifik İhracat Kredi Sigortası programından yararlanmak isteyen ihracatçı firma Başvuru Formunu doldurup ekleri ile birlikte Türk Eximbank’a gönderir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": true,
    "kosullar": [],
@@ -2271,7 +2399,7 @@
     "kaynak": "Türk Eximbank",
     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alacak-sigortasi/orta-ve-uzun-vadeli-alacak-sigortasi/spesifik-ihracat-kredi-sigortasi",
     "kontrol": "2026-11-30",
-    "metin": "Bankamızın Yatırım Hizmet ve Faaliyet İzinleri"
+    "metin": "Gerekli Belgeler\nSpesifik İhracat Kredi Sigortası programından yararlanmak isteyen ihracatçı firma Başvuru Formunu doldurup ekleri ile birlikte Türk Eximbank’a gönderir.\n• Başvuru Formu\n• Örnek Başvuru Formu\nAşağıda yer alan belgelerin Başvuru Formu ile birlikte gönderilmesi gerekmektedir.\n• İmza Sirküleri\nFirmayı temsil ve ilzama yetkili kişilerin güncel noter onaylı imza sirkülerinin aslı ya da fotokopisi\n• Firmanın Temsil ve İlzama Yetkili Kişilerinin Kimlik Bilgileri\nFirma adına imza atacak temsil ve ilzama sahip kişilerin T.C. kimlik numarasını ihtiva eden nüfus cüzdan fotokopileri (Firmanın yabancı ortağının temsil ve ilzama yetkilisi olması durumunda, söz konusu kişilerin pasaportlarının veya ikamet belgesinin fotokopileri)\nNot: Temsil ve ilzama yetkili kişilerin kimlik bilgileri imza sirkülerinde yer alıyorsa ayrıca gönderilmesine gerek yoktur.\n• Alıcının son üç yıla ilişkin bağımsız denetimden geçmiş bilanço ve gelir tabloları ile alıcının değerlendirilmesine yardımcı olabilecek diğer rapor ve belgeler\nBağımsız denetim raporu başvuru formundaki Toplam Vadeli Satış Tutarı bilgisi 500.000 ABD Doları üzeri olan işlemlerde gerekmektedir.\n• Başvuru sahibine ait son üç yıla ilişkin YMM/SMMM tasdikli bilançolar ve gelir tabloları\n• Başvuruya konu işleme ilişkin varsa satış sözleşmesi veya satış sözleşmesi taslağı\n• Türk Eximbank Çevresel ve Sosyal Etki Bilgi Formu\nVadesi 24 ay ve üzeri olan başvurular için doldurulması gerekmektedir.\nAşağıda yer alan belgelerin ise Türk Eximbank tarafından başvuru sahibine sunulacak olan teklifin başvuru sahibince onaylanması durumunda onaylı teklif ile birlikte gönderilmesi gerekmektedir.\n• Rüşvet Taahhütnamesi ve Muvafakatnamesi\n• Bağımsız bir danışman tarafından hazırlanacak Çevresel ve Sosyal Etki Değerlendirme Raporu\nTürk Eximbank Sürdürülebilirlik Yönetim Sistemi Çevresel ve Sosyal Risk Değerlendirme Modeli çerçevesinde A veya B risk kategorisinde olan işlemler için gerekmektedir.\n• Poliçe Tanzim Ücretinin Yatırıldığına Dair Dekont\nPoliçe Tanzim Ücretinin Yatırılabileceği Hesap Bilgileri:\nT.C. İhracat Kredi Bankası A.Ş. Banka Kodu: 0016 IBAN Merkez Şube Kodu: 90001 EFT Hesabı\nT.C. Ziraat Bankası Ümraniye Şubesi IBAN No: TR33 0001 0007 1799 9003 0250 35\nTürk Eximbank kapsamında firmanıza tahsis edilmiş bir IBAN numarası var ise söz konusu hesap bilgisi\nGüncel poliçe tanzim ücretlerine Başvuru Formu'nun son sayfasından ulaşılabilmektedir."
    },
    "alanlar": [
     "firmaUnvani",
@@ -2295,7 +2423,18 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "İhracatçının belirli bir vadeli satışından doğacak alacağını, alıcının ödememe riskine karşı Türk Eximbank sigortasıyla güvenceye almak.",
+    "kim": [
+     "Vadeli ihracat yapan ve satışını sigortalatmak isteyen ihracatçı firmalar"
+    ],
+    "tutar": [
+     "Bu bir kredi ya da hibe değil, alacak sigortasıdır; poliçe tanzim ücreti ödenir (güncel ücretler başvuru formunun son sayfasında)."
+    ],
+    "nerede": "Başvuru formu ve ekleri (imza sirküleri, son üç yılın tasdikli bilanço ve gelir tabloları, varsa satış sözleşmesi; 500.000 ABD dolarını aşan satışlarda alıcının bağımsız denetimli mali tabloları) Türk Eximbank’a gönderilir. Vadesi 24 ay ve üzeri işlemlerde çevresel ve sosyal etki bilgi formu da istenir.",
+    "not": "Kurumun sayfası bu ürün için yalnızca başvuru belgelerini listeliyor; sigorta kapsamı ve oranları için Eximbank’a danış."
+   }
   },
   {
    "id": "eximbank-738703eb",
@@ -2323,7 +2462,7 @@
     "tumu"
    ],
    "son_basvuru": null,
-   "ozet": "Alıcı kredisi niteliğindeki Uluslararası Proje Kredileri ile müteahhitlik ve gemi inşa sektöründe faaliyet gösteren firmalarımızın ihraç ettikleri Türk mal ve hizmetlerine yönelik yabancı alıcılarına finansman olanağı sağlıyoruz.",
+   "ozet": "Başvurudan kredi kullandırımına kadar 7 aşamadan oluşan süreci inceleyerek nasıl yapıldığını anlayabilirsiniz:",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
    "kosullar": [],
@@ -2332,7 +2471,7 @@
     "kaynak": "Türk Eximbank",
     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alici-kredileri/uluslararasi-proje-kredileri",
     "kontrol": "2026-11-30",
-    "metin": "Bankamızın Yatırım Hizmet ve Faaliyet İzinleri"
+    "metin": "Nasıl Yapılır?\nBaşvurudan kredi kullandırımına kadar 7 aşamadan oluşan süreci inceleyerek nasıl yapıldığını anlayabilirsiniz:\nTürk Eximbank ile iletişime geçilmesi:\nYüklenici veya proje alıcısı, olası ihracat sözleşmesi ve finanse edilecek proje kapsamında Türk Eximbank ile irtibata geçer. Kredi başvurusunun, yüklenici ve proje alıcısı sözleşme imzalamadan önce yapılması tavsiye edilir.\nKredi başvurusu:\nKredi başvurusunu, muhtemel borçlu (bakanlık, kurum, kuruluş ya da banka) doğrudan Türk Eximbank’a yapmalıdır. Başvuru mektubu, proje hakkındaki bilgileri, öngörülen kredi miktarını ve teminatı içermelidir. Yüklenici ile proje alıcısı arasında imzalanan sözleşme ve projeyle ilgili Türk mal ve hizmet ihracatı tutarının belirlenmesine yönelik hazırlanan fizibilite raporu, başvuru mektubuna eklenmelidir.\nFinansman teklifi:\nTürk Eximbank, önemli hüküm ve şartları içeren finansman teklifini borçluya yapar.\nKredi tutarının belirlenmesi:\nBorçlu finansman teklifini kabul ettikten sonra Türk Eximbank, kredinin miktarını fizibilite raporunda belirtilen Türk içeriğine uygun olarak belirler.\nKredi anlaşması:\nKredi anlaşmaları, çeşitli yasal sistemlerin sürece olan etkilerini göz önüne alarak, uluslararası hukuk danışmanları tarafından her bir kredinin mali şartlarını yansıtacak şekilde hazırlanır. Bu kredi dokümantasyonu, Türk Eximbank'ın hüküm ve koşullarını, borçlunun ve/veya garantörün belirlediği şart ve koşulları da içerir. Kredi anlaşması, borçlu ve/veya garantör ile Türk Eximbank arasındaki görüşmeler sonrasında imzalanır.\nKullandırım:\nYüklenici tarafından hazırlanan, proje alıcısı ve borçlu tarafından onaylanan hakedişler, borçlunun kullanım talebi ile eş zamanlı olarak Türk Eximbank'a iletilir. Ayrıca mal ve hizmet ihracına ilişkin fatura ve gümrük beyannameleri, yüklenici tarafından Türk Eximbank'a sunulmaktadır. Belgeler incelendikten sonra uygun bulunursa, yüklenicinin Türkiye'deki banka hesabına ödeme yapılır ve borçlunun hesabı ise borçlandırılır.\nGeri ödeme:\nAnapara geri ödemeleri ve faiz ödemeleri, borçlu tarafından kredi anlaşmasında belirtilen şartlar çerçevesinde gerçekleştirilir. Proje tamamlanma döneminde, 6’şar aylık aralıklarla yalnızca faiz ödemeleri yapılır. İlk anapara geri ödemesi, projenin tamamlanma döneminin bitiminden en fazla 6 ay sonra yapılır. Anapara geri ödemeleri, eşit taksitler halinde 6 ayda bir yapılır."
    },
    "alanlar": [
     "firmaUnvani",
@@ -2356,7 +2495,20 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "Yurt dışındaki projelerde Türk müteahhitlerin ve Türk mal/hizmet ihracatının, proje alıcısına Eximbank kredisi sağlanarak finanse edilmesi.",
+    "kim": [
+     "Krediyi proje sahibi ülkedeki borçlu (bakanlık, kurum, kuruluş ya da banka) kullanır ve doğrudan Eximbank’a başvurur",
+     "Türk müteahhit (yüklenici) süreçte proje alıcısıyla birlikte yer alır; ödemeler yüklenicinin Türkiye’deki hesabına yapılır"
+    ],
+    "tutar": [
+     "Kredi tutarı, fizibilite raporundaki Türk mal ve hizmet içeriğine göre belirlenir.",
+     "Proje tamamlanana kadar 6 ayda bir yalnızca faiz ödenir; anapara, tamamlanmadan en geç 6 ay sonra başlayarak 6 ayda bir eşit taksitlerle ödenir."
+    ],
+    "nerede": "Yüklenici veya proje alıcısı Eximbank ile iletişime geçer; başvuru mektubu, sözleşme ve fizibilite raporuyla borçlu tarafından yapılır. Başvurunun sözleşme imzalanmadan önce yapılması tavsiye edilir.",
+    "not": "Yurt içindeki bir KOBİ’nin kendi adına başvurduğu bir kredi değildir; yurt dışı müteahhitlik projeleri içindir."
+   }
   },
   {
    "id": "eximbank-9db40df6",
@@ -2394,7 +2546,7 @@
     "kaynak": "Türk Eximbank",
     "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/faizsiz-bankacilik-urunleri/ihracat-destek-finansmani",
     "kontrol": "2026-11-30",
-    "metin": "Bankamızın Yatırım Hizmet ve Faaliyet İzinleri"
+    "metin": "İhracat Destek Finansmanı Nedir?\nİhracata yönelik nihai mal üreten imalatçıların, imalatçı-ihracatçıların, ihracatçıların ve döviz kazandırıcı hizmetlerde bulunan firmaların, temin edilen fon kaynağının koşullarına uygun olması kaydıyla faizsiz bankacılık ilke ve standartları çerçevesinde finansman ihtiyaçlarının karşılanması amacıyla, uygulmaya alınan finansman modelidir.\nKimler için uygun?\nFinansmandan, Türkiye’de yerleşik;\nDış Ticaret Sermaye Şirketleri (DTSŞ),\nSektörel Dış Ticaret Şirketleri (SDTŞ),\nİmalatçı-ihracatçı,\nİhracatçı,\nİhracatçı sıfatını haiz olmamakla birlikte ihraç kaydıyla nihai mal üretimi yapan ve ihracatçı aracılığı ile bu malını ihraç eden imalatçı,\nSerbest bölgelerde üretilen malların üçüncü ülkelere satışına yönelik üretim ruhsatına sahip veya serbest bölgeden, Türkiye’den temin edilen Türkiye menşeli malların serbest bölgeden üçüncü ülkelere satışına ilişkin alım–satım ruhsatına sahip firmalar yararlanabilir.\nTürkiye’de kurulu serbest bölgelerden Türkiye dışındaki 3. ülkelere mal satışı için kullanılan İhracat Destek Finansmanından Türkiye’de kurulan Serbest Bölgelerde üretim ruhsatı ve/veya alım-satım ruhsatı sahibi;\nSatış bağlantılı üretim yapan üretici firmalar (nihai üretici),\nÜrettiği malı satma vasfını haiz üretici-satıcı firmalar,\nSerbest Bölgeden veya Türkiye’den temin edilen Türkiye menşeli veya Dahilde İşleme Rejimi kapsamında ithal edilen ve ihraç ürünü bünyesinde kullanılan ancak Türkiye menşei kazanamayan malların Serbest Bölgelerden başka ülkelere satışlarını gerçekleştiren satıcı firmalar yararlanabilir.\nDöviz kazandırıcı hizmet ihracatı için kullanılan İhracat Destek Finansmanından ise, Türkiye’de yerleşik;\nTurizm işletme belgesi sahibi turizm işletmeleri ile Kültür ve Turizm Bakanlığı tarafından tur operatörü niteliğini haiz olduğu tespit edilen A grubu seyahat acentesi işletme belgesi sahibi seyahat acenteleri,\nT.C. Ulaştırma ve Altyapı Bakanlığı tarafından verilen B1, B2, C2, C3, L2, R2 veya Taşıma İşleri Organizatörü (TİO) yetki belgelerine sahip Türkiye’de yerleşik uluslararası karayolu nakliyat firmaları, denize elverişlilik belgesine sahip olan uluslararası denizyolu taşımacılık işi yapan firmalar ve işletme ruhsatı bulunan özel havayolu firmaları,\nYurt dışına yönelik müşavirlik, yazılım ve mühendislik hizmetleri sağlayan teknik müşavirlik yeterlilik belgesi sahibi müşavirlik firmaları, kapasite raporu ve faaliyet belgesi sahibi yazılım firmaları ve mühendislik firmaları,\nYabancı uyruklulara döviz karşılığı verilecek sağlık hizmeti sunan ve T.C. Sağlık Bakanlığı tarafından verilen ruhsat/faaliyet izni veya uygunluk belgesi sahibi firmalar,"
    },
    "alanlar": [
     "firmaUnvani",
@@ -2418,7 +2570,21 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "İhracatçıların, ihracata yönelik üretim yapanların ve döviz kazandıran hizmet firmalarının finansman ihtiyacını faizsiz bankacılık ilkelerine uygun olarak karşılamak.",
+    "kim": [
+     "Türkiye’de yerleşik dış ticaret sermaye şirketleri (DTSŞ) ve sektörel dış ticaret şirketleri (SDTŞ)",
+     "İhracatçılar ve imalatçı-ihracatçılar",
+     "İhracatçı aracılığıyla ihraç kaydıyla nihai mal üreten imalatçılar",
+     "Serbest bölgede üretim veya alım-satım ruhsatı olan ve üçüncü ülkelere satış yapan firmalar",
+     "Döviz kazandırıcı hizmetlerde: belgeli turizm işletmeleri ve A grubu seyahat acenteleri, uluslararası nakliyat firmaları, yurt dışına müşavirlik/yazılım/mühendislik hizmeti veren firmalar, yabancılara sağlık hizmeti veren kuruluşlar"
+    ],
+    "tutar": [
+     "Faizsiz (katılım esaslı) finansmandır; fon kaynağının koşullarına uygunluk aranır."
+    ],
+    "nerede": "Türk Eximbank’a başvurulur."
+   }
   },
   {
    "id": "trakyaka-8856997d",
@@ -2457,7 +2623,7 @@
     "kaynak": "Trakya Kalkınma Ajansı",
     "url": "https://www.trakyaka.org.tr/tr/33373/Proje-Teklif-Cagrisi",
     "kontrol": "2026-11-30",
-    "metin": ""
+    "metin": "• 2025 Yılı Mali Destek Programı\n• 2023 Yılı Proje Teklif Çağrısı\n• 2010 Yılı Mali Destek Programı\n• 2011 Yılı Mali Destek Programı\n• 2012-2013 Yılı Mali Destek Programı\n• 2013-2014 Yılı Mali Destek Programı\n• 2015 Yılı Mali Destek Programı\n• 2016 Yılı Mali Destek Programı\n• 2018 Yılı Mali Destek Programı\n• 2019 Yılı Proje Teklif Çağrısı"
    },
    "alanlar": [
     "firmaUnvani",
@@ -2525,7 +2691,7 @@
     "kaynak": "Trakya Kalkınma Ajansı",
     "url": "https://www.trakyaka.org.tr/tr/35120/Dogrudan-Faaliyet-Destegi-Programi",
     "kontrol": "2026-11-30",
-    "metin": ""
+    "metin": "• 2011 Yılı Doğrudan Faaliyet Desteği Programı\n• 2011 Yılı Doğrudan Faaliyet Desteği Programı Sonuçları\n• 2012-2013 Yılı Doğrudan Faaliyet Desteği Programı\n• 2012-2013 Yılı Doğrudan Faaliyet Desteği Programı Sonuçları\n• 2014 Yılı Doğrudan Faaliyet Desteği Programı\n• 2014 Yılı Doğrudan Faaliyet Desteği Değerlendirme Sonuçları\n• 2015 Yılı Doğrudan Faaliyet Programı\n• 2015 Yılı Doğrudan Faaliyet Desteği Programı Sonuçları Tam Liste\n• 2015 Yılı Doğrudan Faaliyet Desteği Programı Ekim Ayı Sonuçları\n• 2016 Yılı Doğrudan Faaliyet Desteği Programı\n• 2016 Yılı Doğrudan Faaliyet Desteği Aralık Ayı Sonuçları\n• 2016 Yılı Doğrudan Faaliyet Desteği Kasım Ayı Sonuçları\n• 2016 Yılı Doğrudan Faaliyet Desteği Ekim Ayı Sonuçları\n• 2016 Yılı Doğrudan Faaliyet Desteği Eylül Ayı Sonuçları"
    },
    "alanlar": [
     "firmaUnvani",
@@ -2593,7 +2759,7 @@
     "kaynak": "Güney Ege Kalkınma Ajansı",
     "url": "https://www.geka.gov.tr/tr/sayfa/aydin-yatirim-tesvikleri",
     "kontrol": "2026-11-30",
-    "metin": ""
+    "metin": "A.YATIRIM TEŞVİK SİSTEMİ HAKKINDA GENEL BİLGİLER Yatırımların teşvik edilmesine yönelik olarak 19.06.2012 tarih ve 28328 sayılı Resmi Gazete’de yayımlanan 15.06.2012 tarihli ve 2012/3305 sayılı “Yatırımlarda Devlet Yardımları Hakkında Karar” ile Bakanlar Kurulu tarafından yeni teşvik paketine ilişkin düzenlemeler yapılmıştır. Söz konusu teşvik kararnamesinin uygulanmasına ilişkin usul ve esasların yer aldığı “Yatırımlarda Devlet Yardımları Hakkında Kararın Uygulanmasına İlişkin Tebliğ (Tebliğ No:2012/1)” Hazine Müsteşarlığı tarafından hazırlanarak 20.06.2012 tarih ve 28329 sayılı Resmi Gazete’de yayımlanmış bulunmaktadır.\nB.YATIRIM TEŞVİK SİSTEMİNDE BÖLGE KAVRAMI Yatırım Teşvik Programının uygulanması amacıyla bölgeler, sosyo-ekonomik gelişmişlik seviyeleri (Sosyo Ekonomik Gelişmişlik Endeksi-SEGE 2011) dikkate alınarak 6 bölgeye ayrılmıştır. Aşağıdaki bölge haritası ve iller tablosu bu sınıflandırılmış bölgeleri göstermektedir.\nAYDIN İLİMİZ 2. BÖLGEDE YER ALMAKTADIR. AYDIN İLİNDE Kİ YATIRIMLARIN DESTEK UNSURLARINDAN FAYDALANABİLMESİ İÇİN ASGARİ SABİT YATIRIM TUTARININ 1 MİLYON TL OLMASI GEREKMEKTEDİR.\nC.YATIRIM TEŞVİK BELGESİ İÇİN KİMLER BAŞVURU YAPABİLİR?\n• Gerçek Kişiler\n• Adi Ortaklıklar\n• Sermaye Şirketleri\n• Yabancı Şirketlerin Türkiye’deki Şubeleri\n• İş Ortaklıkları\n• Kooperatifler\n• Birlikler\n• Kamu Kurum ve Kuruluşları\n• Belediyeler\n• Kamu İktisadi Teşebbüsleri\n• Kamu Kuruluşu Niteliğindeki Meslek Kuruluşları\n• Dernekler\n• Vakıflar\nD.YATIRIM TEŞVİK BELGESİ MÜRACAATLARI HANGİ KURUMLARA YAPILMALI? Prensip olarak, teşvik belgesi düzenlenebilmesi için Ekonomi Bakanlığı’na müracaat edilir. Ancak, Genel Teşvik Uygulamaları kapsamında yer alan, sabit yatırım tutarı 10 milyon TL'yi aşmayan ve Tablo 1’de belirtilen sektör yatırımları için başvuru sahibinin tercihine bağlı olarak yatırımın yapılacağı yerdeki Yerel Birimlere de başvurulabilecektir. Yerel Birimler: Güney Ege Kalkınma Ajansı, Aydın Sanayi Odası\nE.YATIRIM TEŞVİK BELGESİNE MÜRACAAT İÇİN GEREKLİ EVRAKLAR\n• Yatırımcıyı temsil ve ilzama yetkili kişi veya kişilerce imzalı müracaat dilekçesi.(Müracaat Dilekcesi)\n• Yatırımcıyı temsil ve ilzama yetkili kişilere ait noter tasdikli imza sirküleri\n• Yatırımcıyı temsil ve ilzama yetkili kişi veya kişilerce imzalı ve kaşeli yatırım bilgi formu ve taahhütname ile makine ve teçhizat listeleri(Yatirim Bilgi Formu , Taahhütname, Ithal Mak.Techizat Listesi, Yerli Mak. Techizat Listesi)\n• Bakanlığa yapılacak müracaatlarda, 400 TL tutarındaki meblağın Bakanlık Döner Sermaye İşletmesine belirtilen hesaba yatırıldığına dair belge(Bakanlik Hesap No)"
    },
    "alanlar": [
     "firmaUnvani",
@@ -2656,7 +2822,7 @@
     "kaynak": "Güney Ege Kalkınma Ajansı",
     "url": "https://www.geka.gov.tr/tr/sayfa/denizli-yatirim-tesvikleri",
     "kontrol": "2026-11-30",
-    "metin": ""
+    "metin": "1. YATIRIM TEŞVİK SİSTEMİ MEVZUATI\nYatırım teşvik sistemine ilişkin düzenlemeler 19/06/2012 tarihli Resmi Gazete’de yayımlanan 2012/3305 sayılı “Yatırımlarda Devlet Yardımları Hakkında Karar” ile 20/06/2012 tarihli Resmi Gazetede yayımlanan 2012/1 sayılı Uygulama Tebliği ile yapılmaktadır. Bu düzenlemeler ile ülkemizde yapılacak belli asgari şartları sağlayan yatırımlar, yatırım konusu ve yatırım iline göre değişen bir şekilde teşvik unsurlarından yararlanabilmektedir. Sanayi ve Teknoloji Bakanlığı, Kalkınma Ajansları Genel Müdürlüğü bünyesinde yatırım yeri ve yatırım konusu seçilmesiyle sorgulama ve hesaplamanın yapıldığı Teşvik Robotu web uygulaması oluşturulmuştur. Bu uygulamada yatırımın tanımı kutusuna US97/NACE kodu ya da tanımı yazıldığında otomatik filtrelemeyle yatırım tanımları listelenmektedir. Teşvik Robotu sorgu ve hesaplama sonucunu oluşturan tüm bilgilerin tek sayfada çıktı olarak yazdırılması mümkündür. Ayrıca başvuruda istenen belge örneklerine ulaşmak mümkündür. Teşvik robotuna https://www.yatirimadestek.gov.tr/tesvik-robotu bağlantısından ulaşılabilmektedir. Bu yazıda Karara atıfta bulunarak bilgilendirmeler yapılmıştır. Güncel karar metnine aşağıda yer alan bağlantıdan ulaşılabilir:\nhttps://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/bakanlar_kurulu_karari-yatirim_tesvik_uygulamalari.pdf\n2 .YATIRIM TEŞVİK SİSTEMİNDE BÖLGE KAVRAMI\nYatırım Teşvik Programının uygulanması amacıyla bölgeler, sosyo-ekonomik gelişmişlik seviyeleri (Sosyo Ekonomik Gelişmişlik Endeksi-SEGE 2017) dikkate alınarak 6 bölgeye ayrılmıştır. Yatırım Teşvik Sisteminin amaçlarından birisi de bölgesel gelişmişlik farklarının azaltılmasıdır. Bu nedenle daha az gelişmiş illerin bölge numaraları daha yüksek olup, bu illerde yapılan yatırımlar daha fazla teşvik oranlarından yararlanmaktadır. 1 Ocak 2021 tarihinden itibaren geçerli olan yeni düzenleme ile yeni bölge haritası ve sınıflandırılmış iller tablosu aşağıda gösterilmektedir. Denizli 2.bölgede yer almaktadır.\n3. YATIRIM TEŞVİK BELGESİ BAŞVURULARI NEREYE YAPILMALI?\nYatırım teşvik başvurusu E-TUYS üzerinden yapılabilmektedir. Başvuru ücreti bulunmamaktadır. Başvuru yapılabilmesi için ilk adım sisteme giriş yetkilendirmesi alınmasıdır. Bunun için https://www.sanayi.gov.tr/destek-ve-tesvikler/yatirim-tesvik-sistemleri web sitesinde yer alan dilekçe, taahhütname, kullanıcı yetkilendirme formu ve imza sirküleri “Kayıtlı Elektronik Posta(KEP)” vasıtası ile Teşvik Uygulama ve Yabancı Sermaye Genel Müdürlüğü KEP adresine gönderilir. Yetkilendirme alındıktan sonra yine aynı web bağlantısında yer alan E-TUYS Yatırımcı Bilgi Girişi Kılavuzu ve E-TUYS Kullanım Kılavuzu doğrultusunda işlemler yapılarak başvuru süreci tamamlanır. Başvuru sürecinde Denizli Yatırım Destek Ofisimiz ücretsiz danışmanlık sağlamaktadır."
    },
    "alanlar": [
     "firmaUnvani",
@@ -2719,7 +2885,7 @@
     "kaynak": "Güney Ege Kalkınma Ajansı",
     "url": "https://www.geka.gov.tr/tr/sayfa/mugla-yatirim-tesvikleri",
     "kontrol": "2026-11-30",
-    "metin": ""
+    "metin": "1. YATIRIM TEŞVİK SİSTEMİ MEVZUATI\nYatırım teşvik sistemine ilişkin düzenlemeler 19/06/2012 tarihli Resmi Gazete’de yayımlanan 2012/3305 sayılı “Yatırımlarda Devlet Yardımları Hakkında Karar” ile 20/06/2012 tarihli Resmi Gazetede yayımlanan 2012/1 sayılı Uygulama Tebliği ile yapılmaktadır. Bu düzenlemeler ile ülkemizde yapılacak belli asgari şartları sağlayan yatırımlar, yatırım konusu ve yatırım iline göre değişen bir şekilde teşvik unsurlarından yararlanabilmektedir. Sanayi ve Teknoloji Bakanlığı, Kalkınma Ajansları Genel Müdürlüğü bünyesinde yatırım yeri ve yatırım konusu seçilmesiyle sorgulama ve hesaplamanın yapıldığı Teşvik Robotu web uygulaması oluşturulmuştur. Bu uygulamada yatırımın tanımı kutusuna US97/NACE kodu ya da tanımı yazıldığında otomatik filtrelemeyle yatırım tanımları listelenmektedir. Teşvik Robotu sorgu ve hesaplama sonucunu tüm bilgilerin tek sayfada çıktı olarak yazdırılması mümkündür. Ayrıca başvuruda istenen belge örneklerine ulaşmak mümkündür. Teşvik robotuna https://www.yatirimadestek.gov.tr/tesvik-robotu bağlantısından ulaşılabilmektedir. Bu yazıda Karara atıfta bulunarak bilgilendirmeler yapılmıştır. Güncel karar metnine aşağıda yer alan bağlantıdan ulaşılabilir: https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/bakanlar_kurulu_karari-yatirim_tesvik_uygulamalari.pdf\n2 .YATIRIM TEŞVİK SİSTEMİNDE BÖLGE KAVRAMI\nYatırım Teşvik Programının uygulanması amacıyla bölgeler, sosyo-ekonomik gelişmişlik seviyeleri (Sosyo Ekonomik Gelişmişlik Endeksi-SEGE 2017) dikkate alınarak 6 bölgeye ayrılmıştır. Yatırım Teşvik Sisteminin amaçlarından birisi de bölgesel gelişmişlik farklarının azaltılmasıdır. Bu nedenle daha az gelişmiş illerin bölge numaraları daha yüksek olup, bu illerde yapılan yatırımlar daha fazla teşvik oranlarından yararlanmaktadır. 1 Ocak 2021 tarihinden itibaren geçerli olan yeni düzenleme ile yeni bölge haritası ve sınıflandırılmış iller tablosu aşağıda gösterilmektedir. Muğla 1.bölgede yer almaktadır.\n3. YATIRIM TEŞVİK BELGESİ BAŞVURULARI NEREYE YAPILMALI?\nYatırım teşvik başvurusu E-TUYS üzerinden yapılabilmektedir. Başvuru ücreti bulunmamaktadır. Başvuru yapılabilmesi için ilk adım sisteme giriş yetkilendirmesi alınmasıdır. Bunun için https://www.sanayi.gov.tr/destek-ve-tesvikler/yatirim-tesvik-sistemleri web sitesinde yer alan dilekçe, taahhütname, kullanıcı yetkilendirme formu “Kayıtlı Elektronik Posta(KEP)” vasıtası ile Teşvik Uygulama ve Yabancı Sermaye Genel Müdürlüğü KEP adresine gönderilir. Yetkilendirme alındıktan sonra yine aynı web bağlantısında yer alan E-TUYS Yatırımcı Bilgi Girişi Kılavuzu ve E-TUYS Kullanım Kılavuzu doğrultusunda işlemler yapılarak başvuru süreci tamamlanır. Başvuru sürecinde Muğla Yatırım Destek Ofisimiz ücretsiz danışmanlık sağlamaktadır."
    },
    "alanlar": [
     "firmaUnvani",
@@ -2771,7 +2937,7 @@
     "Konya",
     "Karaman"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2026-12-22",
    "ozet": "Mevlana Kalkınma Ajansı ve Uluslararası Göç Politikaları Geliştirme Merkezi (ICMPD) iş birliği ile ENHANCER Pro Projesi kapsamında Hızlandırma Hibe ve Orta Ölçekli İşletme Hibe Programlarına yönelik olarak tanıtım ve bilgilendirme toplantısı düzenlendi.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -2810,7 +2976,22 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "ENHANCER PRO projesi kapsamında Konya ve Karaman’da büyüme odaklı mikro işletmelerin ve orta ölçekli işletmelerin kapasite, pazar ve istihdam olanaklarını hibeyle desteklemek (proje, geçici/uluslararası koruma altındakiler ile ev sahibi toplulukların iş hayatına katılımını hedefliyor).",
+    "kim": [
+     "Hızlandırma Hibe Programı: büyüme odaklı mikro işletmeler",
+     "Orta Ölçekli İşletme Hibe Programı: orta ölçekli işletmeler"
+    ],
+    "tutar": [
+     "Hızlandırma Hibe Programı: proje başına en az 40.000, en fazla 60.000 avro (program bütçesi 5 milyon avro).",
+     "Orta Ölçekli İşletme Hibe Programı: proje başına en az 70.000, en fazla 100.000 avro; proje süresi 8–12 ay (program bütçesi 10 milyon avro)."
+    ],
+    "ne_zaman": "Her iki programda son başvuru tarihi 22 Aralık 2026.",
+    "nerede": "Mevlana Kalkınma Ajansı ve ICMPD; ayrıntılı başvuru rehberi için ajansın sitesine bakın.",
+    "il_metin": "Konya, Karaman",
+    "not": "Bu bilgiler ajansın tanıtım haberinden alındı; uygunluk şartlarının tamamı başvuru rehberinde yer alır."
+   }
   },
   {
    "id": "oran-d54a4f64",
@@ -2849,7 +3030,7 @@
     "kaynak": "Orta Anadolu Kalkınma Ajansı",
     "url": "https://www.oran.org.tr/tr/acik-destek-cagrilari/anadoludakiler-kirsal-kalkinma-teknik-destek-programi",
     "kontrol": "2026-11-30",
-    "metin": "Anadoludakiler-Kırsal Kalkınma Teknik Destek Programı"
+    "metin": "Orta Anadolu Kalkınma Ajansı tarafından Bölgedeki yerel aktörlerin bölgesel kalkınma açısından önem arz eden, ancak kurumsal kapasite eksikliği nedeniyle hazırlık ve uygulama aşamalarında sıkıntı ile karşılaşılan çalışmalarına eğitim verme, program ve proje hazırlanmasına katkı sağlama, geçici uzman personel görevlendirme, danışmanlık sağlama, lobi faaliyetleri ve uluslararası ilişkiler kurma gibi konularda destek sağlamak amacıyla 2026 yılı Anadoludakiler-Kırsal Kalkınma Teknik Destek Programı ilan edildi.\nKırsalda Yenilikçi ve Sürdürülebilir Kalkınma, Alternatif Turizm İmkânlarının Geliştirilmesi sonuç odaklı programları ve TR72 Bölge Planı çerçevesinde oluşturulan 2026 yılı Anadoludakiler-Kırsal Kalkınma Teknik Destek Programı’na başvurular KAYS (Kalkınma Ajansları Yönetim Sistemi) üzerinden yapılacak olup, program öncelikleri şu şekilde belirlenmiştir:\nÖncelik 1: Kırsalda Yenilikçi ve Sürdürülebilir Kalkınma Sonuç Odaklı Programı’nın özel amaçlarına doğrudan katkı sağlayacak eğitim ve danışmanlık faaliyetlerinin desteklenmesi,\nÖncelik 2: Alternatif Turizm İmkânlarının Geliştirilmesi Sonuç Odaklı Programı’nın özel amaçlarına doğrudan katkı sağlayacak eğitim ve danışmanlık faaliyetlerinin desteklenmesi,\nÖncelik 3: Anadoludakiler Projesi kapsamında yerel ve coğrafi işaretli ürünlerin üretim süreçlerinin modernizasyonu, ürün hikâyelerinin oluşturulması, e-ticaret ve e-ihracat odaklı pazarlama stratejilerinin geliştirilmesi ve yerel ürün üreten kadın kooperatifleri ile girişimcilerin ticarileşme kapasitelerinin artırılmasıdır.\nBu program kapsamında yararlanıcı kuruluşa doğrudan mali destek verilmeyecektir. Ajans bu destekleri mevcut bütçe ve personel imkânları çerçevesinde temelde kendi personeli eliyle veya teknik destek hizmet alımı yoluyla sağlayacaktır.\nPROGRAMIN ADI\n2026 YILI ANADOLUDAKİLER-KIRSAL KALKINMA TEKNİK DESTEK PROGRAMI\nREFERANS NO\nTR72/26/TD-K\nTOPLAM BÜTÇE\n9.000.000 TL\nDESTEK MİKTARI\nAJANS DESTEK ORANI\nAJANS DESTEK MİKTARI\nAZAMİ\n%100\nEğitim talepleri için;\n300.000 TL (KDV Dâhil)\nDanışmanlık talepleri için:\n500.000 TL (KDV Dâhil)\nAZAMİ UYGULAMA SÜRESİ\nEğitim talepleri için 3 (Üç) Ay\nDanışmanlık talepleri için 6 (Altı) Ay\nUYGUN BAŞVURU SAHİPLERİ\n· Valilikler\n· Kaymakamlıklar\n· İl Özel İdareleri ve Belediyeler,\n· 5355 Sayılı Mahalli İdare Birlikleri Kanunu Doğrultusunda Kurulmuş Birlikler\n· Üniversiteler*\n· Sivil Toplum Kuruluşları** (En az 3 ay önceden kurulmuş olması koşuluyla)\n· Birlikler ve Kooperatifler***\n· Diğer Kamu Kurum ve Kuruluşları**** (Bölge, İl ve İlçe Müdürlükleri)"
    },
    "alanlar": [
     "firmaUnvani",
@@ -2878,7 +3059,26 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "Kayseri, Sivas ve Yozgat’ta kırsal kalkınma, alternatif turizm ve yerel/coğrafi işaretli ürünler alanındaki çalışmalara eğitim ve danışmanlık desteği vermek (2026 Anadoludakiler-Kırsal Kalkınma Teknik Destek Programı).",
+    "kim": [
+     "Valilikler, kaymakamlıklar, il özel idareleri ve belediyeler",
+     "Mahalli idare birlikleri",
+     "Üniversiteler",
+     "En az 3 ay önce kurulmuş sivil toplum kuruluşları",
+     "Birlikler ve kooperatifler",
+     "Diğer kamu kurum ve kuruluşları (bölge, il ve ilçe müdürlükleri)"
+    ],
+    "tutar": [
+     "Doğrudan para verilmez: Ajans eğitimi ya da danışmanlığı kendisi veya hizmet alımıyla sağlar (destek oranı %100).",
+     "Eğitim talepleri için en fazla 300.000 TL (KDV dahil, en fazla 3 ay); danışmanlık talepleri için en fazla 500.000 TL (KDV dahil, en fazla 6 ay).",
+     "Programın toplam bütçesi 9.000.000 TL."
+    ],
+    "nerede": "Kalkınma Ajansları Yönetim Sistemi (KAYS) üzerinden.",
+    "il_metin": "Kayseri, Sivas, Yozgat (TR72 bölgesi)",
+    "not": "Şirketler bu programa başvuramaz; kamu kurumları, belediyeler, üniversiteler, STK’lar, birlikler ve kooperatifler başvurabilir."
+   }
   },
   {
    "id": "bakka-bbe8ecf2",
@@ -4291,8 +4491,18 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/1cb09bf3-1c63-41be-96e3-ff0cabbc0a7e",
     "guncelleme": "2026-11-19",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Bu Genelge'nin amacı, e-ihracatın geliştirilmesi amacıyla yurt dışı pazaryerleri entegrasyonu, e-ihracat tanıtım faaliyetleri, e-ihracat danışmanlığı, yurt dışı depolama ve fulfillment hizmetleri ile bu hizmetlerin entegrasyonuna yönelik giderler ile sipariş karşılama, iade lojistiği ve nihai tüketiciye yönelik uygun fiyatlı ve hızlı kargo desteği ile e-ihracat siteleri ve mobil uygulamalarının geliştirilmesine yönelik giderlerin desteklenmesine ilişkin usul ve esasları düzenlemektir. Program, Türkiye'de kurulmuş ve ticaret siciline kayıtlı sermaye şirketlerinin e-ihracat faaliyetlerini artırmayı hedeflemektedir. Destekler, e-ihracatın farklı aşamalarını kapsayarak uluslararası pazarda rekabet güçlerini artırmalarına yardımcı olmayı amaçlamaktadır."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "- Türkiye'de kurulmuş ve ticaret siciline kayıtlı sermaye şirketleri olmak.\n- Son üç yıl ortalamasına göre e-ihracat cirosu 10 milyon ABD dolarının altında olması.\n- Destek başvurusu yapacak e-ihracat sitesinin %50'den fazla hissesine sahip olmak.\n- E-ihracat sitesi veya mobil uygulamasının en az bir yabancı dilde olması ve yurt dışına satış yapması.\n- Bakanlık tarafından belirlenen e-ihracat stratejilerine uygun olmak.\n- Türkiye'de e-ihracat faaliyeti yürüten e-ihracat siteleri ve mobil uygulamalar için geçerlidir."
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -4357,7 +4567,20 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/1e49211f-8389-4928-ab28-a1c233b67b3a",
     "guncelleme": "2026-03-19",
     "kontrol": "2026-11-30",
-    "bolumler": [],
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Sanayi ve Teknoloji Bakanlığı ve TCMB işbirliğinde, yüksek katma değerli yatırım projelerine yönelik finansman kredisi sağlanması hedeflenmektedir. Yatırımcılar, TSP ile TCMB Programı kapsamında yer alan aracı bankalara başvurabilecektir."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "Kredi talebi yapılan firma nevinin “Anonim Şirket” olması gerekmektedir. Kredi talebinde bulunan firma/firmaların kredi değerliliğini etkileyecek finansal ya da piyasa istihbari olumsuzlukları bulunmamalıdır. Toplam yatırım tutarının en az 1 Milyar TL olmalıdır. Aynı proje kapsamında daha önce TCMB YTAK kredisi kullanılmamış olmalıdır. Yatırım Teşvik Belgesi (YTB) bulunmalıdır. TSP değerlendirmesi asgari 70 puan ve üzerinde olmak kaydıyla belgelendirilmiş olmalıdır. Toplam yatırım tutarının asgari %20’sinin özkaynak ile finanse edilmiş olmalıdır. İmalat sanayi alanı dışındaki yatırımlarda kullanılacak yerli girdi tutarı toplam yatırım tutarının asgari %50 seviyesinde olmalıdır. Sistemik Risk Veri Takip Sistemi ile ilgili tüm yükümlülüklerinin yerine getirilmiş olmalıdır. Firma bazında kredi/finansman kullanım limiti 5 milyar Türk lirasından fazla olmamak kaydıyla krediye/finansmana konu yatırımın toplam tutarının azami yüzde 70’i ile sınırlıdır."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "www.yatirimadestek.gov.tr"
+     }
+    ],
     "belgeler": [
      {
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/1-yatirim-projelerinin-stratejik-oncelik-ve-teknik-degerlendirmesine-dair-teblig.pdf",
@@ -4379,7 +4602,8 @@
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/teknoloji-alanlari-listesi.pdf",
       "ad": "teknoloji-alanlari-listesi.pdf"
      }
-    ]
+    ],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -4556,8 +4780,22 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/220e65de-d957-4b50-9a43-afe2abbde3b5",
     "guncelleme": "2026-03-24",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "KOBİ'lerin öncelikli konularda mevcut durumlarını tespit ederek sorun ve ihtiyaçlarını belirlemesine, gerekli stratejilerini oluşturmasına, bu stratejiler doğrultusunda kapasitelerini geliştirmesine ve ihtiyaçlarının karşılanmasına katkı sağlamak amacıyla uygulanan bir destek programıdır. Program kapsamında Dijital Dönüşüm Değerlendirme Analizi ve Yol Haritası Hizmeti Desteği, Sürdürülebilirlik Raporlaması Hizmeti Desteği ve Yalın Olgunluk Değerlendirme Analizi (YODA) Hizmeti Desteği sağlanmaktadır. Destek oranı %80 geri ödemesiz olup, program üst limiti 280.000 TL ve süresi 36 aydır."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "Başvuru yapacak işletmenin; NACE koduna göre C-İmalat sektöründe faaliyet gösteriyor olması, İşletme sınıfının küçük veya orta büyüklükte olması, KOSGEB Veri Tabanında kayıtlı, aktif durumda ve İşletme Beyanının güncel olması gerekmektedir. Mikro ölçekli işletmeler bu destekten yararlanamaz."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "T.C. Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı Hacı Bayram Mah. İstanbul Cad. No: 32 06050 Ulus / Altındağ / ANKARA 0 312 595 28 00 (pbx) 0 312 368 07 15 444 1 567"
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -5533,8 +5771,22 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/45f05725-b25f-49aa-a7dd-c8444c810761",
     "guncelleme": "2026-03-24",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "İşletmelerin planlı yönetim anlayışına, modern ve çağdaş işletmecilik düzeyine kavuşturulmalarını teminen, değişik sektörlerde yatırımları yönlendirmek üzere proje profillerini uygulayacak, atıl kapasiteleri değerlendirecek, verimliliği artıracak, şirket birleşmeleri, aile anayasalarının oluşturulması, kurumsallaşma, modernizasyon, üretim, yönetim, pazarlama, enformasyon ve teknoloji adaptasyonu gibi konularda eğitim, teknik yardım ve danışmanlık sağlayacak yapıların (ara yüzlerin) sürdürülebilirliğine katkı sağlamak amacıyla uygulanan SEGEM Destek Programına ilişkin iş ve işlemlerin esaslarını düzenlemektir. Destek programının süresi 10 yıldır. Destek oranı %100 olarak uygulanır."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "Destek programından yararlanabilecek yapılar şunlardır: Model fabrikalar, Rekabetçi Sektörler Programı kapsamındaki merkezler, Sektörün gelişimine katkı sunan işletmeler. Destek programından yararlanmak için başvuru sahibinin; KOSGEB Veri Tabanında kayıtlı, aktif durumda olması, Başvurusunun jüri tarafından uygun bulunması, Kabul sözleşmesinin KOSGEB ile başvuru sahibi/işletici kuruluş tarafından imzalanmış şekilde evrak kaydına alınması ve taahhütnameyi onaylaması gerekir. İşletici kuruluşun anonim şirket statüsünü destek programı süresi boyunca koruması gerekir. Her bir işletici kuruluş, bu destek programından bir kez yararlanabilir."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "T.C. Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı Hacı Bayram Mah. İstanbul Cad. No: 32 06050 Ulus / Altındağ / ANKARA, 0 312 595 28 00 (pbx), 0 312 368 07 15, 444 1 567"
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -5817,7 +6069,20 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/4795c846-f108-4261-ad16-13dafeba34d7",
     "guncelleme": "2026-04-14",
     "kontrol": "2026-11-30",
-    "bolumler": [],
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Bu Karar, şirketlerin ihracata hazırlanması ve uluslararası pazarlarda rekabet avantajı kazanması amacıyla tasarım ve kurumsal kapasitelerinin güçlendirilmesi, ürünlerinin yurt dışında tanıtımı, pazarlanması, tutundurulması ve markalaşmasının desteklenmesine yönelik giderler ile ihracatın sürdürülebilir artışının sağlanması için gerekli diğer faaliyetlere ilişkin giderlerin Destekleme ve Fiyat İstikrar Fonu (DFİF)ndan karşılanmasını düzenlemektedir."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "Kümelenme anlayışı çerçevesinde en az 3 şirketin ortaklığı ile kurulmuş asgari 5 milyon TL ödenmiş sermayeye sahip şirketler ihracat konsorsiyumu statüsü başvurusu yapabilir. Aralarında organik bağ olan şirketler ve aynı holding/şirketler topluluğu bünyesinde yer alan şirketler, asgari şirket sayısına ilişkin düzenleme çerçevesinde 1 şirket olarak değerlendirilir. Destek kapsamındaki ihracat konsorsiyumu ile ilişkili kişi olarak değerlendirilmeyen bayi/temsilci/distribütör tarafından gerçekleştirilen tanıtım faaliyet ve harcamaları destek kapsamındadır. Harcamaların desteklenebilmesi için sözleşme, fatura veya ödeme belgesi ibrazı gerekebilir."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "null"
+     }
+    ],
     "belgeler": [
      {
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/5973-sayili-ihracat-destekleri-hakkinda-karar.pdf",
@@ -5827,7 +6092,8 @@
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/ekler.rar",
       "ad": "ekler.rar"
      }
-    ]
+    ],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -6218,8 +6484,22 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/4c625408-9b61-43be-9483-4f766a896063",
     "guncelleme": "2026-03-24",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Ülkenin ulusal ve uluslararası hedefleri doğrultusunda, küçük ve orta ölçekli işletmelerin iş süreçlerinin geliştirilmesi ve verimli hale getirilmesi, rekabet güçlerinin yükseltilmesi ve ekonomideki paylarının arttırılması amacıyla dijital dönüşüm süreçlerinin desteklenmesidir."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "Başvuru yapacak işletmenin;\n* NACE koduna göre C-İmalat sektöründe faaliyet gösteriyor olması,\n* KOSGEB Veri Tabanında kayıtlı, aktif durumda ve İşletme Beyanının güncel olması,\n* İşletme sınıfının küçük veya orta büyüklükte olması,\n* TÜBİTAK Türkiye Sanayi Sevk ve İdare Enstitüsü (TÜSSİDE), Türkiye Metal Sanayicileri Sendikası (MESS) Teknoloji Merkezi (MEXT) ve İstanbul Hazır Giyim ve Konfeksiyon İhracatçıları Birliği (İHKİB) Dijital Dönüşüm Merkezi tarafından belgelendirilen/yetkilendirilen danışmanlardan, dijital dönüşüm danışmanlığı hizmeti almış olması ve onaylı dijital dönüşüm/olgunluk değerlendirme raporu (TÜSSİDE – DDX Dijital Dönüşüm Değerlendirme Rapor Formatı veya MEXT/İHKİB - SIRI Dijital Olgunluk Değerlendirme Rapor Formatı) bulunması,\n* Son 3 (üç) mali yıl “Faaliyet Karı” veya son mali yıl “Öz Kaynaklar Toplamı”nın negatif olmaması gerekmektedir."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "T.C. Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı Hacı Bayram Mah. İstanbul Cad. No: 32 06050 Ulus / Altındağ / ANKARA 0 312 595 28 00 (pbx) 0 312 368 07 15 444 1 567"
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -6393,7 +6673,20 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/519337fe-ca75-4a19-b4c8-ab0da4577a04",
     "guncelleme": "2026-03-24",
     "kontrol": "2026-11-30",
-    "bolumler": [],
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Enerjinin üretiminden nihai tüketimine kadar olan tüm sektörlerde gerçek ve tüzel kişilerin enerji verimliliği uygulama projelerinin yatırım tutarları üzerinden desteklenmesini kapsayan programdır. Yatırımlarının %30’u en fazla 15 milyon TL’ye kadar hibe şeklinde desteklenmektedir."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "1. EVDES’e üye olunması,\n2. Enerji yöneticisi görevlendirilmesi kapsamında, Yönetmeliğin 9 uncu maddesinin birinci ve ikinci fıkralarında belirtilen yükümlülüklerin yerine getirilmiş olunması,\n3. Bilgi verme yükümlülüğü kapsamında, Yönetmeliğin 32 nci maddesinin birinci fıkrasında belirtilen yükümlülüklerin yerine getirilmiş olunması,\n4. TS EN ISO 50001 Enerji Yönetim Sistemi Standardı belgesine sahip olunması,\n5. Kojenerasyon sistemlerine yönelik verimlilik artırıcı proje başvurularında, başvuru tarihi itibarıyla Tebliğ kapsamındaki Kojenerasyon Tesisi Verim Belgesi ne sahip olunması şartlarını sağlamaları esastır."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "T.C. Enerji ve Tabii Kaynaklar Bakanlığı\nNasuh Akar Mahallesi Türkocağı Caddesi No:2 06520 Çankaya/Ankara/TÜRKİYE\n0 (312) 546 46 46\n0 (312) 222 57 60"
+     }
+    ],
     "belgeler": [
      {
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/1-vap_destek_programi_hakkinda_uygulama_usul_ve_esaslari.pdf",
@@ -6423,7 +6716,8 @@
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/enerji_kay_ve_enerjinin_kul_ver_art_dair_-yon_202202140829.docx",
       "ad": "enerji_kay_ve_enerjinin_kul_ver_art_dair_-yon_202202140829.docx"
      }
-    ]
+    ],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -7069,13 +7363,19 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/596980c3-b112-4398-8b20-6a51b6a340fc",
     "guncelleme": "2026-03-24",
     "kontrol": "2026-11-30",
-    "bolumler": [],
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Desteğin amacı, tarımsal işletmelerin yıllık gelirlerinin tespit edilmesi, ekonomik analizlerinin yapılması, tarım sektörü ve tarımsal ürün pazarlarındaki durumun değerlendirilmesi amacıyla; işletmelerden yapısal, fizikî ve malî nitelikte veri ve bilgilerin toplanmasına imkân sağlayan, Avrupa Birliği uygulamaları ile uyumlu bir veri ağı sisteminin, ulusal ihtiyaçlar da göz önünde bulundurularak kurulmasını sağlamaktır."
+     }
+    ],
     "belgeler": [
      {
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/ck-tarimsal_desteklemeler.pdf",
       "ad": "ck-tarimsal_desteklemeler.pdf"
      }
-    ]
+    ],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -9643,7 +9943,12 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/91c37357-a562-44e2-88f2-b17660e48ef3",
     "guncelleme": "2026-03-24",
     "kontrol": "2026-11-30",
-    "bolumler": [],
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Mesleki Eğitim Kurs Programları: İşbaşı Eğitim Programları: Teşvikler: Kısa Çalışma Ödeneği:"
+     }
+    ],
     "belgeler": [
      {
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/yonetmelik-iskur_destekleri.pdf",
@@ -9653,7 +9958,8 @@
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/genelge-iskur_destekleri.pdf",
       "ad": "genelge-iskur_destekleri.pdf"
      }
-    ]
+    ],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -11320,8 +11626,22 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/c10fbf7c-d245-4696-a3f4-242fd96032c9",
     "guncelleme": "2026-03-24",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "KOBİ’leri yenilikçi, rekabetçi, ikiz dönüşüm ve ihracat odaklı bir yapıya kavuşturarak sürdürülebilir bir ekonomik gelecek inşa etmek amacıyla; yenilikçi ürünlerin geliştirilmesi, inovasyon faaliyetleri ile geliştirilmiş ürünlerin üretimi ve ticarileştirilmesi, üretim süreçlerinin optimize edilmesi ve verimliliğin artırılması, tedarik zinciri yönetiminin güçlendirilmesi, yeni teknolojileri etkin kullanmalarının sağlanması ve küresel iş birlikleri ile küresel pazarlar içerisinde yer almaları gibi stratejileri içeren projelerin desteklenmesidir."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "Başvuru yapacak işletmenin; KOSGEB Veri Tabanında kayıtlı, aktif durumda ve İşletme Beyanının güncel olması, Limited veya anonim şirket statüsünde olması ve aşağıdaki kriterlerden herhangi birini sağlaması gerekir:\n- Hızlı büyüyen işletmelerde, orta yüksek ve yüksek teknoloji düzeyinde faaliyet gösteren ve son üç yıl içerisinde her yıl bir önceki yıla göre ihracatını artıran,\n- Hızlı büyüyen işletmelerde, son üç yıl içerisinde her yıl bir önceki yıla göre ihracatını ve Ar-Ge harcamasını artıran,\n- Yüksek teknoloji düzeyinde faaliyet gösteren, orta ölçekli, Teknoloji Odaklı Sanayi Hamlesi Programı kapsamında Sanayi ve Teknoloji Bakanlığı tarafından tebliğ ile belirlenen öncelikli ürünler listesindeki ürünlere ilişkin faaliyet gösteren,\n- Turcorn 100 Programı kapsamına alınan işletme olması gerekmektedir."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "T.C. Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı Hacı Bayram Mah. İstanbul Cad. No: 32 06050 Ulus / Altındağ / ANKARA, 0 312 595 28 00 (pbx), 0 312 368 07 15, 444 1 567"
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -11491,8 +11811,22 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/c75f8085-705d-4440-8267-163497c395ac",
     "guncelleme": "2026-03-24",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Başvuru sahiplerinin, Bakanlığın belirlediği kriterler çerçevesinde mevcut duruma göre enerji yoğunluğu, karbon yoğunluğu veya spesifik enerji tüketimi kriterlerinden birini azaltmaları durumunda kriterlerde belirlenen yıla ait enerji giderinin desteklenmesini kapsayan programdır. Mevcut duruma göre enerji yoğunluğu, karbon yoğunluğu veya spesifik enerji tüketimi azaltmaya yönelik olarak başvuru dosyasında, bir proje yer alabileceği gibi birden fazla projede yer alabilir."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "Referans dönem için hesaplanan referans karbon yoğunluğu/enerji yoğunluğu/spesifik enerji tüketimini izleme döneminde öngörülen oranda azaltan başvuru sahipleri."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "T.C. Enerji ve Tabii Kaynaklar Bakanlığı Nasuh Akar Mahallesi Türkocağı Caddesi No:2 06520 Çankaya/Ankara/TÜRKİYE Telefon: 0 (312) 546 46 46 Faks: 0 (312) 222 57 60"
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -11556,7 +11890,12 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/ccf28787-ae3a-4f5c-9af4-1daf86ca6589",
     "guncelleme": "2026-03-24",
     "kontrol": "2026-11-30",
-    "bolumler": [],
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "TÜR Belgesi; Teknoloji merkezi işletmelerinde, Ar-Ge merkezlerinde, Teknoloji Geliştirme Bölgelerinde, kamu kurum ve kuruluşları ile kanunla kurulan vakıflar tarafından veya uluslararası fonlarca desteklenen Ar-Ge ve yenilik projelerinde, rekabet öncesi iş birliği projelerinde ve teknogirişim sermaye desteklerinden yararlananlara, yararlandıkları destekler çerçevesinde yürüttükleri proje sonucu ortaya çıkan mal ve hizmetlerin ve bunlar dışında özkaynaklarla geliştirilmiş ve değerlendirilmesi için gerekli usulleri Sanayi ve Teknoloji Bakanlığınca belirlenen ve Türkiye Bilimsel ve Teknolojik Araştırma Kurumu tarafından Ar-Ge projesi neticesinde ortaya çıktığı belgelendirilen ürünlerin piyasaya arz edilmesinden sonra proje sonucu ortaya çıkan hizmetler ile yerli malı belgesine sahip ürünler için Sanayi ve Teknoloji Bakanlığı tarafından Kurumca belirlenen esaslar çerçevesinde düzenlenen ve piyasaya arz tarihinden itibaren beş yıl süreyle kullanılabilecek olan belgelerdir."
+     }
+    ],
     "belgeler": [
      {
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/kanun-6676_sayili_arge_kanunu.pdf",
@@ -11570,7 +11909,8 @@
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/duyuru-teknolojik_urun_deneyim_tur_belgesi_destegi.pdf",
       "ad": "duyuru-teknolojik_urun_deneyim_tur_belgesi_destegi.pdf"
      }
-    ]
+    ],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -12878,8 +13218,22 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/e033ed4e-297a-4cbb-975a-1fd45d62b40f",
     "guncelleme": "2026-10-17",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Teknoloji Merkezi Destek Programı, Ar-Ge, inovasyon ve teknoloji odaklı işletmelerin kurulmasına ve sürdürülebilir olmasına katkı sağlamak amacıyla teknoloji merkezlerinin kurulmasını, işletilmesini, performanslarının artırılmasını hedefler. Ayrıca girişimcilerin iş fikirlerinin ticarileşmesini ve girişimcilik kültürünün yaygınlaştırılmasını destekler. Program kapsamında Kuruluş Desteği, Performans Desteği ve Hızlandırma Desteği sunulmaktadır."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "Başvuru yapacak yararlanıcının Türk Ticaret Kanununda tanımlı anonim şirket statüsünde, sistemde kayıtlı ve aktif durumda olması, TEKMER Adı Kullanım Hakkı Sözleşmesi’ni imzalayarak işletici kuruluş statüsü kazanması ve taahhütnamenin onaylanmış olması gerekmektedir. Başvuru yapacak TEKMER kurucusu; Üniversite, TGB yönetici şirketi, TTO, OSB yönetimi, Kamu kurum/kuruluşları, Türkiye Odalar ve Borsalar Birliği ve birliğe bağlı odalar ve borsalar, Türkiye İhracatçılar Meclisi ve Meclise bağlı ihracatçılar birlikleri, Ar-Ge merkezleri/enstitüleri, Vakıf, kooperatif, dernek ve birlikler (girişimcilik, Ar-Ge, inovasyon, teknoloji geliştirme, bilimsel araştırma, ticarileşme, iş fikri geliştirme, ekonomik gelişme ve kalkınma vb. alanlar veya TEKMER tema/temaları ile ilgili), Bireysel katılım yatırımcıları, Tüzel kişi statüsündeki firmalar olabilir. Kurucular, münferiden veya müştereken başvuru yapabilirler."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "T.C. Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı Hacı Bayram Mah. İstanbul Cad. No: 32 06050 Ulus / Altındağ / ANKARA, 0 312 595 28 00 (pbx), 0 312 368 07 15, 444 1 567"
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -12944,7 +13298,20 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/e1c64f7e-99db-4240-9614-67d8c709c60a",
     "guncelleme": "2026-03-19",
     "kontrol": "2026-11-30",
-    "bolumler": [],
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Bu Karar; kalkınma planlarında öngörülen hedefler doğrultusunda, üretim ve istihdamın artırılmasına, ülkemizin kritik ihtiyaçlarını karşılayacak, arz güvenliğini sağlayacak, dışa bağımlılığını azaltacak ve uluslararası rekabet gücünü artıracak katma değeri yüksek yatırımların özendirilmesine, işletmelerin yeşil ve dijital dönüşümlerinin hızlandırılmasına, uluslararası doğrudan yatırımların artırılmasına ve bölgesel gelişmişlik farklılıklarının azaltılmasına yönelik yatırımların desteklenmesine ilişkin usul ve esasları belirlemektir. Teşvik sistemi Türkiye Yüzyılı Kalkınma Hamlesi ve Sektörel Teşvik Sistemi uygulamaları ile bölgesel teşviklerden oluşur."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "Yatırımların ek-3'te belirtilen yatırım konularına yönelik olması ve bu konular için belirtilen şartları sağlaması gerekir. Türkiye Yüzyılı Kalkınma Hamlesi, Dijital Dönüşüm Programı, Yeşil Dönüşüm Programı ve 9 uncu maddenin birinci fıkrasının (v) bendi kapsamında desteklenen yatırımlar için bu şart aranmaz. Asgari sabit yatırım tutarının ayrıca belirtilmemiş olduğu hallerde yatırımların destek unsurlarından yararlanabilmesi için asgari sabit yatırım tutarının; 1 inci ve 2 nci bölgelerde 12 milyon TL, diğer bölgelerde ise 6 milyon TL olması gerekir.Finansal kiralama yöntemiyle yapılacak yatırımlarda finansal kiralamaya konu makine ve teçhizata ait toplam tutarın her bir finansal kiralama şirketi için asgari 3 milyon TL olması gerekir.Yatırımların bu Karar kapsamındaki destek unsurlarından yararlanabilmesi için, makroekonomik programlar ve arz-talep dengesi dikkate alınarak yapılacak sektörel, malî ve teknik değerlendirmeler çerçevesinde projenin uygun görülmesi ve teşvik belgesi düzenlenmesi gerekir. Teşvik belgesi düzenlenmesine ilişkin müracaat tarihinden önce gerçekleştirilmiş bulunan yatırım harcamaları teşvik belgesi kapsamına alınmaz. Sabit yatırım tutarı; faiz veya kâr payı desteği ve makine desteği ödemeleri düşülmeden hesaplanır. Ancak, vergi indirimi desteğinin uygulanmasına esas sabit yatırım tutarı, bu Karar kapsamında sağlanan faiz veya kâr payı desteği ve makine desteği ödemeleri düşülerek hesaplanır. Teşvik belgesi kapsamında yatırım harcaması olarak kabul edilen maddi olmayan duran varlıkların (marka, lisans, know-how vb.) oranı, teşvik belgesinde kayıtlı toplam sabit yatırım tutarının %25’ini aşamaz. Dijital Dönüşüm Programı kapsamında desteklenen yatırımlar için bu hüküm uygulanmaz. Küçük ve Orta Büyüklükteki İşletmeler Yönetmeliğine göre küçük ve orta büyüklükte işletme (KOBİ) sınıfında yer almayan yatırımcı veya Yerel Kalkınma Hamlesi Programı kapsamında desteklenen yatırımcı, yatırımın sürdürülebilirliğini desteklemek, teknolojik ve sektörel gelişime, toplumsal fayda amaçlı eğitim ve Ar-Ge faaliyetlerine veya yerel kalkınmaya katkı sağlamak üzere, Bakanlık tarafından belirlenen usul ve esaslara göre hazırlanmış ve Bakanlık tarafından onaylanmış bir ekosistem geliştirme planını gerçekleştirmekle yükümlüdür. Bu kapsamda yatırım tamamlama vizesi tarihine kadar gerçekleştirilecek yatırım ve harcamaların tutarı sabit yatırım tutarının %2’sinden az olamaz. Vergi indirimi desteği öngörülmeyen yatırımlar için bu hüküm uygulanmaz."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "null"
+     }
+    ],
     "belgeler": [
      {
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/karar-yatirim_tesvik_uygulamalari.pdf",
@@ -12974,7 +13341,8 @@
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/tesvik_uygulama_telefon_rehberi.pdf",
       "ad": "tesvik_uygulama_telefon_rehberi.pdf"
      }
-    ]
+    ],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
@@ -14595,8 +14963,22 @@
     "sayfa": "https://yatirimadestek.gov.tr/program/f5f1d3a3-8129-496b-a24f-aa076d510107",
     "guncelleme": "2026-03-24",
     "kontrol": "2026-11-30",
-    "bolumler": [],
-    "belgeler": []
+    "bolumler": [
+     {
+      "baslik": "Program açıklaması",
+      "metin": "Sanayi ve Teknoloji Bakanlığı tarafından tescil edilen organize sanayi bölgelerine Kredi ve Kredi Faiz Desteği, Emlak Vergisi Muafiyeti, Kurumlar Vergisi İstisnası, KDV İstisnası, Damga Vergisi İstisnası, Harç İstisnası, Yapı Denetimde İndirim ve Parsel Tahsislerinde Bakanlık Desteği ile İndirim İmkanı sağlanmaktadır."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "T.C. Sanayi ve Teknoloji Bakanlığı’nca tescil edilen organize sanayi bölgeleri tüzel kişilikleri yararlanabilir."
+     },
+     {
+      "baslik": "İletişim",
+      "metin": "www.yatirimadestek.gov.tr"
+     }
+    ],
+    "belgeler": [],
+    "metin_kaynagi": "platform-kaydi"
    }
   },
   {
