@@ -348,6 +348,21 @@ html,body{overflow-x:clip}
 .sss summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:700}
 .sss details[open] summary::after{content:"–"}
 .sss details p{margin:0;padding:0 18px 16px;color:var(--muted);font-size:16px;line-height:1.55}
+/* Bize ulaşın */
+.iletisim{max-width:820px;margin:32px auto 24px;padding:30px 28px;border:1.5px solid var(--line);border-radius:18px;background:var(--surface);box-shadow:0 14px 30px -24px rgba(18,52,59,.45);scroll-margin-top:80px}
+.iletisim-ust{text-align:center;margin-bottom:22px}
+.iletisim-ust h2{font-size:clamp(22px,2.8vw,30px);margin:0 0 8px}
+.iletisim-ust p{margin:0;color:var(--muted);font-size:16px;line-height:1.5}
+.iletisim-form{display:grid;gap:14px}
+.iletisim-alan{display:grid;gap:6px;text-align:left}
+.iletisim-alan label{font-size:14.5px;font-weight:700;color:var(--ink)}
+.iletisim-alan input,.iletisim-alan textarea{width:100%;box-sizing:border-box;padding:12px 14px;font:inherit;font-size:15.5px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;outline:none;transition:border-color .2s}
+.iletisim-alan input:focus,.iletisim-alan textarea:focus{border-color:var(--seal)}
+.iletisim-alan textarea{min-height:110px;resize:vertical}
+.iletisim-alt{display:flex;justify-content:flex-end;margin-top:4px}
+.iletisim-alt .btn{font-size:16px;padding:13px 28px}
+.iletisim-onay{display:none;margin-top:14px;padding:12px 16px;border-radius:12px;background:var(--ok-soft);color:var(--ok);font-weight:600;font-size:14.5px;text-align:center}
+@media (max-width:560px){.iletisim{padding:22px 18px}.iletisim-alt .btn{width:100%;justify-content:center}}
 /* Kaydırdıkça açılma: yalnızca JS çalışırsa ve hareket azaltılmamışsa */
 .js-acilis .yol-adim .yol-kart,.js-acilis .yol-adim .yol-gorsel{opacity:0;transition:opacity .6s ease,transform .6s ease}
 .js-acilis .yol-adim .yol-kutu{opacity:0;transform:translateX(80px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
@@ -614,6 +629,26 @@ html,body{overflow-x:clip}
     <details><summary>Bilgilerim güvende mi?</summary><p>Hesap açmadan yaptığın testte bilgilerin yalnızca kendi tarayıcında kalır. Hesap açarsan bilgilerin yalnızca sana uygun destekleri bulmak ve formlarını doldurmak için kullanılır. Şifre gibi alanlara eklenti hiç dokunmaz.</p></details>
     <details><summary>Bilgiler ne kadar güncel?</summary><p>Destek listesi her hafta resmi kaynaklardan yeniden taranır. Son başvuru tarihi geçen destekler “kapandı” olarak işaretlenir, yeni çıkanlar listeye eklenir.</p></details>
   </section>
+  <section class="iletisim" id="iletisim" aria-labelledby="iletisim-baslik">
+    <div class="iletisim-ust">
+      <h2 id="iletisim-baslik">Sorunuzu bulamadınız mı? Bize ulaşın</h2>
+      <p>Merak ettiklerinizi veya önerilerinizi yazın, ekibimiz e-posta adresinize dönüş yapsın.</p>
+    </div>
+    <form class="iletisim-form" id="fonrota-iletisim-form">
+      <div class="iletisim-alan">
+        <label for="iletisim-eposta">E-posta adresiniz</label>
+        <input type="email" id="iletisim-eposta" name="eposta" placeholder="ornek@sirketiniz.com" required>
+      </div>
+      <div class="iletisim-alan">
+        <label for="iletisim-mesaj">Sorunuz</label>
+        <textarea id="iletisim-mesaj" name="mesaj" placeholder="Sormak istediğiniz konuyu veya destek önerinizi buraya yazabilirsiniz..." required></textarea>
+      </div>
+      <div class="iletisim-alt">
+        <button type="submit" class="btn seal">Gönder</button>
+      </div>
+    </form>
+    <div class="iletisim-onay" id="iletisim-onay">✓ Sorunuz alındı! En kısa sürede belirttiğiniz e-posta adresine dönüş yapacağız.</div>
+  </section>
 </div>
 </main>
 <footer class="site" id="footer"></footer>
@@ -720,6 +755,22 @@ html,body{overflow-x:clip}
     }).catch(function(){});
   }
   yukle();
+})();
+(function(){
+  var form=document.getElementById("fonrota-iletisim-form");
+  var onay=document.getElementById("iletisim-onay");
+  if(!form)return;
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var eposta=document.getElementById("iletisim-eposta").value.trim();
+    var mesaj=document.getElementById("iletisim-mesaj").value.trim();
+    var hedefMail="destek@fonrota.com";
+    var konu=encodeURIComponent("FonRota Destek Sorusu ("+eposta+")");
+    var icerik=encodeURIComponent("Gönderen E-posta: "+eposta+"\n\nSoru:\n"+mesaj);
+    onay.style.display="block";
+    form.reset();
+    window.location.href="mailto:"+hedefMail+"?subject="+konu+"&body="+icerik;
+  });
 })();
 </script>
 </body>
