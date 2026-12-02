@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hibe Hesaplayıcı – FonRota</title>
-<meta name="description" content="Yatırım tutarınızı seçerek başlangıçta cebinizden çıkacak nakdi, KDV yükünü ve hibenin kaçıncı ayda geri döneceğini anlık grafikle görün.">
+<meta name="description" content="Yatırım tutarınızı seçerek başlangıçta cebinizden çıkacak nakdi, KDV tutarını ve hibenin kaçıncı ayda geri döneceğini anlık grafikle görün.">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612021911">
+<link rel="stylesheet" href="assets/style.css?v=202612021941">
 <style>
 .hh-hero{text-align:center;padding:40px 0 24px}
 .hh-ust{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--seal-ink);margin:0 0 8px}
@@ -62,7 +62,7 @@
   <section class="hh-hero">
     <p class="hh-ust">Nakit Akışı Simülatörü</p>
     <h1>Hibe &amp; Yatırım Hesaplayıcı</h1>
-    <p>Devlet hibelerinin çoğu önce harcama yapılıp faturası sunulduktan sonra ödenir. Yatırım tutarını seçerek başlangıçta gereken nakdi, KDV yükünü ve hibenin ne zaman geri döneceğini görün.</p>
+    <p>Devlet hibelerinin çoğu önce harcama yapılıp faturası sunulduktan sonra ödenir. Yatırım tutarını seçerek başlangıçta gereken nakdi, KDV tutarını ve hibenin ne zaman geri döneceğini görün.</p>
   </section>
 
   <section class="hh-izgara" aria-label="Hibe hesaplayıcı">
@@ -75,7 +75,7 @@
           <span>Yatırım tutarı (KDV hariç)</span>
           <b id="val-yatirim">₺1.000.000</b>
         </div>
-        <input type="range" id="rng-yatirim" min="100000" max="5000000" step="50000" value="1000000">
+        <input type="range" aria-label="Yatırım tutarı (KDV hariç)" id="rng-yatirim" min="100000" max="5000000" step="50000" value="1000000">
         <div class="hh-sinir"><span>₺100.000</span><span>₺5.000.000</span></div>
       </div>
 
@@ -84,7 +84,7 @@
           <span>Hibe (destek) oranı</span>
           <b id="val-oran">%60</b>
         </div>
-        <input type="range" id="rng-oran" min="20" max="80" step="5" value="60">
+        <input type="range" aria-label="Hibe (destek) oranı" id="rng-oran" min="20" max="80" step="5" value="60">
         <div class="hh-sinir"><span>%20</span><span>%80</span></div>
       </div>
 
@@ -93,7 +93,7 @@
           <span>Hibenin geri ödeme süresi</span>
           <b id="val-ay">6. ay</b>
         </div>
-        <input type="range" id="rng-ay" min="2" max="12" step="1" value="6">
+        <input type="range" aria-label="Hibenin geri ödeme süresi (ay)" id="rng-ay" min="2" max="12" step="1" value="6">
         <div class="hh-sinir"><span>2. ay</span><span>12. ay</span></div>
       </div>
 
@@ -114,11 +114,11 @@
     <div class="hh-sag">
       <div class="hh-kartlar">
         <div class="hh-kart">
-          <small>Başlangıçta cebinden çıkacak nakit</small>
+          <small>Başlangıçta cebinizden çıkacak nakit</small>
           <b id="out-basta">₺1.200.000</b>
         </div>
         <div class="hh-kart kdv">
-          <small>KDV yükü (desteklenmeyen tutar)</small>
+          <small>KDV (hibe kapsamında değil)</small>
           <b id="out-kdv">₺200.000</b>
         </div>
         <div class="hh-kart hibe">
@@ -126,7 +126,7 @@
           <b id="out-hibe">₺600.000</b>
         </div>
         <div class="hh-kart">
-          <small>Hibe sonrası cebinden çıkan net tutar</small>
+          <small>Hibe sonrası cebinizden çıkan net tutar</small>
           <b id="out-net">₺600.000</b>
         </div>
       </div>
@@ -136,18 +136,18 @@
       <div class="hh-grafik" id="out-grafik"></div>
 
       <div class="hh-alt-cta">
-        <span>Bu bütçeye uygun aktif programları görmek ister misin?</span>
-        <a class="btn seal" href="bul.html">Uygun destekleri bul →</a>
+        <span>Bu bütçeye uygun aktif programları görmek ister misiniz?</span>
+        <a class="btn seal" href="bul.html">Uygunluk testine başla →</a>
       </div>
     </div>
   </section>
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612021911"></script>
-<script src="assets/prompts.js?v=202612021911"></script>
-<script src="assets/core.js?v=202612021911"></script>
-<script src="assets/pages.js?v=202612021911"></script>
+<script src="config.js?v=202612021941"></script>
+<script src="assets/prompts.js?v=202612021941"></script>
+<script src="assets/core.js?v=202612021941"></script>
+<script src="assets/pages.js?v=202612021941"></script>
 <script>
 (function(){
   var kdvOran = 20;
@@ -184,7 +184,8 @@
     document.getElementById("out-ozet").innerHTML =
       "<strong>" + tl(yatirim) + "</strong> tutarındaki yatırım için başlangıçta KDV dahil <strong>" + tl(basta) +
       "</strong> nakit gerekir. <strong>" + ay + ". ayda</strong> kurumdan <strong>" + tl(hibe) +
-      "</strong> hibe geri yattığında cebinizden çıkan net tutar <strong>" + tl(net) + "</strong> olur.";
+      "</strong> hibe geri yattığında cebinizden çıkan net tutar <strong>" + tl(net) + "</strong> olur." +
+      (kdv > 0 ? " KDV mükellefi bir şirketseniz bu " + tl(kdv) + " KDV’yi genellikle indirim konusu yapabilirsiniz; o durumda net maliyetiniz yaklaşık <strong>" + tl(Math.max(0, net - kdv)) + "</strong> olur." : "");
 
     var grafik = document.getElementById("out-grafik");
     if (window.DB && DB.ozChart) {

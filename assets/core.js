@@ -1,4 +1,4 @@
-/*! FonRota — © 2026 [Ad Soyad]. Tüm hakları saklıdır. İzinsiz kopyalanamaz ve dağıtılamaz. */
+/*! FonRota — © 2026 FonRota proje ekibi. Tüm hakları saklıdır. İzinsiz kopyalanamaz ve dağıtılamaz. */
 /* FonRota – çekirdek: yardımcılar, veri, hesap, uygunluk, yapay zekâ, PDF */
 (function () {
 const C = window.CONFIG || {};
@@ -18,19 +18,19 @@ const ILLER = ["Adana","Adıyaman","Afyonkarahisar","Ağrı","Aksaray","Amasya",
 const OLCEK = { mikro: "Mikro işletme", kucuk: "Küçük işletme", orta: "Orta büyüklükte işletme", buyuk: "Büyük işletme" };
 const SEKTOR = { imalat: "İmalat", tarim: "Tarım ve gıda", bilisim: "Yazılım ve bilişim", turizm: "Turizm", enerji: "Enerji", saglik: "Sağlık", ticaret: "Ticaret", hizmet: "Hizmet", insaat: "İnşaat", lojistik: "Lojistik", tumu: "Tüm sektörler" };
 const AMAC = { yatirim: "Makine ve yatırım", arge: "Ar-Ge ve inovasyon", dijital: "Dijitalleşme", ihracat: "İhracat ve yurt dışı", istihdam: "İstihdam ve eğitim", finansman: "Kredi ve finansman", vergi: "Vergi ve prim avantajı", yesil: "Enerji ve yeşil dönüşüm", kurulus: "Kuruluş ve büyüme", bolgesel: "Bölgesel hibeler" };
-const TUR = { hibe: "Hibe", kredi: "Kredi", vergi: "Vergi / prim avantajı" };
+const TUR = { hibe: "Hibe", kredi: "Kredi", vergi: "Vergi / prim avantajı", sigorta: "Sigorta / garanti" };
 const SIRKET = ["Şahıs şirketi", "Limited şirket", "Anonim şirket", "Kooperatif", "Diğer"];
 
 /* Profil alanları: etiket, tür, kayıtta sorulur mu */
 const ALANLAR = {
-  firmaUnvani: { e: "Firma ünvanı", k: true, ac: "organization", nerede: "Vergi levhanda ve ticaret sicil gazetende yazan tam ünvan (ör. “… Mobilya Sanayi ve Ticaret Ltd. Şti.”). Kısaltmadan, aynen yaz." },
-  vkn: { e: "Vergi kimlik no", k: true, ph: "10 haneli", nerede: "Vergi levhanın üst kısmında “Vergi Kimlik No” olarak yazar; şirketlerde 10 hanelidir. Şahıs işletmelerinde T.C. kimlik numaran vergi kimlik numarası yerine geçer." },
-  vergiDairesi: { e: "Vergi dairesi", k: true, nerede: "Vergi levhanda, bağlı olduğun vergi dairesinin adı yazar. Levhan elinde yoksa Gelir İdaresi’nin internet vergi dairesinden indirebilir ya da muhasebecinden isteyebilirsin." },
-  sirketTuru: { e: "Şirket türü", k: true, sec: SIRKET, nerede: "Ünvanın sonundan anlaşılır: “Ltd. Şti.” limited, “A.Ş.” anonim şirkettir. Ünvanında bunlar yoksa genellikle şahıs işletmesidir. Ticaret sicil gazetende de yazar." },
-  kurulusYili: { e: "Kuruluş yılı", k: true, t: "number", nerede: "Şirketin kurulduğu yıl. Ticaret sicil gazetende tescil tarihi, vergi levhanda “işe başlama tarihi” olarak görebilirsin." },
-  naceKodu: { e: "NACE kodu", k: true, ph: "ör. 31.00.01", nerede: "Vergi levhanda faaliyet kodu olarak 6 haneli yazar (ör. 31.00.01). İlk 4 hane (31.00) faaliyet sınıfını gösterir; formda kaç haneli istendiyse onu yaz. Bilmiyorsan aşağıdaki “NACE kodumu bul” ile işine yakın kodları görebilirsin; kesin kodun vergi levhandakidir." },
-  calisan: { e: "Çalışan sayısı", k: true, t: "number", nerede: "SGK’ya bildirdiğin sigortalı çalışan sayısı. Muhasebecin veya SGK işveren sistemindeki aylık bildirgelerden öğrenebilirsin. KOBİ hesabında yıllık ortalama çalışan sayısı esas alınır." },
-  ciro: { e: "Yıllık net satış (TL)", k: true, t: "number", nerede: "Son kapanan yılın gelir tablosundaki “net satışlar” tutarı. Yıllık gelir veya kurumlar vergisi beyannamende yer alır; muhasebecin hemen söyleyebilir." },
+  firmaUnvani: { e: "Firma ünvanı", k: true, ac: "organization", nerede: "Vergi levhanızda ve ticaret sicil gazetenizde yazan tam ünvan (ör. “… Mobilya Sanayi ve Ticaret Ltd. Şti.”). Kısaltmadan, aynen yazın." },
+  vkn: { e: "Vergi kimlik no", k: true, ph: "10 haneli", nerede: "Vergi levhanızın üst kısmında “Vergi Kimlik No” olarak yazar; şirketlerde 10 hanelidir. Şahıs işletmelerinde T.C. kimlik numaranız vergi kimlik numarası yerine geçer." },
+  vergiDairesi: { e: "Vergi dairesi", k: true, nerede: "Vergi levhanızda, bağlı olduğunuz vergi dairesinin adı yazar. Levhanız elinizde yoksa Gelir İdaresi’nin internet vergi dairesinden indirebilir ya da muhasebecinizden isteyebilirsiniz." },
+  sirketTuru: { e: "Şirket türü", k: true, sec: SIRKET, nerede: "Ünvanınızın sonundan anlaşılır: “Ltd. Şti.” limited, “A.Ş.” anonim şirkettir. Ünvanınızda bunlar yoksa genellikle şahıs işletmesidir. Ticaret sicil gazetenizde de yazar." },
+  kurulusYili: { e: "Kuruluş yılı", k: true, t: "number", nerede: "Şirketin kurulduğu yıl. Ticaret sicil gazetenizde tescil tarihi, vergi levhanızda “işe başlama tarihi” olarak görebilirsiniz." },
+  naceKodu: { e: "NACE kodu", k: true, ph: "ör. 31.00.01", nerede: "Vergi levhanızda faaliyet kodu olarak 6 haneli yazar (ör. 31.00.01). İlk 4 hane (31.00) faaliyet sınıfını gösterir; formda kaç haneli istendiyse onu yazın. Bilmiyorsanız aşağıdaki “NACE kodumu bul” ile işinize yakın kodları görebilirsiniz; kesin kodunuz vergi levhanızdakidir." },
+  calisan: { e: "Çalışan sayısı", k: true, t: "number", nerede: "SGK’ya bildirdiğiniz sigortalı çalışan sayısı. Muhasebeciniz veya SGK işveren sistemindeki aylık bildirgelerden öğrenebilirsiniz. KOBİ hesabında yıllık ortalama çalışan sayısı esas alınır." },
+  ciro: { e: "Yıllık net satış (TL)", k: true, t: "number", nerede: "Son kapanan yılın gelir tablosundaki “net satışlar” tutarı. Yıllık gelir veya kurumlar vergisi beyannamenizde yer alır; muhasebeciniz hemen söyleyebilir." },
   yetkili: { e: "Yetkili adı soyadı", k: true, ac: "name", nerede: "Şirket adına imza atmaya yetkili kişi. Kimin yetkili olduğu imza sirkülerinde yazar; şahıs işletmesinde işletme sahibidir." },
   telefon: { e: "Telefon", k: true, t: "tel", ac: "tel" },
   eposta: { e: "E-posta", k: true, t: "email", ac: "email" },
@@ -131,10 +131,10 @@ function misafirSartlari() {
   const o = {}; try { Object.keys(localStorage).filter(k => k.startsWith("db.sart:")).forEach(k => { o[k.slice(8)] = JSON.parse(localStorage.getItem(k)); }); } catch {}
   return o;
 }
-const sbHata = m => /not authorized|sending|confirmation email/i.test(m) ? "Onay e-postası gönderilemedi, bu yüzden hesap şu an açılamıyor. Biraz sonra tekrar dene."
-  : /rate limit|too many/i.test(m) ? "Çok fazla deneme yapıldı. Birkaç dakika sonra tekrar dene."
+const sbHata = m => /not authorized|sending|confirmation email/i.test(m) ? "Onay e-postası gönderilemedi, bu yüzden hesap şu an açılamıyor. Biraz sonra tekrar deneyin."
+  : /rate limit|too many/i.test(m) ? "Çok fazla deneme yapıldı. Birkaç dakika sonra tekrar deneyin."
   : /invalid.*email|email.*invalid/i.test(m) ? "Bu e-posta adresi geçerli görünmüyor."
-  : /network|fetch/i.test(m) ? "Sunucuya bağlanılamadı. İnternet bağlantını kontrol et." : m;
+  : /network|fetch/i.test(m) ? "Sunucuya bağlanılamadı. İnternet bağlantınızı kontrol edin." : m;
 const Store = {
   demo: !C.SUPABASE_URL,
   _pr: null,  // sayfa içi profil önbelleği (aynı sayfada tekrar tekrar sunucuya gitmemek için; tarayıcıya yazılmaz)
@@ -145,12 +145,12 @@ const Store = {
   },
   async signUp({ email, password, ad, profil }) {
     const s = await supa();
-    if (!s) { const accounts = LS.get("accounts", {}); if (accounts[email]) throw new Error("Bu e-posta ile zaten bir hesap var. Giriş yap."); accounts[email] = { ad, password }; LS.set("accounts", accounts); LS.set("user", { email, ad, ...(yonetici(email) ? { rol: "admin" } : {}) }); await this.saveProfile(profil); return; }
+    if (!s) { const accounts = LS.get("accounts", {}); if (accounts[email]) throw new Error("Bu e-posta ile zaten bir hesap var. Giriş yapın."); accounts[email] = { ad, password }; LS.set("accounts", accounts); LS.set("user", { email, ad, ...(yonetici(email) ? { rol: "admin" } : {}) }); await this.saveProfile(profil); return; }
     const p = { ...profil }; const c = classify(num(p.calisan), num(p.ciro), num(p.bilanco)); if (c) { p.olcek = c.olcek; p.olcekAdi = OLCEK[c.olcek]; }
     // Profil, kayıtla birlikte gönderilir; veritabanındaki tetikleyici hesabı ve profili birlikte kaydeder.
     const { data, error } = await s.auth.signUp({ email, password, options: { data: { ad, full_name: ad, display_name: ad, profil: p }, emailRedirectTo: location.origin + location.pathname.replace(/[^/]*$/, "") + "hesap.html" } });
-    if (error) throw new Error(/registered|exists/i.test(error.message) ? "Bu e-posta ile zaten bir hesap var. Giriş yap." : /password/i.test(error.message) ? "Şifre çok zayıf. Daha uzun bir şifre seç." : sbHata(error.message));
-    if (data.user && !(data.user.identities || []).length) throw new Error("Bu e-posta ile zaten bir hesap var. Giriş yap.");
+    if (error) throw new Error(/registered|exists/i.test(error.message) ? "Bu e-posta ile zaten bir hesap var. Giriş yapın." : /password/i.test(error.message) ? "Şifre çok zayıf. Daha uzun bir şifre seçin." : sbHata(error.message));
+    if (data.user && !(data.user.identities || []).length) throw new Error("Bu e-posta ile zaten bir hesap var. Giriş yapın.");
     if (!data.session) { yerelHesapVerisiniSil(false); return { onayGerekli: true }; }
     this._pr = null; await this.saveProfile({ ...p, sartlar: { ...misafirSartlari(), ...(p.sartlar || {}) } }, true); yerelHesapVerisiniSil(false);
   },
@@ -165,7 +165,7 @@ const Store = {
     const misafir = LS.get("profile"), mSart = misafirSartlari();  // giriş öncesi hesapsız yapılan test ve cevaplar
     this._pr = null;
     const { error } = await s.auth.signInWithPassword({ email, password });
-    if (error) throw new Error(/confirm/i.test(error.message) ? "Önce e-postana gelen onay bağlantısına tıkla." : /invalid|credentials/i.test(error.message) ? "E-posta veya şifre hatalı." : sbHata(error.message));
+    if (error) throw new Error(/confirm/i.test(error.message) ? "Önce e-postanıza gelen onay bağlantısına tıklayın." : /invalid|credentials/i.test(error.message) ? "E-posta veya şifre hatalı." : sbHata(error.message));
     // Hesapta henüz profil yoksa misafirken doldurulan test bilgileri hesaba aktarılır; sonra tarayıcıdan silinir.
     const pr = await this.profile();
     if ((!pr || !pr.olcek) && misafir && misafir.olcek) await this.saveProfile(misafir, true);
@@ -174,6 +174,17 @@ const Store = {
     yerelHesapVerisiniSil(false);
   },
   async testProfiliYukle() { return this.saveProfile(TEST_PROFIL, true); },
+  // Şifre sıfırlama: Supabase bağlantı gönderir; bağlantı hesap.html?sekme=yeni-sifre adresine oturum açık döner
+  async sifreSifirla(email) {
+    const s = await supa(); if (!s) throw new Error("Demo modunda şifre sıfırlama yok.");
+    const { error } = await s.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname.replace(/[^/]*$/, "") + "hesap.html?sekme=yeni-sifre" });
+    if (error) throw new Error(/rate|seconds/i.test(error.message) ? "Çok sık deneme yapıldı. Bir dakika sonra tekrar deneyin." : "Bağlantı gönderilemedi. Biraz sonra tekrar deneyin.");
+  },
+  async sifreDegistir(password) {
+    const s = await supa(); if (!s) throw new Error("Demo modunda şifre değiştirilemez.");
+    const { error } = await s.auth.updateUser({ password });
+    if (error) throw new Error(/session|jwt|auth/i.test(error.message) ? "Bağlantının süresi dolmuş. Yeniden şifre sıfırlama isteyin." : /same|different/i.test(error.message) ? "Yeni şifre eskisiyle aynı olamaz." : "Şifre değiştirilemedi.");
+  },
   async signOut() { const s = await supa(); this._pr = null; if (s) { await s.auth.signOut(); yerelHesapVerisiniSil(); } else LS.del("user"); },
   async profile() {
     const s = await supa(); const u = s && await this.user();
@@ -228,7 +239,7 @@ function classify(calisan, ciro, bilanco) {
   const l = L[i];
   const neden = i === byEmp
     ? `${l.calisan} kişiden az çalışan` + (mali.length ? ` ve ${short(l.mali)} altında yıllık net satış veya bilanço` : "") + " olduğu için."
-    : `Çalışan sayısına göre ${low(OLCEK[L[byEmp].olcek])} olurdun, ancak ciro ve bilanço ${short(L[byEmp].mali)} sınırını aştığı için bir üst sınıftasın.`;
+    : `Çalışan sayısına göre ${low(OLCEK[L[byEmp].olcek])} olurdunuz, ancak ciro ve bilanço ${short(L[byEmp].mali)} sınırını aştığı için bir üst sınıftasınız.`;
   return { olcek: l.olcek, neden };
 }
 
@@ -236,13 +247,13 @@ function classify(calisan, ciro, bilanco) {
 /* ---------- Terim sözlüğü (resmi metinlerdeki terimlerin üzerine gelince açıklama) ---------- */
 const SOZLUK = {
   "KOBİ": "Küçük ve orta büyüklükteki işletme. Bu sitede güncel yönetmeliğe göre: 250 kişiden az çalışanı olan ve yıllık net satışı veya bilançosu 1 milyar TL’yi aşmayan işletmeler.",
-  "hibe": "Geri ödenmeyen destek. Genellikle harcamayı önce sen yaparsın, kurum desteklenen kısmı sonra öder.",
-  "geri ödemeli": "Faizsiz veya düşük faizli kredi gibi çalışan destek: kurumdan gelen tutarı belirli bir süre sonra geri ödersin.",
+  "hibe": "Geri ödenmeyen destek. Genellikle harcamayı önce siz yaparsınız, kurum desteklenen kısmı sonra öder.",
+  "geri ödemeli": "Faizsiz veya düşük faizli kredi gibi çalışan destek: kurumdan gelen tutarı belirli bir süre sonra geri ödersiniz.",
   "geri ödemesiz": "Geri ödenmeyen destek (hibe).",
   "destek oranı": "Uygun harcamaların yüzde kaçının kurum tarafından karşılandığı.",
   "üst limit": "Bir başvuruda veya bir gider kaleminde alınabilecek en yüksek destek tutarı.",
-  "öz katkı": "Proje bütçesinin destek dışında kalan ve senin karşılaman gereken kısmı.",
-  "eş finansman": "Proje bütçesinin destek dışında kalan ve senin karşılaman gereken kısmı.",
+  "öz katkı": "Proje bütçesinin destek dışında kalan ve sizin karşılamanız gereken kısmı.",
+  "eş finansman": "Proje bütçesinin destek dışında kalan ve sizin karşılamanız gereken kısmı.",
   "işbirliği kuruluş": "TİM, TOBB, ihracatçı birlikleri, ticaret ve sanayi odaları, OSB’ler, teknoparklar gibi kuruluşlar. Bazı desteklere yalnızca bunlar başvurabilir.",
   "ihracatçı birliği": "Aynı sektördeki ihracatçıların üye olduğu, Türkiye İhracatçılar Meclisi’ne (TİM) bağlı birlik.",
   "ÇKS": "Çiftçi Kayıt Sistemi: tarım desteklerinden yararlanmak için çiftçilerin kayıtlı olması gereken sistem.",
@@ -305,7 +316,7 @@ function profilDoluluk(p) {
    kalkınma ajansları KAYS başvuru rehberleri, Çiftçi Kayıt Sistemi Yönetmeliği. Yalnızca resmi kaynaklarda doğrulanan genel bilgiler. */
 const ON_KOSUL = {
   kobi: { ad: "KOSGEB kaydı ve güncel KOBİ Bilgi Beyannamesi",
-    nasil: "e-Devlet şifrenle KOSGEB e-Hizmetler / KOBİ Bilgi Sistemi’ne gir, işletmeni kaydet ve KOBİ Bilgi Beyannamesi’ni doldur. Kayıtlı işletmeler beyannameyi her mali yıl kapandıktan sonra bir önceki yılın kesinleşmiş bilgileriyle günceller. Onaylanmış bir beyannameyi değiştirmek için bağlı olduğun KOSGEB müdürlüğüne başvurman gerekebilir.",
+    nasil: "e-Devlet şifrenizle KOSGEB e-Hizmetler / KOBİ Bilgi Sistemi’ne girin, işletmenizi kaydedin ve KOBİ Bilgi Beyannamesi’ni doldurun. Kayıtlı işletmeler beyannameyi her mali yıl kapandıktan sonra bir önceki yılın kesinleşmiş bilgileriyle günceller. Onaylanmış bir beyannameyi değiştirmek için bağlı olduğunuz KOSGEB müdürlüğüne başvurman gerekebilir.",
     link: "https://www.kosgeb.gov.tr" },
   dys: { ad: "Ticaret Bakanlığı Destek Yönetim Sistemi (DYS) kaydı ve ihracatçı birliği üyeliği",
     nasil: "Ticaret Bakanlığı’nın ihracat desteklerine başvurular Destek Yönetim Sistemi (DYS) üzerinden yapılır ve yararlanıcıların DYS’ye kayıt olması zorunludur. Desteklerin çoğunda bir ihracatçı birliğine üye olmak da gerekir; şart desteğin genelgesine göre değişir.",
@@ -319,7 +330,7 @@ const ON_KOSUL = {
     nasil: "İlk kayıt arazinin bulunduğu ilçe tarım ve orman müdürlüğüne (arazi merkez ilçedeyse il müdürlüğüne) yapılır; kayıt yenileme e-Devlet üzerinden de yapılabilir. Başvuru dönemleri her yıl Bakanlıkça duyurulur.",
     link: "https://www.tarimorman.gov.tr" },
   banka: { ad: "Aracı banka ile görüşme",
-    nasil: "Bu kredi aracı bankalar üzerinden kullandırılır; başvuruyu çalıştığın bankaya yaparsın. Banka kendi kredi değerlendirmesini ve teminat şartlarını uygular." }
+    nasil: "Bu kredi aracı bankalar üzerinden kullandırılır; başvuruyu çalıştığınız bankaya yaparsınız. Banka kendi kredi değerlendirmesini ve teminat şartlarını uygular." }
 };
 function onKosullar(x) {
   const metin = low([x.ad, x.kurum, ...(x.resmi?.bolumler || []).map(b => b.metin), x.sayfa?.metin || ""].join(" "));
@@ -456,7 +467,7 @@ function kontrolNotlari(x, p) {
   const t = kimMetni(x), n = [];
   if (!p || !t && !K_KURUM_AD.test(x.ad)) return n;
   if (p.isletmeTipi !== "kamu" && (K_KURUM_AD.test(x.ad) || K_KURUM.test(t) && !K_FIRMA.test(t)))
-    n.push("Bu çağrı üniversite, kamu kurumu veya uygulayıcı kuruluşlara yönelik görünüyor; şirketlerin başvurup başvuramayacağını resmi metinden kontrol et.");
+    n.push("Bu çağrı üniversite, kamu kurumu veya uygulayıcı kuruluşlara yönelik görünüyor; şirketlerin başvurup başvuramayacağını resmi metinden kontrol edin.");
   if (K_ARASTIRMACI.test(t)) n.push("Başvuru proje ekibi (yürütücü ve araştırmacılar) üzerinden yapılıyor: " + cumleBul(t, K_ARASTIRMACI));
   if (K_ESIK.test(t)) n.push("Yüksek bir alt sınır var: " + cumleBul(t, K_ESIK));
   if (K_YAS.test(t)) n.push("Yaş şartı var: " + cumleBul(t, K_YAS));
@@ -475,14 +486,14 @@ function check(x, p) {
   if (x._uretim && p.sektorler && p.sektorler.length) {
     const uretici = p.sektorler.some(s => URETEN_SEKTOR.includes(s));
     // Metin üreticilerin yanında ihracatçıları da sayıyorsa (ör. "ihracatçılar ve imalatçılar") emin değiliz: eleme, kontrol ettir
-    if (!uretici && /ihracatçı/i.test(kimMetni(x))) r.push({ hard: false, kontrol: true, ok: false, t: "Metin üretici/imalatçı işletmeleri ve ihracatçıları sayıyor; senin faaliyetinin kapsama girip girmediğini resmi metinden kontrol et." });
+    if (!uretici && /ihracatçı/i.test(kimMetni(x))) r.push({ hard: false, kontrol: true, ok: false, t: "Metin üretici/imalatçı işletmeleri ve ihracatçıları sayıyor; sizin faaliyetinizin kapsama girip girmediğini resmi metinden kontrol edin." });
     else r.push({ hard: true, kitle: true, ok: uretici, t: "Faaliyet: mal veya ürün üreten işletmeler (imalat, tarım, enerji, yazılım)" });
   }
   if (x.firma_yasi_max && num(p.kurulusYili)) r.push({ hard: true, ok: yil - num(p.kurulusYili) <= x.firma_yasi_max, t: `İşletmenin en fazla ${x.firma_yasi_max} yıllık olması` });
   if (x.ihracat_gerekli) r.push({ hard: false, ok: !!p.ihracat, t: "İhracat yapıyor olmak" });
   if (p.isletmeTipi && kitleMetni(x)) {
     const uyar = kitleUyar(x, p), calisanYok = !String(p.calisan ?? "").trim();
-    if (!uyar && calisanYok && (hedefKitle(x) || new Set()).has("isveren")) r.push({ hard: false, kontrol: true, ok: false, t: "Sigortalı çalışanı olan işverenlere yönelik; çalışan sayını girmediğin için kontrol et." });
+    if (!uyar && calisanYok && (hedefKitle(x) || new Set()).has("isveren")) r.push({ hard: false, kontrol: true, ok: false, t: "Sigortalı çalışanı olan işverenlere yönelik; çalışan sayınızı girmediğiniz için kontrol edin." });
     else r.push({ hard: true, ok: uyar, kitle: true, t: "Kimler başvurabilir: " + kitleMetni(x) });
   }
   if (p.borcYok === false) r.push({ hard: false, ok: false, t: "Vergi ve SGK borcu olmaması (çoğu destekte şart)" });
@@ -643,10 +654,10 @@ async function infoPdf(x, values, p) {
   const yer = bolum("Başvuru yeri"), donem = bolum("Başvuru dönemi");
   await writePdf(doc, f, [
     { h1: x.ad }, { small: `${x.kurum} · Hazırlanma tarihi ${today()} · FonRota başvuru hazırlık formu` },
-    { small: "Bu belge kurumun resmi başvuru formu değildir. Başvuruyu hazırlaman ve kurumun sisteminde istenen bilgileri hızlıca doldurman için bilgilerinle hazırlandı." },
+    { small: "Bu belge kurumun resmi başvuru formu değildir. Başvuruyu hazırlamanız ve kurumun sisteminde istenen bilgileri hızlıca doldurmanız için bilgilerinizle hazırlandı." },
     { h2: "1. Başvuru sahibi ve firma bilgileri" }, { kv: x.alanlar.map(k => [ALANLAR[k]?.e || k, ["ciro", "projeButcesi", "talepTutari"].includes(k) && num(values[k]) != null ? tl(num(values[k])) : values[k]]) },
     ...(eksik.length ? [{ small: "Boş alanlar: " + eksik.map(k => ALANLAR[k]?.e || k).join(", ") }] : []),
-    ...(sartlar.length ? [{ h2: "2. Kimler yararlanabilir? (resmi metin) ve cevapların" }, { ul: sartlar }, { small: "Maddeler Sanayi ve Teknoloji Bakanlığı Destekler Platformu’ndaki özet bilgi formundan değiştirilmeden alındı. Bu maddeler çoğunlukla alternatif başvuru sahibi türleridir; birine uymak yeterlidir, açıkça zorunluluk bildiren maddeler ise mutlaka karşılanmalıdır. Cevaplar senin işaretlemelerindir." }]
+    ...(sartlar.length ? [{ h2: "2. Kimler yararlanabilir? (resmi metin) ve cevaplarınız" }, { ul: sartlar }, { small: "Maddeler Sanayi ve Teknoloji Bakanlığı Destekler Platformu’ndaki özet bilgi formundan değiştirilmeden alındı. Bu maddeler çoğunlukla alternatif başvuru sahibi türleridir; birine uymak yeterlidir, açıkça zorunluluk bildiren maddeler ise mutlaka karşılanmalıdır. Cevaplar sizin işaretlemelerinizdir." }]
       : x.kosullar?.length ? [{ h2: "2. Koşullar" }, { ul: x.kosullar }] : []),
     ...(onKosullar(x).length ? [{ h2: "Başvurmadan önce hazır olması gerekenler" }, { ul: onKosullar(x).map(id => `${(values.hazirlik || p?.hazirlik || {})[id] ? "[Hazır]" : "[Eksik]"}  ${ON_KOSUL[id].ad}: ${ON_KOSUL[id].nasil}`) }] : []),
     ...(donem ? [{ h2: "3. Başvuru dönemi" }, { p: donem }] : []),
@@ -657,7 +668,7 @@ async function infoPdf(x, values, p) {
     ...((x.belgeler || []).length ? [{ h2: "Bu destek için hazırlanacak belgeler" }, { ul: x.belgeler }] : []),
     ...(resmiBelge.length ? [{ h2: "Resmi belgeler (çağrı metni, genelge, özet form)" }, { ul: resmiBelge }] : []),
     ...(x.sayfa?.metin ? [{ h2: "Kurumun sayfasından" }, { p: x.sayfa.metin }, { small: "Kaynak: " + x.sayfa.url }] : []),
-    { small: "Güncel koşulları ve son başvuru tarihini kurumun resmi sayfasından kontrol et. FonRota kamu kurumlarıyla resmi bağı olmayan bağımsız bir bilgilendirme platformudur." }
+    { small: "Güncel koşulları ve son başvuru tarihini kurumun resmi sayfasından kontrol edin. FonRota kamu kurumlarıyla resmi bağı olmayan bağımsız bir bilgilendirme platformudur." }
   ], x.ad);
   return doc.save();
 }
@@ -687,11 +698,11 @@ function ozChart({ hibe, oz, kdv, ay }) {
   const yv = v => cy0 + 8 + (v / lo) * (CH - 30);
   let cols = "";
   for (let m = 0; m < n; m++) { const v = m < ay ? lo : lo + hibe; const y = yv(0), h = yv(v) - y;
-    cols += `<rect x="${m * cw + 3}" y="${y}" width="${cw - 6}" height="${Math.max(1, h)}" rx="3" fill="${m < ay ? "var(--no)" : "var(--seal)"}" opacity="${m < ay ? .75 : .9}"><title>${m}. ay: cebinden çıkmış ${tl(Math.round(-v))}</title></rect><text x="${m * cw + cw / 2}" y="${cy0 + CH + 4}" font-size="11" text-anchor="middle" fill="var(--muted)">${m === 0 ? "Başlangıç" : m + ". ay"}</text>`; }
+    cols += `<rect x="${m * cw + 3}" y="${y}" width="${cw - 6}" height="${Math.max(1, h)}" rx="3" fill="${m < ay ? "var(--no)" : "var(--seal)"}" opacity="${m < ay ? .75 : .9}"><title>${m}. ay: cebinizden çıkmış ${tl(Math.round(-v))}</title></rect><text x="${m * cw + cw / 2}" y="${cy0 + CH + 4}" font-size="11" text-anchor="middle" fill="var(--muted)">${m === 0 ? "Başlangıç" : m + ". ay"}</text>`; }
   const lab = (m, v, c) => `<text x="${m * cw + cw / 2}" y="${yv(0) + 18}" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">${short(Math.round(-v)).replace(" milyon", " mn")}</text>`;
   cols += lab(0, lo) + (ay < n ? lab(ay, lo + hibe) : "");
-  const ok = `<text x="0" y="${top + 50}" font-size="11.5" fill="var(--muted)">Aylara göre cebinden çıkan para</text><text x="${ay * cw + 4}" y="${cy0 - 4}" font-size="11.5" font-weight="700" fill="var(--ok)">↑ hibe geldi</text>`;
-  return `<svg width="100%" viewBox="0 0 ${W} ${cy0 + CH + 12}" role="img" aria-label="Bütçenin hibe, öz kaynak ve KDV dağılımı ve aylara göre cebinden çıkan tutar"><g>${bar}</g>${leg}<line x1="0" x2="${W}" y1="${yv(0)}" y2="${yv(0)}" stroke="var(--line)"/>${cols}${ok}</svg>`;
+  const ok = `<text x="0" y="${top + 50}" font-size="11.5" fill="var(--muted)">Aylara göre cebinizden çıkan para</text><text x="${ay * cw + 4}" y="${cy0 - 4}" font-size="11.5" font-weight="700" fill="var(--ok)">↑ hibe geldi</text>`;
+  return `<svg width="100%" viewBox="0 0 ${W} ${cy0 + CH + 12}" role="img" aria-label="Bütçenin hibe, öz kaynak ve KDV dağılımı ve aylara göre cebinizden çıkan tutar"><g>${bar}</g>${leg}<line x1="0" x2="${W}" y1="${yv(0)}" y2="${yv(0)}" stroke="var(--line)"/>${cols}${ok}</svg>`;
 }
 
 /* ---------- Bildirimler: yeni ve uygun destekleri bul ---------- */
@@ -707,14 +718,14 @@ async function checkNew() {
     LS.set("notifs", notifs); LS.set("seen", [...seen, ...yeni]);
     if (p.bildirimAnlik && "Notification" in window && Notification.permission === "granted") {
       const x = d.destekler.find(z => z.id === yeni[0]);
-      try { new Notification("Sana uygun yeni destek", { body: x.ad + (yeni.length > 1 ? ` ve ${yeni.length - 1} destek daha` : "") }); } catch {}
+      try { new Notification("Size uygun yeni destek", { body: x.ad + (yeni.length > 1 ? ` ve ${yeni.length - 1} destek daha` : "") }); } catch {}
     }
   }
   return notifs.filter(n => !n.read).length;
 }
 async function enablePush() {
-  if (!("Notification" in window)) { toast("Tarayıcın bildirimleri desteklemiyor."); return false; }
-  const perm = await Notification.requestPermission(); if (perm !== "granted") { toast("Bildirim izni verilmedi. Tarayıcı ayarlarından açabilirsin."); return false; }
+  if (!("Notification" in window)) { toast("Tarayıcınız bildirimleri desteklemiyor."); return false; }
+  const perm = await Notification.requestPermission(); if (perm !== "granted") { toast("Bildirim izni verilmedi. Tarayıcı ayarlarından açabilirsiniz."); return false; }
   const s = await supa();
   if (s && C.VAPID_PUBLIC_KEY && "serviceWorker" in navigator) {
     const reg = await navigator.serviceWorker.register("sw.js");

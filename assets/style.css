@@ -498,3 +498,34 @@ footer.site .alt-baglanti a{font-weight:600;color:var(--seal-ink)}
 
 /* "Kontrol et": sistemin emin olamadığı şart; destek elenmez */
 .t-kontrol{background:var(--seal-soft);color:var(--seal-ink);border:1px dashed var(--seal)}
+
+/* Telefon menüsü: 900 pikselden dar ekranlarda menü düğmesi ve açılır liste */
+.menu-btn{display:none;width:42px;height:38px;margin-left:4px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);cursor:pointer;place-items:center;padding:0}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:18px;height:2px;border-radius:2px;background:currentColor;position:relative;transition:transform .2s,background .2s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+.mobil-menu{border-top:1px solid var(--line);background:var(--bg);box-shadow:0 18px 30px -24px rgba(18,52,59,.5)}
+.top .mobil-menu .wrap{display:grid;height:auto;gap:2px;padding-block:10px 14px;justify-content:stretch}
+.mobil-menu a{display:block;padding:12px 10px;border-radius:10px;text-decoration:none;font-weight:600;font-size:16px;color:var(--ink)}
+.mobil-menu a:hover{background:var(--soft)}
+.mobil-menu a[aria-current="page"]{background:var(--soft);box-shadow:inset 3px 0 0 var(--seal)}
+@media (max-width:900px){.menu-btn{display:grid}}
+@media (min-width:901px){.mobil-menu{display:none!important}}
+
+/* Gizlilik / KVKK metni */
+.belge-metin{padding-block:28px 48px}
+.belge-metin h1{font-size:clamp(28px,4vw,40px);margin:6px 0 12px}
+.belge-metin h2{font-size:21px;margin:30px 0 8px}
+.belge-metin p,.belge-metin li{line-height:1.6}
+.belge-metin ul{padding-left:22px}
+.belge-metin li{margin:6px 0}
+.onay-kutu{margin-top:18px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.onay-kutu .check{align-items:flex-start;line-height:1.45}
+.sifre-unut{display:inline-block;margin:-4px 0 14px;font-size:14px;font-weight:600;color:var(--ink)}
+
+/* Çok dar telefonlarda üst çubuk taşmasın: "Giriş yap" menüye geçer */
+@media (max-width:420px){.nav .hide-xs{display:none}.nav .lang{margin-left:2px;padding:6px 8px}}
+.copy-list .muted{color:var(--muted);font-weight:400;font-size:14px}

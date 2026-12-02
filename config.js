@@ -6,7 +6,7 @@ window.CONFIG = {
   SITE_URL: "https://tqr6dy7y9f-source.github.io/fonrota/",
   // Sitenin sahibi: telif notlarında, sayfa üst bilgisinde (görünmez) ve indirilen PDF'lerin dosya bilgilerinde kullanılır.
   // Değiştirince "python tools/imza.py" çalıştırın; HTML sayfalarındaki görünmez telif bilgisi de güncellenir.
-  SAHIP: "[Ad Soyad]",
+  SAHIP: "",
   // Supabase (hesaplar, kayıtlı başvurular, bildirimler) – supabase.com > Project Settings > API
   // Hesaplar ve profiller Supabase'de tutulur; tarayıcıda yalnızca oturum anahtarı kalır.
   // Supabase'i durdurursan iki değeri boş bırak (""): site "demo modunda" çalışır, hesaplar ziyaretçinin tarayıcısında saklanır.

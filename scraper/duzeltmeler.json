@@ -126,5 +126,19 @@
   "alanlar": {
    "son_basvuru": "2026-12-22"
   }
+ },
+ {
+  "id": "eximbank-bd2fdf4a",
+  "neden": "Spesifik İhracat Kredi Sigortası bir kredi değil, alacak sigortası ürünü.",
+  "alanlar": {
+   "tur": "sigorta"
+  }
+ },
+ {
+  "id": "yd-0a207d3a",
+  "neden": "Program geri ödemesiz (iş kurma) ve geri ödemeli (iş geliştirme) bileşenler içeriyor.",
+  "alanlar": {
+   "tur_metin": "Hibe ve geri ödemeli destek"
+  }
  }
 ]

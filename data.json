@@ -247,7 +247,8 @@
     ],
     "belgeler": [],
     "metin_kaynagi": "platform-kaydi"
-   }
+   },
+   "tur_metin": "Hibe ve geri ödemeli destek"
   },
   {
    "id": "yd-0f2ffa7d",
@@ -2242,7 +2243,7 @@
    "ad": "Spesifik İhracat Kredi Sigortası",
    "kurum": "Türk Eximbank",
    "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alacak-sigortasi/orta-ve-uzun-vadeli-alacak-sigortasi/spesifik-ihracat-kredi-sigortasi",
-   "tur": "kredi",
+   "tur": "sigorta",
    "ust_limit": null,
    "destek_orani": null,
    "oran_metin": null,
