@@ -266,7 +266,7 @@ html,body{overflow-x:clip}
 /* İlk ekran tam ekranı doldursun: bir sonraki bölüm yarım görünmesin */
 .hero-asagi{display:none}
 @media (min-width:821px) and (min-height:620px){
-  .hero2{min-height:calc(100svh - var(--ust,69px));box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;position:relative;padding-bottom:64px}
+  .hero2{min-height:calc(100svh - var(--ust,69px));box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-start;position:relative;padding-top:0;padding-bottom:64px}
   .hero-asagi{display:inline-flex;flex-direction:column;align-items:center;gap:2px;position:absolute;left:50%;bottom:10px;transform:translateX(-50%);color:var(--muted);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
   .hero-asagi:hover{color:var(--ink)}
   .hero-asagi svg{width:22px;height:22px;animation:asagi 2s ease-in-out infinite}
