@@ -216,7 +216,7 @@ async function naceListele(kutu) {
 const formValues = form => Object.fromEntries([...new FormData(form).entries()].map(([k, v]) => [k, typeof v === "string" ? v.trim() : v]));
 
 /* ---------- Tanıtım videosu (60 sn, kendi kendine oynayan animasyon) ---------- */
-function player(el, { autoplay = false } = {}) {
+function player(el, { autoplay = false, dongu = false } = {}) {
   const tabs = ["KOSGEB", "TÜBİTAK", "Kalkınma ajansı", "Ticaret Bakanlığı", "TKDK", "SGK teşvikleri", "Eximbank", "Sanayi Bakanlığı", "KGF", "İŞKUR", "AB fonları", "Teşvik belgesi"];
   const pos = tabs.map((_, i) => [(i % 4) * 23 + (i * 7) % 6, 4 + Math.floor(i / 4) * 31 + (i * 5) % 4 * 2]);
   const typed = "Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.";
@@ -235,7 +235,7 @@ function player(el, { autoplay = false } = {}) {
       tick(e, t) { $(".v-note", e).classList.toggle("on", t > 1.5); } }
   ];
   const DUR = 10, TOTAL = S.length * DUR;
-  el.innerHTML = `<div class="time" aria-hidden="true"></div>${S.map(s => `<div class="scene">${s.html}</div>`).join("")}<div class="cap" aria-live="polite"></div><div class="bar"></div><button class="pause" type="button" hidden>Durdur</button><button class="ctrl" type="button" aria-label="Tanıtım videosunu oynat"><span aria-hidden="true">▶</span></button>`;
+  el.innerHTML = `<div class="time" aria-hidden="true"></div>${S.map(s => `<div class="scene">${s.html}</div>`).join("")}<div class="cap" aria-live="polite"></div><div class="bar"></div><button class="pause" type="button" hidden aria-label="Videoyu durdur"><span aria-hidden="true">❚❚</span></button><button class="ctrl" type="button" aria-label="Tanıtım videosunu oynat"><span aria-hidden="true">▶</span></button>`;
   const scenes = $$(".scene", el); let t = 0, last = 0, playing = false, raf, cur = -1;
   const capEl = $(".cap", el), capH = () => el.style.setProperty("--cap", capEl.offsetHeight + "px");
   if (window.ResizeObserver) new ResizeObserver(capH).observe(capEl);
@@ -245,7 +245,7 @@ function player(el, { autoplay = false } = {}) {
     S[i].tick(scenes[i], lt); $(".bar", el).style.width = (t / TOTAL * 100) + "%";
     $(".time", el).textContent = `0:${String(Math.floor(t)).padStart(2, "0")} / 1:00`;
   };
-  const loop = now => { if (!playing) return; t += Math.max(0, now - last) / 1000; last = now; if (t >= TOTAL) { t = TOTAL - .01; draw(); stop(true); return; } draw(); raf = requestAnimationFrame(loop); };
+  const loop = now => { if (!playing) return; t += Math.max(0, now - last) / 1000; last = now; if (t >= TOTAL) { if (dongu) { t = 0; cur = -1; } else { t = TOTAL - .01; draw(); stop(true); return; } } draw(); raf = requestAnimationFrame(loop); };
   const start = () => { if (t >= TOTAL - .1) { t = 0; cur = -1; } playing = true; last = performance.now(); $(".ctrl", el).hidden = true; $(".pause", el).hidden = false; raf = requestAnimationFrame(loop); };
   const stop = end => { playing = false; cancelAnimationFrame(raf); $(".ctrl", el).hidden = false; $(".pause", el).hidden = true; $(".ctrl span", el).textContent = end ? "↺" : "▶"; };
   $(".ctrl", el).onclick = start; $(".pause", el).onclick = () => stop(false);
@@ -258,7 +258,7 @@ const P = {};
 P.index = async () => {
   const d = await D.data(); const kurum = new Set(d.destekler.map(x => x.kurum)).size;
   $("#stat").textContent = `${d.destekler.length} destek programı, ${kurum} kurum`;
-  const pl = player($("#video"), { autoplay: params().get("oynat") === "1" });
+  const pl = player($("#video"), { autoplay: params().get("oynat") === "1", dongu: true });
   // Sayfa açılınca kendiliğinden başlasın: video ekranda görünür olduğu an (telefonda aşağı kaydırınca) bir kez oynar.
   // "Hareketi azalt" ayarı açık olanlarda başlatılmaz; onlar ▶ ile başlatır.
   if (params().get("oynat") !== "1" && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -280,10 +280,10 @@ function kurBolumu() {
   if (kurulu) { kutu.hidden = true; return; }
   const ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), android = /Android/.test(ua);
   const telefon = ios || android || matchMedia("(max-width: 700px)").matches;
-  $("#kur-qr").hidden = telefon;
+  const qr = $("#kur-qr"); if (qr) qr.hidden = true;
   $("#kur-adim").innerHTML = (ios ? ["Safari’de alttaki <b>Paylaş</b> düğmesine (kare ve yukarı ok) dokun.", "Listeden <b>Ana Ekrana Ekle</b>’yi seç.", "Sağ üstteki <b>Ekle</b>’ye dokun; FonRota simgesi ana ekranına gelir."]
     : android ? ["Aşağıdaki <b>Uygulamayı yükle</b> düğmesine dokun.", "Düğme görünmüyorsa Chrome’da sağ üstteki <b>⋮</b> menüsünden <b>Ana ekrana ekle</b> ya da <b>Uygulamayı yükle</b>’yi seç."]
-    : ["Telefonunun kamerasını yandaki QR koda tut ve açılan bağlantıya dokun.", "iPhone’da Safari’nin <b>Paylaş</b> menüsünden, Android’de Chrome’un <b>⋮</b> menüsünden <b>Ana Ekrana Ekle</b>’yi seç.", "Bilgisayarına da kurmak istersen Chrome veya Edge’de adres çubuğundaki yükleme simgesine tıkla."]).map(t => `<li>${t}</li>`).join("");
+    : ["Bu sayfayı telefonunun tarayıcısında aç.", "iPhone’da Safari’nin <b>Paylaş</b> menüsünden, Android’de Chrome’un <b>⋮</b> menüsünden <b>Ana Ekrana Ekle</b>’yi seç.", "Bilgisayarına da kurmak istersen Chrome veya Edge’de adres çubuğundaki yükleme simgesine tıkla."]).map(t => `<li>${t}</li>`).join("");
   $("#kur-btn").hidden = !kurIstemi;
   $("#kur-btn").onclick = async () => { if (!kurIstemi) return; kurIstemi.prompt(); const r = await kurIstemi.userChoice.catch(() => null); kurIstemi = null; $("#kur-btn").hidden = true; if (r && r.outcome === "accepted") toast("FonRota ana ekranına eklendi."); };
 }
@@ -316,69 +316,105 @@ P.destekler = async () => {
 
 /* ---------- Uygunluk testi (3 adım) ---------- */
 P.bul = async () => {
-  const adim = Math.min(3, Math.max(1, +params().get("adim") || 1));
+  const adim = Math.min(4, Math.max(1, +params().get("adim") || 1));
   const draft = { ...(await Store.profile() || {}), ...D.LS.get("draft", {}) };
   const save = v => D.LS.set("draft", { ...D.LS.get("draft", {}), ...v });
   $$(".progress i").forEach((i, n) => i.classList.toggle("on", n < adim));
-  $("#adim-no").textContent = `Adım ${adim} / 3`;
+  $("#adim-no").textContent = `Adım ${adim} / 4`;
   const box = $("#wizard");
   const chipsHTML = (obj, sel, name) => `<div class="chips" data-name="${name}">${Object.entries(obj).filter(([k]) => k !== "tumu").map(([k, v]) => `<button type="button" class="chip" data-v="${k}" aria-pressed="${(sel || []).includes(k)}">${v}</button>`).join("")}</div>`;
   if (adim === 1) {
-    box.innerHTML = `<h1>İşini birkaç cümleyle anlat.</h1>
-      <p class="muted">İstersen ne ürettiğini veya sattığını, nerede olduğunu ve ne yapmak istediğini yaz; sektörünü ve ihtiyaçlarını biz çıkaralım.</p>
-      <label class="field" for="metin"><span>İşin ve hedefin <em class="opsiyonel">(zorunlu değil)</em></span><textarea class="input" id="metin" aria-describedby="metin-not" placeholder="ör. Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.">${esc(draft.isTanimi)}</textarea>
-        <small id="metin-not">Yazmak zorunda değilsin. İstersen boş bırakıp <strong>Devam et</strong>’e bas ya da sektörünü ve ihtiyacını listeden kendin seç. Yazarsan sonuçları sana göre daha iyi daraltırız.</small></label>
-      <div class="actions"><button class="btn seal" type="button" id="analiz">İşimi analiz et</button><button class="btn ghost" type="button" id="listeden">Yazmadan listeden seç</button></div>
-      <div id="sonuc"></div>
-      <div class="nav-btns"><span></span><button class="btn" type="button" id="ileri">Devam et</button></div>`;
-    const showResult = r => {
-      $("#sonuc").innerHTML = `<div class="ai-box">
-        ${r.ozet ? `<h3>Anladığımız kadarıyla</h3><p>${esc(r.ozet)}</p>` : `<h3>İşine göre seçtiklerimiz</h3>`}
-        <p class="small muted" style="margin-top:12px">Sektörün (yanlışsa değiştir)</p>${chipsHTML(SEKTOR, r.sektorler, "sektorler")}
-        <p class="small muted" style="margin-top:12px">Neye ihtiyacın var?</p>${chipsHTML(AMAC, r.amaclar, "amaclar")}
-        ${r.nace_onerisi ? `<p class="small" style="margin-top:12px">Olası faaliyet kodu: <strong>${esc(r.nace_onerisi)}</strong> <span class="muted">(öneri; kesin kodun vergi levhanda yazar)</span></p>` : ""}
-        ${r.ipucu ? `<p class="small">İpucu: ${esc(r.ipucu)}</p>` : ""}
-        ${r.kaynak === "kural" ? `<p class="small muted">Anahtar kelimelere göre seçildi.</p>` : ""}</div>`;
-      $$("#sonuc .chip").forEach(c => c.onclick = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"));
+    const IKON = {
+      yatirim: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/>',
+      arge: '<path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.5L14 9V3"/><path d="M7 15h10"/>',
+      dijital: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+      ihracat: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+      istihdam: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5a5 5 0 0 1 5.5 5"/>',
+      finansman: '<rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6.5 15h4"/>',
+      vergi: '<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 15l6-6"/><circle cx="9.5" cy="9.5" r=".8"/><circle cx="14.5" cy="14.5" r=".8"/>',
+      yesil: '<path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19c3-4 6-7 10-9"/>',
+      kurulus: '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+      bolgesel: '<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>'
     };
-    const collect = () => { const g = n => $$(`#sonuc [data-name=${n}] .chip[aria-pressed=true]`).map(c => c.dataset.v); return $("#sonuc .chips") ? { sektorler: g("sektorler"), amaclar: g("amaclar") } : {}; };
-    if (draft.sektorler || draft.amaclar) showResult({ ozet: draft.isOzet, sektorler: draft.sektorler, amaclar: draft.amaclar, nace_onerisi: draft.naceOneri });
-    $("#analiz").onclick = async () => {
-      const metin = $("#metin").value.trim(); if (metin.length < 15) { toast("Biraz daha ayrıntı yaz: en az bir cümle."); return; }
-      const b = $("#analiz"); b.disabled = true; b.textContent = "Analiz ediliyor…";
-      let r = null; try { if (await D.aiAvailable()) r = await D.ai("analiz", { metin }); } catch {}
-      if (!r) r = D.ruleAnalyze(metin);
-      if (!r.nace_onerisi) { const n = await D.naceAra(ilkCumle(metin), 1).catch(() => []); if (n[0]) r.nace_onerisi = `${n[0].k} ${n[0].t}`; }
-      r.sektorler = (r.sektorler || []).filter(k => SEKTOR[k]); r.amaclar = (r.amaclar || []).filter(k => AMAC[k]);
-      save({ isTanimi: metin, isOzet: r.ozet, naceOneri: r.nace_onerisi }); showResult(r);
-      b.disabled = false; b.textContent = "Tekrar analiz et";
-    };
-    $("#listeden").onclick = () => { showResult({ sektorler: draft.sektorler || [], amaclar: draft.amaclar || [] }); $("#sonuc").scrollIntoView({ behavior: "smooth", block: "nearest" }); };
+    const ACIK = { yatirim: "Makine, tesis, kapasite artırımı", arge: "Yeni ürün, patent, prototip", dijital: "Yazılım, e-ticaret, otomasyon", ihracat: "Fuar, pazara giriş, yurt dışı satış", istihdam: "Eleman alımı, personel eğitimi", finansman: "Uygun faizli kredi, işletme sermayesi", vergi: "Vergi indirimi, SGK prim desteği", yesil: "Güneş enerjisi, verimlilik, atık", kurulus: "Yeni kurulan ve büyüyen işletmeler", bolgesel: "Kalkınma ajansı çağrıları" };
+    const secA = draft.amaclar || [], secS = draft.sektorler || [];
+    box.innerHTML = `<h1>Bugünlerde en çok neye ihtiyacın var?</h1>
+      <p class="muted">Birden fazla seçebilirsin. Seçtiklerine göre desteklerden sana uyanları öne çıkarırız.</p>
+      <div class="secim-kartlar" role="group" aria-label="İhtiyaçların">${Object.entries(AMAC).map(([k, v]) => `<button type="button" class="secim-kart" data-v="${k}" aria-pressed="${secA.includes(k)}">
+        <span class="sk-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${IKON[k] || ""}</svg></span>
+        <span class="sk-metin"><b>${v}</b><small>${ACIK[k] || ""}</small></span><span class="sk-tik" aria-hidden="true"></span></button>`).join("")}</div>
+      <h2 class="secim-baslik">Hangi sektördesin?</h2>
+      <p class="muted small secim-not">En yakın olanı seç; iki tane de seçebilirsin.</p>
+      <div class="secim-cipler" role="group" aria-label="Sektörün">${Object.entries(SEKTOR).filter(([k]) => k !== "tumu").map(([k, v]) => `<button type="button" class="secim-cip" data-v="${k}" aria-pressed="${secS.includes(k)}">${v}</button>`).join("")}</div>
+      <div class="nav-btns secim-alt"><span class="small muted" id="secim-say" aria-live="polite"></span><button class="btn seal" type="button" id="ileri">Devam et</button></div>`;
+    const say = () => { const a = $$(".secim-kart[aria-pressed=true]").length, s = $$(".secim-cip[aria-pressed=true]").length;
+      $("#secim-say").textContent = a || s ? `${a} ihtiyaç${s ? `, ${s} sektör` : ""} seçildi` : "Seçmeden de devam edebilirsin"; };
+    $$(".secim-kart, .secim-cip").forEach(b => b.onclick = () => { b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") !== "true"); say(); });
+    say();
     $("#ileri").onclick = () => {
-      const metin = $("#metin").value.trim();
-      // Metin zorunlu değil. "İşimi analiz et"e basılmadan yazıp geçilirse sektör/ihtiyaç metinden yine çıkarılır.
-      if (!$("#sonuc .chips")) {
-        if (!metin) { save({ isTanimi: "" }); go("bul", "adim=2"); return; }
-        const r = D.ruleAnalyze(metin);
-        save({ isTanimi: metin, isOzet: r.ozet, naceOneri: r.nace_onerisi, sektorler: (r.sektorler || []).filter(k => SEKTOR[k]), amaclar: (r.amaclar || []).filter(k => AMAC[k]) });
-        go("bul", "adim=2"); return;
-      }
-      save({ isTanimi: metin, ...collect() }); go("bul", "adim=2");
+      save({ amaclar: $$(".secim-kart[aria-pressed=true]").map(c => c.dataset.v), sektorler: $$(".secim-cip[aria-pressed=true]").map(c => c.dataset.v) });
+      go("bul", "adim=2");
     };
   }
   if (adim === 2) {
+    const secA = draft.amaclar || [], secS = draft.sektorler || [];
+    const secili = [...secA.map(k => AMAC[k]), ...secS.map(k => SEKTOR[k])].filter(Boolean);
+    box.innerHTML = `<h1>İşini birkaç cümleyle anlatır mısın?</h1>
+      <p class="muted">Zorunlu değil. Yazarsan yapay zekâ işini okur; seçmeyi unuttuğun ihtiyaçları ve sektörünü bulur, olası faaliyet kodunu (NACE) önerir.</p>
+      ${secili.length ? `<p class="small anlat-secili"><span class="muted">Önceki adımda seçtiklerin:</span> ${secili.map(t => `<span class="anlat-etiket">${esc(t)}</span>`).join("")}</p>` : ""}
+      <label class="field" for="metin"><span>İşin ve hedefin</span><textarea class="input" id="metin" rows="5" placeholder="ör. Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.">${esc(draft.isTanimi)}</textarea></label>
+      <button class="btn ghost" type="button" id="analiz">Yazdıklarımı analiz et</button>
+      <div id="sonuc" aria-live="polite"></div>
+      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=1")}>Geri</a><button class="btn" type="button" id="ileri">Atla ve devam et</button></div>`;
+    let oneri = null;
+    const dugme = () => { $("#ileri").textContent = $("#metin").value.trim() ? "Devam et" : "Atla ve devam et"; };
+    $("#metin").oninput = dugme; dugme();
+    const goster = r => {
+      const yA = (r.amaclar || []).filter(k => AMAC[k] && !secA.includes(k)), yS = (r.sektorler || []).filter(k => SEKTOR[k] && !secS.includes(k));
+      oneri = r;
+      const cip = (k, t, tur) => `<button type="button" class="chip" data-tur="${tur}" data-v="${k}" aria-pressed="true">${esc(t)}</button>`;
+      $("#sonuc").innerHTML = `<div class="ai-box">${r.ozet ? `<p style="margin:0 0 8px">${esc(r.ozet)}</p>` : ""}
+        ${yA.length || yS.length ? `<p class="small" style="margin:0 0 8px">Yazdıklarına göre bunları da <strong>ekledik</strong>. İstemediğine dokunup çıkarabilirsin:</p>
+        <div class="chips" id="oneriler">${yA.map(k => cip(k, AMAC[k], "a")).join("")}${yS.map(k => cip(k, SEKTOR[k], "s")).join("")}</div>`
+        : `<p class="small" style="margin:0">Seçtiklerin yazdıklarınla uyumlu; eklenecek yeni bir şey bulamadık.</p>`}
+        ${r.nace_onerisi ? `<p class="small" style="margin:10px 0 0">Olası faaliyet kodu: <strong>${esc(r.nace_onerisi)}</strong> <span class="muted">(öneri; kesin kodun vergi levhanda yazar)</span></p>` : ""}</div>`;
+      $$("#oneriler .chip").forEach(c => c.onclick = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"));
+    };
+    const oku = async (hizli) => {
+      const metin = $("#metin").value.trim();
+      let r = null; if (!hizli) { try { if (await D.aiAvailable()) r = await D.ai("analiz", { metin }); } catch {} }
+      if (!r) r = D.ruleAnalyze(metin);
+      if (!hizli && !r.nace_onerisi) { const n = await D.naceAra(ilkCumle(metin), 1).catch(() => []); if (n[0]) r.nace_onerisi = `${n[0].k} ${n[0].t}`; }
+      return r;
+    };
+    $("#analiz").onclick = async () => {
+      const metin = $("#metin").value.trim(); if (metin.length < 15) { toast("Biraz daha ayrıntı yaz: en az bir cümle."); $("#metin").focus(); return; }
+      const b = $("#analiz"); b.disabled = true; b.textContent = "Okunuyor…";
+      goster(await oku(false));
+      b.disabled = false; b.textContent = "Tekrar analiz et";
+    };
+    $("#ileri").onclick = async () => {
+      const metin = $("#metin").value.trim();
+      if (metin && !oneri && metin.length >= 15) goster(await oku(true));
+      const ekA = $$("#oneriler .chip[data-tur=a][aria-pressed=true]").map(c => c.dataset.v), ekS = $$("#oneriler .chip[data-tur=s][aria-pressed=true]").map(c => c.dataset.v);
+      save({ isTanimi: metin, amaclar: [...new Set([...secA, ...ekA])], sektorler: [...new Set([...secS, ...ekS])],
+        ...(oneri ? { isOzet: oneri.ozet, naceOneri: oneri.nace_onerisi } : {}) });
+      go("bul", "adim=3");
+    };
+  }
+  if (adim === 3) {
     box.innerHTML = `<h1>İşletmen ne büyüklükte?</h1>
       <p class="muted">Ölçeğini güncel KOBİ yönetmeliğine göre biz belirleriz. Ciroyu bilmiyorsan boş bırakabilirsin.</p>
       <div class="row">${fieldHTML("calisan", draft.calisan)}${fieldHTML("ciro", draft.ciro)}</div>
       <label class="field" for="f-bilanco"><span>Yıllık bilanço toplamı (TL, isteğe bağlı)</span><input class="input" id="f-bilanco" type="number" inputmode="numeric" min="0" value="${esc(draft.bilanco)}"></label>
       <div id="olcek" aria-live="polite"></div>
-      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=1")}>Geri</a><button class="btn" type="button" id="ileri">Devam et</button></div>`;
+      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=2")}>Geri</a><button class="btn" type="button" id="ileri">Devam et</button></div>`;
     const upd = () => { const c = D.classify(num($("#f-calisan").value), num($("#f-ciro").value), num($("#f-bilanco").value));
       $("#olcek").innerHTML = c ? `<div class="size-result"><strong>${OLCEK[c.olcek]}</strong><span class="small">${esc(c.neden)}</span></div>` : ""; };
     $$("#wizard input").forEach(i => i.oninput = upd); upd();
-    $("#ileri").onclick = () => { if (num($("#f-calisan").value) == null) { toast("Çalışan sayısını gir."); $("#f-calisan").focus(); return; } save({ calisan: $("#f-calisan").value, ciro: $("#f-ciro").value, bilanco: $("#f-bilanco").value }); go("bul", "adim=3"); };
+    $("#ileri").onclick = () => { if (num($("#f-calisan").value) == null) { toast("Çalışan sayısını gir."); $("#f-calisan").focus(); return; } save({ calisan: $("#f-calisan").value, ciro: $("#f-ciro").value, bilanco: $("#f-bilanco").value }); go("bul", "adim=4"); };
   }
-  if (adim === 3) {
+  if (adim === 4) {
     box.innerHTML = `<h1>Son birkaç bilgi.</h1>
       <p class="muted">Desteklerin çoğu yalnızca belirli kuruluşlara açık (ör. ihracatçılar, çiftçiler, işbirliği kuruluşları). Bu bilgilerle sana uymayanları eleriz.</p>
       <div class="row">${fieldHTML("il", draft.il)}${fieldHTML("kurulusYili", draft.kurulusYili)}</div>
@@ -388,7 +424,7 @@ P.bul = async () => {
       <p class="small muted" style="margin:16px 0 6px">Sende hangileri var? (varsa işaretle)</p>
       <div class="chips" id="ozel">${[["serbest", "Serbest bölgede faaliyet"], ["argemerkezi", "Ar-Ge/tasarım merkezi veya teknoparktayız"], ["turizm", "Turizm belgeli işletme"], ["medya", "Film, medya, yayıncılık veya kültür"], ["muteahhit", "Yurt dışında müteahhitlik"], ["lojistik", "Uluslararası nakliyat/lojistik"], ["gemi", "Gemi/yat inşa"], ["dts", "Dış ticaret şirketiyiz (DTSŞ/SDTŞ)"]].map(([v, t]) => `<button type="button" class="chip" data-v="${v}" aria-pressed="${(draft.ozelDurum || []).includes(v)}">${t}</button>`).join("")}</div>
       <label class="check"><input type="checkbox" id="borcYok" ${draft.borcYok !== false ? "checked" : ""}> Vergi ve SGK borcumuz yok (veya yapılandırılmış)</label>
-      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=2")}>Geri</a><button class="btn seal" type="button" id="bitir">Uygun destekleri göster</button></div>`;
+      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=3")}>Geri</a><button class="btn seal" type="button" id="bitir">Uygun destekleri göster</button></div>`;
     $$("#ozel .chip").forEach(c => c.onclick = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"));
     $("#bitir").onclick = async () => {
       if (!$("#f-il").value) { toast("İlini seç."); $("#f-il").focus(); return; }
@@ -602,7 +638,7 @@ P.sonuclar = async () => {
   // Başlıktaki sayı sütunlarda/listede gösterilenlerle aynı: uygun + kısmen uygun
   $("#baslik").textContent = hedefli ? `Hedefine uyan ${hedefN([...fit, ...mid])} destek bulduk.` : `Sana uyabilecek ${fit.length + mid.length} destek bulduk.`;
   const kitleElenen = p.isletmeTipi ? rows.filter(r => r.c.r.some(q => q.kitle && !q.ok)).length : 0;
-  $("#profil").innerHTML = `${esc(OLCEK[p.olcek])}, ${esc((p.sektorler || []).map(s => SEKTOR[s]).join(", ") || "tüm sektörler")}, ${esc(p.il)}. <a ${link("bul")}>Bilgileri değiştir</a>` + (mid.length ? `<br>${mid.length} destek de kısmen uygun: bir koşulu henüz karşılamıyorsun.` : "") + `<br><span class="small">Ön eleme ölçek, il, hedef ve “Kimler yararlanabilir?” bilgisine göre yapılır${kitleElenen ? `; ${kitleElenen} destek yalnızca başka tür kuruluşlara (ör. çiftçiler, işbirliği kuruluşları, ihracatçılar) açık olduğu için elendi` : ""}. ${p.isletmeTipi ? "" : `<a ${link("bul", "adim=3")}>İşletme türünü belirt</a>, sonuçlar daralsın. `}Kesin başvuru şartları için her desteğin resmi metnine bak.</span>`;
+  $("#profil").innerHTML = `${esc(OLCEK[p.olcek])}, ${esc((p.sektorler || []).map(s => SEKTOR[s]).join(", ") || "tüm sektörler")}, ${esc(p.il)}. <a ${link("bul")}>Bilgileri değiştir</a>` + (mid.length ? `<br>${mid.length} destek de kısmen uygun: bir koşulu henüz karşılamıyorsun.` : "") + `<br><span class="small">Ön eleme ölçek, il, hedef ve “Kimler yararlanabilir?” bilgisine göre yapılır${kitleElenen ? `; ${kitleElenen} destek yalnızca başka tür kuruluşlara (ör. çiftçiler, işbirliği kuruluşları, ihracatçılar) açık olduğu için elendi` : ""}. ${p.isletmeTipi ? "" : `<a ${link("bul", "adim=4")}>İşletme türünü belirt</a>, sonuçlar daralsın. `}Kesin başvuru şartları için her desteğin resmi metnine bak.</span>`;
   if (!hedefli) $("#profil").insertAdjacentHTML("beforeend", `<br><span class="small">Hedef seçmediğin için her türden destek gösteriliyor. <a ${link("bul")}>İhtiyacını seç</a>, liste sana göre daralsın.</span>`);
   const kurumAdi = k => k.replace(/^Türk Eximbank$/, "Eximbank").replace(/ ve anlaşmalı bankalar$/, "").replace(/^SGK \/ İŞKUR$/, "SGK");
   const okN = g => g.items.filter(r => r.c.level === "ok").length;
