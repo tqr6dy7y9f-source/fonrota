@@ -130,6 +130,8 @@ html,body{overflow-x:clip}
 .hero2 .player .time,.hero2 .player .bar,.hero2 .player .cap{display:none}
 .hero2 .player .pause{top:50%;left:50%;right:auto;transform:translate(-50%,-50%);width:64px;height:64px;padding:0;border-radius:50%;background:rgba(20,12,60,.45);font-size:20px;letter-spacing:-2px;display:grid;place-items:center;opacity:0;transition:opacity .25s}
 .hero2 .player .pause[hidden]{display:none}
+/* Ana sayfa videosunda durdurma düğmesi gösterilmez: video sürekli döner */
+.hero2 .player .pause{display:none!important}
 .hero2 .player:hover .pause,.hero2 .player .pause:focus-visible{opacity:1}
 @media (hover:none){.hero2 .player .pause{opacity:.75;width:52px;height:52px;font-size:16px}}
 /* Nasıl çalışır: zaman çizelgesi */
