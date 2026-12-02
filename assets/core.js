@@ -367,9 +367,9 @@ function hedefKitle(x) {
 }
 /* Programın faaliyet türü. Resmi platform programların neredeyse hiçbirine sektör yazmadığı için
    "kimler yararlanabilir", ad ve özet metninden çıkarılır:
-- uretim: yalnızca mal/ürün üreten işletmelere açık (imalatçı, sanayi işletmesi, teknolojik ürün…);
+   - uretim: yalnızca mal/ürün üreten işletmelere açık (imalatçı, sanayi işletmesi, teknolojik ürün…);
      metinde hizmet, müteahhitlik, döviz kazandırıcı faaliyet ya da "tüm sektörler" geçiyorsa bu kısıt konmaz.
-- arge: Ar-Ge / araştırma / yenilik programı. Adı dışında metni olmayan bu programlar toplayıcıda
+   - arge: Ar-Ge / araştırma / yenilik programı. Adı dışında metni olmayan bu programlar toplayıcıda
      varsayılan "yatırım" hedefini alıyordu; makine-tesis yatırımı geçmiyorsa bu hedef kaldırılır. */
 const kucukHarf = s => String(s || "").replace(/I/g, "ı").replace(/İ/g, "i").toLowerCase();
 function programMetni(x) {
@@ -804,35 +804,4 @@ async function naceAra(q, n = 8) {
 }
 
 window.DB = { belgeDoldur, formlar, C, BUNDLE, $, $$, esc, low, tl, short, num, sfx, toast, today, ILLER, OLCEK, SEKTOR, AMAC, TUR, SIRKET, ALANLAR, params, href, link, go, data, byId, LS, Store, classify, check, LEVEL_TAG, daysLeft, ruleAnalyze, aiAvailable, ai, saveFile, fillForm, infoPdf, writePdf, pdfLibs, fonts, plan, chartSVG, ozChart, checkNew, enablePush, asset, lang, setLang, kitleUyar, kitleMetni, ON_KOSUL, onKosullar, TEMEL_BELGE, yonetici, basvuruSistemi, naceAra, naceVeri, SOZLUK, terim, icsDosya, indir, siteUrl, profilDoluluk };
-
-/* ---------- Üst menü: tüm sayfalarda "Bize ulaşın" bağlantısı ---------- */
-function bizeUlasinEkle() {
-  const topEl = $("#top");
-  if (!topEl) return;
-  const anaSayfa = BUNDLE ? (!location.hash || location.hash === "#index" || location.hash === "#iletisim") : /(^|\/)(index\.html)?$/.test(location.pathname);
-  const hedefHref = anaSayfa ? "#iletisim" : "index.html#iletisim";
-  $$("a[href*='hesap']", topEl).forEach(hesapLink => {
-    const ebeveyn = hesapLink.parentNode;
-    if (!ebeveyn || ebeveyn.querySelector("a[href*='#iletisim']")) return;
-    const link = document.createElement("a");
-    link.href = hedefHref;
-    link.textContent = "Bize ulaşın";
-    link.addEventListener("click", e => {
-      const kutu = $("#iletisim");
-      if (kutu) {
-        e.preventDefault();
-        kutu.scrollIntoView({ behavior: "smooth" });
-        history.replaceState(null, "", "#iletisim");
-      } else if (BUNDLE) {
-        e.preventDefault();
-        go("index");
-        setTimeout(() => $("#iletisim")?.scrollIntoView({ behavior: "smooth" }), 120);
-      }
-    });
-    ebeveyn.insertBefore(link, hesapLink);
-  });
-}
-document.documentElement.style.scrollBehavior = "smooth";
-bizeUlasinEkle();
-new MutationObserver(bizeUlasinEkle).observe(document.documentElement, { childList: true, subtree: true });
 })();

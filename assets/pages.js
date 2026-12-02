@@ -14,9 +14,10 @@ async function layout(page) {
   top.innerHTML = `<div class="wrap">
     <a class="brand" ${link("index")}><i aria-hidden="true"></i><span>${esc(C.SITE_ADI)}</span></a>
     <nav class="nav" aria-label="Ana menü">
-      <a ${D.BUNDLE ? link("index") : 'href="index.html#nasil"'} class="hide-m">Nasıl çalışır?</a>
+      <a ${link("nasil")}${cur("nasil")} class="hide-m">Nasıl çalışır?</a>
       <a ${link("destekler")}${cur("destekler")} class="hide-s">Tüm destekler</a>
       <a ${link("bul")}${cur("bul")} class="hide-m">Uygunluk testi</a>
+      <a ${link("iletisim")}${cur("iletisim")} class="hide-m">Bize ulaşın</a>
       ${u ? `<a ${link("hesap")}${cur("hesap")} id="nav-hesap">Hesabım</a>`
           : `<a ${link("hesap", "sekme=giris")}${cur("hesap")} id="nav-hesap">Giriş yap</a><a class="btn sm seal nav-cta" ${link("hesap", "sekme=kayit")}><span class="uzun">Ücretsiz hesap aç</span><span class="kisa">Hesap aç</span></a>`}
       <button type="button" class="lang" id="lang" translate="no" aria-label="${D.lang() === "en" ? "Türkçeye geç" : "Switch to English"}">${D.lang() === "en" ? "TR" : "EN"}</button>
@@ -27,7 +28,7 @@ async function layout(page) {
   if (n) $("#nav-hesap").insertAdjacentHTML("beforeend", `<span class="badge" aria-label="${n} yeni bildirim">${n}</span>`);
   const ft = $("#footer");
   if (ft) { const d = await D.data(); ft.innerHTML = `<div class="wrap"><span>Son güncelleme: ${new Date(d.guncelleme).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" })}${surum() ? ` · Sürüm ${surum()}` : ""}</span>
-      <p class="alt-baglanti"><a ${link("eklenti")}>🧩 FonRota eklentisi: başvuru formlarını otomatik doldur</a></p>
+      <p class="alt-baglanti"><a ${link("eklenti")}>🧩 FonRota eklentisi: başvuru formlarını otomatik doldur</a> · <a ${link("nasil")}>Nasıl çalışır?</a> · <a ${link("iletisim")}>Bize ulaşın</a></p>
       <p class="proje-notu">Bu web sitesi bir bitirme/ders projesi kapsamında geliştirilmiş prototiptir. Destek bilgileri gerçektir; T.C. Sanayi ve Teknoloji Bakanlığı Destekler Platformu’ndan ve kurumların resmi sitelerinden her hafta otomatik olarak çekilir. Sitenin resmi bir devlet kurumu bağı yoktur.</p>
       <p class="telif">© ${new Date().getFullYear()} ${esc(C.SITE_ADI)}${C.SAHIP && !/^\[/.test(C.SAHIP) ? " · " + esc(C.SAHIP) : ""}. Tüm hakları saklıdır.</p></div>`; }
 }
@@ -1141,6 +1142,10 @@ P.hesap = async () => {
     if (unread) await Store.markRead();
   }
 };
+
+/* Ayrı sayfalar: içerikleri HTML'de, ek veri gerekmez */
+P.nasil = async () => {};
+P.iletisim = async () => {};
 
 /* ---------- Başlatma ---------- */
 async function run(page) {
