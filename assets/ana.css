@@ -9,7 +9,7 @@ html,body{overflow-x:clip}
 .mk-cipler i{font-style:normal;border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:12.5px;background:var(--bg);color:var(--ink)}
 .mk-cubuk{height:8px;border-radius:99px;background:var(--soft);overflow:hidden}
 .mk-cubuk i{display:block;height:100%;width:calc(var(--d,1) * 100%);background:var(--seal);border-radius:inherit}
-.serit{--h:300px;--w:310px;--ara:18px;--z:.47;position:relative;width:100vw;margin-left:calc(50% - 50vw);overflow-x:clip;overflow-y:visible;padding:22px 0 10px;z-index:2}
+.serit{--h:300px;--w:310px;--ara:18px;--z:.47;position:relative;width:100vw;margin-left:calc(50% - 50vw);overflow-x:clip;overflow-y:visible;padding:4px 0 10px;z-index:2}
 .serit-ray{display:flex;align-items:center;gap:var(--ara);width:max-content;will-change:transform}
 .serit-ray>*{flex:none;height:var(--h)}
 .serit-ray>:nth-child(even){margin-top:18px}
