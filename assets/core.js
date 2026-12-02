@@ -805,33 +805,3 @@ async function naceAra(q, n = 8) {
 
 window.DB = { belgeDoldur, formlar, C, BUNDLE, $, $$, esc, low, tl, short, num, sfx, toast, today, ILLER, OLCEK, SEKTOR, AMAC, TUR, SIRKET, ALANLAR, params, href, link, go, data, byId, LS, Store, classify, check, LEVEL_TAG, daysLeft, ruleAnalyze, aiAvailable, ai, saveFile, fillForm, infoPdf, writePdf, pdfLibs, fonts, plan, chartSVG, ozChart, checkNew, enablePush, asset, lang, setLang, kitleUyar, kitleMetni, ON_KOSUL, onKosullar, TEMEL_BELGE, yonetici, basvuruSistemi, naceAra, naceVeri, SOZLUK, terim, icsDosya, indir, siteUrl, profilDoluluk };
 })();
-/* ---------- Üst menü: "Hibe hesaplayıcı" ve "Bize ulaşın" bağlantıları ---------- */
-function ustMenuGuncelle() {
-  const topEl = $("#top");
-  if (!topEl) return;
-
-  $$("a[href*='hesap']", topEl).forEach(hesapLink => {
-    const ebeveyn = hesapLink.parentNode;
-    if (!ebeveyn) return;
-
-    if (!ebeveyn.querySelector("a[href='hesaplayici.html']")) {
-      const hLink = document.createElement("a");
-      hLink.href = "hesaplayici.html";
-      hLink.textContent = "Hibe hesaplayıcı";
-      if (/hesaplayici\.html$/.test(location.pathname)) hLink.setAttribute("aria-current", "page");
-      ebeveyn.insertBefore(hLink, hesapLink);
-    }
-
-    if (!ebeveyn.querySelector("a[href*='#iletisim']")) {
-      const anaSayfa = BUNDLE ? (!location.hash || location.hash === "#index" || location.hash === "#iletisim") : /(^|\/)(index\.html)?$/.test(location.pathname);
-      const iLink = document.createElement("a");
-      iLink.href = anaSayfa ? "#iletisim" : "index.html#iletisim";
-      iLink.textContent = "Bize ulaşın";
-      ebeveyn.insertBefore(iLink, hesapLink);
-    }
-  });
-}
-document.documentElement.style.scrollBehavior = "smooth";
-ustMenuGuncelle();
-new MutationObserver(ustMenuGuncelle).observe(document.documentElement, { childList: true, subtree: true });
-})();
