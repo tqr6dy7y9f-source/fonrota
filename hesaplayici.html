@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hibe Hesaplayıcı – FonRota</title>
+<meta name="description" content="Yatırım tutarınızı seçerek başlangıçta cebinizden çıkacak nakdi, KDV yükünü ve hibenin kaçıncı ayda geri döneceğini anlık grafikle görün.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=202612021628">
+<style>
+.hh-hero{text-align:center;padding:40px 0 24px}
+.hh-ust{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--seal-ink);margin:0 0 8px}
+.hh-hero h1{font-size:clamp(28px,3.8vw,42px);margin:0 0 10px}
+.hh-hero p{color:var(--muted);font-size:17px;max-width:58ch;margin:0 auto;line-height:1.55}
+
+.hh-izgara{display:grid;grid-template-columns:minmax(290px,370px) minmax(0,1fr);gap:26px;max-width:1060px;margin:10px auto 54px;align-items:start}
+
+/* Sol Kutu: Kaydırgaçlar */
+.hh-sol{background:var(--surface);border:1.5px solid var(--line);border-radius:22px;padding:26px 24px;box-shadow:0 14px 34px -24px rgba(18,52,59,.45);display:grid;gap:22px}
+.hh-sol h2{font-size:20px;margin:0}
+.hh-grup{display:grid;gap:8px}
+.hh-etiket{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.hh-etiket span{font-size:14px;font-weight:600;color:var(--muted)}
+.hh-etiket b{font:700 20px/1 "Bricolage Grotesque",sans-serif;color:var(--seal-ink)}
+.hh-grup input[type="range"]{width:100%;height:7px;accent-color:var(--seal);cursor:pointer}
+.hh-sinir{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+
+.kdv-secim{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.kdv-btn{padding:9px 6px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:600;cursor:pointer;transition:all .15s}
+.kdv-btn.aktif{background:var(--seal-soft);border-color:var(--seal);color:var(--seal-ink);font-weight:700}
+
+/* Sağ Kutu: Sonuçlar ve Grafik */
+.hh-sag{background:var(--surface);border:1.5px solid var(--line);border-radius:22px;padding:26px 26px;box-shadow:0 14px 34px -24px rgba(18,52,59,.45);display:grid;gap:18px}
+.hh-kartlar{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.hh-kart{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.hh-kart small{display:block;font-size:12.5px;color:var(--muted);margin-bottom:5px;font-weight:500}
+.hh-kart b{font:700 21px/1.15 "Bricolage Grotesque",sans-serif;color:var(--ink)}
+.hh-kart.hibe{background:var(--ok-soft);border-color:rgba(28,124,84,.25)}
+.hh-kart.hibe b{color:var(--ok)}
+.hh-kart.kdv b{color:var(--mid)}
+
+.hh-ozet-metin{margin:0;padding:13px 16px;border-radius:12px;background:var(--soft);font-size:14.5px;line-height:1.55;color:var(--ink)}
+.hh-grafik{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px 16px;overflow-x:auto}
+.hh-alt-cta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:4px}
+.hh-alt-cta span{font-size:14px;color:var(--muted)}
+
+@media (max-width:860px){
+  .hh-izgara{grid-template-columns:1fr}
+  .hh-sag,.hh-sol{padding:20px 16px}
+}
+@media (max-width:500px){
+  .hh-kartlar{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body data-page="hesaplayici">
+<header class="top" id="top"></header>
+<main data-page="hesaplayici">
+<div class="wrap">
+  <section class="hh-hero">
+    <p class="hh-ust">Nakit Akışı Simülatörü</p>
+    <h1>Hibe &amp; Yatırım Hesaplayıcı</h1>
+    <p>Devlet hibelerinin çoğu önce harcama yapılıp faturası sunulduktan sonra ödenir. Yatırım tutarını seçerek başlangıçta gereken nakdi, KDV yükünü ve hibenin ne zaman geri döneceğini görün.</p>
+  </section>
+
+  <section class="hh-izgara" aria-label="Hibe hesaplayıcı">
+    <!-- SOL PANEL: KAYDIRGAÇLAR -->
+    <div class="hh-sol">
+      <h2>Yatırım Bilgileri</h2>
+
+      <div class="hh-grup">
+        <div class="hh-etiket">
+          <span>Yatırım tutarı (KDV hariç)</span>
+          <b id="val-yatirim">₺1.000.000</b>
+        </div>
+        <input type="range" id="rng-yatirim" min="100000" max="5000000" step="50000" value="1000000">
+        <div class="hh-sinir"><span>₺100.000</span><span>₺5.000.000</span></div>
+      </div>
+
+      <div class="hh-grup">
+        <div class="hh-etiket">
+          <span>Hibe (destek) oranı</span>
+          <b id="val-oran">%60</b>
+        </div>
+        <input type="range" id="rng-oran" min="20" max="80" step="5" value="60">
+        <div class="hh-sinir"><span>%20</span><span>%80</span></div>
+      </div>
+
+      <div class="hh-grup">
+        <div class="hh-etiket">
+          <span>Hibenin geri ödeme süresi</span>
+          <b id="val-ay">6. ay</b>
+        </div>
+        <input type="range" id="rng-ay" min="2" max="12" step="1" value="6">
+        <div class="hh-sinir"><span>2. ay</span><span>12. ay</span></div>
+      </div>
+
+      <div class="hh-grup">
+        <div class="hh-etiket">
+          <span>KDV oranı</span>
+          <b id="val-kdv">%20</b>
+        </div>
+        <div class="kdv-secim" id="kdv-secim">
+          <button type="button" class="kdv-btn aktif" data-kdv="20">%20 Standart</button>
+          <button type="button" class="kdv-btn" data-kdv="10">%10 İndirimli</button>
+          <button type="button" class="kdv-btn" data-kdv="0">%0 İstisna</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SAĞ PANEL: ANLIK SONUÇLAR VE GRAFİK -->
+    <div class="hh-sag">
+      <div class="hh-kartlar">
+        <div class="hh-kart">
+          <small>Başlangıçta cebinden çıkacak nakit</small>
+          <b id="out-basta">₺1.200.000</b>
+        </div>
+        <div class="hh-kart kdv">
+          <small>KDV yükü (desteklenmeyen tutar)</small>
+          <b id="out-kdv">₺200.000</b>
+        </div>
+        <div class="hh-kart hibe">
+          <small id="lbl-hibe-ay">6. ayda geri yatacak hibe</small>
+          <b id="out-hibe">₺600.000</b>
+        </div>
+        <div class="hh-kart">
+          <small>Hibe sonrası cebinden çıkan net tutar</small>
+          <b id="out-net">₺600.000</b>
+        </div>
+      </div>
+
+      <p class="hh-ozet-metin" id="out-ozet"></p>
+
+      <div class="hh-grafik" id="out-grafik"></div>
+
+      <div class="hh-alt-cta">
+        <span>Bu bütçeye uygun aktif programları görmek ister misin?</span>
+        <a class="btn seal" href="bul.html">Uygun destekleri bul →</a>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="site" id="footer"></footer>
+<script src="config.js?v=202612021628"></script>
+<script src="assets/prompts.js?v=202612021628"></script>
+<script src="assets/core.js?v=202612021628"></script>
+<script src="assets/pages.js?v=202612021628"></script>
+<script>
+(function(){
+  var kdvOran = 20;
+  var rYatirim = document.getElementById("rng-yatirim");
+  var rOran = document.getElementById("rng-oran");
+  var rAy = document.getElementById("rng-ay");
+
+  function tl(n){
+    return "₺" + new Intl.NumberFormat("tr-TR", { maximumFractionDigits: 0 }).format(Math.round(n));
+  }
+
+  function guncelle(){
+    var yatirim = Number(rYatirim.value) || 1000000;
+    var oran = Number(rOran.value) || 60;
+    var ay = Number(rAy.value) || 6;
+
+    var hibe = yatirim * (oran / 100);
+    var oz = yatirim - hibe;
+    var kdv = yatirim * (kdvOran / 100);
+    var basta = yatirim + kdv;
+    var net = oz + kdv;
+
+    document.getElementById("val-yatirim").textContent = tl(yatirim);
+    document.getElementById("val-oran").textContent = "%" + oran;
+    document.getElementById("val-ay").textContent = ay + ". ay";
+    document.getElementById("val-kdv").textContent = "%" + kdvOran;
+
+    document.getElementById("out-basta").textContent = tl(basta);
+    document.getElementById("out-kdv").textContent = tl(kdv);
+    document.getElementById("lbl-hibe-ay").textContent = ay + ". ayda geri yatacak hibe";
+    document.getElementById("out-hibe").textContent = tl(hibe);
+    document.getElementById("out-net").textContent = tl(net);
+
+    document.getElementById("out-ozet").innerHTML =
+      "<strong>" + tl(yatirim) + "</strong> tutarındaki yatırım için başlangıçta KDV dahil <strong>" + tl(basta) +
+      "</strong> nakit gerekir. <strong>" + ay + ". ayda</strong> kurumdan <strong>" + tl(hibe) +
+      "</strong> hibe geri yattığında cebinizden çıkan net tutar <strong>" + tl(net) + "</strong> olur.";
+
+    var grafik = document.getElementById("out-grafik");
+    if (window.DB && DB.ozChart) {
+      grafik.innerHTML = DB.ozChart({ hibe: hibe, oz: oz, kdv: kdv, ay: ay });
+    } else {
+      setTimeout(guncelle, 100);
+    }
+  }
+
+  [rYatirim, rOran, rAy].forEach(function(el){
+    el.addEventListener("input", guncelle);
+  });
+
+  document.querySelectorAll("#kdv-secim .kdv-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      document.querySelectorAll("#kdv-secim .kdv-btn").forEach(function(b){ b.classList.remove("aktif"); });
+      btn.classList.add("aktif");
+      kdvOran = Number(btn.getAttribute("data-kdv"));
+      guncelle();
+    });
+  });
+
+  guncelle();
+})();
+</script>
+</body>
+</html>
