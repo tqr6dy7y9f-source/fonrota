@@ -52,7 +52,13 @@ async function layout(page) {
 // Sürüm numarası: sayfadaki script bağlantısının ?v= değeri (tools/surum.py yeniler)
 function surum() { const m = [...document.scripts].map(x => x.src.match(/pages\.js\?v=(\d+)/)).find(Boolean); return m ? m[1] : ""; }
 function sampleNotice(d) { return d.ornek ? `<div class="notice">Şu an örnek veri gösteriliyor. Haftalık güncelleme çalıştığında kurumların sitelerindeki güncel ilanlar burada yer alır.</div>` : ""; }
-function money(x) { return x.ust_limit ? `<span class="money">${short(x.ust_limit)}’ye kadar</span>` : x.destek_orani ? `<span class="money">%${x.destek_orani} destek</span>` : ""; }
+// Üst limit metni: TL ise kısa tutar, döviz ise metinden gelen ifade ("en fazla 25 milyon ABD doları")
+function limitMetni(x, uzun) {
+  if (x.ust_limit) return (uzun ? tl(x.ust_limit) : short(x.ust_limit) + "’ye kadar") + (uzun && x.ust_limit_not ? ` (${x.ust_limit_not})` : "");
+  if (x.ust_limit_metin) return "en fazla " + x.ust_limit_metin + (uzun && x.ust_limit_not ? ` (${x.ust_limit_not})` : "");
+  return "";
+}
+function money(x) { return limitMetni(x) ? `<span class="money">${limitMetni(x)}</span>` : x.destek_orani ? `<span class="money">%${x.destek_orani} destek</span>` : ""; }
 // Destekler Platformu "sürekli açık" programlar için 30.12.2030 gibi uzak bir yer tutucu tarih kullanıyor
 const tarihli = x => x.son_basvuru && x.son_basvuru < "2030-01-01";
 const sonTarih = x => tarihli(x) ? x.son_basvuru : "9999";  // sıralama için: yer tutucu (2030) tarihler "sürekli" sayılır
@@ -580,7 +586,7 @@ P.bul = async () => {
 function amount(x, butce) {
   const ad = x.tur === "kredi" ? "kredi" : x.tur === "vergi" ? "avantaj" : "hibe";
   if (butce > 0 && x.destek_orani && x.tur !== "vergi") { const n = Math.min(butce * x.destek_orani / 100, x.ust_limit || Infinity); return `${short(Math.round(n))} ${ad} (%${x.destek_orani})`; }
-  if (x.ust_limit) return short(x.ust_limit) + "’ye kadar" + (x.oran_metin ? ` · ${x.oran_metin}` : x.destek_orani ? ` · %${x.destek_orani}` : "");
+  if (x.ust_limit || x.ust_limit_metin) return limitMetni(x) + (x.oran_metin ? ` · ${x.oran_metin}` : x.destek_orani ? ` · %${x.destek_orani}` : "");
   if (x.oran_metin) return `${x.oran_metin} ${x.geri_odemeli ? "geri ödemeli destek" : ad}`;
   if (x.destek_orani) return `%${x.destek_orani} ${x.geri_odemeli ? "geri ödemeli destek" : ad}`;
   if (x.kredi) return x.kredi.faiz_yillik === 0 ? `Faizsiz kredi · ${x.kredi.vade_ay} ay vade` : `Kredi · ${x.kredi.vade_ay} ay vade`;
@@ -935,7 +941,7 @@ P.destek = async () => {
       <p class="muted">${esc(x.kurum)} ${LEVEL_TAG[c.level]}</p>
       <dl class="facts">
         <div><dt>Destek türü</dt><dd>${esc(turMetni(x))}</dd></div>
-        <div><dt>Üst limit</dt><dd>${x.ust_limit ? tl(x.ust_limit) : x.resmi ? "Resmi metne bak" : "Projeye göre"}</dd></div>
+        <div><dt>Üst limit</dt><dd>${limitMetni(x, true) ? esc(limitMetni(x, true)) : x.resmi ? "Resmi metne bak" : "Projeye göre"}</dd></div>
         <div><dt>Destek oranı</dt><dd>${x.oran_metin || (x.destek_orani ? "%" + x.destek_orani : "Belirtilmemiş")}${x.geri_odemeli ? " (geri ödemeli)" : ""}</dd></div>
         <div><dt>Son başvuru</dt><dd>${tarihli(x) ? new Date(x.son_basvuru).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" }) : tarihYok(x)}</dd></div>
       </dl>
@@ -1203,7 +1209,7 @@ P.rapor = async () => {
         { h1: "Başvuru özet raporu" }, { small: `${p.firmaUnvani ? p.firmaUnvani + " · " : ""}Hazırlanma tarihi: ${D.today()}` }, ...(giris ? [{ p: giris }] : []),
         { h2: "1. İşletme profili" }, { kv: profKV.filter(([, v]) => v) },
         { h2: "2. Ölçek değerlendirmesi" }, { p: `${OLCEK[p.olcek]}. ${sz?.neden || ""} (KOBİ Yönetmeliği, 7 Ağustos 2025 değişikliği)` },
-        { h2: `3. Önerilen destekler (${list.length})` }, ...list.flatMap(r => [{ p: `${r.x.ad} – ${r.x.kurum}` }, { small: `${turMetni(r.x)}${r.x.ust_limit ? ", üst limit " + tl(r.x.ust_limit) : ""}${r.x.destek_orani ? ", destek oranı %" + r.x.destek_orani : ""}. ${r.x.ozet}` }]),
+        { h2: `3. Önerilen destekler (${list.length})` }, ...list.flatMap(r => [{ p: `${r.x.ad} – ${r.x.kurum}` }, { small: `${turMetni(r.x)}${limitMetni(r.x, true) ? ", üst limit " + limitMetni(r.x, true) : ""}${r.x.destek_orani ? ", destek oranı %" + r.x.destek_orani : ""}. ${r.x.ozet}` }]),
         { h2: "4. Başvuru yol haritası" }, { ol: sirali.map(r => `${r.x.ad} (${tarihli(r.x) ? "son başvuru " + new Date(r.x.son_basvuru).toLocaleDateString("tr-TR") : "çağrıya bağlı / sürekli"})`) },
         { h2: "5. Hazırlanması gereken belgeler" }, { ul: belgeler },
         { small: "Bu rapor bilgilendirme amaçlıdır; tutar, oran ve tarihleri kurumların resmi sayfalarından doğrulayın." }

@@ -459,8 +459,76 @@ function ihracatUygula(x) {
   const kim = kucukHarf(kimMetni(x) || "");
   x._ihracat = IHRACATCI_RE.test(kim) && !IHRACAT_YOLU_RE.test(kim) ? "sart" : "yonelik";
 }
+/* Üst limit ve destek oranı resmi metinden okunur (veride yoksa).
+   Yalnızca destek/kredi sınırı olarak yazılan tutarlar alınır ("proje başına … TL'ye kadar desteklenir", "kredi üst limiti …");
+   program toplam bütçesi, "… üzeri" eşikleri ve SGK prim tavanları alınmaz. TL dışı tutarlar hesaplamaya girmez, yalnızca metin olarak gösterilir. */
+const PARA = "(TL|₺|Türk Lirası|ABD Doları|ABD dolar\\w*|dolar\\w*|Avro|Euro)";
+const SAYI = "([\\d.]+(?:,\\d+)?)\\s*(milyar|milyon|bin)?\\s*";
+const LIMIT_RE = [
+  new RegExp("(?:(proje|şirket|faaliyet|firma|işletme|birim|marka|katılımcı|yararlanıcı|başvuru)\\s+(?:başına|bazında)\\s+)?(?:(yıllık|aylık)\\s+)?(?:en fazla\\s+|azami\\s+)?" + SAYI + PARA + "\\s*[’'`]?\\s*(?:ye|ya|ne|na|e|a)?\\s+kadar(?!\\s+olan)", "i"),
+  new RegExp("(?:kredi(?:nin)?|program|kefalet)\\s+üst\\s+limiti\\s*(?:döviz ve TL olarak\\s*)?(?:toplam\\s*)?" + SAYI + PARA, "i"),
+  new RegExp("(?:(proje|şirket|faaliyet|firma|işletme|birim|marka)\\s+başına\\s+)?(?:(yıllık|aylık)\\s+)?en fazla\\s+" + SAYI + PARA + "(?=[^.;•]{0,40}(destek|hibe|kredi|tutarında|ödenir|karşılanır))", "i"),
+  // "YLDA başına en fazla 60.000.000 Türk Lirası" gibi: herhangi bir "… başına en fazla" ifadesi
+  new RegExp("([A-ZÇĞİÖŞÜa-zçğıöşü]{2,})\\s+başına\\s+(?:(yıllık|aylık)\\s+)?en fazla\\s+" + SAYI + PARA, "i")
+];
+const LIMIT_DISLA = /toplam bütçe|bütçesi üst sınırı|\büzeri\b|prime esas|program bazında|anapara bakiye|olan projeler|programının yürütülmesi|ihracatçılar meclisi ve birlik/i;
+function tutarSayi(s, carpan) {
+  const n = carpan ? parseFloat(s.replace(/\./g, "").replace(",", ".")) : parseFloat(s.replace(/\./g, "").replace(",", "."));
+  return n * ({ milyar: 1e9, milyon: 1e6, bin: 1e3 }[(carpan || "").toLowerCase()] || 1);
+}
+function tutarUygula(x) {
+  const bol = ((x.resmi && x.resmi.bolumler) || []).filter(b => !/^Kimler|^Başvuru (yeri|dönemi)|^İletişim/.test(b.baslik)).map(b => b.metin);
+  const metin = [...bol, x.sayfa && x.sayfa.metin, x.sade && [].concat(x.sade.tutar || []).join("\n")].filter(Boolean).join("\n");
+  const cumleler = metin.split(/\n+|(?<=[.;])\s+(?=[A-ZÇĞİÖŞÜ•])/).filter(s => !LIMIT_DISLA.test(s));
+  if (!x.ust_limit && !x.ust_limit_metin) {
+    // Tüm kalemlerdeki sınırlar toplanır; en yükseği gösterilir (birden çok kalem varsa "kaleme göre değişir" notu düşülür)
+    const bulunan = [];
+    for (const s of cumleler) {
+      const gorulen = new Set();
+      for (const re of LIMIT_RE) for (const m of s.matchAll(new RegExp(re.source, "gi"))) {
+        if ([...gorulen].some(i => Math.abs(i - m.index) < 40)) continue; gorulen.add(m.index);
+        const g = m.slice(1).filter(v => v !== undefined);
+        const para = g.find(v => new RegExp("^" + PARA + "$", "i").test(v)), sayiI = g.findIndex(v => /^[\d.]+(,\d+)?$/.test(v));
+        const carpan = /^(milyar|milyon|bin)$/i.test(g[sayiI + 1] || "") ? g[sayiI + 1] : "";
+        const tutar = tutarSayi(g[sayiI], carpan);
+        if (!tutar || tutar < 1000) continue;
+        const birim = g.find(v => /^(proje|şirket|faaliyet|firma|işletme|birim|marka|katılımcı|yararlanıcı|başvuru)$/i.test(v)), donem = g.find(v => /^(yıllık|aylık)$/i.test(v));
+        bulunan.push({ tutar, tl: /^(TL|₺|Türk Lirası)$/i.test(para), avro: /avro|euro/i.test(para), not: [birim && kucukHarf(birim) + " başına", donem && kucukHarf(donem)].filter(Boolean).join(", "), s: s.slice(Math.max(0, m.index - 140), m.index + m[0].length + 40) });
+      }
+    }
+    const tlL = bulunan.filter(b => b.tl), secim = (tlL.length ? tlL : bulunan).sort((a, b) => b.tutar - a.tutar)[0];
+    if (secim) {
+      const farkli = new Set((tlL.length ? tlL : bulunan).map(b => b.tutar)).size > 1;
+      x.ust_limit_not = [secim.not, farkli && "kaleme göre değişir"].filter(Boolean).join(" · ");
+      if (secim.tl) x.ust_limit = Math.round(secim.tutar);
+      else { const n = secim.tutar; x.ust_limit_metin = `${n >= 1e9 ? (n / 1e9).toLocaleString("tr-TR") + " milyar" : n >= 1e6 ? (n / 1e6).toLocaleString("tr-TR") + " milyon" : n.toLocaleString("tr-TR")} ${secim.avro ? "avro" : "ABD doları"}`; }
+      x._limit_kaynak = secim.s.trim().slice(0, 300);
+    }
+  }
+  // Destek oranı: hibe/teşvik metninde "%50 oranında" gibi; birden çok oran varsa en düşüğü (hesap temkinli olsun)
+  if (!x.destek_orani && x.tur !== "kredi") {
+    const oranlar = [...metin.matchAll(/%\s*(\d{1,3})\s*(?:’?[uü]?|'?[uü]?)?\s*(?:oranında|oranına kadar|hibe|geri ödemesiz)/gi)].map(m => +m[1]).filter(n => n > 0 && n <= 100);
+    if (oranlar.length) {
+      x.destek_orani = Math.min(...oranlar);
+      const enc = Math.max(...oranlar);
+      if (enc !== x.destek_orani && !x.oran_metin) x.oran_metin = `%${x.destek_orani}–%${enc} (kaleme göre)`;
+    }
+  }
+}
+/* Firma yaşı sınırı: "kuruluşundan itibaren X yılı geçmemiş", "son X yıl içinde kurulmuş", "X yaşından küçük işletme" gibi ifadeler */
+const YAS_RE = [
+  /kurul(?:uş(?:un)?dan|duğu tarihten|uş tarihinden) itibaren\s*(\d{1,2})\s*yıl(?:ı|ını)?\s*(?:geçmemiş|doldurmamış|aşmamış)/i,
+  /son\s*(\d{1,2})\s*yıl\s*içinde\s*(?:kurulmuş|kurulan|tescil edilmiş|faaliyete başlamış)/i,
+  /(\d{1,2})\s*yaşından\s*(?:küçük|genç)\s*(?:işletme|şirket|firma)/i,
+  /kuruluşunun\s*(\d{1,2})\.?\s*yılını\s*doldurmamış/i
+];
+function firmaYasUygula(x) {
+  if (x.firma_yasi_max) return;
+  const t = kimMetni(x) + "\n" + ((x.resmi && x.resmi.bolumler) || []).map(b => b.metin).join("\n");
+  for (const re of YAS_RE) { const m = t.match(re); if (m && !/şartı aranmaksızın/.test(t.slice(m.index, m.index + 160))) { x.firma_yasi_max = +m[1]; return; } }
+}
 function faaliyetUygula(x) {
-  olcekUygula(x); ihracatUygula(x);
+  olcekUygula(x); ihracatUygula(x); tutarUygula(x); firmaYasUygula(x);
   const t = programMetni(x);
   x._uretim = URETIM_RE.test(t) && !HIZMET_DE_RE.test(t);
   // Ad/özette müteahhitlik geçiyorsa (ör. Eximbank alıcı kredileri) program yurt dışında müteahhitlik veya gemi inşa yapan firmalar içindir
