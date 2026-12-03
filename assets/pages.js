@@ -108,7 +108,7 @@ function itemRow(x, c) {
 function fieldHTML(k, v, opt = {}) {
   const a = ALANLAR[k] || { e: k }; const id = (opt.pre || "f-") + k; const req = (opt.req ? " required" : "") + (a.ac ? ` autocomplete="${a.ac}"` : "");
   let input;
-  if (a.sec) input = `<select class="input" id="${id}" name="${k}"${req}><option value="">Seç</option>${a.sec.map(s => `<option${s === v ? " selected" : ""}>${esc(s)}</option>`).join("")}</select>`;
+  if (a.sec) input = `<select class="input" id="${id}" name="${k}"${req}><option value="">Seç</option>${a.sec.map(s => `<option${s === v ? " selected" : ""}${k === "il" ? ' translate="no"' : ""}>${esc(s)}</option>`).join("")}</select>`;
   else if (a.uzun) input = `<textarea class="input" id="${id}" name="${k}"${req}>${esc(v)}</textarea>`;
   else input = `<input class="input" id="${id}" name="${k}" type="${a.t || "text"}" value="${esc(v)}" ${a.ph ? `placeholder="${esc(a.ph)}"` : ""}${a.t === "number" ? ' inputmode="numeric" min="0"' : ""}${req}>`;
   const label = `<label class="field" for="${id}"><span>${esc(a.e)}</span>${input}${a.yardim ? `<small>${esc(a.yardim)}</small>` : ""}</label>`;
@@ -178,8 +178,8 @@ function sadeHTML(x, p, parca) {
     ${amac ? `<div class="sade-kutu"><h3>🎯 Bu destek ne için?</h3><p>${D.terim(sadeCumle(kisalt(amac, 320)))}</p></div>` : ""}
     <div class="sade-kutu"><h3>👥 Kimler başvurabilir?</h3>${kim.length ? `<ul>${li(kim.slice(0, 6))}</ul>${kim.length > 6 ? `<p class="small muted">ve ${kim.length - 6} madde daha (resmi metinde).</p>` : ""}${kim.length > 1 ? (hepsi ? `<p class="small muted">Kurum bu şartların <b>hepsinin</b> taşınmasını istiyor.</p>` : parca ? "" : `<p class="small muted">Bu maddelerden birine uymanız yeterli olabilir; zorunlu şartlar resmi metinde “zorunlu/gerekir” diye yazar.</p>`) : ""}` : `<p class="muted">Resmi metinde belirtilmemiş.</p>`}</div>
     <div class="sade-kutu"><h3>💰 Ne kadar destek?</h3><p><b>${esc(turMetni(x))}</b>${x.tur === "hibe" && !x.tur_metin ? " (geri ödemesiz)" : x.geri_odemeli ? " (geri ödemeli)" : x.tur === "kredi" ? " (geri ödenir)" : ""}${tutar ? ` · ${esc(tutar)}` : ""}${x.ust_limit ? ` · en fazla ${esc(tl(x.ust_limit))}` : ""}</p>${neler.length ? `<ul>${li(neler)}</ul>` : ""}${neler.some(s => /TL\s?\/\s?da/.test(s)) ? `<p class="small muted">TL/dekar: her dekar (1.000 m²) arazi için ödenen tutar.</p>` : ""}</div>
-    ${ilMetin ? `<div class="sade-kutu"><h3>📍 Hangi illerde?</h3><p>${esc(ilMetin)}${p && p.il ? (x.il.includes(p.il) ? ` <span class="sade-ok">✓ ${esc(p.il)} kapsamda.</span>` : ` <span class="sade-no">✗ ${esc(p.il)} kapsamda değil.</span>`) : ""}</p></div>` : ""}
-    ${il ? `<div class="sade-kutu"><h3>📍 Hangi illerde?</h3><p><b>${il.length} ilde</b> geçerli.${p && p.il ? (il.includes(p.il) ? ` <span class="sade-ok">✓ ${esc(p.il)} listede.</span>` : ` <span class="sade-no">✗ ${esc(p.il)} listede yok.</span>`) : ""}</p><details><summary class="small">İlleri göster</summary><p class="small">${esc(il.join(", "))}</p></details></div>` : ""}
+    ${ilMetin ? `<div class="sade-kutu"><h3>📍 Hangi illerde?</h3><p>${esc(ilMetin)}${p && p.il ? (x.il.includes(p.il) ? ` <span class="sade-ok">✓ ${`<span translate="no">${esc(p.il)}</span>`} kapsamda.</span>` : ` <span class="sade-no">✗ ${`<span translate="no">${esc(p.il)}</span>`} kapsamda değil.</span>`) : ""}</p></div>` : ""}
+    ${il ? `<div class="sade-kutu"><h3>📍 Hangi illerde?</h3><p><b>${il.length} ilde</b> geçerli.${p && p.il ? (il.includes(p.il) ? ` <span class="sade-ok">✓ ${`<span translate="no">${esc(p.il)}</span>`} listede.</span>` : ` <span class="sade-no">✗ ${`<span translate="no">${esc(p.il)}</span>`} listede yok.</span>`) : ""}</p><details><summary class="small">İlleri göster</summary><p class="small">${esc(il.join(", "))}</p></details></div>` : ""}
     ${donem.length || yer.length ? `<div class="sade-kutu"><h3>📅 Ne zaman, nereye?</h3><ul>${donem.length ? `<li><b>Başvuru dönemi:</b> ${D.terim(sadeCumle(kisalt(donem[0], 160)))}</li>` : ""}${yer.length ? `<li><b>Başvuru yeri:</b> ${linkli(yer.join(" "))}</li>` : ""}</ul></div>` : ""}
     <p class="small muted">${el ? "Bu sade anlatım kurumun sayfasındaki metne bakılarak hazırlandı; kurum metni değişirse kendiliğinden kaldırılır." : "Bu sade anlatım resmi metinden otomatik çıkarıldı; bazı ayrıntılar kısaltıldı."} Kesin bilgi için <a href="#" data-gorunum="resmi">${parca ? "Kurumun metni" : "Resmi metin"}</a> sekmesine bak.</p>
   </div>`;
@@ -374,7 +374,7 @@ P.destekler = async () => {
   const d = await D.data(); const prof = await Store.profile(); const girisli = !!(await Store.user());
   $("#notice").innerHTML = sampleNotice(d);
   const st = { tur: "", il: prof?.il || "", olcek: prof?.olcek || "", q: "", sort: "uygun" };
-  $("#f-il").innerHTML = `<option value="">Tüm iller</option>` + ILLER.map(i => `<option${i === st.il ? " selected" : ""}>${i}</option>`).join("");
+  $("#f-il").innerHTML = `<option value="">Tüm iller</option>` + ILLER.map(i => `<option${i === st.il ? " selected" : ""} translate="no">${i}</option>`).join("");
   $("#f-olcek").innerHTML = `<option value="">Tüm ölçekler</option>` + Object.entries(OLCEK).map(([k, v]) => `<option value="${k}"${k === st.olcek ? " selected" : ""}>${v}</option>`).join("");
   const render = () => {
     const p = st.il || st.olcek ? { ...(prof || {}), il: st.il, olcek: st.olcek } : prof;
@@ -849,7 +849,7 @@ P.sonuclar = async () => {
   // Başlıktaki sayı sütunlarda/listede gösterilenlerle aynı: uygun + kısmen uygun
   $("#baslik").textContent = hedefli ? `Hedefinize uyan ${hedefN([...fit, ...mid])} destek bulduk.` : `Size uyabilecek ${fit.length + mid.length} destek bulduk.`;
   // Kısa profil satırı: ölçek · alan · il; ayrıntılı açıklamalar sonuçları kalabalıklaştırmasın
-  $("#profil").innerHTML = `${esc(OLCEK[p.olcek])} · ${esc((p.sektorler || []).map(s => SEKTOR[s]).join(", ") || "Tüm sektörler")} · ${esc(p.il)} · <a ${link("bul")}>Bilgileri değiştir</a>`;
+  $("#profil").innerHTML = `${esc(OLCEK[p.olcek])} · ${esc((p.sektorler || []).map(s => SEKTOR[s]).join(", ") || "Tüm sektörler")} · ${`<span translate="no">${esc(p.il)}</span>`} · <a ${link("bul")}>Bilgileri değiştir</a>`;
   const kurumAdi = k => k.replace(/^Türk Eximbank$/, "Eximbank").replace(/ ve anlaşmalı bankalar$/, "").replace(/^SGK \/ İŞKUR$/, "SGK");
   const okN = g => g.items.filter(r => r.c.level === "ok").length;
   const groupBy = list => { const m = {}; list.forEach(r => { const k = kurumAdi(r.x.kurum); (m[k] = m[k] || []).push(r); }); return Object.entries(m).map(([k, items]) => ({ k, items: items.sort((a, b) => (a.c.level === "ok" ? 0 : 1) - (b.c.level === "ok" ? 0 : 1) || b.c.score - a.c.score) })).sort((a, b) => okN(b) - okN(a) || b.items.length - a.items.length); };
@@ -902,22 +902,21 @@ P.sonuclar = async () => {
         const tam = all.filter(r => sartDurum(r.x) === "tam"), hayir = all.filter(r => sartDurum(r.x) === "hayir").length;
         $("#onayli").hidden = false;
         $("#onayli").innerHTML = `<h2>Şartlarını karşıladığınız destekler <small>${tam.length}</small></h2>` + (tam.length
-          ? `<div class="onayli-liste">${tam.map(({ x }) => `<button type="button" class="kart" data-id="${esc(x.id)}" style="border-left-color:var(--ok)"><span class="k-ad">${esc(x.ad)}</span><span class="k-tutar">${esc(amount(x, num($("#mm-butce").value)))}</span><span class="k-alt">${esc(x.kurum)}</span><span class="k-adim">→ ${esc(ilkAdim(x, p).t)}</span></button>`).join("")}</div>`
+          ? `<div class="onayli-liste">${tam.map(({ x }) => `<button type="button" class="kart" data-id="${esc(x.id)}" style="border-left-color:var(--ok)"><span class="k-ad">${esc(x.ad)}</span><span class="k-tutar">${esc(amount(x, 0))}</span><span class="k-alt">${esc(x.kurum)}</span><span class="k-adim">→ ${esc(ilkAdim(x, p).t)}</span></button>`).join("")}</div>`
           : `<p class="small muted">Henüz yok. Aşağıdan bir desteğe tıklayın ve “Kimler yararlanabilir?” listesinde size uyan maddeyi işaretleyin; uyduğunuz destekler burada toplanır.</p>`)
           + (hayir ? `<p class="small muted">Cevaplarınıza göre uymadığınız ${hayir} destek sütunlardan kaldırıldı. <a href="#" id="hayir-goster">${F.hayirGoster ? "Gizle" : "Göster"}</a></p>` : "");
         const hg = $("#hayir-goster"); if (hg) hg.onclick = e => { e.preventDefault(); F.hayirGoster = !F.hayirGoster; draw(); };
         $$("#onayli .kart").forEach(b => b.onclick = () => gerekenlerAc(d.destekler.find(z => z.id === b.dataset.id)));
       }
       const eskiX = $("#mm .kolonlar")?.scrollLeft || 0;
-      $("#mm").innerHTML = kolonlar(p.firmaUnvani || "İşletmeniz", goal, groupBy(filtered()), num($("#mm-butce").value), acik, kilit);
+      $("#mm").innerHTML = kolonlar(p.firmaUnvani || "İşletmeniz", goal, groupBy(filtered()), 0, acik, kilit);
       kolonKaydirma($("#mm"), eskiX);
       $$("#mm .kart[data-kilit]").forEach(b => b.onclick = kaydolAc);
       $$("#mm .k-daha").forEach(b => b.onclick = () => { const k = b.dataset.k; const i = acik.indexOf(k); i < 0 ? acik.push(k) : acik.splice(i, 1); draw(); });
       $$("#mm .kart[data-id]").forEach(b => b.onclick = () => gerekenlerAc(d.destekler.find(z => z.id === b.dataset.id)));
     };
     const gerekenlerAc = x => { $("#g-icerik").innerHTML = gerekenlerHTML(x); gerekenlerBagla(x, $("#g-icerik")); dlg.showModal(); $("#g-icerik").scrollTop = 0; dlg.onclose = () => { dlg.onclose = null; if (!misafir) draw(); }; };
-    $("#mm-butce").value = p.projeButce || ""; let bt; $("#mm-butce").oninput = () => { clearTimeout(bt); bt = setTimeout(() => { Store.saveProfile({ projeButce: $("#mm-butce").value }); draw(); }, 350); };
-    const fb = $("#mm-filtre"); fb.hidden = false; $("#mm-butce-box").hidden = false;
+    const fb = $("#mm-filtre"); fb.hidden = false;
     const sync = () => $$("button", fb).forEach(b => b.setAttribute("aria-pressed", !!F[b.dataset.f]));
     $$("button", fb).forEach(b => b.onclick = () => { const k = b.dataset.f; F[k] = !F[k]; if (k === "hibe" && F.hibe) F.kredisiz = false; if (k === "kredisiz" && F.kredisiz) F.hibe = false; D.LS.set("mmFiltre", F); sync(); draw(); });
     sync();

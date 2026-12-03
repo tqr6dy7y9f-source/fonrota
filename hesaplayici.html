@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612030910">
+<link rel="stylesheet" href="assets/style.css?v=202612030915">
 <style>
 .hh-hero{text-align:center;padding:40px 0 24px}
 .hh-ust{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--seal-ink);margin:0 0 8px}
@@ -144,10 +144,10 @@
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612030910"></script>
-<script src="assets/prompts.js?v=202612030910"></script>
-<script src="assets/core.js?v=202612030910"></script>
-<script src="assets/pages.js?v=202612030910"></script>
+<script src="config.js?v=202612030915"></script>
+<script src="assets/prompts.js?v=202612030915"></script>
+<script src="assets/core.js?v=202612030915"></script>
+<script src="assets/pages.js?v=202612030915"></script>
 <script>
 (function(){
   var kdvOran = 20;
@@ -198,6 +198,22 @@
   [rYatirim, rOran, rAy].forEach(function(el){
     el.addEventListener("input", guncelle);
   });
+  // Planlanan yatırım tutarı profilde saklanır: destek sayfalarındaki nakit akışı hesabı da bu tutarla açılır
+  var kayitZ;
+  rYatirim.addEventListener("input", function(){
+    clearTimeout(kayitZ);
+    kayitZ = setTimeout(function(){ if (window.DB && DB.Store) DB.Store.saveProfile({ projeButce: rYatirim.value }).catch(function(){}); }, 500);
+  });
+  function ilkDeger(){
+    if (!window.DB || !DB.Store) return setTimeout(ilkDeger, 100);
+    var uygula = function(p){
+      var b = p && Number(p.projeButce);
+      if (b > 0) { rYatirim.value = Math.min(+rYatirim.max, Math.max(+rYatirim.min, b)); guncelle(); return true; }
+    };
+    try { if (DB.LS && uygula(DB.LS.get("profile"))) return; } catch (e) {}
+    DB.Store.profile().then(uygula).catch(function(){});
+  }
+  if (document.readyState === "complete") ilkDeger(); else addEventListener("load", ilkDeger);
 
   document.querySelectorAll("#kdv-secim .kdv-btn").forEach(function(btn){
     btn.addEventListener("click", function(){

@@ -590,3 +590,5 @@ select::-ms-expand{display:none}
 .kolonlar.surukleniyor{cursor:grabbing;scroll-snap-type:none;user-select:none}
 .kolonlar.surukleniyor .kart{pointer-events:none}
 @media (max-width:600px){.kolon-ok{width:38px;height:38px;font-size:22px}.kolon-ipucu .ki-yol{display:none}}
+
+.mm-legend .mm-hesap{margin-left:auto;font-weight:600;white-space:nowrap}
