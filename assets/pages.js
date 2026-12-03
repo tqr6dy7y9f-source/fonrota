@@ -374,7 +374,6 @@ P.bul = async () => {
   $$(".progress i").forEach((i, n) => i.classList.toggle("on", n < adim));
   $("#adim-no").textContent = `Adım ${adim} / 5`;
   const box = $("#wizard");
-  const chipsHTML = (obj, sel, name) => `<div class="chips" data-name="${name}">${Object.entries(obj).filter(([k]) => k !== "tumu").map(([k, v]) => `<button type="button" class="chip" data-v="${k}" aria-pressed="${(sel || []).includes(k)}">${v}</button>`).join("")}</div>`;
   if (adim === 1) {
     const IKON = {
       imalat: '<path d="M3 21V10l5 3V10l5 3V6l8 4v11z"/><path d="M7 17h2M12 17h2M17 17h1"/>',
@@ -487,47 +486,46 @@ P.bul = async () => {
     };
   }
   if (adim === 4) {
-    const secA = draft.amaclar || [];
+    // Alan (1. adım) ve ihtiyaçlar (3. adım) burada tekrar sorulmaz; analiz yalnızca yeni önerileri gösterir
+    const secA = draft.amaclar || [], secS = draft.sektorler || [];
     const birles = (a, b) => [...new Set([...(a || []), ...(b || [])])];
     box.innerHTML = `<h1>İşinizi birkaç cümleyle anlatın.</h1>
-      <p class="muted">İsterseniz ne ürettiğinizi veya sattığınızı ve ne yapmak istediğinizi yazın; seçtiklerinizi buna göre tamamlayalım, faaliyet kodunuzu (NACE) önerelim.</p>
+      <p class="muted">İsterseniz ne ürettiğinizi veya sattığınızı ve ne yapmak istediğinizi yazın; gözden kaçan bir ihtiyaç varsa ekleyelim, faaliyet kodunuzu (NACE) önerelim.</p>
       <label class="field" for="metin"><span>İşiniz ve hedefiniz <em class="opsiyonel">(zorunlu değil)</em></span><textarea class="input" id="metin" rows="5" aria-describedby="metin-not" placeholder="ör. Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.">${esc(draft.isTanimi)}</textarea>
-        <small id="metin-not">Yazmak zorunda değilsiniz. İsterseniz boş bırakıp <strong>Devam et</strong>’e basın ya da seçtiklerinizi listeden düzenleyin. Yazarsanız sonuçları size göre daha iyi daraltırız.</small></label>
-      <div class="actions"><button class="btn seal" type="button" id="analiz">İşimi analiz et</button><button class="btn ghost listeden" type="button" id="listeden">Listeden seç</button></div>
+        <small id="metin-not">Yazmak zorunda değilsiniz; boş bırakıp <strong>Devam et</strong>’e basabilirsiniz. Yazarsanız sonuçları size göre daha iyi daraltırız.</small></label>
+      <div class="actions"><button class="btn seal" type="button" id="analiz">İşimi analiz et</button></div>
       <div id="sonuc" aria-live="polite"></div>
       <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=3")}>Geri</a><button class="btn" type="button" id="ileri">Devam et</button></div>`;
-    const showResult = r => {
+    let oneri = null;
+    const goster = r => {
+      oneri = r;
+      const yS = (r.sektorler || []).filter(k => SEKTOR[k] && !secS.includes(k)), yA = (r.amaclar || []).filter(k => AMAC[k] && !secA.includes(k));
+      const cip = (k, t, tur) => `<button type="button" class="chip" data-tur="${tur}" data-v="${k}" aria-pressed="true">${esc(t)}</button>`;
       $("#sonuc").innerHTML = `<div class="ai-box">
-        ${r.ozet ? `<h3>Anladığımız kadarıyla</h3><p>${esc(r.ozet)}</p>` : `<h3>Sektörünüz ve ihtiyaçlarınız</h3>`}
-        <p class="small muted" style="margin-top:12px">Sektörünüz (yanlışsa değiştirin)</p>${chipsHTML(SEKTOR, r.sektorler, "sektorler")}
-        <p class="small muted" style="margin-top:12px">Neye ihtiyacınız var?</p>${chipsHTML(AMAC, r.amaclar, "amaclar")}
-        ${r.nace_onerisi ? `<p class="small" style="margin-top:12px">Olası faaliyet kodu: <strong>${esc(r.nace_onerisi)}</strong> <span class="muted">(öneri; kesin kodunuz vergi levhanızda yazar)</span></p>` : ""}
-        ${r.kaynak === "kural" ? `<p class="small muted">Anahtar kelimelere göre seçildi.</p>` : ""}</div>`;
-      $$("#sonuc .chip").forEach(c => c.onclick = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"));
+        ${r.ozet ? `<h3>Anladığımız kadarıyla</h3><p>${esc(r.ozet)}</p>` : ""}
+        ${yS.length || yA.length ? `<p class="small" style="margin-top:10px">Yazdıklarınıza göre bunları da <strong>ekledik</strong>. İstemediğinize dokunup çıkarabilirsiniz:</p>
+          <div class="chips" id="oneriler">${yS.map(k => cip(k, SEKTOR[k], "s")).join("")}${yA.map(k => cip(k, AMAC[k], "a")).join("")}</div>`
+          : `<p class="small" style="margin:10px 0 0">Seçtikleriniz yazdıklarınızla uyumlu; eklenecek yeni bir şey bulamadık.</p>`}
+        ${r.nace_onerisi ? `<p class="small" style="margin-top:12px">Olası faaliyet kodu: <strong>${esc(r.nace_onerisi)}</strong> <span class="muted">(öneri; kesin kodunuz vergi levhanızda yazar)</span></p>` : ""}</div>`;
+      $$("#oneriler .chip").forEach(c => c.onclick = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"));
     };
-    const collect = () => { const g = n => $$(`#sonuc [data-name=${n}] .chip[aria-pressed=true]`).map(c => c.dataset.v); return $("#sonuc .chips") ? { sektorler: g("sektorler"), amaclar: g("amaclar") } : {}; };
-    if ((draft.sektorler || []).length) showResult({ ozet: draft.isOzet, sektorler: draft.sektorler, amaclar: secA, nace_onerisi: draft.naceOneri });
     $("#analiz").onclick = async () => {
       const metin = $("#metin").value.trim(); if (metin.length < 15) { toast("Biraz daha ayrıntı yazın: en az bir cümle."); $("#metin").focus(); return; }
       const b = $("#analiz"); b.disabled = true; b.textContent = "Analiz ediliyor…";
       let r = null; try { if (await D.aiAvailable()) r = await D.ai("analiz", { metin }); } catch {}
       if (!r) r = D.ruleAnalyze(metin);
       if (!r.nace_onerisi) { const n = await D.naceAra(ilkCumle(metin), 1).catch(() => []); if (n[0]) r.nace_onerisi = `${n[0].k} ${n[0].t}`; }
-      r.sektorler = (r.sektorler || []).filter(k => SEKTOR[k]); r.amaclar = birles(collect().amaclar || secA, (r.amaclar || []).filter(k => AMAC[k]));
-      save({ isTanimi: metin, isOzet: r.ozet, naceOneri: r.nace_onerisi }); showResult(r);
+      goster(r);
       b.disabled = false; b.textContent = "Tekrar analiz et";
     };
-    $("#listeden").onclick = () => { if (!$("#sonuc .chips")) showResult({ sektorler: draft.sektorler || [], amaclar: secA }); $("#sonuc").scrollIntoView({ behavior: "smooth", block: "nearest" }); };
     $("#ileri").onclick = () => {
       const metin = $("#metin").value.trim();
-      // Metin zorunlu değil. "İşimi analiz et"e basılmadan yazıp geçilirse sektör/ihtiyaç metinden yine çıkarılır.
-      if (!$("#sonuc .chips")) {
-        if (!metin) { save({ isTanimi: "" }); go("bul", "adim=5"); return; }
-        const r = D.ruleAnalyze(metin);
-        save({ isTanimi: metin, isOzet: r.ozet, naceOneri: r.nace_onerisi, sektorler: (r.sektorler || []).filter(k => SEKTOR[k]), amaclar: birles(secA, (r.amaclar || []).filter(k => AMAC[k])) });
-        go("bul", "adim=5"); return;
-      }
-      save({ isTanimi: metin, ...collect() }); go("bul", "adim=5");
+      // Analiz edilmeden yazılıp geçilirse metin kurallarla okunur, öneriler yine eklenir
+      if (metin.length >= 15 && !oneri) goster(D.ruleAnalyze(metin));
+      const ek = t => $$(`#oneriler .chip[data-tur=${t}][aria-pressed=true]`).map(c => c.dataset.v);
+      save({ isTanimi: metin, sektorler: birles(secS, ek("s")), amaclar: birles(secA, ek("a")),
+        ...(oneri ? { isOzet: oneri.ozet, naceOneri: oneri.nace_onerisi } : {}) });
+      go("bul", "adim=5");
     };
   }
   if (adim === 5) {

@@ -529,7 +529,6 @@ footer.site .alt-baglanti a{font-weight:600;color:var(--seal-ink)}
 /* Çok dar telefonlarda üst çubuk taşmasın: "Giriş yap" menüye geçer */
 @media (max-width:420px){.nav .hide-xs{display:none}.nav .lang{margin-left:2px;padding:6px 8px}}
 .copy-list .muted{color:var(--muted);font-weight:400;font-size:14px}
-#wizard .btn.listeden{padding:14px 30px;font-size:17px;border-width:1.5px;border-color:var(--ink)}
 
 /* Uygunluk testi: büyüklük aralık kartları */
 .araliklar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:12px 0 6px}
