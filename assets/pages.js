@@ -409,7 +409,7 @@ P.bul = async () => {
       <p class="muted">İsterseniz ne ürettiğinizi veya sattığınızı, nerede olduğunuzu ve ne yapmak istediğinizi yazın; sektörünüzü ve ihtiyaçlarınızı biz çıkaralım.</p>
       <label class="field" for="metin"><span>İşiniz ve hedefiniz <em class="opsiyonel">(zorunlu değil)</em></span><textarea class="input" id="metin" rows="5" aria-describedby="metin-not" placeholder="ör. Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.">${esc(draft.isTanimi)}</textarea>
         <small id="metin-not">Yazmak zorunda değilsiniz. İsterseniz boş bırakıp <strong>Devam et</strong>’e basın ya da sektörünüzü ve ihtiyacınızı listeden kendiniz seçin. Yazarsanız sonuçları size göre daha iyi daraltırız.</small></label>
-      <div class="actions"><button class="btn seal" type="button" id="analiz">İşimi analiz et</button><button class="btn ghost" type="button" id="listeden">Yazmadan listeden seç</button></div>
+      <div class="actions"><button class="btn seal" type="button" id="analiz">İşimi analiz et</button><button class="btn ghost listeden" type="button" id="listeden">Listeden seç</button></div>
       <div id="sonuc" aria-live="polite"></div>
       <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=1")}>Geri</a><button class="btn" type="button" id="ileri">Devam et</button></div>`;
     const showResult = r => {
