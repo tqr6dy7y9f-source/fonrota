@@ -414,7 +414,7 @@ function profilKitle(p) {
   if (tip === "isbirligi") S.add("isbirligi");
   if (tip === "kamu") S.add("kamu");
   if (p.ihracat) S.add("ihracatci");
-  if ((Number(String(p.calisan || 0).replace(/\D/g, "")) || 0) > 0) S.add("isveren");
+  if ((Number(String(p.calisan || 0).replace(/\D/g, "")) || 0) > 0 || (p.calisanAralik && p.calisanAralik !== "0")) S.add("isveren");
   (p.ozelDurum || []).forEach(d => S.add(d));
   return S;
 }
@@ -492,7 +492,7 @@ function check(x, p) {
   if (x.firma_yasi_max && num(p.kurulusYili)) r.push({ hard: true, ok: yil - num(p.kurulusYili) <= x.firma_yasi_max, t: `İşletmenin en fazla ${x.firma_yasi_max} yıllık olması` });
   if (x.ihracat_gerekli) r.push({ hard: false, ok: !!p.ihracat, t: "İhracat yapıyor olmak" });
   if (p.isletmeTipi && kitleMetni(x)) {
-    const uyar = kitleUyar(x, p), calisanYok = !String(p.calisan ?? "").trim();
+    const uyar = kitleUyar(x, p), calisanYok = !String(p.calisan ?? "").trim() && !p.calisanAralik;
     if (!uyar && calisanYok && (hedefKitle(x) || new Set()).has("isveren")) r.push({ hard: false, kontrol: true, ok: false, t: "Sigortalı çalışanı olan işverenlere yönelik; çalışan sayınızı girmediğiniz için kontrol edin." });
     else r.push({ hard: true, ok: uyar, kitle: true, t: "Kimler başvurabilir: " + kitleMetni(x) });
   }

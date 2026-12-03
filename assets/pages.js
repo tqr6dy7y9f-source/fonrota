@@ -363,16 +363,100 @@ P.destekler = async () => {
   render();
 };
 
-/* ---------- Uygunluk testi (3 adım) ---------- */
+// Testte seçilen aralıkların okunur adı (rapor ve profil için)
+const ARALIK_AD = { "0": "Çalışan yok", "1-9": "1–9 kişi", "10-49": "10–49 kişi", "50-249": "50–249 kişi", "250+": "250 kişi ve üzeri",
+  "0-10m": "10 milyon TL’ye kadar", "10m-100m": "10 – 100 milyon TL", "100m-1b": "100 milyon – 1 milyar TL", "1b+": "1 milyar TL üzeri" };
+/* ---------- Uygunluk testi (5 adım: alan, büyüklük, ihtiyaç, iş tanımı, son bilgiler) ---------- */
 P.bul = async () => {
-  const adim = Math.min(4, Math.max(1, +params().get("adim") || 1));
+  const adim = Math.min(5, Math.max(1, +params().get("adim") || 1));
   const draft = { ...(await Store.profile() || {}), ...D.LS.get("draft", {}) };
   const save = v => D.LS.set("draft", { ...D.LS.get("draft", {}), ...v });
   $$(".progress i").forEach((i, n) => i.classList.toggle("on", n < adim));
-  $("#adim-no").textContent = `Adım ${adim} / 4`;
+  $("#adim-no").textContent = `Adım ${adim} / 5`;
   const box = $("#wizard");
   const chipsHTML = (obj, sel, name) => `<div class="chips" data-name="${name}">${Object.entries(obj).filter(([k]) => k !== "tumu").map(([k, v]) => `<button type="button" class="chip" data-v="${k}" aria-pressed="${(sel || []).includes(k)}">${v}</button>`).join("")}</div>`;
   if (adim === 1) {
+    const IKON = {
+      imalat: '<path d="M3 21V10l5 3V10l5 3V6l8 4v11z"/><path d="M7 17h2M12 17h2M17 17h1"/>',
+      tarim: '<path d="M12 21V9"/><path d="M12 13c-4 0-6-3-6-6 4 0 6 2 6 6zM12 11c0-4 3-6 6-6 0 4-2 6-6 6z"/><path d="M5 21h14"/>',
+      bilisim: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 9l-2 2 2 2M15 9l2 2-2 2M8 20h8"/>',
+      turizm: '<path d="M3 20h18"/><path d="M5 20V9l7-5 7 5v11"/><path d="M10 20v-5h4v5"/>',
+      enerji: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+      saglik: '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/>',
+      ticaret: '<path d="M4 9h16l-1.5 11h-13z"/><path d="M8 9V7a4 4 0 0 1 8 0v2"/>',
+      hizmet: '<circle cx="12" cy="8" r="3.5"/><path d="M5 21a7 7 0 0 1 14 0"/><path d="M15.5 12.5l2 1.5"/>',
+      insaat: '<path d="M2 20h20"/><path d="M5 20V8h6v12M11 12h8v8"/><path d="M5 8l3-4 3 4"/>',
+      lojistik: '<rect x="2" y="7" width="12" height="10" rx="1"/><path d="M14 10h4l3 3v4h-7"/><circle cx="6.5" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/>'
+    };
+    const ACIK = { imalat: "Fabrika, atölye, üretim", tarim: "Tarım, hayvancılık, gıda işleme", bilisim: "Yazılım, uygulama, BT hizmeti", turizm: "Otel, restoran, seyahat",
+      enerji: "Güneş, rüzgâr, enerji verimliliği", saglik: "Klinik, medikal ürün, ilaç", ticaret: "Mağaza, toptan, e-ticaret", hizmet: "Danışmanlık, eğitim, tasarım",
+      insaat: "Yapı, taahhüt, yapı malzemesi", lojistik: "Nakliye, depolama, kargo" };
+    const secS = draft.sektorler || [];
+    box.innerHTML = `<h1>Hangi alanda çalışıyorsunuz?</h1>
+      <p class="muted">En yakın olanı seçin; iki alanda çalışıyorsanız ikisini de seçebilirsiniz.</p>
+      <div class="secim-kartlar" role="group" aria-label="Çalıştığınız alan">${Object.entries(SEKTOR).filter(([k]) => k !== "tumu").map(([k, v]) => `<button type="button" class="secim-kart" data-v="${k}" aria-pressed="${secS.includes(k)}">
+        <span class="sk-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${IKON[k] || ""}</svg></span>
+        <span class="sk-metin"><b>${v}</b><small>${ACIK[k] || ""}</small></span><span class="sk-tik" aria-hidden="true"></span></button>`).join("")}</div>
+      <p class="small muted secim-say" id="secim-say" aria-live="polite"></p>
+      <div class="nav-btns"><span></span><button class="btn seal" type="button" id="ileri">Devam et</button></div>`;
+    const say = () => { const n = $$(".secim-kart[aria-pressed=true]").length;
+      $("#secim-say").textContent = n ? `${n} alan seçildi` : "Emin değilseniz seçmeden de devam edebilirsiniz"; };
+    $$(".secim-kart").forEach(b => b.onclick = () => {
+      const ac = b.getAttribute("aria-pressed") !== "true";
+      // En fazla iki alan: üçüncüsü seçilince en eski seçim kalkar
+      if (ac) { const secili = $$(".secim-kart[aria-pressed=true]"); if (secili.length >= 2) secili[0].setAttribute("aria-pressed", "false"); }
+      b.setAttribute("aria-pressed", String(ac)); say(); });
+    say();
+    $("#ileri").onclick = () => { save({ sektorler: $$(".secim-kart[aria-pressed=true]").map(c => c.dataset.v) }); go("bul", "adim=2"); };
+  }
+  if (adim === 2) {
+    const CAL = [["0", "Yalnızca ben", "Çalışanım yok", 0], ["1-9", "1–9 kişi", "", 5], ["10-49", "10–49 kişi", "", 25], ["50-249", "50–249 kişi", "", 100], ["250+", "250 kişi ve üzeri", "", 300]];
+    const CIRO = [["0-10m", "10 milyon TL’ye kadar", "", 5e6], ["10m-100m", "10–100 milyon TL", "", 5e7], ["100m-1b", "100 milyon – 1 milyar TL", "", 5e8], ["1b+", "1 milyar TL üzeri", "", 2e9], ["bilmiyorum", "Bilmiyorum", "", null]];
+    // Daha önce tam rakam girildiyse ilgili aralık seçili gelir
+    const calA = draft.calisanAralik || (num(draft.calisan) == null ? "" : (n => n === 0 ? "0" : n < 10 ? "1-9" : n < 50 ? "10-49" : n < 250 ? "50-249" : "250+")(num(draft.calisan)));
+    const ciroA = draft.ciroAralik || (num(draft.ciro) == null ? "" : (n => n <= 1e7 ? "0-10m" : n <= 1e8 ? "10m-100m" : n <= 1e9 ? "100m-1b" : "1b+")(num(draft.ciro)));
+    const kart = (grup, [k, ad, alt], sec) => `<button type="button" class="aralik" role="radio" data-grup="${grup}" data-v="${k}" aria-checked="${k === sec}"><b>${ad}</b>${alt ? `<small>${alt}</small>` : ""}</button>`;
+    box.innerHTML = `<h1>İşletmeniz ne büyüklükte?</h1>
+      <p class="muted">İki kısa soru. Ölçeğinizi (mikro, küçük, orta) güncel KOBİ yönetmeliğine göre biz belirleriz.</p>
+      <h2 class="secim-baslik">Kaç kişi çalışıyor?</h2>
+      <p class="small muted secim-not">Siz dahil değil; SGK’lı çalışan sayısı.</p>
+      <div class="araliklar" role="radiogroup" aria-label="Çalışan sayısı">${CAL.map(c => kart("cal", c, calA)).join("")}</div>
+      <h2 class="secim-baslik">Yıllık satışınız (ciro) ne kadar?</h2>
+      <p class="small muted secim-not">Son kapanan yılın net satışı. Bilmiyorsanız “Bilmiyorum” deyin.</p>
+      <div class="araliklar" role="radiogroup" aria-label="Yıllık net satış">${CIRO.map(c => kart("ciro", c, ciroA)).join("")}</div>
+      <details class="tam-rakam"${draft.calisan && !draft.calisanAralik ? " open" : ""}><summary>Tam rakamları girmek istiyorum</summary>
+        <p class="small muted">Girerseniz başvuru formlarınız da bu rakamlarla dolar.</p>
+        <div class="row">${fieldHTML("calisan", draft.calisanAralik ? "" : draft.calisan)}${fieldHTML("ciro", draft.ciroAralik ? "" : draft.ciro)}</div>
+        <label class="field" for="f-bilanco"><span>Yıllık bilanço toplamı (TL, isteğe bağlı)</span><input class="input" id="f-bilanco" type="number" inputmode="numeric" min="0" value="${esc(draft.bilanco)}"></label>
+      </details>
+      <div id="olcek" aria-live="polite"></div>
+      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=1")}>Geri</a><button class="btn seal" type="button" id="ileri">Devam et</button></div>`;
+    const secili = g => $(`.aralik[data-grup=${g}][aria-checked=true]`)?.dataset.v || "";
+    const deger = () => {
+      const tc = num($("#f-calisan").value), tr = num($("#f-ciro").value), tb = num($("#f-bilanco").value);
+      const c = CAL.find(x => x[0] === secili("cal")), r = CIRO.find(x => x[0] === secili("ciro"));
+      return { tam: tc != null, calisan: tc != null ? tc : c ? c[3] : null, ciro: tr != null ? tr : r ? r[3] : null, bilanco: tb };
+    };
+    const upd = () => { const v = deger(), c = D.classify(v.calisan, v.ciro, v.bilanco);
+      $("#olcek").innerHTML = c ? `<div class="size-result"><span class="small muted">Ölçeğiniz</span><strong>${OLCEK[c.olcek]}</strong><span class="small">${esc(c.neden)}</span></div>` : ""; };
+    $$(".aralik").forEach(b => b.onclick = () => { $$(`.aralik[data-grup=${b.dataset.grup}]`).forEach(x => x.setAttribute("aria-checked", String(x === b))); upd(); });
+    $$("#wizard input").forEach(i => i.oninput = () => {
+      // Tam rakam yazılınca kartlar da ona göre işaretlensin
+      const n = num($("#f-calisan").value); if (n != null) { const k = n === 0 ? "0" : n < 10 ? "1-9" : n < 50 ? "10-49" : n < 250 ? "50-249" : "250+"; $$(".aralik[data-grup=cal]").forEach(x => x.setAttribute("aria-checked", String(x.dataset.v === k))); }
+      upd(); });
+    upd();
+    $("#ileri").onclick = () => {
+      const v = deger();
+      if (v.calisan == null) { toast("Kaç kişi çalıştığını seçin."); $(".aralik[data-grup=cal]").focus(); return; }
+      const c = D.classify(v.calisan, v.ciro, v.bilanco);
+      const tamCiro = num($("#f-ciro").value) != null;
+      save({ calisan: v.tam ? $("#f-calisan").value : "", calisanAralik: v.tam ? "" : secili("cal"),
+        ciro: tamCiro ? $("#f-ciro").value : "", ciroAralik: tamCiro ? "" : secili("ciro"), bilanco: $("#f-bilanco").value,
+        ...(c ? { olcek: c.olcek, olcekAdi: OLCEK[c.olcek] } : {}) });
+      go("bul", "adim=3");
+    };
+  }
+  if (adim === 3) {
     const IKON = {
       yatirim: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/>',
       arge: '<path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.5L14 9V3"/><path d="M7 15h10"/>',
@@ -392,26 +476,26 @@ P.bul = async () => {
       <div class="secim-kartlar" role="group" aria-label="İhtiyaçların">${Object.entries(AMAC).map(([k, v]) => `<button type="button" class="secim-kart" data-v="${k}" aria-pressed="${secA.includes(k)}">
         <span class="sk-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${IKON[k] || ""}</svg></span>
         <span class="sk-metin"><b>${v}</b><small>${ACIK[k] || ""}</small></span><span class="sk-tik" aria-hidden="true"></span></button>`).join("")}</div>
-      <div class="nav-btns secim-alt"><span class="small muted" id="secim-say" aria-live="polite"></span><button class="btn seal" type="button" id="ileri">Devam et</button></div>`;
+      <p class="small muted secim-say" id="secim-say" aria-live="polite"></p><div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=2")}>Geri</a><button class="btn seal" type="button" id="ileri">Devam et</button></div>`;
     const say = () => { const a = $$(".secim-kart[aria-pressed=true]").length;
       $("#secim-say").textContent = a ? `${a} ihtiyaç seçildi` : "Seçmeden de devam edebilirsiniz"; };
     $$(".secim-kart").forEach(b => b.onclick = () => { b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") !== "true"); say(); });
     say();
     $("#ileri").onclick = () => {
       save({ amaclar: $$(".secim-kart[aria-pressed=true]").map(c => c.dataset.v) });
-      go("bul", "adim=2");
+      go("bul", "adim=4");
     };
   }
-  if (adim === 2) {
+  if (adim === 4) {
     const secA = draft.amaclar || [];
     const birles = (a, b) => [...new Set([...(a || []), ...(b || [])])];
     box.innerHTML = `<h1>İşinizi birkaç cümleyle anlatın.</h1>
-      <p class="muted">İsterseniz ne ürettiğinizi veya sattığınızı, nerede olduğunuzu ve ne yapmak istediğinizi yazın; sektörünüzü ve ihtiyaçlarınızı biz çıkaralım.</p>
+      <p class="muted">İsterseniz ne ürettiğinizi veya sattığınızı ve ne yapmak istediğinizi yazın; seçtiklerinizi buna göre tamamlayalım, faaliyet kodunuzu (NACE) önerelim.</p>
       <label class="field" for="metin"><span>İşiniz ve hedefiniz <em class="opsiyonel">(zorunlu değil)</em></span><textarea class="input" id="metin" rows="5" aria-describedby="metin-not" placeholder="ör. Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.">${esc(draft.isTanimi)}</textarea>
-        <small id="metin-not">Yazmak zorunda değilsiniz. İsterseniz boş bırakıp <strong>Devam et</strong>’e basın ya da sektörünüzü ve ihtiyacınızı listeden kendiniz seçin. Yazarsanız sonuçları size göre daha iyi daraltırız.</small></label>
+        <small id="metin-not">Yazmak zorunda değilsiniz. İsterseniz boş bırakıp <strong>Devam et</strong>’e basın ya da seçtiklerinizi listeden düzenleyin. Yazarsanız sonuçları size göre daha iyi daraltırız.</small></label>
       <div class="actions"><button class="btn seal" type="button" id="analiz">İşimi analiz et</button><button class="btn ghost listeden" type="button" id="listeden">Listeden seç</button></div>
       <div id="sonuc" aria-live="polite"></div>
-      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=1")}>Geri</a><button class="btn" type="button" id="ileri">Devam et</button></div>`;
+      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=3")}>Geri</a><button class="btn" type="button" id="ileri">Devam et</button></div>`;
     const showResult = r => {
       $("#sonuc").innerHTML = `<div class="ai-box">
         ${r.ozet ? `<h3>Anladığımız kadarıyla</h3><p>${esc(r.ozet)}</p>` : `<h3>Sektörünüz ve ihtiyaçlarınız</h3>`}
@@ -438,27 +522,15 @@ P.bul = async () => {
       const metin = $("#metin").value.trim();
       // Metin zorunlu değil. "İşimi analiz et"e basılmadan yazıp geçilirse sektör/ihtiyaç metinden yine çıkarılır.
       if (!$("#sonuc .chips")) {
-        if (!metin) { save({ isTanimi: "" }); go("bul", "adim=3"); return; }
+        if (!metin) { save({ isTanimi: "" }); go("bul", "adim=5"); return; }
         const r = D.ruleAnalyze(metin);
         save({ isTanimi: metin, isOzet: r.ozet, naceOneri: r.nace_onerisi, sektorler: (r.sektorler || []).filter(k => SEKTOR[k]), amaclar: birles(secA, (r.amaclar || []).filter(k => AMAC[k])) });
-        go("bul", "adim=3"); return;
+        go("bul", "adim=5"); return;
       }
-      save({ isTanimi: metin, ...collect() }); go("bul", "adim=3");
+      save({ isTanimi: metin, ...collect() }); go("bul", "adim=5");
     };
   }
-  if (adim === 3) {
-    box.innerHTML = `<h1>İşletmeniz ne büyüklükte?</h1>
-      <p class="muted">Ölçeğinizi güncel KOBİ yönetmeliğine göre biz belirleriz. Ciroyu bilmiyorsanız boş bırakabilirsiniz.</p>
-      <div class="row">${fieldHTML("calisan", draft.calisan)}${fieldHTML("ciro", draft.ciro)}</div>
-      <label class="field" for="f-bilanco"><span>Yıllık bilanço toplamı (TL, isteğe bağlı)</span><input class="input" id="f-bilanco" type="number" inputmode="numeric" min="0" value="${esc(draft.bilanco)}"></label>
-      <div id="olcek" aria-live="polite"></div>
-      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=2")}>Geri</a><button class="btn" type="button" id="ileri">Devam et</button></div>`;
-    const upd = () => { const c = D.classify(num($("#f-calisan").value), num($("#f-ciro").value), num($("#f-bilanco").value));
-      $("#olcek").innerHTML = c ? `<div class="size-result"><strong>${OLCEK[c.olcek]}</strong><span class="small">${esc(c.neden)}</span></div>` : ""; };
-    $$("#wizard input").forEach(i => i.oninput = upd); upd();
-    $("#ileri").onclick = () => { if (num($("#f-calisan").value) == null) { toast("Çalışan sayısını girin."); $("#f-calisan").focus(); return; } save({ calisan: $("#f-calisan").value, ciro: $("#f-ciro").value, bilanco: $("#f-bilanco").value }); go("bul", "adim=4"); };
-  }
-  if (adim === 4) {
+  if (adim === 5) {
     box.innerHTML = `<h1>Son birkaç bilgi.</h1>
       <p class="muted">Desteklerin çoğu yalnızca belirli kuruluşlara açık (ör. ihracatçılar, çiftçiler, işbirliği kuruluşları). Bu bilgilerle size uymayanları eleriz.</p>
       <div class="row">${fieldHTML("il", draft.il)}${fieldHTML("kurulusYili", draft.kurulusYili)}</div>
@@ -468,7 +540,7 @@ P.bul = async () => {
       <p class="small muted" style="margin:16px 0 6px">Sizde hangileri var? (varsa işaretleyin)</p>
       <div class="chips" id="ozel">${[["serbest", "Serbest bölgede faaliyet"], ["argemerkezi", "Ar-Ge/tasarım merkezi veya teknoparktayız"], ["turizm", "Turizm belgeli işletme"], ["medya", "Film, medya, yayıncılık veya kültür"], ["muteahhit", "Yurt dışında müteahhitlik"], ["lojistik", "Uluslararası nakliyat/lojistik"], ["gemi", "Gemi/yat inşa"], ["dts", "Dış ticaret şirketiyiz (DTSŞ/SDTŞ)"]].map(([v, t]) => `<button type="button" class="chip" data-v="${v}" aria-pressed="${(draft.ozelDurum || []).includes(v)}">${t}</button>`).join("")}</div>
       <label class="check"><input type="checkbox" id="borcYok" ${draft.borcYok !== false ? "checked" : ""}> Vergi ve SGK borcumuz yok (veya yapılandırılmış)</label>
-      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=3")}>Geri</a><button class="btn seal" type="button" id="bitir">Uygun destekleri göster</button></div>`;
+      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=4")}>Geri</a><button class="btn seal" type="button" id="bitir">Uygun destekleri göster</button></div>`;
     $$("#ozel .chip").forEach(c => c.onclick = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"));
     $("#bitir").onclick = async () => {
       if (!$("#f-il").value) { toast("İlinizi seçin."); $("#f-il").focus(); return; }
@@ -682,7 +754,7 @@ P.sonuclar = async () => {
   // Başlıktaki sayı sütunlarda/listede gösterilenlerle aynı: uygun + kısmen uygun
   $("#baslik").textContent = hedefli ? `Hedefinize uyan ${hedefN([...fit, ...mid])} destek bulduk.` : `Size uyabilecek ${fit.length + mid.length} destek bulduk.`;
   const kitleElenen = p.isletmeTipi ? rows.filter(r => r.c.r.some(q => q.kitle && !q.ok)).length : 0;
-  $("#profil").innerHTML = `${esc(OLCEK[p.olcek])}, ${esc((p.sektorler || []).map(s => SEKTOR[s]).join(", ") || "tüm sektörler")}, ${esc(p.il)}. <a ${link("bul")}>Bilgileri değiştir</a>` + (mid.length ? `<br>${mid.length} destek de kısmen uygun: bir koşulu henüz karşılamıyorsunuz.` : "") + `<br><span class="small">Ön eleme ölçek, il, hedef ve “Kimler yararlanabilir?” bilgisine göre yapılır${kitleElenen ? `; ${kitleElenen} destek yalnızca başka tür kuruluşlara (ör. çiftçiler, işbirliği kuruluşları, ihracatçılar) açık olduğu için elendi` : ""}. ${p.isletmeTipi ? "" : `<a ${link("bul", "adim=4")}>İşletme türünüzü belirtin</a>, sonuçlar daralsın. `}Kesin başvuru şartları için her desteğin resmi metnine bakın.</span>`;
+  $("#profil").innerHTML = `${esc(OLCEK[p.olcek])}, ${esc((p.sektorler || []).map(s => SEKTOR[s]).join(", ") || "tüm sektörler")}, ${esc(p.il)}. <a ${link("bul")}>Bilgileri değiştir</a>` + (mid.length ? `<br>${mid.length} destek de kısmen uygun: bir koşulu henüz karşılamıyorsunuz.` : "") + `<br><span class="small">Ön eleme ölçek, il, hedef ve “Kimler yararlanabilir?” bilgisine göre yapılır${kitleElenen ? `; ${kitleElenen} destek yalnızca başka tür kuruluşlara (ör. çiftçiler, işbirliği kuruluşları, ihracatçılar) açık olduğu için elendi` : ""}. ${p.isletmeTipi ? "" : `<a ${link("bul", "adim=5")}>İşletme türünüzü belirtin</a>, sonuçlar daralsın. `}Kesin başvuru şartları için her desteğin resmi metnine bakın.</span>`;
   if (!hedefli) $("#profil").insertAdjacentHTML("beforeend", `<br><span class="small">Hedef seçmediğiniz için her türden destek gösteriliyor. <a ${link("bul")}>İhtiyacınızı seçin</a>, liste size göre daralsın.</span>`);
   const kurumAdi = k => k.replace(/^Türk Eximbank$/, "Eximbank").replace(/ ve anlaşmalı bankalar$/, "").replace(/^SGK \/ İŞKUR$/, "SGK");
   const okN = g => g.items.filter(r => r.c.level === "ok").length;
@@ -1069,7 +1141,7 @@ P.rapor = async () => {
   const belgeler = [...new Set(list.flatMap(r => r.x.belgeler || []))];
   const sirali = [...list].sort((a, b) => sonTarih(a.x).localeCompare(sonTarih(b.x)) || b.c.score - a.c.score);
   const sz = D.classify(num(p.calisan), num(p.ciro), num(p.bilanco));
-  const profKV = [["Firma", p.firmaUnvani], ["İş tanımı", p.isTanimi], ["Sektör", (p.sektorler || []).map(s => SEKTOR[s]).join(", ")], ["İl", p.il], ["Kuruluş yılı", p.kurulusYili], ["Çalışan sayısı", p.calisan], ["Yıllık net satış", p.ciro ? tl(num(p.ciro)) : ""], ["İhtiyaçlar", (p.amaclar || []).map(a => AMAC[a]).join(", ")]];
+  const profKV = [["Firma", p.firmaUnvani], ["İş tanımı", p.isTanimi], ["Sektör", (p.sektorler || []).map(s => SEKTOR[s]).join(", ")], ["İl", p.il], ["Kuruluş yılı", p.kurulusYili], ["Çalışan sayısı", p.calisan || ARALIK_AD[p.calisanAralik] || ""], ["Yıllık net satış", p.ciro ? tl(num(p.ciro)) : ARALIK_AD[p.ciroAralik] || ""], ["İhtiyaçlar", (p.amaclar || []).map(a => AMAC[a]).join(", ")]];
   let giris = "";
   const render = () => {
     $("#rapor").innerHTML = `<div class="report">
