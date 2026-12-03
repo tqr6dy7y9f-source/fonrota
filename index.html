@@ -17,8 +17,8 @@
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612030953">
-<link rel="stylesheet" href="assets/ana.css?v=202612030953">
+<link rel="stylesheet" href="assets/style.css?v=202612030958">
+<link rel="stylesheet" href="assets/ana.css?v=202612030958">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -52,6 +52,15 @@
           <div class="kr-sonuc">Program B daha avantajlı</div>
         </div>
       </div>
+      <div class="vkart vkart-oz" aria-hidden="true">
+        <div class="vkart-ic">
+          <div class="oz-ust"><span>Başta gereken nakit</span><b>₺600.000</b></div>
+          <div class="oz-cubuklar"><i style="--h:.9"></i><i style="--h:.75"></i><i style="--h:.75"></i><i style="--h:.75"></i><i style="--h:.75"></i><i style="--h:.75"></i><i class="hibe" style="--h:.5"></i></div>
+          <div class="oz-aylar"><span>Baş</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></div>
+          <div class="oz-not">↑ 6. ayda hibe hesabınıza geçer</div>
+        </div>
+      </div>
+      <div class="vkart-ana"><div class="player" id="video"></div></div>
       <div class="vkart vkart-pdf" aria-hidden="true">
         <div class="vkart-ic">
           <div class="pdf-dosya">📄 basvuru-formu.pdf</div>
@@ -67,7 +76,6 @@
           <div class="pdf-tamam">✓ 6 alan dolduruldu</div>
         </div>
       </div>
-      <div class="vkart-ana"><div class="player" id="video"></div></div>
       <div class="vkart vkart-eklenti" aria-hidden="true">
         <div class="vkart-ic">
           <div class="tar">
@@ -94,14 +102,6 @@
             <div class="bil-kart"><small>FonRota · 2 sa önce</small><b>Son başvuruya 7 gün</b>Kaydettiğiniz destek kapanmak üzere.</div>
             <div class="bil-kart"><small>FonRota · dün</small><b>Formunuz hazır</b>Bilgilerinizle dolduruldu, kontrol edin.</div>
           </div>
-        </div>
-      </div>
-      <div class="vkart vkart-oz" aria-hidden="true">
-        <div class="vkart-ic">
-          <div class="oz-ust"><span>Başta gereken nakit</span><b>₺600.000</b></div>
-          <div class="oz-cubuklar"><i style="--h:.9"></i><i style="--h:.75"></i><i style="--h:.75"></i><i style="--h:.75"></i><i style="--h:.75"></i><i style="--h:.75"></i><i class="hibe" style="--h:.5"></i></div>
-          <div class="oz-aylar"><span>Baş</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></div>
-          <div class="oz-not">↑ 6. ayda hibe hesabınıza geçer</div>
         </div>
       </div>
       </div>
@@ -247,10 +247,10 @@
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612030953"></script>
-<script src="assets/prompts.js?v=202612030953"></script>
-<script src="assets/core.js?v=202612030953"></script>
-<script src="assets/pages.js?v=202612030953"></script>
+<script src="config.js?v=202612030958"></script>
+<script src="assets/prompts.js?v=202612030958"></script>
+<script src="assets/core.js?v=202612030958"></script>
+<script src="assets/pages.js?v=202612030958"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -294,8 +294,9 @@
   async function ozOyna(){oz.classList.remove("dol");await bekle(700);oz.classList.add("dol");await bekle(3500);}
   /* Adım adım tanıtım: kartlar soldan sağa sırayla kendiliğinden oynar; oynayan kart büyür, diğerleri soluklaşır.
      Fareyle üstüne gelmek ya da tıklamak oynatmaz. */
-  var SIRA=[[an,anOyna,anSon,"Şartlara uyuyor musunuz?","Şartlar"],[kr,krOyna,krSon,"Destekleri karşılaştırın","Karşılaştırma"],[pdf,pdfOyna,pdfSon,"Başvuru formunuz dolsun","Başvuru formu"],
-            [ek,ekOyna,ekSon,"Eklenti kurumun sitesinde doldursun","Eklenti"],[bil,bilOyna,bilSon,"Yeni destekleri kaçırmayın","Bildirimler"],[oz,ozOyna,ozSon,"Nakit ihtiyacınızı görün","Nakit planı"]];
+  /* Sıra sitenin kullanım sırasıdır (soldan sağa): şartlar → karşılaştırma → nakit planı → başvuru formu → eklenti → bildirimler */
+  var SIRA=[[an,anOyna,anSon,"Şartlara uyuyor musunuz?"],[kr,krOyna,krSon,"Destekleri karşılaştırın"],[oz,ozOyna,ozSon,"Nakit ihtiyacınızı görün"],
+            [pdf,pdfOyna,pdfSon,"Başvuru formunuz dolsun"],[ek,ekOyna,ekSon,"Eklenti kurumun sitesinde doldursun"],[bil,bilOyna,bilSon,"Yeni destekleri kaçırmayın"]];
   var ray=$1(".serit-ray"),ana=$1(".vkart-ana"),x=0,hedef=0,dar=matchMedia("(max-width:820px)"),aktifEl=null,gorunur=true;
   function sinir(){return ray.scrollWidth-serit.clientWidth}
   function merkezle(el){var m=sinir();if(m<=0)return -m/2;var orta=el.offsetLeft+el.offsetWidth/2-serit.clientWidth/2;return -Math.max(0,Math.min(m,orta));}
