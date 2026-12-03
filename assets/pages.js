@@ -392,34 +392,36 @@ P.bul = async () => {
       <div class="secim-kartlar" role="group" aria-label="İhtiyaçların">${Object.entries(AMAC).map(([k, v]) => `<button type="button" class="secim-kart" data-v="${k}" aria-pressed="${secA.includes(k)}">
         <span class="sk-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${IKON[k] || ""}</svg></span>
         <span class="sk-metin"><b>${v}</b><small>${ACIK[k] || ""}</small></span><span class="sk-tik" aria-hidden="true"></span></button>`).join("")}</div>
-      <h2 class="secim-baslik">Hangi sektördesiniz?</h2>
-      <p class="muted small secim-not">En yakın olanı seçin; iki tane de seçebilirsiniz.</p>
-      <div class="secim-cipler" role="group" aria-label="Sektörünüz">${Object.entries(SEKTOR).filter(([k]) => k !== "tumu").map(([k, v]) => `<button type="button" class="secim-cip" data-v="${k}" aria-pressed="${secS.includes(k)}">${v}</button>`).join("")}</div>
       <div class="nav-btns secim-alt"><span class="small muted" id="secim-say" aria-live="polite"></span><button class="btn seal" type="button" id="ileri">Devam et</button></div>`;
-    const say = () => { const a = $$(".secim-kart[aria-pressed=true]").length, s = $$(".secim-cip[aria-pressed=true]").length;
-      $("#secim-say").textContent = a || s ? `${a} ihtiyaç${s ? `, ${s} sektör` : ""} seçildi` : "Seçmeden de devam edebilirsiniz"; };
-    $$(".secim-kart, .secim-cip").forEach(b => b.onclick = () => { b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") !== "true"); say(); });
+    const say = () => { const a = $$(".secim-kart[aria-pressed=true]").length;
+      $("#secim-say").textContent = a ? `${a} ihtiyaç seçildi` : "Seçmeden de devam edebilirsiniz"; };
+    $$(".secim-kart").forEach(b => b.onclick = () => { b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") !== "true"); say(); });
     say();
     $("#ileri").onclick = () => {
-      save({ amaclar: $$(".secim-kart[aria-pressed=true]").map(c => c.dataset.v), sektorler: $$(".secim-cip[aria-pressed=true]").map(c => c.dataset.v) });
+      save({ amaclar: $$(".secim-kart[aria-pressed=true]").map(c => c.dataset.v) });
       go("bul", "adim=2");
     };
   }
   if (adim === 2) {
     const secA = draft.amaclar || [], secS = draft.sektorler || [];
-    const secili = [...secA.map(k => AMAC[k]), ...secS.map(k => SEKTOR[k])].filter(Boolean);
+    const secili = secA.map(k => AMAC[k]).filter(Boolean);
     box.innerHTML = `<h1>İşinizi birkaç cümleyle anlatır mısınız?</h1>
       <p class="muted">Zorunlu değil. Yazarsanız yapay zekâ işinizi okur; seçmeyi unuttuğunuz ihtiyaçları ve sektörünüzü bulur, olası faaliyet kodunuzu (NACE) önerir.</p>
       ${secili.length ? `<p class="small anlat-secili"><span class="muted">Önceki adımda seçtikleriniz:</span> ${secili.map(t => `<span class="anlat-etiket">${esc(t)}</span>`).join("")}</p>` : ""}
       <label class="field" for="metin"><span>İşiniz ve hedefiniz</span><textarea class="input" id="metin" rows="5" placeholder="ör. Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.">${esc(draft.isTanimi)}</textarea></label>
       <button class="btn ghost" type="button" id="analiz">Yazdıklarımı analiz et</button>
       <div id="sonuc" aria-live="polite"></div>
+      <h2 class="secim-baslik">Hangi sektördesiniz?</h2>
+      <p class="muted small secim-not">En yakın olanı seçin; iki tane de seçebilirsiniz.</p>
+      <div class="secim-cipler" role="group" aria-label="Sektörünüz">${Object.entries(SEKTOR).filter(([k]) => k !== "tumu").map(([k, v]) => `<button type="button" class="secim-cip" data-v="${k}" aria-pressed="${secS.includes(k)}">${v}</button>`).join("")}</div>
       <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=1")}>Geri</a><button class="btn" type="button" id="ileri">Atla ve devam et</button></div>`;
     let oneri = null;
+    $$(".secim-cip").forEach(b => b.onclick = () => b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") !== "true"));
+    const seciliS = () => $$(".secim-cip[aria-pressed=true]").map(c => c.dataset.v);
     const dugme = () => { $("#ileri").textContent = $("#metin").value.trim() ? "Devam et" : "Atla ve devam et"; };
     $("#metin").oninput = dugme; dugme();
     const goster = r => {
-      const yA = (r.amaclar || []).filter(k => AMAC[k] && !secA.includes(k)), yS = (r.sektorler || []).filter(k => SEKTOR[k] && !secS.includes(k));
+      const yA = (r.amaclar || []).filter(k => AMAC[k] && !secA.includes(k)), yS = (r.sektorler || []).filter(k => SEKTOR[k] && !seciliS().includes(k));
       oneri = r;
       const cip = (k, t, tur) => `<button type="button" class="chip" data-tur="${tur}" data-v="${k}" aria-pressed="true">${esc(t)}</button>`;
       $("#sonuc").innerHTML = `<div class="ai-box">${r.ozet ? `<p style="margin:0 0 8px">${esc(r.ozet)}</p>` : ""}
@@ -446,7 +448,7 @@ P.bul = async () => {
       const metin = $("#metin").value.trim();
       if (metin && !oneri && metin.length >= 15) goster(await oku(true));
       const ekA = $$("#oneriler .chip[data-tur=a][aria-pressed=true]").map(c => c.dataset.v), ekS = $$("#oneriler .chip[data-tur=s][aria-pressed=true]").map(c => c.dataset.v);
-      save({ isTanimi: metin, amaclar: [...new Set([...secA, ...ekA])], sektorler: [...new Set([...secS, ...ekS])],
+      save({ isTanimi: metin, amaclar: [...new Set([...secA, ...ekA])], sektorler: [...new Set([...seciliS(), ...ekS])],
         ...(oneri ? { isOzet: oneri.ozet, naceOneri: oneri.nace_onerisi } : {}) });
       go("bul", "adim=3");
     };
@@ -677,7 +679,7 @@ function gerekenlerBagla(x, kutu) {
 }
 P.sonuclar = async () => {
   const p = await Store.profile(); const d = await D.data();
-  if (!p || !p.olcek) { $("#res").innerHTML = `<div class="empty"><h2>Önce işletmenizi tanıyalım.</h2><p>Birkaç kısa adımda size uygun destekleri çıkaralım.</p><a class="btn seal" ${link("bul")}>Uygunluk testine başla</a></div>`; return; }
+  if (!p || !p.olcek) { $("#res").innerHTML = `<div class="empty"><h2>Önce işletmenizi tanıyalım.</h2><p>Birkaç kısa adımda size uygun destekleri çıkaralım.</p><a class="btn seal" ${link("bul")}>Uygunluk testine başla!</a></div>`; return; }
   $("#notice").innerHTML = sampleNotice(d);
   const rows = d.destekler.map(x => ({ x, c: D.check(x, p) })).sort((a, b) => b.c.score - a.c.score);
   const fit = rows.filter(r => r.c.level === "ok"), mid = rows.filter(r => r.c.level === "mid" || r.c.level === "kontrol");
