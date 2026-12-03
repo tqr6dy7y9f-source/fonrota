@@ -403,54 +403,47 @@ P.bul = async () => {
     };
   }
   if (adim === 2) {
-    const secA = draft.amaclar || [], secS = draft.sektorler || [];
-    const secili = secA.map(k => AMAC[k]).filter(Boolean);
-    box.innerHTML = `<h1>İşinizi birkaç cümleyle anlatır mısınız?</h1>
-      <p class="muted">Zorunlu değil. Yazarsanız yapay zekâ işinizi okur; seçmeyi unuttuğunuz ihtiyaçları ve sektörünüzü bulur, olası faaliyet kodunuzu (NACE) önerir.</p>
-      ${secili.length ? `<p class="small anlat-secili"><span class="muted">Önceki adımda seçtikleriniz:</span> ${secili.map(t => `<span class="anlat-etiket">${esc(t)}</span>`).join("")}</p>` : ""}
-      <label class="field" for="metin"><span>İşiniz ve hedefiniz</span><textarea class="input" id="metin" rows="5" placeholder="ör. Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.">${esc(draft.isTanimi)}</textarea></label>
-      <button class="btn ghost" type="button" id="analiz">Yazdıklarımı analiz et</button>
+    const secA = draft.amaclar || [];
+    const birles = (a, b) => [...new Set([...(a || []), ...(b || [])])];
+    box.innerHTML = `<h1>İşinizi birkaç cümleyle anlatın.</h1>
+      <p class="muted">İsterseniz ne ürettiğinizi veya sattığınızı, nerede olduğunuzu ve ne yapmak istediğinizi yazın; sektörünüzü ve ihtiyaçlarınızı biz çıkaralım.</p>
+      <label class="field" for="metin"><span>İşiniz ve hedefiniz <em class="opsiyonel">(zorunlu değil)</em></span><textarea class="input" id="metin" rows="5" aria-describedby="metin-not" placeholder="ör. Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.">${esc(draft.isTanimi)}</textarea>
+        <small id="metin-not">Yazmak zorunda değilsiniz. İsterseniz boş bırakıp <strong>Devam et</strong>’e basın ya da sektörünüzü ve ihtiyacınızı listeden kendiniz seçin. Yazarsanız sonuçları size göre daha iyi daraltırız.</small></label>
+      <div class="actions"><button class="btn seal" type="button" id="analiz">İşimi analiz et</button><button class="btn ghost" type="button" id="listeden">Yazmadan listeden seç</button></div>
       <div id="sonuc" aria-live="polite"></div>
-      <h2 class="secim-baslik">Hangi sektördesiniz?</h2>
-      <p class="muted small secim-not">En yakın olanı seçin; iki tane de seçebilirsiniz.</p>
-      <div class="secim-cipler" role="group" aria-label="Sektörünüz">${Object.entries(SEKTOR).filter(([k]) => k !== "tumu").map(([k, v]) => `<button type="button" class="secim-cip" data-v="${k}" aria-pressed="${secS.includes(k)}">${v}</button>`).join("")}</div>
-      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=1")}>Geri</a><button class="btn" type="button" id="ileri">Atla ve devam et</button></div>`;
-    let oneri = null;
-    $$(".secim-cip").forEach(b => b.onclick = () => b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") !== "true"));
-    const seciliS = () => $$(".secim-cip[aria-pressed=true]").map(c => c.dataset.v);
-    const dugme = () => { $("#ileri").textContent = $("#metin").value.trim() ? "Devam et" : "Atla ve devam et"; };
-    $("#metin").oninput = dugme; dugme();
-    const goster = r => {
-      const yA = (r.amaclar || []).filter(k => AMAC[k] && !secA.includes(k)), yS = (r.sektorler || []).filter(k => SEKTOR[k] && !seciliS().includes(k));
-      oneri = r;
-      const cip = (k, t, tur) => `<button type="button" class="chip" data-tur="${tur}" data-v="${k}" aria-pressed="true">${esc(t)}</button>`;
-      $("#sonuc").innerHTML = `<div class="ai-box">${r.ozet ? `<p style="margin:0 0 8px">${esc(r.ozet)}</p>` : ""}
-        ${yA.length || yS.length ? `<p class="small" style="margin:0 0 8px">Yazdıklarınıza göre bunları da <strong>ekledik</strong>. İstemediğinize dokunup çıkarabilirsiniz:</p>
-        <div class="chips" id="oneriler">${yA.map(k => cip(k, AMAC[k], "a")).join("")}${yS.map(k => cip(k, SEKTOR[k], "s")).join("")}</div>`
-        : `<p class="small" style="margin:0">Seçtikleriniz yazdıklarınızla uyumlu; eklenecek yeni bir şey bulamadık.</p>`}
-        ${r.nace_onerisi ? `<p class="small" style="margin:10px 0 0">Olası faaliyet kodu: <strong>${esc(r.nace_onerisi)}</strong> <span class="muted">(öneri; kesin kodunuz vergi levhanızda yazar)</span></p>` : ""}</div>`;
-      $$("#oneriler .chip").forEach(c => c.onclick = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"));
+      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=1")}>Geri</a><button class="btn" type="button" id="ileri">Devam et</button></div>`;
+    const showResult = r => {
+      $("#sonuc").innerHTML = `<div class="ai-box">
+        ${r.ozet ? `<h3>Anladığımız kadarıyla</h3><p>${esc(r.ozet)}</p>` : `<h3>Sektörünüz ve ihtiyaçlarınız</h3>`}
+        <p class="small muted" style="margin-top:12px">Sektörünüz (yanlışsa değiştirin)</p>${chipsHTML(SEKTOR, r.sektorler, "sektorler")}
+        <p class="small muted" style="margin-top:12px">Neye ihtiyacınız var?</p>${chipsHTML(AMAC, r.amaclar, "amaclar")}
+        ${r.nace_onerisi ? `<p class="small" style="margin-top:12px">Olası faaliyet kodu: <strong>${esc(r.nace_onerisi)}</strong> <span class="muted">(öneri; kesin kodunuz vergi levhanızda yazar)</span></p>` : ""}
+        ${r.kaynak === "kural" ? `<p class="small muted">Anahtar kelimelere göre seçildi.</p>` : ""}</div>`;
+      $$("#sonuc .chip").forEach(c => c.onclick = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"));
     };
-    const oku = async (hizli) => {
-      const metin = $("#metin").value.trim();
-      let r = null; if (!hizli) { try { if (await D.aiAvailable()) r = await D.ai("analiz", { metin }); } catch {} }
-      if (!r) r = D.ruleAnalyze(metin);
-      if (!hizli && !r.nace_onerisi) { const n = await D.naceAra(ilkCumle(metin), 1).catch(() => []); if (n[0]) r.nace_onerisi = `${n[0].k} ${n[0].t}`; }
-      return r;
-    };
+    const collect = () => { const g = n => $$(`#sonuc [data-name=${n}] .chip[aria-pressed=true]`).map(c => c.dataset.v); return $("#sonuc .chips") ? { sektorler: g("sektorler"), amaclar: g("amaclar") } : {}; };
+    if ((draft.sektorler || []).length) showResult({ ozet: draft.isOzet, sektorler: draft.sektorler, amaclar: secA, nace_onerisi: draft.naceOneri });
     $("#analiz").onclick = async () => {
       const metin = $("#metin").value.trim(); if (metin.length < 15) { toast("Biraz daha ayrıntı yazın: en az bir cümle."); $("#metin").focus(); return; }
-      const b = $("#analiz"); b.disabled = true; b.textContent = "Okunuyor…";
-      goster(await oku(false));
+      const b = $("#analiz"); b.disabled = true; b.textContent = "Analiz ediliyor…";
+      let r = null; try { if (await D.aiAvailable()) r = await D.ai("analiz", { metin }); } catch {}
+      if (!r) r = D.ruleAnalyze(metin);
+      if (!r.nace_onerisi) { const n = await D.naceAra(ilkCumle(metin), 1).catch(() => []); if (n[0]) r.nace_onerisi = `${n[0].k} ${n[0].t}`; }
+      r.sektorler = (r.sektorler || []).filter(k => SEKTOR[k]); r.amaclar = birles(collect().amaclar || secA, (r.amaclar || []).filter(k => AMAC[k]));
+      save({ isTanimi: metin, isOzet: r.ozet, naceOneri: r.nace_onerisi }); showResult(r);
       b.disabled = false; b.textContent = "Tekrar analiz et";
     };
-    $("#ileri").onclick = async () => {
+    $("#listeden").onclick = () => { if (!$("#sonuc .chips")) showResult({ sektorler: draft.sektorler || [], amaclar: secA }); $("#sonuc").scrollIntoView({ behavior: "smooth", block: "nearest" }); };
+    $("#ileri").onclick = () => {
       const metin = $("#metin").value.trim();
-      if (metin && !oneri && metin.length >= 15) goster(await oku(true));
-      const ekA = $$("#oneriler .chip[data-tur=a][aria-pressed=true]").map(c => c.dataset.v), ekS = $$("#oneriler .chip[data-tur=s][aria-pressed=true]").map(c => c.dataset.v);
-      save({ isTanimi: metin, amaclar: [...new Set([...secA, ...ekA])], sektorler: [...new Set([...seciliS(), ...ekS])],
-        ...(oneri ? { isOzet: oneri.ozet, naceOneri: oneri.nace_onerisi } : {}) });
-      go("bul", "adim=3");
+      // Metin zorunlu değil. "İşimi analiz et"e basılmadan yazıp geçilirse sektör/ihtiyaç metinden yine çıkarılır.
+      if (!$("#sonuc .chips")) {
+        if (!metin) { save({ isTanimi: "" }); go("bul", "adim=3"); return; }
+        const r = D.ruleAnalyze(metin);
+        save({ isTanimi: metin, isOzet: r.ozet, naceOneri: r.nace_onerisi, sektorler: (r.sektorler || []).filter(k => SEKTOR[k]), amaclar: birles(secA, (r.amaclar || []).filter(k => AMAC[k])) });
+        go("bul", "adim=3"); return;
+      }
+      save({ isTanimi: metin, ...collect() }); go("bul", "adim=3");
     };
   }
   if (adim === 3) {
