@@ -345,6 +345,45 @@ function onKosullar(x) {
   return out;
 }
 const TEMEL_BELGE = ["Vergi levhası", "İmza sirküleri", "Ticaret sicil gazetesi", "Faaliyet belgesi (oda kaydı)", "Vergi ve SGK borcu yoktur yazıları"];
+/* Başvuruda istenebilecek belgeler: programın resmi/kurum metninde adı geçenler bulunur (metinde geçen cümleyle birlikte).
+   Liste resmi evrak listesinin yerini tutmaz; yalnızca metinde açıkça geçenler gösterilir. */
+const BELGE_DESEN = [
+  ["KOBİ Bilgi Beyannamesi", /kob[iİ] bilgi beyannames/i],
+  ["Vergi levhası", /vergi levha/i, 1],
+  ["İmza sirküleri / imza beyannamesi", /imza sirküler|imza beyannames/i, 1],
+  ["Ticaret sicil gazetesi", /ticaret sicil(i)? gazete/i, 1],
+  ["Faaliyet belgesi / oda kayıt belgesi", /faaliyet belgesi|oda kayıt belgesi|odaya kayıtlı olduğunu gösteren/i, 1],
+  ["Vergi borcu yoktur yazısı", /vergi borcu (bulunmadığına|yoktur)|vadesi geçmiş (vergi|borcu)/i],
+  ["SGK borcu yoktur yazısı", /(sgk|sosyal güvenlik|prim) borcu (bulunmadığına|yoktur|bulunmama)|prim(,)? idari para cezası/i],
+  ["Bilanço ve gelir tablosu / mali tablolar", /bilanço|gelir tablosu|mali tablo/i, 1],
+  ["Aylık prim ve hizmet belgesi (SGK bildirgesi)", /prim ve hizmet belgesi|muhtasar ve prim hizmet beyannames/i, 1],
+  ["Fatura, proforma fatura veya harcama belgeleri", /proforma|fatura|harcama belge|ödeme belge/i, 1],
+  ["İhracat beyannamesi / gümrük belgeleri", /ihracat beyannames|gümrük beyannames|gümrük belge/i, 1],
+  ["Yatırım teşvik belgesi", /yatırım teşvik belges/i],
+  ["Kapasite raporu", /kapasite rapor/i, 1],
+  ["Başvuru formu / iş planı / proje önerisi", /iş planı|proje öneri formu|başvuru formu/i, 1],
+  ["Proje bütçesi / bütçe formu", /bütçe formu|bütçe tablosu|maliyet tablosu|gider tablosu/i, 1],
+  ["Özgeçmiş / diploma (proje ekibi)", /özgeçmiş|diploma|mezuniyet belges/i, 1],
+  ["Çiftçi Kayıt Sistemi (ÇKS) kaydı", /çiftçi kayıt sistemi|\bçks\b/i],
+  ["Tapu, kira sözleşmesi veya tahsis belgesi", /tapu|kira sözleşmes|tahsis belges/i, 1],
+  ["Taahhütname / beyan formu", /taahhütname|taahhüt belges|beyan formu/i, 1],
+  ["Sözleşme veya hizmet alım belgeleri", /hizmet sözleşmes|danışmanlık sözleşmes|alım sözleşmes/i, 1],
+  ["Turizm işletme belgesi", /turizm (işletme|yatırım) belges/i, 1],
+  ["Ar-Ge / tasarım merkezi belgesi", /ar-?ge merkezi belges|tasarım merkezi belges/i, 1],
+  ["E-imza", /e-?imza|elektronik imza/i]
+];
+// Belge olarak istendiğini gösteren ifadeler (1 işaretli desenlerde aynı cümlede aranır)
+const SUNUM_RE = /sunul|sunma|ibraz|ekle(n|y)|ekinde|yüklen|istenir|istenecek|istenmekte|talep edil|gerekli belge|başvuru belge|ile birlikte|aslı|fotokopi|onaylı|teslim|gönderil|belgelendiril/i;
+function istenenBelgeler(x) {
+  const metinler = [...((x.resmi && x.resmi.bolumler) || []).map(b => b.metin), x.sayfa && x.sayfa.metin, x.sade && Object.values(x.sade).flat().filter(v => typeof v === "string").join("\n")].filter(Boolean).join("\n");
+  const cumleler = metinler.split(/\n+|(?<=[.!?;])\s+/).map(s => s.replace(/^[•–\-\s]+/, "").trim()).filter(s => s.length > 12);
+  const out = [];
+  for (const [ad, re, baglam] of BELGE_DESEN) {
+    const c = cumleler.find(s => re.test(s) && (!baglam || SUNUM_RE.test(s)));
+    if (c) out.push({ ad, cumle: c.length > 320 ? c.slice(0, c.search(re) + 200).replace(/\s+\S*$/, "") + " …" : c });
+  }
+  return out;
+}
 
 /* ---------- Hedef kitle: resmi "Kimler yararlanabilir?" metninden kimlerin başvurabileceği ---------- */
 /* Resmi "Kimler yararlanabilir?" metninden hedef kitle. Dönen küme: bu programa kimler başvurabilir.
@@ -814,5 +853,5 @@ async function naceAra(q, n = 8) {
   return r.filter(o => o.p >= en * .55).slice(0, n).map(o => o.x);
 }
 
-window.DB = { belgeDoldur, formlar, C, BUNDLE, $, $$, esc, low, tl, short, num, sfx, toast, today, ILLER, OLCEK, SEKTOR, AMAC, TUR, SIRKET, ALANLAR, params, href, link, go, data, byId, LS, Store, classify, check, LEVEL_TAG, daysLeft, ruleAnalyze, aiAvailable, ai, saveFile, fillForm, infoPdf, writePdf, pdfLibs, fonts, plan, chartSVG, ozChart, checkNew, enablePush, asset, lang, setLang, kitleUyar, kitleMetni, ON_KOSUL, onKosullar, TEMEL_BELGE, yonetici, basvuruSistemi, naceAra, naceVeri, SOZLUK, terim, icsDosya, indir, siteUrl, profilDoluluk };
+window.DB = { belgeDoldur, formlar, C, BUNDLE, $, $$, esc, low, tl, short, num, sfx, toast, today, ILLER, OLCEK, SEKTOR, AMAC, TUR, SIRKET, ALANLAR, params, href, link, go, data, byId, LS, Store, classify, check, LEVEL_TAG, daysLeft, ruleAnalyze, aiAvailable, ai, saveFile, fillForm, infoPdf, writePdf, pdfLibs, fonts, plan, chartSVG, ozChart, checkNew, enablePush, asset, lang, setLang, kitleUyar, kitleMetni, ON_KOSUL, onKosullar, TEMEL_BELGE, istenenBelgeler, yonetici, basvuruSistemi, naceAra, naceVeri, SOZLUK, terim, icsDosya, indir, siteUrl, profilDoluluk };
 })();

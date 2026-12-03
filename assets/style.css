@@ -545,3 +545,18 @@ footer.site .alt-baglanti a{font-weight:600;color:var(--seal-ink)}
 .secim-say{margin:8px 0 0;min-height:1.4em}
 .size-result .muted{display:block}
 .tam-rakam,.tam-rakam *{box-sizing:border-box}
+
+/* Destek sayfası: başvuruda istenebilecek bilgi ve belgeler */
+.istenen-izgara{display:grid;grid-template-columns:1fr;gap:12px}
+.istenen-kutu{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--surface);min-width:0}
+.istenen-kutu h3{font-size:16px;margin:0 0 10px}
+.istenen-liste{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:6px}
+.istenen-liste li{position:relative;padding-left:22px;line-height:1.4}
+.istenen-liste li::before{content:"";position:absolute;left:2px;top:.45em;width:10px;height:10px;border-radius:3px;border:1.5px solid var(--seal)}
+.istenen-liste summary{cursor:pointer}
+.istenen-liste details p{margin:6px 0 4px}
+.istenen-liste.iki-sutun{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+@media (max-width:420px){.istenen-liste.iki-sutun{grid-template-columns:1fr}}
+.istenen-liste summary{list-style:none}
+.istenen-liste summary::-webkit-details-marker{display:none}
+.istenen-kaynak{font-size:12.5px;color:var(--muted);text-decoration:underline;margin-left:4px;white-space:nowrap}

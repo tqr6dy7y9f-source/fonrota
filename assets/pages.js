@@ -78,11 +78,19 @@ function ozetMetni(x) {
       y = y ? y + " " + t : t;
       if (y.length >= 120) break;
     }
-    if (y.length > 300) y = y.slice(0, 300);
+    y = tamCumle(y, 300);
     if (y.length > o.length || n(o) === n(x.ad) || /[:;,]$/.test(o)) o = y;
   }
-  if (o.length >= 280 && !/[.!?…)"”]$/.test(o)) o = o.replace(/\s+\S*$/, "") + "…";
-  return o;
+  return tamCumle(o, 320);
+}
+// Metni tam cümlelerle kısaltır: sığan cümleler alınır, ilk cümle uzun olsa da yarıda kesilmez
+function tamCumle(s, n = 260) {
+  s = String(s || "").replace(/\s+/g, " ").trim();
+  if (s.length <= n) return s;
+  const c = s.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/g) || [s];
+  let out = "";
+  for (const k of c) { if (out && (out + k).length > n) break; out += k; }
+  return out.trim();
 }
 function due(x) { const d = D.daysLeft(x.son_basvuru); return tarihli(x) ? `<span class="due ${d <= 21 ? "soon" : ""}">Son başvuru: ${d <= 0 ? "bugün" : d + " gün kaldı"}</span>` : `<span class="due">${tarihYok(x)}</span>`; }
 function itemRow(x, c) {
@@ -151,14 +159,14 @@ function sadeHTML(x, p, parca) {
   const B = baslik => (x.resmi.bolumler.find(b => b.baslik.startsWith(baslik)) || {}).metin || "";
   const { kim, des, donem, yer, amac: amacK, hepsi, el, not, ilMetin } = parca || { kim: maddeler(B("Kimler")), des: maddeler(B("Desteklenen") || B("Program açıklaması")), donem: maddeler(B("Başvuru dönemi")), yer: maddeler(B("Başvuru yeri")) };
   if (!kim.length && !des.length) return "";
-  const kisalt = (s, n = 260) => s.length > n ? s.slice(0, n).replace(/\s+\S*$/, "") + "…" : s;
+  const kisalt = (s, n = 260) => tamCumle(s, n);
   const il = ilListesi(des.join(" ") + " " + kim.join(" "));
   const sayili = s => /(\d|%|TL|avro|euro|dolar|milyon|bin\b|oran|limit|kadar|süre|yıl|ay\b)/i.test(s);
   const amac = (amacK && amacK[0]) || des.find(s => /amaç|amacı|amacıyla|yönelik/i.test(s)) || des[0] || "";
   const neler = el ? des : des.filter(s => s !== amac && sayili(s) && !(il && ilListesi(s))).slice(0, 5);
   const tutar = x.oran_metin || (x.destek_orani ? "%" + x.destek_orani : "");
   const li = a => a.map(s => `<li>${D.terim(sadeCumle(kisalt(s)))}</li>`).join("");
-  const linkli = s => esc(sadeCumle(kisalt(s, 200))).replace(/(https?:\/\/[^\s<]+)/g, u => `<a href="${u.replace(/[.,;)]+$/, "")}" target="_blank" rel="noopener">${u.replace(/^https?:\/\/(www\.)?/, "").slice(0, 40)}${u.length > 48 ? "…" : ""}</a>`);
+  const linkli = s => esc(sadeCumle(kisalt(s, 200))).replace(/(https?:\/\/[^\s<]+)/g, u => `<a href="${u.replace(/[.,;)]+$/, "")}" target="_blank" rel="noopener">${u.replace(/^https?:\/\/(www\.)?/, "").split("/")[0]} ↗</a>`);
   return `<div class="sade">
     ${not ? `<div class="sade-kutu sade-not">ℹ️ ${esc(not)}</div>` : ""}
     ${amac ? `<div class="sade-kutu"><h3>🎯 Bu destek ne için?</h3><p>${D.terim(sadeCumle(kisalt(amac, 320)))}</p></div>` : ""}
@@ -579,6 +587,22 @@ function kolonlar(root, goal, groups, butce, acik, kilit = new Set()) {
       </section>`; }).join("")}</div>`;
 }
 
+/* Başvuruda istenebilecek bilgi ve belgeler: formda girilecek bilgiler + programın metninde adı geçen belgeler */
+function istenenlerHTML(x) {
+  const belge = D.istenenBelgeler(x);
+  const bilgi = (x.alanlar || []).map(k => ALANLAR[k]?.e).filter(Boolean);
+  return `<section class="sec istenen"><h2>📋 Başvuruda istenebilecek bilgi ve belgeler</h2>
+    <div class="istenen-izgara">
+      <div class="istenen-kutu"><h3>Gireceğiniz bilgiler</h3><ul class="istenen-liste iki-sutun">${bilgi.map(b => `<li>${esc(b)}</li>`).join("")}</ul>
+        <p class="small muted">Bu bilgilerle başvuru hazırlık formunuz otomatik dolar.</p></div>
+      <div class="istenen-kutu"><h3>Hazırlamanız gerekebilecek belgeler</h3>
+        ${belge.length ? `<ul class="istenen-liste">${belge.map(b => `<li><details><summary>${esc(b.ad)} <span class="istenen-kaynak">metinde nasıl geçiyor?</span></summary><p class="small muted">“${esc(b.cumle)}”</p></details></li>`).join("")}</ul>
+          <p class="small muted">Programın ${x.resmi ? "resmi metninde" : "kurum sayfasında"} adı geçen belgeler. Kesin evrak listesi için kurumun duyurusuna bakın.</p>`
+        : `<ul class="istenen-liste">${D.TEMEL_BELGE.map(b => `<li>${esc(b)}</li>`).join("")}</ul>
+          <p class="small muted">Bu programın metninde belge listesi yok; yukarıdakiler çoğu başvuruda istenen temel belgelerdir.</p>`}</div>
+    </div></section>`;
+}
+
 /* Başvurmadan önce hazır olması gerekenler (KOBİ beyannamesi, DYS, PRODİS, KAYS, ÇKS...): işaretlenince profile kaydedilir */
 function hazirlikHTML(x, p) {
   const ids = D.onKosullar(x); const h = (p && p.hazirlik) || {};
@@ -652,7 +676,7 @@ async function karsBar() {
       ["Kimler başvurabilir", x => esc(D.kitleMetni(x) || "Genel (şirketler / tüm işletmeler)")],
       ["Ön koşullar", x => D.onKosullar(x).map(id => esc(D.ON_KOSUL[id].ad)).join("<br>") || "—"],
       ["Uygunluğunuz", x => p ? (D.LEVEL_TAG[D.check(x, p).level] || "—") + (sartDurum(x) === "tam" ? "<br><small>Uyduğunuzu belirttiniz</small>" : sartDurum(x) === "hayir" ? "<br><small>Uymadığınızı belirttiniz</small>" : "") : "Uygunluk testini yap"],
-      ["Nereye başvurulur", x => { const t = (bolum(x, "Başvuru yeri") || x.basvuru.online || "").split("\n")[0]; return D.terim(t.length > 240 ? t.slice(0, 240).replace(/\s+\S*$/, "") + "…" : t); }],
+      ["Nereye başvurulur", x => { const t = (bolum(x, "Başvuru yeri") || x.basvuru.online || "").split("\n")[0]; return D.terim(t.length > 240 ? tamCumle(t, 240) : t); }],
       ["", x => `<a class="btn sm seal" ${link("destek", "id=" + x.id)}>Ayrıntı</a>`]];
     const dl = document.getElementById("kars-dlg");
     dl.querySelector(".kars-icerik").innerHTML = `<h2>Karşılaştırma</h2><div class="scroll-x"><table class="kars"><thead><tr><th></th>${L.map(x => `<th>${esc(x.ad)}</th>`).join("")}</tr></thead><tbody>${satir.map(([ad, f]) => `<tr><th>${ad}</th>${L.map(x => `<td>${f(x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
@@ -751,9 +775,8 @@ P.sonuclar = async () => {
   const hedefli = (p.amaclar || []).length > 0;
   // Başlıktaki sayı sütunlarda/listede gösterilenlerle aynı: uygun + kısmen uygun
   $("#baslik").textContent = hedefli ? `Hedefinize uyan ${hedefN([...fit, ...mid])} destek bulduk.` : `Size uyabilecek ${fit.length + mid.length} destek bulduk.`;
-  const kitleElenen = p.isletmeTipi ? rows.filter(r => r.c.r.some(q => q.kitle && !q.ok)).length : 0;
-  $("#profil").innerHTML = `${esc(OLCEK[p.olcek])}, ${esc((p.sektorler || []).map(s => SEKTOR[s]).join(", ") || "tüm sektörler")}, ${esc(p.il)}. <a ${link("bul")}>Bilgileri değiştir</a>` + (mid.length ? `<br>${mid.length} destek de kısmen uygun: bir koşulu henüz karşılamıyorsunuz.` : "") + `<br><span class="small">Ön eleme ölçek, il, hedef ve “Kimler yararlanabilir?” bilgisine göre yapılır${kitleElenen ? `; ${kitleElenen} destek yalnızca başka tür kuruluşlara (ör. çiftçiler, işbirliği kuruluşları, ihracatçılar) açık olduğu için elendi` : ""}. ${p.isletmeTipi ? "" : `<a ${link("bul", "adim=5")}>İşletme türünüzü belirtin</a>, sonuçlar daralsın. `}Kesin başvuru şartları için her desteğin resmi metnine bakın.</span>`;
-  if (!hedefli) $("#profil").insertAdjacentHTML("beforeend", `<br><span class="small">Hedef seçmediğiniz için her türden destek gösteriliyor. <a ${link("bul")}>İhtiyacınızı seçin</a>, liste size göre daralsın.</span>`);
+  // Kısa profil satırı: ölçek · alan · il; ayrıntılı açıklamalar sonuçları kalabalıklaştırmasın
+  $("#profil").innerHTML = `${esc(OLCEK[p.olcek])} · ${esc((p.sektorler || []).map(s => SEKTOR[s]).join(", ") || "Tüm sektörler")} · ${esc(p.il)} · <a ${link("bul")}>Bilgileri değiştir</a>`;
   const kurumAdi = k => k.replace(/^Türk Eximbank$/, "Eximbank").replace(/ ve anlaşmalı bankalar$/, "").replace(/^SGK \/ İŞKUR$/, "SGK");
   const okN = g => g.items.filter(r => r.c.level === "ok").length;
   const groupBy = list => { const m = {}; list.forEach(r => { const k = kurumAdi(r.x.kurum); (m[k] = m[k] || []).push(r); }); return Object.entries(m).map(([k, items]) => ({ k, items: items.sort((a, b) => (a.c.level === "ok" ? 0 : 1) - (b.c.level === "ok" ? 0 : 1) || b.c.score - a.c.score) })).sort((a, b) => okN(b) - okN(a) || b.items.length - a.items.length); };
@@ -871,7 +894,7 @@ function basvuruKutusu(x) {
     dugmeler.push(`<a class="btn seal" href="${esc(b.online)}" target="_blank" rel="noopener">Kurumun sitesine git ↗</a>`);
   const not = b.sekil === "otomatik" ? `<p class="bk-not ok">Bu destek için ayrıca başvuru gerekmiyor: şartları sağlıyorsanız kurumun sistemi otomatik uygular.</p>`
     : b.sekil === "kurum" && !ks ? `<p class="bk-not">Başvuru çevrim içi değil; aşağıda yazan birime belgelerle yapılıyor.</p>` : "";
-  const kisa = yer.length > 260 ? yer.slice(0, 260).replace(/\s+\S*$/, "") + "…" : yer;
+  const kisa = tamCumle(yer, 260);
   return `<section class="basvuru-kutu" aria-labelledby="bk-baslik">
     <h2 id="bk-baslik">Nereye, nasıl başvurulur?</h2>
     ${not}
@@ -921,7 +944,7 @@ P.destek = async () => {
         <ul class="fit">${c.r.map(r => `<li class="${r.ok ? "y" : r.kontrol ? "q" : "n"}">${esc(r.t)}</li>`).join("")}${x.resmi || x.sayfa ? "" : (x.kosullar || []).map(k => `<li class="q">${esc(k)}</li>`).join("")}</ul>
         ${x.resmi || x.sayfa ? `<p class="small muted">Ölçek ve tür bilgisi metinden otomatik okundu. Kesin şartlar için yukarıdaki metni ve kurumun sayfasını esas alın.</p>` : ""}
         ${!p ? `<p class="small muted">Uygunluğunuzu görmek için <a ${link("bul")}>uygunluk testini</a> yap.</p>` : ""}</section>
-      ${(x.belgeler || []).length ? `<section class="sec"><h2>Hazırlaman gereken belgeler</h2><ul>${x.belgeler.map(b => `<li>${esc(b)}</li>`).join("")}</ul></section>` : ""}
+      ${istenenlerHTML(x)}
       ${(x.basvuru.adimlar || []).length ? `<section class="sec"><h2>Başvuru adımları</h2><ol class="how">${x.basvuru.adimlar.map(a => `<li>${esc(a)}</li>`).join("")}</ol></section>` : ""}
       ${x.destek_orani && x.tur !== "vergi" ? `<section class="sec calc" id="oz"><h2>Öz kaynak hesaplayıcı</h2>
         <p class="small muted">Hibeler çoğunlukla harcamayı siz yaptıktan sonra geri ödenir. Projeyi başlatmak için ne kadar paranız olması gerektiğini ve sonunda cebinizden ne kadar çıkacağını görün.</p>
