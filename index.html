@@ -17,8 +17,8 @@
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612030947">
-<link rel="stylesheet" href="assets/ana.css?v=202612030947">
+<link rel="stylesheet" href="assets/style.css?v=202612030953">
+<link rel="stylesheet" href="assets/ana.css?v=202612030953">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -247,10 +247,10 @@
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612030947"></script>
-<script src="assets/prompts.js?v=202612030947"></script>
-<script src="assets/core.js?v=202612030947"></script>
-<script src="assets/pages.js?v=202612030947"></script>
+<script src="config.js?v=202612030953"></script>
+<script src="assets/prompts.js?v=202612030953"></script>
+<script src="assets/core.js?v=202612030953"></script>
+<script src="assets/pages.js?v=202612030953"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -292,42 +292,30 @@
     for(var k=0;k<sartlar.length;k++){sartlar[k].classList.add("evet");await bekle(650);}
     an.classList.add("bitti");await bekle(2200);}
   async function ozOyna(){oz.classList.remove("dol");await bekle(700);oz.classList.add("dol");await bekle(3500);}
-  /* Adım adım tanıtım: kartlar soldan sağa sırayla kendiliğinden oynar. Oynayan kart büyür, diğerleri soluklaşır;
-     şeridin altındaki adım düğmeleri hangi adımda olunduğunu gösterir. Fareyle üstüne gelmek oynatmaz;
-     bir karta ya da adım düğmesine tıklanırsa sıra o adıma atlar. */
+  /* Adım adım tanıtım: kartlar soldan sağa sırayla kendiliğinden oynar; oynayan kart büyür, diğerleri soluklaşır.
+     Fareyle üstüne gelmek ya da tıklamak oynatmaz. */
   var SIRA=[[an,anOyna,anSon,"Şartlara uyuyor musunuz?","Şartlar"],[kr,krOyna,krSon,"Destekleri karşılaştırın","Karşılaştırma"],[pdf,pdfOyna,pdfSon,"Başvuru formunuz dolsun","Başvuru formu"],
             [ek,ekOyna,ekSon,"Eklenti kurumun sitesinde doldursun","Eklenti"],[bil,bilOyna,bilSon,"Yeni destekleri kaçırmayın","Bildirimler"],[oz,ozOyna,ozSon,"Nakit ihtiyacınızı görün","Nakit planı"]];
-  var ray=$1(".serit-ray"),ana=$1(".vkart-ana"),x=0,hedef=0,dar=matchMedia("(max-width:820px)"),aktifEl=null,nesil=0,atla=-1,gorunur=true;
+  var ray=$1(".serit-ray"),ana=$1(".vkart-ana"),x=0,hedef=0,dar=matchMedia("(max-width:820px)"),aktifEl=null,gorunur=true;
   function sinir(){return ray.scrollWidth-serit.clientWidth}
   function merkezle(el){var m=sinir();if(m<=0)return -m/2;var orta=el.offsetLeft+el.offsetWidth/2-serit.clientWidth/2;return -Math.max(0,Math.min(m,orta));}
   x=hedef=merkezle(ana);ray.style.transform="translateX("+x+"px)";
   addEventListener("resize",function(){hedef=merkezle(aktifEl||ana)});
   (function kay(){if(!dar.matches){x+=(hedef-x)*(azalt?1:.08);if(Math.abs(hedef-x)<.3)x=hedef;ray.style.transform="translateX("+x.toFixed(1)+"px)";}requestAnimationFrame(kay);})();
-  /* Adım düğmeleri */
-  var cubuk=document.createElement("div");cubuk.className="adim-cubuk";cubuk.setAttribute("role","group");cubuk.setAttribute("aria-label","Sitede adım adım neler yapılır");
-  cubuk.innerHTML=SIRA.map(function(c,i){return '<button type="button" data-i="'+i+'" title="'+c[3]+'"><b>'+(i+1)+'</b><span class="ak">'+c[4]+'</span><span class="au">'+c[3]+'</span></button>'}).join("");
-  serit.after(cubuk);
-  var dugmeler=[].slice.call(cubuk.querySelectorAll("button"));
-  function git(i){atla=i;nesil++;}
-  dugmeler.forEach(function(b){b.addEventListener("click",function(){git(+b.dataset.i)})});
-  SIRA.forEach(function(c,i){c[0].addEventListener("click",function(){git(i)})});
-  /* Atlama olursa yarıdaki bekleme kesilir */
-  bekle=function(ms){var g=nesil;return new Promise(function(r,j){setTimeout(function(){g===nesil?r():j(new Error("atla"))},ms)})};
   function dur(ms){return new Promise(function(r){setTimeout(r,ms)})}
   if("IntersectionObserver" in window)new IntersectionObserver(function(e){gorunur=e[0].isIntersecting}).observe(serit);
   (async function dongu(){
     var i=0;
     for(;;){
       if(document.hidden||!gorunur){await dur(500);continue;}
-      if(atla>=0){i=atla;atla=-1;}
       var c=SIRA[i%SIRA.length];
       if(!c[0].offsetParent){i++;if(!SIRA.some(function(s){return s[0].offsetParent}))await dur(1000);continue;}   // telefonda gizli kartlar atlanır
       aktifEl=c[0];serit.classList.add("adimli");
-      SIRA.forEach(function(s,k){s[0].classList.toggle("aktif",s[0]===aktifEl);dugmeler[k].classList.toggle("aktif",s[0]===aktifEl);dugmeler[k].setAttribute("aria-pressed",s[0]===aktifEl)});
+      SIRA.forEach(function(s){s[0].classList.toggle("aktif",s[0]===aktifEl)});
       hedef=merkezle(aktifEl);setTimeout(function(){hedef=merkezle(aktifEl)},450);
-      try{await c[1]();}catch(e){c[2]();}
+      await c[1]();
       i=(i+1)%SIRA.length;
-      try{await bekle(500);}catch(e){}
+      await bekle(500);
     }
   })();
 })();
