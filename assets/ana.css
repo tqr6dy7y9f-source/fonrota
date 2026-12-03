@@ -38,7 +38,7 @@ html,body{overflow-x:clip}
 .vkart-anlat{background:linear-gradient(160deg,#D6336C,#7B4FD6)}
 .vkart-pdf{background:linear-gradient(160deg,#12343B,#2F7D5B)}
 .vkart-bildirim{background:linear-gradient(160deg,#B9832A,#E0AE57)}
-.vkart-oz{background:linear-gradient(160deg,#5B3FC4,#2F6BE0)}
+.vkart-oz{background:linear-gradient(160deg,#2B5F73,#12343B)}
 .vkart-kars{background:linear-gradient(160deg,#0F1C1F,#12343B)}
 /* İşini anlat */
 .an-kutu{background:rgba(255,255,255,.96);color:#12343B;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.45;min-height:110px}
@@ -100,7 +100,7 @@ html,body{overflow-x:clip}
 .vkart-eklenti.bitti .ek-pop .dug{display:none}.vkart-eklenti.bitti .ek-pop .son{display:block}
 .ek-not{margin-top:10px;font-size:12.5px;opacity:.85}
 /* Şart kontrolü */
-.vkart-sart{background:linear-gradient(160deg,#7B4FD6,#D6336C)}
+.vkart-sart{background:linear-gradient(160deg,#2F7D5B,#12343B)}
 .sart-liste{display:grid;gap:10px}
 .sart{display:grid;grid-template-columns:1fr auto auto;gap:6px;align-items:center;background:rgba(255,255,255,.96);color:#12343B;border-radius:12px;padding:10px 10px 10px 12px;font-size:13px;font-weight:600;line-height:1.3}
 .sart i{font-style:normal;font-size:12px;font-weight:700;border:1.5px solid #D3DCD8;border-radius:999px;padding:4px 9px;color:#5B7068;transition:all .3s}
