@@ -327,9 +327,8 @@ P.index = async () => {
   const d = await D.data(); const kurum = new Set(d.destekler.map(x => x.kurum)).size;
   $("#stat").textContent = `${d.destekler.length} destek programı, ${kurum} kurum`;
   // Ana video site açılır açılmaz kendiliğinden başlar ve sonsuz döngüde döner; durdurma düğmesi yok.
-  // İşletim sisteminde "Hareketi azalt" açık olanlarda kendiliğinden başlamaz (▶ ile başlatılır).
-  const azalt = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const pl = player($("#video"), { autoplay: params().get("oynat") === "1" || !azalt, dongu: true });
+  // Ana video site açılınca kendiliğinden başlar ve sürekli döner (işletim sistemi animasyon ayarından bağımsız)
+  const pl = player($("#video"), { autoplay: true, dongu: true });
   window.__player = pl;
   kurBolumu();
 };

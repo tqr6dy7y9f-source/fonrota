@@ -17,8 +17,8 @@
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612030817">
-<link rel="stylesheet" href="assets/ana.css?v=202612030817">
+<link rel="stylesheet" href="assets/style.css?v=202612030854">
+<link rel="stylesheet" href="assets/ana.css?v=202612030854">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -247,10 +247,10 @@
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612030817"></script>
-<script src="assets/prompts.js?v=202612030817"></script>
-<script src="assets/core.js?v=202612030817"></script>
-<script src="assets/pages.js?v=202612030817"></script>
+<script src="config.js?v=202612030854"></script>
+<script src="assets/prompts.js?v=202612030854"></script>
+<script src="assets/core.js?v=202612030854"></script>
+<script src="assets/pages.js?v=202612030854"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -272,7 +272,14 @@
   function anSon(){sartlar.forEach(function(x){x.classList.add("evet")});an.classList.add("bitti")}
   function ozSon(){oz.classList.add("dol")}
   pdfSon();ekSon();bilSon();krSon();anSon();ozSon();
-  if(azalt)return;
+  /* Hareket azaltılmış olsa da (ör. Windows'ta animasyonlar kapalı) şerit ortalanır; yalnızca fareyle kayma ve kart animasyonları kapalıdır */
+  if(azalt){
+    var ray0=$1(".serit-ray"),ana0=$1(".vkart-ana");
+    var ortala0=function(){if(!ray0||!ana0)return;var m=ray0.scrollWidth-serit.clientWidth;
+      var t=m<=0?-m/2:-Math.max(0,Math.min(m,ana0.offsetLeft+ana0.offsetWidth/2-serit.clientWidth/2));ray0.style.transform="translateX("+t+"px)";};
+    ortala0();addEventListener("resize",ortala0);addEventListener("load",ortala0);
+    return;
+  }
   async function harf(i,v,ms){i.classList.add("yaziyor");for(var n=1;n<=v.length;n++){yaz(i,v.slice(0,n));await bekle(ms);}i.classList.remove("yaziyor");}
   async function pdfOyna(){pdf.classList.remove("gir","bitti");alanlar.forEach(function(i){yaz(i,"")});
     await bekle(500);pdf.classList.add("gir");await bekle(800);
