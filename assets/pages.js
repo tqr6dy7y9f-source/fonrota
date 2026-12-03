@@ -375,7 +375,7 @@ P.destekler = async () => {
     const p = st.il || st.olcek ? { ...(prof || {}), il: st.il, olcek: st.olcek } : prof;
     let rows = d.destekler.map(x => ({ x, c: D.check(x, p) })).filter(({ x }) => (!st.tur || x.tur === st.tur) && (!st.q || D.low(x.ad + " " + x.kurum + " " + x.ozet).includes(D.low(st.q))));
     rows.sort((a, b) => st.sort === "tarih" ? sonTarih(a.x).localeCompare(sonTarih(b.x)) : st.sort === "tutar" ? (b.x.ust_limit || 0) - (a.x.ust_limit || 0) : b.c.score - a.c.score);
-    const hedefe = r => (prof?.amaclar || []).some(a => (r.x.amac || []).includes(a));
+    const hedefe = r => !(prof?.amaclar || []).length || (prof?.amaclar || []).some(a => (r.x.amac || []).includes(a));
     $("#count").innerHTML = `${rows.length} destek listeleniyor.` + (p ? (() => { const uy = rows.filter(r => hedefe(r) && ["ok", "kontrol", "mid"].includes(r.c.level)); const kn = uy.filter(r => r.c.level !== "ok").length; return ` Uygunluk testindeki bilgilerinize göre <strong>${uy.length}</strong> tanesi hedefinize uyuyor${kn ? ` (${kn} tanesinde kontrol etmeniz gereken bir şart var)` : ""}. Kesin şartlar her desteğin resmi metninde.${girisli ? "" : ` <a href="#" id="profil-sil">Test bilgilerimi sil</a>`}`; })() : "");
     const ps = $("#profil-sil"); if (ps) ps.onclick = async e => { e.preventDefault(); D.LS.del("profile"); D.LS.del("draft"); D.LS.del("mmFiltre"); toast("Test bilgileriniz bu tarayıcıdan silindi."); setTimeout(() => location.reload(), 600); };
     $("#list").innerHTML = rows.length ? rows.map(r => itemRow(r.x, r.c)).join("") : `<li class="empty">Bu filtrelerle eşleşen destek yok.</li>`;

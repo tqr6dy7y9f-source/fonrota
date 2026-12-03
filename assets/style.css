@@ -565,3 +565,8 @@ footer.site .alt-baglanti a{font-weight:600;color:var(--seal-ink)}
 .btn.daha-fazla{display:flex;width:100%;max-width:420px;margin:16px auto 8px;padding:14px 20px;font-size:16px;border-width:1.5px;border-color:var(--ink)}
 .btn.daha-fazla[hidden]{display:none}
 .list > li[hidden]{display:none}
+
+/* Açılır listeler: ok kenara yapışmasın, içeride ve her yerde aynı dursun */
+select,select.input{-webkit-appearance:none;-moz-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235B7068' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:12px 8px}
+select.input,.bar-filters select.input,.takip-ust select.input,select{padding-right:44px}
+select::-ms-expand{display:none}
