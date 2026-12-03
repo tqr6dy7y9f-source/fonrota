@@ -117,17 +117,29 @@ def low(s: str) -> str:
     return s.replace("I", "ı").replace("İ", "i").lower()
 
 
+GENEL_BAGLANTI = re.compile(r"^(detaylı bilgi|başvuru ve detaylı bilgi|devamını oku|devamı|detay|incele|görüntüle|tıklayınız|daha fazla)$")
+
+
+def baslik_temizle(t):
+    """Ajans duyuru başlığındaki 'Detay', '… İlan Edildi', '… Başvuruları Başladı' gibi ekleri at."""
+    t = re.sub(r"^(detay|devamı|incele|görüntüle)\s+", "", t.strip(), flags=re.I)
+    return re.sub(r"\s*(ilan edildi|yayımlandı|yayınlandı|başvuruları başladı|başvuruları başlıyor|başvuruya açıldı)\s*[!.]?$", "", t, flags=re.I).strip()
+
+
 def find_links(soup, base):
-    host = urlparse(base).netloc
+    host = urlparse(base).netloc.replace("www.", "")
     seen, links = set(), []
     for a in soup.find_all("a", href=True):
         text = " ".join(a.get_text(" ").split())
         url = urljoin(base, a["href"]).split("#")[0]
-        if urlparse(url).netloc != host or url in seen or len(text) < 8:
+        if urlparse(url).netloc.replace("www.", "") != host or url in seen or len(text) < 8:
             continue
         if any(w in low(text) for w in LINK_WORDS):
             seen.add(url)
             links.append((text, url))
+        elif GENEL_BAGLANTI.match(low(text)) and re.search(r"destek|program|cagri|hibe|kredi", url.lower()) and not re.search(r"gecmis|arsiv|kapanan|sonuc", url.lower()):
+            seen.add(url)
+            links.append(("", url))                # başlık sayfanın kendisinden okunur
     return links[:MAX_LINKS]
 
 
@@ -255,9 +267,18 @@ def ana_metin(soup, en_fazla=2500):
 
 
 def parse_item(title, url, src):
+    soup = None
+    if src.get("ajans"):
+        title = baslik_temizle(title)
+        if not title:
+            soup = get(url)
+            if not soup: return None
+            h = soup.find("h1") or soup.find("title")
+            title = baslik_temizle(" ".join(h.get_text(" ").split())) if h else ""
+            title = re.sub(r"\s*[|–-]\s*[^|–-]*kalkınma ajansı.*$", "", title, flags=re.I)
     if any(w in low(title) for w in HARIC) or not eleme.is_program(title, None, date.today().isoformat()):
         return None
-    soup = get(url)
+    soup = soup or get(url)
     if not soup:
         return None
     for tag in soup(["script", "style", "nav", "footer", "header"]):
@@ -276,6 +297,31 @@ def parse_item(title, url, src):
         ozet = next((l.lstrip("• ") for l in metin.split("\n") if len(l) > 80), ozet)[:300]
     if any(w in low(title + " " + text[:400]) for w in HARIC) and "işletme" not in t:
         return None
+    son = None
+    if src.get("ajans"):
+        if re.search(r"gecmis|geçmiş|arsiv|arşiv|kapanan|sona-ermis|onceki-donem", low(url)):
+            print("  geçmiş program sayfası:", title[:70]); return None
+        if KAPALI.search(low(title + " " + text[:1500])):
+            print("  kapanmış çağrı:", title[:70]); return None
+        if len(metin) < 150:
+            print("  içeriği boş sayfa:", title[:70]); return None
+        if "2012/3305" in text:                    # yürürlükten kalkmış eski teşvik sistemi
+            print("  eski mevzuat (2012/3305):", title[:70]); return None
+        GENEL_AJANS = {"teknik destek programı", "mali destek programı", "mali destek programları", "ajans mali destekleri", "doğrudan faaliyet desteği programı",
+                       "fizibilite destek programı", "fizibilite desteği programı", "proje teklif çağrısı", "faizsiz kredi desteği", "faizsiz kredi desteği programı",
+                       "güdümlü proje desteği", "ajans destekleri", "destek programları", "açık destek programı", "açık destek programları"}
+        i = low(text).find("son başvuru")
+        if i >= 0:
+            yakin = parse_dates(text[i:i + 160])
+            if yakin:
+                son = yakin[0].isoformat()
+                if son < date.today().isoformat():
+                    print("  süresi geçmiş:", title[:70]); return None
+        if not son and not re.search(r"\b20\d\d\b", title) and (low(title).strip(" .") in GENEL_AJANS or re.search(r"faiz(siz)? kredi desteği|finansman desteği", low(title))):
+            print("  genel tanıtım sayfası:", title[:70]); return None
+        yillar = [int(y) for y in re.findall(r"\b(20\d\d)\b", title + " " + metin[:600])]
+        if not son and yillar and max(yillar) < date.today().year:
+            print("  eski yıl çağrısı:", title[:70]); return None
     item_id = src["id"] + "-" + hashlib.md5(url.encode()).hexdigest()[:8]
     form = download_forms(soup, url, item_id)
     yontem = "pdf" if form else src.get("basvuru", "online")
@@ -293,7 +339,7 @@ def parse_item(title, url, src):
         "olcek": ["mikro", "kucuk", "orta"] if "kobi" in low(metin) and "büyük" not in low(metin) else ["mikro", "kucuk", "orta", "buyuk"],
         "sektor": ["tumu"],                       # sektör şartı tahmin edilmez
         "il": src.get("il", ["tumu"]),            # kalkınma ajansları için bölgesi (sources.json)
-        "son_basvuru": None,                      # sayfadaki tarihler güvenilir değil (haber/menü tarihleri)
+        "son_basvuru": son,                       # yalnızca ajans sayfasında "son başvuru" ifadesinin yanındaki tarih
         "ozet": ozet,
         "firma_yasi_max": None,
         "ihracat_gerekli": "ihracatçı" in t and "birlik" in t,
@@ -305,6 +351,24 @@ def parse_item(title, url, src):
         "kredi": None,
         "kaynak": "kurum-sitesi",
     }
+
+
+# Kalkınma ajanslarında açık çağrılar ana sayfada değil "Açık Destek Programları" gibi bir alt sayfada listelenir.
+ACIK_SAYFA = re.compile(r"açık (olan )?(mali |teknik )?destek|açık destek çağrı|açık çağrı|güncel destek|başvurusu devam eden|başvurabileceklerim|açık mali destek")
+# Ajans sayfası kapanmış bir çağrıyı anlatıyorsa alınmaz
+KAPALI = re.compile(r"başvuru(lar)?(ı)?\s*(alımı\s*)?(kapatıl|sona er|tamamlan)|başvuru süresi (sona er|dol)|kapanan destek")
+
+
+def ajans_sayfalari(src, soup):
+    """Ajansın ana sayfasından ve sources.json'daki 'acik' adreslerinden açık destek sayfalarını bul."""
+    sayfalar = list(src.get("acik", []))
+    host = urlparse(src["url"]).netloc.replace("www.", "")
+    for a in soup.find_all("a", href=True):
+        t = low(" ".join(a.get_text(" ").split()))
+        u = urljoin(src["url"], a["href"]).split("#")[0]
+        if ACIK_SAYFA.search(t) and urlparse(u).netloc.replace("www.", "") == host and u.rstrip("/") != src["url"].rstrip("/") and u not in sayfalar:
+            sayfalar.append(u)
+    return sayfalar[:4]
 
 
 def main():
@@ -320,10 +384,24 @@ def main():
         soup = get(src["url"])
         if not soup:
             continue
-        for title, url in find_links(soup, src["url"]):
+        adaylar = find_links(soup, src["url"])
+        if src.get("ajans"):
+            for sayfa in ajans_sayfalari(src, soup):
+                print("  açık destek sayfası:", sayfa)
+                alt = get(sayfa)
+                if alt:
+                    adaylar += [l for l in find_links(alt, sayfa) if l not in adaylar]
+        for title, url in adaylar[:MAX_LINKS]:
             item = parse_item(title, url, src)
             if item:
                 items[item["id"]] = item
+
+    # Aynı kurumdan aynı adlı program birden çok adreste listelenmişse birini tut (ör. ajansın "açık çağrılar" ve "teknik destek" sayfaları)
+    tekil = {}
+    for k, v in items.items():
+        if not any(w["kurum"] == v["kurum"] and eleme.benzer(w["ad"], v["ad"]) for w in tekil.values()):
+            tekil[k] = v
+    items = tekil
 
     # Destekler Platformu (yatirimadestek.py): resmi özet bilgi formlarıyla en güvenilir kaynak.
     # Aynı programın kurum sitesinden otomatik çıkarılmış kopyasını platform kaydıyla değiştir.
