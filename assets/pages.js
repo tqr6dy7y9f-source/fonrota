@@ -329,6 +329,10 @@ P.index = async () => {
   if (await Store.user()) { const e = $("#eklenti-cta"); if (e) e.href = D.href ? D.href("eklenti") : "eklenti.html"; }
   const d = await D.data(); const kurum = new Set(d.destekler.map(x => x.kurum)).size;
   $("#stat").textContent = `${d.destekler.length} destek programı, ${kurum} kurum`;
+  // Ana video site açılır açılmaz kendiliğinden başlar ve sonsuz döngüde döner; durdurma düğmesi yok.
+  // Ana video site açılınca kendiliğinden başlar ve sürekli döner (işletim sistemi animasyon ayarından bağımsız)
+  const pl = player($("#video"), { autoplay: true, dongu: true });
+  window.__player = pl;
   kurBolumu();
 };
 
