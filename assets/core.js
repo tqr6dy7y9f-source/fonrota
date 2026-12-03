@@ -432,7 +432,35 @@ const HIZMET_DE_RE = /hizmet sektör|hizmet ihracat|hizmet işletme|hizmet sunan
 const YATIRIM_RE = /makine|tesis|yatırım|ekipman/;
 const URETEN_SEKTOR = ["imalat", "tarim", "enerji", "bilisim"];
 function ogrenciBursu(x) { return /\/burslar\//.test(x.url || "") || /\bburs/.test(kucukHarf(x.ad)); }
+// Programın tüm metni (resmi bölümler + kurum sayfası + sade anlatım), küçük harfle
+function tumMetin(x) {
+  return kucukHarf([x.ad, x.ozet, ...((x.resmi && x.resmi.bolumler) || []).map(b => b.metin), (x.sayfa && x.sayfa.metin) || "",
+    x.sade ? Object.values(x.sade).flat().filter(v => typeof v === "string").join(" ") : ""].join(" ")).replace(/\s+/g, " ");
+}
+/* Ölçek kısıtı resmi metinden okunur:
+   - KOSGEB programları, adında KOBİ geçenler ve "KOSGEB veri tabanına kayıtlı / KOBİ olması" şartı arayanlar yalnızca KOBİ'lere açıktır;
+   - "işletme sınıfının küçük veya orta" diyenler mikro işletmeleri de dışarıda bırakır;
+   - metin büyük işletmeleri ya da KOBİ dışını da sayıyorsa (ör. "KOBİ dışı işletmeler", "büyük ölçekli", "tüm ihracatçılar") kısıt kaldırılır. */
+const KOBI_SART_RE = /kosgeb veri ?taban|kobi olması|kobi niteliğinde olma|mikro, küçük ve orta ölçekli işletmeler desteklenir|işletme sınıfının (mikro|küçük)/;
+const BUYUK_DE_RE = /kobi dışı|büyük ölçekli|büyük firma|büyük işletme|diğer işletmeler|kobi sınıfında yer almayan|tüm ihracatçılar|sanayi kuruluşları|tüm işletmeler|ölçeğine bakılmaksızın|büyüklüğüne bakılmaksızın|imalatçı-ihracatçı/;
+const TUM_OLCEK = ["mikro", "kucuk", "orta", "buyuk"];
+function olcekUygula(x) {
+  const t = tumMetin(x), ad = kucukHarf(x.ad);
+  const kobiOzel = (x.kurum === "KOSGEB" || /\bkobi/.test(ad) || KOBI_SART_RE.test(t)) && !BUYUK_DE_RE.test(t);
+  if (kobiOzel) x.olcek = /işletme sınıfının küçük veya orta/.test(t) ? ["kucuk", "orta"] : ["mikro", "kucuk", "orta"];
+  else if (!x.olcek.includes("buyuk") && BUYUK_DE_RE.test(t)) x.olcek = TUM_OLCEK.slice();
+}
+/* İhracata yönelik programlar: metin "ihracatçı" / "ihracat yapan" diye kimin başvurabileceğini yazıyorsa ihracat yapmak gerekir;
+   "ihracata yönelik mal üreten" ya da "döviz kazandırıcı" da sayılıyorsa henüz ihracat yapmayan üretici de girebilir. */
+const IHRACATCI_RE = /ihracatçı|ihracat yapan|ihracatı gerçekleştir|fiili ihracat|ihracat yapmış|ihracat performans/;
+const IHRACAT_YOLU_RE = /ihracata yönelik mal üreten|döviz kazandırıcı|ihracata hazırlık|ihracata başla/;
+function ihracatUygula(x) {
+  if (!(x.amac || []).includes("ihracat")) { x._ihracat = ""; return; }
+  const kim = kucukHarf(kimMetni(x) || "");
+  x._ihracat = IHRACATCI_RE.test(kim) && !IHRACAT_YOLU_RE.test(kim) ? "sart" : "yonelik";
+}
 function faaliyetUygula(x) {
+  olcekUygula(x); ihracatUygula(x);
   const t = programMetni(x);
   x._uretim = URETIM_RE.test(t) && !HIZMET_DE_RE.test(t);
   // Ad/özette müteahhitlik geçiyorsa (ör. Eximbank alıcı kredileri) program yurt dışında müteahhitlik veya gemi inşa yapan firmalar içindir
@@ -530,6 +558,11 @@ function check(x, p) {
   }
   if (x.firma_yasi_max && num(p.kurulusYili)) r.push({ hard: true, ok: yil - num(p.kurulusYili) <= x.firma_yasi_max, t: `İşletmenin en fazla ${x.firma_yasi_max} yıllık olması` });
   if (x.ihracat_gerekli) r.push({ hard: false, ok: !!p.ihracat, t: "İhracat yapıyor olmak" });
+  // Son adımı tamamlamış ve "ihracat yapıyoruz" demeyen kullanıcı: ihracata yönelik destekler "Uygun olabilir" çıkmaz
+  else if (x._ihracat && p.isletmeTipi && !p.ihracat) {
+    if (x._ihracat === "sart") r.push({ hard: false, ok: false, t: "Metne göre ihracat yapan firmalara yönelik; ihracat yapmadığınızı belirttiniz." });
+    else r.push({ hard: false, kontrol: true, ok: false, t: "İhracata yönelik bir destek; ihracat yapmadığınızı belirttiniz. Henüz ihracat yapmayan şirketlerin başvurup başvuramayacağını resmi metinden kontrol edin." });
+  }
   if (p.isletmeTipi && kitleMetni(x)) {
     const uyar = kitleUyar(x, p), calisanYok = !String(p.calisan ?? "").trim() && !p.calisanAralik;
     if (!uyar && calisanYok && (hedefKitle(x) || new Set()).has("isveren")) r.push({ hard: false, kontrol: true, ok: false, t: "Sigortalı çalışanı olan işverenlere yönelik; çalışan sayınızı girmediğiniz için kontrol edin." });
