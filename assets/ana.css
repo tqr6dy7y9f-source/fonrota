@@ -363,4 +363,38 @@ main[data-page="iletisim"] .iletisim{margin-top:40px}
 .serit.adimli .serit-ray>.vkart:not(.aktif){opacity:.6}
 .serit-ray>.vkart.aktif{box-shadow:0 18px 34px -14px rgba(18,52,59,.7);z-index:3}
 @media (min-width:821px){.serit-ray>.vkart.aktif{--z:.62}}
+/* Uygunluk testi şeridi: testin 5 adımı, gerçek test ekranlarının küçük kopyaları */
+.tserit .serit-ray{align-items:center;gap:16px;padding:10px 0}
+.tserit .serit-ray>*{height:auto}
+.tserit .serit-ray>:nth-child(even){margin-top:0}
+.tk{flex:none;width:236px;min-height:250px;box-sizing:border-box;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:16px;
+  display:flex;flex-direction:column;gap:8px;font-size:13px;box-shadow:0 14px 30px -22px rgba(18,52,59,.55);
+  transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s,box-shadow .35s;transform-origin:center}
+.tserit.adimli .tk:not(.aktif){opacity:.55;transform:scale(.94)}
+.tk.aktif{transform:scale(1.06);box-shadow:0 22px 40px -22px rgba(18,52,59,.7);z-index:2}
+.tk-bas{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;line-height:1.25;margin-bottom:2px}
+.tk-bas b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--seal);color:#1b1305;display:grid;place-items:center;font-size:12.5px}
+.tk-k{margin:2px 0 0;color:var(--muted);font-size:12px}
+.tk-izgara{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.tk-izgara span,.tk-liste span,.tk-cip span{border:1.5px solid var(--line);border-radius:10px;padding:6px 8px;background:var(--bg);transition:border-color .25s,background .25s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tk-liste{display:grid;gap:6px}
+.tk-cip{display:flex;gap:6px;flex-wrap:wrap}
+.tk-cip span{border-radius:99px;padding:4px 9px}
+.tk .tk-sec{border-color:var(--seal);background:var(--seal-soft);font-weight:600}
+.tk-metin,.tk-alan-k{min-height:20px;border:1.5px solid var(--line);border-radius:10px;padding:7px 9px;background:var(--bg);line-height:1.4}
+.tk-metin{min-height:58px}
+.tk .yaziyor::after{content:"|";margin-left:1px;animation:tkImlec .8s steps(1) infinite}
+@keyframes tkImlec{50%{opacity:0}}
+.tk-alt{margin-top:auto;display:flex;justify-content:flex-end}
+.tk-alt i{font-style:normal;font-weight:700;font-size:12.5px;background:var(--ink);color:var(--bg);border-radius:9px;padding:6px 11px;transition:transform .15s}
+.tk.bas .tk-alt i{transform:scale(.92)}
+.tk-sonuc{opacity:0;transform:translateY(4px);transition:opacity .35s,transform .35s;background:var(--seal-soft);border-radius:10px;padding:7px 9px;font-size:12.5px}
+.tk.bitti .tk-sonuc{opacity:1;transform:none}
 @media (max-width:820px){
+  .tserit{overflow-x:clip}
+  .tserit .serit-ray{display:flex;width:max-content;transform:none}
+  .tk{width:220px;min-height:240px}
+}
+.tk>*{flex:none}
+.tk>.tk-alt{flex:1 1 auto;align-items:flex-end}
+.tk-cip,.tk-izgara,.tk-liste{align-items:start;align-content:start}
