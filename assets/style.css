@@ -544,3 +544,4 @@ footer.site .alt-baglanti a{font-weight:600;color:var(--seal-ink)}
 .tam-rakam[open] summary{margin-bottom:8px}
 .secim-say{margin:8px 0 0;min-height:1.4em}
 .size-result .muted{display:block}
+.tam-rakam,.tam-rakam *{box-sizing:border-box}
