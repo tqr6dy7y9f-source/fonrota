@@ -913,6 +913,8 @@ P.sonuclar = async () => {
       }
       const eskiX = $("#mm .kolonlar")?.scrollLeft || 0;
       $("#mm").innerHTML = kolonlar(p.firmaUnvani || "İşletmeniz", goal, groupBy(filtered()), 0, acik, kilit);
+      // Koyu özet şeridi en üstte, filtrelerin üstünde dursun
+      const oz = $("#mm .k-ozet"); $("#mm-ozet").replaceChildren(...(oz ? [oz] : []));
       kolonKaydirma($("#mm"), eskiX);
       $$("#mm .kart[data-kilit]").forEach(b => b.onclick = kaydolAc);
       $$("#mm .k-daha").forEach(b => b.onclick = () => { const k = b.dataset.k; const i = acik.indexOf(k); i < 0 ? acik.push(k) : acik.splice(i, 1); draw(); });
