@@ -346,6 +346,24 @@ function kurBolumu() {
 }
 addEventListener("appinstalled", () => { const k = document.getElementById("kur"); if (k) k.hidden = true; });
 
+// Uzun listeler: ilk N destek görünür, en altta "Daha fazla göster" ile N'er N'er açılır
+function dahaFazla(ul, n = 12) {
+  if (!ul) return;
+  const eski = ul.nextElementSibling; if (eski && eski.classList.contains("daha-fazla")) eski.outerHTML = "";
+  const li = [...ul.children].filter(e => e.tagName === "LI" && !e.classList.contains("empty"));
+  if (li.length <= n) return;
+  let acik = n;
+  const btn = Object.assign(document.createElement("button"), { type: "button", className: "btn ghost daha-fazla" });
+  const ciz = () => {
+    li.forEach((e, i) => e.hidden = i >= acik);
+    const kalan = li.length - acik;
+    btn.textContent = `Daha fazla göster (${kalan} destek daha)`;
+    btn.hidden = kalan <= 0;
+  };
+  btn.onclick = () => { const ilkYeni = li[acik]; acik += n; ciz(); const h = ilkYeni && ilkYeni.querySelector("a,button"); if (h) h.focus({ preventScroll: true }); };
+  ul.after(btn); ciz();
+}
+
 /* ---------- Tüm destekler ---------- */
 P.destekler = async () => {
   const d = await D.data(); const prof = await Store.profile(); const girisli = !!(await Store.user());
@@ -361,6 +379,7 @@ P.destekler = async () => {
     $("#count").innerHTML = `${rows.length} destek listeleniyor.` + (p ? (() => { const uy = rows.filter(r => hedefe(r) && ["ok", "kontrol", "mid"].includes(r.c.level)); const kn = uy.filter(r => r.c.level !== "ok").length; return ` Uygunluk testindeki bilgilerinize göre <strong>${uy.length}</strong> tanesi hedefinize uyuyor${kn ? ` (${kn} tanesinde kontrol etmeniz gereken bir şart var)` : ""}. Kesin şartlar her desteğin resmi metninde.${girisli ? "" : ` <a href="#" id="profil-sil">Test bilgilerimi sil</a>`}`; })() : "");
     const ps = $("#profil-sil"); if (ps) ps.onclick = async e => { e.preventDefault(); D.LS.del("profile"); D.LS.del("draft"); D.LS.del("mmFiltre"); toast("Test bilgileriniz bu tarayıcıdan silindi."); setTimeout(() => location.reload(), 600); };
     $("#list").innerHTML = rows.length ? rows.map(r => itemRow(r.x, r.c)).join("") : `<li class="empty">Bu filtrelerle eşleşen destek yok.</li>`;
+    dahaFazla($("#list"), 15);
   };
   $$("#f-tur .chip").forEach(b => b.onclick = () => { $$("#f-tur .chip").forEach(c => c.setAttribute("aria-pressed", c === b)); st.tur = b.dataset.v; render(); });
   $("#f-il").onchange = e => { st.il = e.target.value; render(); };
@@ -856,8 +875,9 @@ P.sonuclar = async () => {
     $("#liste").innerHTML = (fitL.length ? `<h2 style="margin:18px 0 4px">Uygun olabilir</h2><ul class="list">${fitL.map(satir).join("")}</ul>` : "") +
       (kontrolL.length ? `<h2 style="margin:28px 0 4px">Kontrol et</h2><p class="muted small">Resmi metinde bizim otomatik değerlendiremediğimiz bir şart var (ör. yüksek bir alt sınır, yaş şartı ya da kurumlara yönelik çağrı). Elemedik; ayrıntıda şartı görüp karar verebilirsiniz.</p><ul class="list">${kontrolL.map(satir).join("")}</ul>` : "") +
       (midL.length ? `<h2 style="margin:28px 0 4px">Kısmen uygun</h2><p class="muted small">Bir koşulu karşılamıyorsunuz ama yakınsınız. Ayrıntıya bakarak ne gerektiğini görebilirsiniz.</p><ul class="list">${midL.map(satir).join("")}</ul>` : "") +
-      (gizli ? `<p class="small muted" style="margin-top:18px">${(p.amaclar || []).length ? `Hedefinle ilgisi olmayan${misafir ? "" : " veya şartına “Hayır” dediğiniz"}` : "Şartına “Hayır” dediğiniz"} ${gizli} destek bu listede yok. Hepsini <a ${link("destekler")}>Tüm destekler</a> sayfasında görebilirsiniz.</p>` : "");
+      (gizli ? `<p class="small muted" style="margin-top:18px">${(p.amaclar || []).length ? `Hedefinizle ilgisi olmayan${misafir ? "" : " veya şartına “Hayır” dediğiniz"}` : "Şartına “Hayır” dediğiniz"} ${gizli} destek bu listede yok. Hepsini <a ${link("destekler")}>Tüm destekler</a> sayfasında görebilirsiniz.</p>` : "");
   }
+  $$("#liste ul.list").forEach(ul => dahaFazla(ul, 12));
   $$("#liste [data-kilit]").forEach(b => b.onclick = kaydolAc);
   // Yapay zekâ yorumu
   if (await D.aiAvailable()) {
