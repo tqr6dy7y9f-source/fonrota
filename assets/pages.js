@@ -14,10 +14,11 @@ async function layout(page) {
   top.innerHTML = `<div class="wrap">
     <a class="brand" ${link("index")}><i aria-hidden="true"></i><span>${esc(C.SITE_ADI)}</span></a>
     <nav class="nav" aria-label="Ana menü">
-      <a ${link("nasil")}${cur("nasil")} class="hide-m">Nasıl çalışır?</a>
+      <a ${link("nasil")}${cur("nasil")} class="hide-m hide-l">Nasıl çalışır?</a>
       <a ${link("destekler")}${cur("destekler")} class="hide-s">Tüm destekler</a>
       <a ${link("bul")}${cur("bul")} class="hide-m">Uygunluk testi</a>
-      <a ${link("iletisim")}${cur("iletisim")} class="hide-m">Bize ulaşın</a>
+      <a ${link("eklenti")}${cur("eklenti")} class="hide-m nav-eklenti">🧩 Eklenti</a>
+      <a ${link("iletisim")}${cur("iletisim")} class="hide-m hide-l">Bize ulaşın</a>
       ${u ? `<a ${link("hesap")}${cur("hesap")} id="nav-hesap">Hesabım</a>`
           : `<a ${link("hesap", "sekme=giris")}${cur("hesap")} id="nav-hesap" class="hide-xs">Giriş yap</a><a class="btn sm seal nav-cta" ${link("hesap", "sekme=kayit")}><span class="uzun">Ücretsiz hesap aç</span><span class="kisa">Hesap aç</span></a>`}
       <button type="button" class="lang" id="lang" translate="no" aria-label="${D.lang() === "en" ? "Türkçeye geç" : "Switch to English"}">${D.lang() === "en" ? "TR" : "EN"}</button>
@@ -324,6 +325,8 @@ function cesitlendir(rows) {
 /* ---------- Ana sayfa ---------- */
 const P = {};
 P.index = async () => {
+  // Giriş yapmış kullanıcı eklenti düğmesiyle doğrudan kurulum sayfasına gider
+  if (await Store.user()) { const e = $("#eklenti-cta"); if (e) e.href = D.href ? D.href("eklenti") : "eklenti.html"; }
   const d = await D.data(); const kurum = new Set(d.destekler.map(x => x.kurum)).size;
   $("#stat").textContent = `${d.destekler.length} destek programı, ${kurum} kurum`;
   // Ana video site açılır açılmaz kendiliğinden başlar ve sonsuz döngüde döner; durdurma düğmesi yok.
@@ -1211,10 +1214,24 @@ async function eklentiyeHesabiBildir() {
 
 /* ---------- Eklenti sayfası ---------- */
 P.eklenti = async () => {
+  // En iyi kullanım için adımlar: hesap → firma bilgileri → kurulum → deneme (yapılanlar işaretlenir)
+  const kutu = $("#eklenti-adimlar");
+  if (kutu) {
+    const u = await Store.user(), pr = u ? (await Store.profile() || {}) : null, dl = pr ? D.profilDoluluk(pr) : null, kurulu = eklentiVar();
+    const adim = (ok, no, baslik, metin, dugme) => `<li class="${ok ? "tamam" : ""}"><span class="ea-no" aria-hidden="true">${ok ? "✓" : no}</span><div><b>${baslik}</b><p>${metin}</p>${!ok && dugme ? dugme : ""}</div></li>`;
+    kutu.innerHTML = `<h2>Eklentiyi en iyi şekilde kullanmak için</h2><ol class="ea-liste">
+      ${adim(!!u, 1, "Ücretsiz hesap açın", u ? "Hesabınız açık." : "Eklenti, formları hesabınızdaki firma bilgileriyle doldurur.", `<a class="btn sm seal" href="hesap.html?sekme=kayit&amp;sonra=eklenti">Hesap aç</a> <a class="btn sm ghost" href="hesap.html?sekme=giris&amp;sonra=eklenti">Giriş yap</a>`)}
+      ${adim(!!dl && dl.yuzde === 100, 2, "Firma bilgilerinizi eksiksiz girin",
+        dl ? (dl.yuzde === 100 ? "Tüm bilgiler dolu; formlar eksiksiz dolacak." : `Profiliniz %${dl.yuzde} dolu. Eksik alanlar kurumun formunda boş kalır: ${esc(dl.eksik.slice(0, 5).join(", "))}${dl.eksik.length > 5 ? "…" : ""}.`) : "Ünvan, vergi no, vergi dairesi, NACE kodu, çalışan sayısı, adres ve iletişim bilgileri. Ne kadar eksiksizse formlar o kadar dolu gelir.",
+        u ? `<a class="btn sm seal" ${link("hesap", "sekme=profil")}>Bilgilerimi tamamla</a>` : "")}
+      ${adim(kurulu, 3, "Eklentiyi indirip kurun", kurulu ? "Eklenti bu tarayıcıda kurulu." : "Chrome veya Edge’de bir dakikalık kurulum; adımlar aşağıda.", `<a class="btn sm seal" href="assets/fonrota-eklenti.zip" download id="indir">⬇ Eklentiyi indir (Chrome ve Edge)</a> <a class="btn sm ghost" href="#kurulum">Kurulum adımları</a>`)}
+      ${adim(false, 4, "Deneme formunda deneyin", "Örnek bir başvuru formunun bilgilerinizle nasıl dolduğunu görün; hiçbir yere gönderilmez.", `<a class="btn sm ghost" href="deneme-formu.html" target="_blank" rel="noopener" id="dene">Deneme formunu aç</a>`)}
+    </ol>`;
+  }
   const ua = navigator.userAgent, chromium = /Chrome\/|Edg\//.test(ua) && !/Mobile/.test(ua), telefon = /iPhone|iPad|Android|Mobile/.test(ua);
   $("#eklenti-not").textContent = eklentiVar() ? `✓ Eklenti bu tarayıcıda kurulu (sürüm ${document.documentElement.dataset.fonrotaEklenti}).` : telefon ? "Eklenti bilgisayardaki Chrome veya Edge için. Bu sayfayı bilgisayarınızda açın." : !chromium ? "Bu tarayıcı eklentiyi desteklemiyor; Chrome veya Edge ile açın." : "Sürüm 1.5 · Ücretsiz · Mağaza gerektirmez";
   const dene = $("#dene");
-  dene.onclick = async e => {
+  if (dene) dene.onclick = async e => {
     if (!eklentiVar()) return;  // eklenti yoksa bağlantı deneme formunu normal açar
     e.preventDefault(); const p = await Store.profile();
     if (!p || !p.olcek) { toast("Önce uygunluk testini yapın ya da giriş yapın; form bu bilgilerle dolacak."); return; }
@@ -1272,6 +1289,8 @@ P.rapor = async () => {
 /* ---------- Hesap: giriş, kayıt, profil, başvurular, bildirimler ---------- */
 P.hesap = async () => {
   const u = await Store.user(); const box = $("#hesap"); const sekme = params().get("sekme");
+  const sonraP = params().get("sonra"); if (sonraP && /^[a-z-]+$/.test(sonraP)) D.LS.set("geri", sonraP);
+  const eklentiIcin = D.LS.get("geri") === "eklenti";
   const sonra = varsayilan => { const g = D.LS.get("geri"); D.LS.del("geri"); go(g || varsayilan); };
   if (u && D.LS.get("geri")) { sonra("hesap"); return; }  // e-posta onay bağlantısından dönüş
   // Şifre sıfırlama: e-postadaki bağlantı oturumu açar ve buraya döner
@@ -1308,11 +1327,12 @@ P.hesap = async () => {
     const kayitAlan = ["firmaUnvani", "vkn", "vergiDairesi", "sirketTuru", "kurulusYili", "naceKodu", "calisan", "ciro", "yetkili", "telefon", "il", "adres"];
     box.innerHTML = `<div class="tabs"><a ${link("hesap", "sekme=giris")} aria-current="${!kayit}">Giriş yap</a><a ${link("hesap", "sekme=kayit")} aria-current="${kayit}">Ücretsiz hesap aç</a></div>
       ${Store.demo ? `<p class="small muted">Demo modu: hesap bu tarayıcıda saklanır. Supabase bağlandığında gerçek hesaplara geçer.</p>` : ""}
+      ${eklentiIcin ? `<div class="eklenti-bant narrow"><b>🧩 Eklenti için 1. adım: ${kayit ? "ücretsiz hesap açın" : "giriş yapın"}</b><span>Eklenti, kurumların başvuru formlarını hesabınızdaki firma bilgileriyle doldurur. ${kayit ? "Aşağıdaki firma bilgilerini ne kadar eksiksiz girerseniz formlar o kadar dolu gelir." : ""} Ardından sizi kurulum adımlarına götüreceğiz.</span></div>` : ""}
       <form id="auth" class="narrow" novalidate>
         ${kayit ? `<label class="field" for="ad"><span>Adınız soyadınız</span><input class="input" id="ad" name="ad" autocomplete="name" required value="${esc(draft.yetkili)}"></label>` : ""}
         <label class="field" for="email"><span>E-posta</span><input class="input" id="email" name="email" type="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
         <label class="field" for="pw"><span>Şifre</span><input class="input" id="pw" name="password" type="password" autocomplete="${kayit ? "new-password" : "current-password"}" minlength="6" required>${kayit ? "<small>En az 6 karakter.</small>" : ""}</label>
-        ${kayit ? `<h2 style="margin-top:28px">Firma bilgileriniz</h2><p class="muted small">Başvuru formlarınız bu bilgilerle otomatik dolar. Hepsi isteğe bağlıdır, sonra da değiştirebilirsiniz.</p><div class="row">${kayitAlan.map(k => fieldHTML(k, draft[k], { pre: "k-" })).join("")}</div>
+        ${kayit ? `<h2 style="margin-top:28px">Firma bilgileriniz</h2><p class="muted small">${eklentiIcin ? "<b>Eklentinin formları eksiksiz doldurması için bu bilgileri girin.</b> " : ""}Başvuru formlarınız bu bilgilerle otomatik dolar. Hepsi isteğe bağlıdır, sonra da değiştirebilirsiniz.</p><div class="row">${kayitAlan.map(k => fieldHTML(k, draft[k], { pre: "k-" })).join("")}</div>
           <label class="check"><input type="checkbox" id="bAnlik" checked> Bana uygun yeni destek çıkınca anlık bildirim gönder</label>
           <label class="check"><input type="checkbox" id="bEposta" checked> E-posta ile de haber ver</label>
           <div class="onay-kutu"><label class="check"><input type="checkbox" id="kvkk-onay"> <span><a ${link("gizlilik")} target="_blank" rel="noopener">KVKK aydınlatma metnini</a> okudum; bilgilerimin bu metinde belirtilen amaçlarla işlenmesine ve yurt dışında bulunan hizmet sağlayıcılara (Supabase, Resend) aktarılmasına açık rıza veriyorum.</span></label></div>` : `<a class="sifre-unut" ${link("hesap", "sekme=sifre")}>Şifremi unuttum</a>`}
@@ -1347,7 +1367,8 @@ P.hesap = async () => {
     const alan = ["firmaUnvani", "vkn", "vergiDairesi", "sirketTuru", "kurulusYili", "naceKodu", "calisan", "ciro", "yetkili", "telefon", "eposta", "il", "adres"];
     const dl = D.profilDoluluk(p);
     tab.innerHTML = `<form id="pf" class="narrow"><div class="doluluk"><div class="dol-bar"><i style="width:${dl.yuzde}%"></i></div><span>Profiliniz %${dl.yuzde} dolu.${dl.eksik.length ? ` Eksik: ${esc(dl.eksik.join(", "))}. Eksik alanlar başvuru hazırlık formlarına boş geçer.` : " Tüm bilgiler tamam."}</span></div><p class="muted">Ölçeğiniz: <strong>${esc(OLCEK[p.olcek] || "henüz belirlenmedi")}</strong>. Sektör ve ihtiyaçlarınızı değiştirmek için <a ${link("bul")}>uygunluk testini</a> tekrar yap.</p><div class="row">${alan.map(k => fieldHTML(k, p[k])).join("")}</div>
-      <div class="actions"><button class="btn seal" type="submit">Kaydet</button><button class="btn ghost" type="button" id="cikis">Çıkış yap</button></div></form>`;
+      <div class="actions"><button class="btn seal" type="submit">Kaydet</button><button class="btn ghost" type="button" id="cikis">Çıkış yap</button></div>
+      ${eklentiVar() ? "" : `<div class="eklenti-bant"><b>🧩 Bu bilgileri kurum formlarına kendiliğinden yazdırın</b><span>FonRota eklentisi, online başvuru formlarındaki ünvan, vergi no, adres gibi alanları bu profilden doldurur. <a ${link("eklenti")}>Eklentiyi kurun →</a></span></div>`}</form>`;
     $("#pf").onsubmit = async e => { e.preventDefault(); await Store.saveProfile(formValues(e.target)); toast("Profilin kaydedildi."); };
     $("#cikis").onclick = async () => { await Store.signOut(); go("index"); };
   }

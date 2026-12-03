@@ -512,8 +512,8 @@ footer.site .alt-baglanti a{font-weight:600;color:var(--seal-ink)}
 .mobil-menu a{display:block;padding:12px 10px;border-radius:10px;text-decoration:none;font-weight:600;font-size:16px;color:var(--ink)}
 .mobil-menu a:hover{background:var(--soft)}
 .mobil-menu a[aria-current="page"]{background:var(--soft);box-shadow:inset 3px 0 0 var(--seal)}
-@media (max-width:900px){.menu-btn{display:grid}}
-@media (min-width:901px){.mobil-menu{display:none!important}}
+@media (max-width:1180px){.menu-btn{display:grid}.nav .hide-l{display:none}}
+@media (min-width:1181px){.mobil-menu{display:none!important}}
 
 /* Gizlilik / KVKK metni */
 .belge-metin{padding-block:28px 48px}
@@ -592,3 +592,17 @@ select::-ms-expand{display:none}
 @media (max-width:600px){.kolon-ok{width:38px;height:38px;font-size:22px}.kolon-ipucu .ki-yol{display:none}}
 
 .mm-legend .mm-hesap{margin-left:auto;font-weight:600;white-space:nowrap}
+
+/* Eklenti öne çıkarma */
+.btn.eklenti-cta span{margin-right:2px}
+.eklenti-bant{display:flex;flex-direction:column;gap:4px;border:1.5px solid var(--seal);background:var(--seal-soft);border-radius:12px;padding:12px 16px;margin:14px 0}
+.eklenti-bant span{font-size:14.5px;color:var(--ink)}
+.eklenti-adimlar{border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:18px 20px;margin:22px 0 8px}
+.eklenti-adimlar h2{margin:0 0 12px;font-size:20px}
+.ea-liste{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ea-liste li{display:flex;gap:14px;align-items:flex-start}
+.ea-liste li p{margin:2px 0 8px;color:var(--muted);font-size:14.5px}
+.ea-no{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--soft);color:var(--ink);border:1.5px solid var(--line)}
+.ea-liste li.tamam .ea-no{background:var(--ok);border-color:var(--ok);color:#fff}
+.ea-liste li.tamam b{color:var(--muted)}
+.ea-liste li>div>.btn{margin:0 6px 6px 0}
