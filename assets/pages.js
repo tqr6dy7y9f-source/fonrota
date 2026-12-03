@@ -804,9 +804,6 @@ P.sonuclar = async () => {
     dlg.showModal();
   };
   if (misafir) {
-    $("#kilit-bant").hidden = false;
-    $("#kilit-bant").innerHTML = `<span>🔒 ${(p.amaclar || []).length ? "Hedefinize uyan" : "Size uyabilecek"} <b>${all.filter(hedefeUy).length}</b> destekten <b>2</b>’sini görüyorsunuz. Hesap açarsanız şartları tek tek kontrol edip size uymayanları eleriz.</span><button type="button" class="btn sm seal" id="bant-ac">Tamamını gör</button>`;
-    $("#bant-ac").onclick = kaydolAc;
     // Pencere hemen açılmaz: önce açık sonuçlar görülsün; aşağı kaydırınca ya da 20 sn sonra bir kez açılır
     let gosterildi = false; try { gosterildi = sessionStorage.getItem("kaydolGosterildi"); } catch {}
     if (!gosterildi) {
@@ -816,7 +813,7 @@ P.sonuclar = async () => {
         try { sessionStorage.setItem("kaydolGosterildi", "1"); } catch {}
         if (!dlg.open && document.visibilityState === "visible") kaydolAc();
       };
-      const kay = () => { if (scrollY > innerHeight * 1.2) ac(); };
+      const kay = () => { if (scrollY > innerHeight * 1.2 || (scrollY > 200 && innerHeight + scrollY >= document.documentElement.scrollHeight - 60)) ac(); };
       addEventListener("scroll", kay, { passive: true });
       zm = setTimeout(ac, 20000);
     }
