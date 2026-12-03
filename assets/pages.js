@@ -598,6 +598,10 @@ function kolonlar(root, goal, groups, butce, acik, kilit = new Set()) {
   const col = { ok: "var(--ok)", kontrol: "var(--seal)", mid: "var(--mid)", none: "var(--line)", no: "var(--no)" };
   const ILK = 5;
   return `<div class="k-ozet"><b>${esc(root)}</b><span>${esc(goal)}</span><span>${total} fırsat · ${groups.length} kurum</span></div>
+    <div class="kolon-ipucu" aria-live="polite"><span class="ki-say"></span><span class="ki-yol">Yana kaydırın ya da tutup sürükleyin</span></div>
+    <div class="kolon-kap">
+    <button type="button" class="kolon-ok sol" aria-label="Önceki kurumlar" hidden>‹</button>
+    <button type="button" class="kolon-ok sag" aria-label="Sonraki kurumlar" hidden>›</button>
     <div class="kolonlar mm-anim" role="list">${groups.map((g, gi) => {
       const hepsi = acik.includes(g.k), gor = hepsi ? g.items : g.items.slice(0, ILK);
       return `<section class="kolon" role="listitem" style="--d:${gi}" aria-label="${esc(g.k)}">
@@ -608,7 +612,52 @@ function kolonlar(root, goal, groups, butce, acik, kilit = new Set()) {
           <span class="k-ad">${esc(x.ad)}</span><span class="k-tutar">${esc(amount(x, butce))}</span>
           <span class="k-alt">${x.resmi ? "Resmi özet var" : x.sayfa ? "Kurum sayfasından" : ""}${tarihli(x) ? ` · ${D.daysLeft(x.son_basvuru)} gün kaldı` : x.resmi ? " · Sürekli açık" : ""}</span></button>`).join("")}
         ${g.items.length > ILK ? `<button type="button" class="k-daha" data-k="${esc(g.k)}">${hepsi ? "Daha az göster" : `+${g.items.length - ILK} tane daha`}</button>` : ""}
-      </section>`; }).join("")}</div>`;
+      </section>`; }).join("")}</div></div>`;
+}
+
+/* Kurum sütunları: yana kaydırmayı görünür kılar (oklar, kenar gölgesi, "1–4 / 10 kurum" ipucu) ve fareyle tutup sürüklemeyi açar */
+function kolonKaydirma(kok, onceki = 0) {
+  const kap = kok && $(".kolon-kap", kok), ray = kap && $(".kolonlar", kap);
+  if (!ray) return;
+  const sol = $(".kolon-ok.sol", kap), sag = $(".kolon-ok.sag", kap), ipucu = $(".kolon-ipucu", kok);
+  const sutunlar = [...ray.children];
+  const guncelle = () => {
+    const max = ray.scrollWidth - ray.clientWidth, x = ray.scrollLeft;
+    const tasma = max > 4;
+    sol.hidden = !tasma || x <= 4; sag.hidden = !tasma || x >= max - 4;
+    kap.classList.toggle("sol-var", tasma && x > 4); kap.classList.toggle("sag-var", tasma && x < max - 4);
+    if (ipucu) {
+      ipucu.hidden = !tasma;
+      const r = ray.getBoundingClientRect();
+      const gor = sutunlar.map((c, i) => { const b = c.getBoundingClientRect(); return b.right > r.left + 40 && b.left < r.right - 40 ? i : -1; }).filter(i => i >= 0);
+      if (gor.length) $(".ki-say", ipucu).textContent = `${gor[0] + 1}–${gor[gor.length - 1] + 1} / ${sutunlar.length} kurum görünüyor`;
+    }
+  };
+  const adim = () => Math.max(260, (sutunlar[0]?.offsetWidth || 300) + 12);
+  sol.onclick = () => ray.scrollBy({ left: -adim(), behavior: "smooth" });
+  sag.onclick = () => ray.scrollBy({ left: adim(), behavior: "smooth" });
+  ray.addEventListener("scroll", guncelle, { passive: true });
+  kolonKaydirma.guncelle = guncelle;               // pencere boyutu değişince yalnızca son çizilen şerit güncellenir
+  if (!kolonKaydirma.dinliyor) { kolonKaydirma.dinliyor = true; addEventListener("resize", () => kolonKaydirma.guncelle && kolonKaydirma.guncelle()); }
+  // Fareyle tutup sürükleme (dokunmatikte tarayıcının kendi kaydırması kullanılır)
+  let basX = 0, basS = 0, basildi = false, surukledi = false;
+  ray.addEventListener("pointerdown", e => {
+    if (e.pointerType !== "mouse" || e.button !== 0 || ray.scrollWidth <= ray.clientWidth) return;
+    basildi = true; surukledi = false; basX = e.clientX; basS = ray.scrollLeft;
+  });
+  ray.addEventListener("pointermove", e => {
+    if (!basildi) return;
+    const dx = e.clientX - basX;
+    if (!surukledi && Math.abs(dx) > 6) { surukledi = true; ray.classList.add("surukleniyor"); try { ray.setPointerCapture(e.pointerId); } catch {} }
+    if (surukledi) { ray.scrollLeft = basS - dx; e.preventDefault(); }
+  });
+  const birak = () => { if (!basildi) return; basildi = false; ray.classList.remove("surukleniyor"); };
+  ray.addEventListener("pointerup", birak); ray.addEventListener("pointercancel", birak); ray.addEventListener("lostpointercapture", birak);
+  // Sürükleme bittiğinde bırakılan karttaki tıklama destek penceresini açmasın
+  ray.addEventListener("click", e => { if (surukledi) { e.stopPropagation(); e.preventDefault(); surukledi = false; } }, true);
+  ray.addEventListener("dragstart", e => e.preventDefault());
+  if (onceki) ray.scrollLeft = onceki;
+  requestAnimationFrame(guncelle); setTimeout(guncelle, 400);
 }
 
 /* Başvuruda istenebilecek bilgi ve belgeler: formda girilecek bilgiler + programın metninde adı geçen belgeler */
@@ -859,7 +908,9 @@ P.sonuclar = async () => {
         const hg = $("#hayir-goster"); if (hg) hg.onclick = e => { e.preventDefault(); F.hayirGoster = !F.hayirGoster; draw(); };
         $$("#onayli .kart").forEach(b => b.onclick = () => gerekenlerAc(d.destekler.find(z => z.id === b.dataset.id)));
       }
+      const eskiX = $("#mm .kolonlar")?.scrollLeft || 0;
       $("#mm").innerHTML = kolonlar(p.firmaUnvani || "İşletmeniz", goal, groupBy(filtered()), num($("#mm-butce").value), acik, kilit);
+      kolonKaydirma($("#mm"), eskiX);
       $$("#mm .kart[data-kilit]").forEach(b => b.onclick = kaydolAc);
       $$("#mm .k-daha").forEach(b => b.onclick = () => { const k = b.dataset.k; const i = acik.indexOf(k); i < 0 ? acik.push(k) : acik.splice(i, 1); draw(); });
       $$("#mm .kart[data-id]").forEach(b => b.onclick = () => gerekenlerAc(d.destekler.find(z => z.id === b.dataset.id)));

@@ -570,3 +570,23 @@ footer.site .alt-baglanti a{font-weight:600;color:var(--seal-ink)}
 select,select.input{-webkit-appearance:none;-moz-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235B7068' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:12px 8px}
 select.input,.bar-filters select.input,.takip-ust select.input,select{padding-right:44px}
 select::-ms-expand{display:none}
+
+/* Kurum sütunları: yana kaydırma ipuçları ve sürükleme */
+.kolon-ipucu{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);margin:10px 4px 8px}
+.kolon-ipucu .ki-say{font-weight:600;color:var(--ink)}
+.kolon-ipucu .ki-yol::before{content:"⇆ ";font-weight:700}
+.kolon-ipucu[hidden]{display:none}
+.kolon-kap{position:relative}
+.kolon-kap::before,.kolon-kap::after{content:"";position:absolute;top:0;bottom:12px;width:56px;pointer-events:none;z-index:2;opacity:0;transition:opacity .2s}
+.kolon-kap::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+.kolon-kap::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
+.kolon-kap.sol-var::before,.kolon-kap.sag-var::after{opacity:1}
+.kolon-ok{position:absolute;top:14px;z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:26px;line-height:1;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px -8px rgba(18,52,59,.45);padding:0 0 3px}
+.kolon-ok:hover{background:var(--seal);color:#1b1305;border-color:var(--seal)}
+.kolon-ok:focus-visible{outline:3px solid var(--seal);outline-offset:2px}
+.kolon-ok.sol{left:-6px}.kolon-ok.sag{right:-6px}
+.kolon-ok[hidden]{display:none}
+@media (hover:hover) and (pointer:fine){.kolonlar{cursor:grab;scroll-snap-type:none}}
+.kolonlar.surukleniyor{cursor:grabbing;scroll-snap-type:none;user-select:none}
+.kolonlar.surukleniyor .kart{pointer-events:none}
+@media (max-width:600px){.kolon-ok{width:38px;height:38px;font-size:22px}.kolon-ipucu .ki-yol{display:none}}
