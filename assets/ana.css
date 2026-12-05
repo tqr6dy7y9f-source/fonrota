@@ -363,4 +363,8 @@ main[data-page="iletisim"] .iletisim{margin-top:40px}
 .serit.adimli .serit-ray>.vkart:not(.aktif){opacity:.6}
 .serit-ray>.vkart.aktif{box-shadow:0 18px 34px -14px rgba(18,52,59,.7);z-index:3}
 @media (min-width:821px){.serit-ray>.vkart.aktif{--z:.62}}
-@media (max-width:820px){
+/* Ana sayfa: eklenti tanıtımı ve dikkat çekici eklenti düğmesi */
+.hero2 .lead-eklenti{max-width:620px;margin:6px auto 22px;font-size:15px;line-height:1.55;color:var(--muted)}
+.hero2 .lead-eklenti b{color:var(--ink)}
+.hero2 .btn.eklenti-cta{background:#2F7D5B;border-color:#2F7D5B;color:#fff;box-shadow:0 14px 28px -14px rgba(47,125,91,.75)}
+.hero2 .btn.eklenti-cta:hover{filter:brightness(1.08);background:#2F7D5B;color:#fff}
