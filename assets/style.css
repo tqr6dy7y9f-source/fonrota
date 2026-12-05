@@ -609,3 +609,8 @@ select::-ms-expand{display:none}
 
 #mm-ozet .k-ozet{margin:14px 0 6px}
 #mm-legend{margin-top:6px;border-top:1px solid var(--line);padding-top:12px}
+
+/* Büyüklük adımı: ilk soru yukarıda, "Nereden bulurum?" ve ortalanmış "Bilmiyorum" */
+.secim-baslik.ilk{margin-top:18px}
+.secim-nereden{margin:-6px 0 12px}
+.aralik.ortala{align-items:center;text-align:center}

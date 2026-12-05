@@ -449,16 +449,18 @@ P.bul = async () => {
     // Daha önce tam rakam girildiyse ilgili aralık seçili gelir
     const calA = draft.calisanAralik || (num(draft.calisan) == null ? "" : (n => n === 0 ? "0" : n < 10 ? "1-9" : n < 50 ? "10-49" : n < 250 ? "50-249" : "250+")(num(draft.calisan)));
     const ciroA = draft.ciroAralik || (num(draft.ciro) == null ? "" : (n => n <= 1e7 ? "0-10m" : n <= 1e8 ? "10m-100m" : n <= 1e9 ? "100m-1b" : "1b+")(num(draft.ciro)));
-    const kart = (grup, [k, ad, alt], sec) => `<button type="button" class="aralik" role="radio" data-grup="${grup}" data-v="${k}" aria-checked="${k === sec}"><b>${ad}</b>${alt ? `<small>${alt}</small>` : ""}</button>`;
+    const kart = (grup, [k, ad, alt], sec) => `<button type="button" class="aralik${k === "bilmiyorum" ? " ortala" : ""}" role="radio" data-grup="${grup}" data-v="${k}" aria-checked="${k === sec}"><b>${ad}</b>${alt ? `<small>${alt}</small>` : ""}</button>`;
     box.innerHTML = `<h1>İşletmeniz ne büyüklükte?</h1>
       <p class="muted">İki kısa soru. Ölçeğinizi (mikro, küçük, orta) güncel KOBİ yönetmeliğine göre biz belirleriz.</p>
-      <h2 class="secim-baslik">Kaç kişi çalışıyor?</h2>
+      <h2 class="secim-baslik ilk">Kaç kişi çalışıyor?</h2>
       <p class="small muted secim-not">Siz dahil değil; SGK’lı çalışan sayısı.</p>
+      <details class="nereden secim-nereden"><summary>Nereden bulurum?</summary><p>${D.terim(ALANLAR.calisan.nerede)}</p></details>
       <div class="araliklar" role="radiogroup" aria-label="Çalışan sayısı">${CAL.map(c => kart("cal", c, calA)).join("")}</div>
       <h2 class="secim-baslik">Yıllık satışınız (ciro) ne kadar?</h2>
       <p class="small muted secim-not">Son kapanan yılın net satışı. Bilmiyorsanız “Bilmiyorum” deyin.</p>
+      <details class="nereden secim-nereden"><summary>Nereden bulurum?</summary><p>${D.terim(ALANLAR.ciro.nerede)}</p></details>
       <div class="araliklar" role="radiogroup" aria-label="Yıllık net satış">${CIRO.map(c => kart("ciro", c, ciroA)).join("")}</div>
-      <details class="tam-rakam"${draft.calisan && !draft.calisanAralik ? " open" : ""}><summary>Tam rakamları girmek istiyorum</summary>
+      <details class="tam-rakam"><summary>Tam rakamları girmek istiyorum</summary>
         <p class="small muted">Girerseniz başvuru formlarınız da bu rakamlarla dolar.</p>
         <div class="row">${fieldHTML("calisan", draft.calisanAralik ? "" : draft.calisan)}${fieldHTML("ciro", draft.ciroAralik ? "" : draft.ciro)}</div>
         <label class="field" for="f-bilanco"><span>Yıllık bilanço toplamı (TL, isteğe bağlı)</span><input class="input" id="f-bilanco" type="number" inputmode="numeric" min="0" value="${esc(draft.bilanco)}"></label>
