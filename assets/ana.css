@@ -368,3 +368,37 @@ main[data-page="iletisim"] .iletisim{margin-top:40px}
 .hero2 .lead-eklenti b{color:var(--ink)}
 .hero2 .btn.eklenti-cta{background:#2F7D5B;border-color:#2F7D5B;color:#fff;box-shadow:0 14px 28px -14px rgba(47,125,91,.75)}
 .hero2 .btn.eklenti-cta:hover{filter:brightness(1.08);background:#2F7D5B;color:#fff}
+
+/* Video şeridindeki adım kartları ("Nasıl çalışır?" ile aynı 4 adım) */
+.vkart-a1{background:linear-gradient(160deg,#2F7D5B,#12343B)}
+.vkart-a2{background:linear-gradient(160deg,#2B5F73,#12343B)}
+.vkart-a3{background:linear-gradient(160deg,#0F1C1F,#12343B)}
+.vk-et b,.pdf-no{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#E0AE57;color:#1b1305;font-size:14px;margin-right:6px;vertical-align:middle}
+.pdf-no{width:20px;height:20px;font-size:11px;margin-right:4px}
+.vk-et.kucuk{margin-top:16px;font-size:11px;opacity:.8}
+.a1-yazi{margin-top:12px;background:#fff;color:#12343B;border-radius:12px;padding:14px;font-size:16px;line-height:1.45;min-height:118px}
+.a1-yazi.yaziyor::after,.a2-cal.yaziyor::after{content:"|";margin-left:1px;animation:tkImlec2 .8s steps(1) infinite}
+@keyframes tkImlec2{50%{opacity:0}}
+.a1-cipler{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.a1-cipler i{font-style:normal;font-size:14px;font-weight:600;background:#DCEFE5;color:#1f5a40;border-radius:99px;padding:6px 12px;opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s}
+.a1-cipler i.on{opacity:1;transform:none}
+.a2-satir{display:flex;justify-content:space-between;align-items:center;background:#fff;color:#12343B;border-radius:12px;padding:14px;margin-top:12px;font-size:15px}
+.a2-satir b{font-size:18px;min-width:30px;text-align:right}
+.a2-olcek{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.a2-olcek i{font-style:normal;text-align:center;font-size:15px;font-weight:600;padding:10px 0;border-radius:10px;background:rgba(255,255,255,.12);color:rgba(255,255,255,.75);transition:background .3s,color .3s,box-shadow .3s}
+.vkart-a2.bitti .a2-olcek i.a2-sec{background:#E0AE57;color:#1b1305;box-shadow:0 0 0 2px #fff}
+.a2-sonuc{margin-top:16px;background:#fff;color:#12343B;border-radius:12px;padding:12px 14px;font-size:15px;opacity:0;transition:opacity .35s}
+.a2-sonuc small{display:block;font-size:12px;color:#5B7068;margin-top:3px}
+.vkart-a2.bitti .a2-sonuc{opacity:1}
+.a3-sayac{display:flex;align-items:baseline;gap:8px;margin-top:10px}
+.a3-say{font-size:44px;line-height:1;color:#E0AE57;font-family:"Bricolage Grotesque",sans-serif}
+.a3-sayac span{font-size:14px;opacity:.85}
+.a3-kart{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#fff;color:#12343B;border-radius:12px;padding:11px 12px;margin-top:10px;opacity:0;transform:translateY(6px);transition:opacity .35s,transform .35s}
+.a3-kart.on{opacity:1;transform:none}
+.a3-kart b{display:block;font-size:14px;line-height:1.25}
+.a3-kart small{font-size:11.5px;color:#5B7068}
+.a3-kart em{flex:none;font-style:normal;font-size:11.5px;font-weight:700;background:#DCEFE5;color:#1f5a40;border-radius:99px;padding:4px 8px}
+.a3-kart.hayir.on{opacity:.6}
+.a3-kart.hayir em{background:#F2DEDE;color:#8F3A3A}
+@media (max-width:820px){.vkart-a1,.vkart-a2,.vkart-a3{display:flex}}
+@media (max-width:560px){.serit-ray>.vkart-a1,.serit-ray>.vkart-a2,.serit-ray>.vkart-a3{display:none!important}}
