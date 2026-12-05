@@ -277,7 +277,7 @@ async function naceListele(kutu) {
 const formValues = form => Object.fromEntries([...new FormData(form).entries()].map(([k, v]) => [k, typeof v === "string" ? v.trim() : v]));
 
 /* ---------- Tanıtım videosu (60 sn, kendi kendine oynayan animasyon) ---------- */
-function player(el, { autoplay = false, dongu = false } = {}) {
+function player(el, { autoplay = false, dongu = false, sahneler = null, sure = 10 } = {}) {
   const tabs = ["KOSGEB", "TÜBİTAK", "Kalkınma ajansı", "Ticaret Bakanlığı", "TKDK", "SGK teşvikleri", "Eximbank", "Sanayi Bakanlığı", "KGF", "İŞKUR", "AB fonları", "Teşvik belgesi"];
   const pos = tabs.map((_, i) => [(i % 4) * 23 + (i * 7) % 6, 4 + Math.floor(i / 4) * 31 + (i * 5) % 4 * 2]);
   const typed = "Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.";
@@ -295,7 +295,8 @@ function player(el, { autoplay = false, dongu = false } = {}) {
     { cap: "Ücretsiz hesap açın, size uygun destekleri kaçırmayın.", html: `<div class="v-iki"><div><div class="t1">Yeni destek çıkınca ilk siz öğrenin.</div><div class="t2">${esc(C.SITE_ADI)}</div></div><div class="v-note"><b>Size uygun yeni destek</b>Mali Destek Programı yayımlandı. Profilinize uyuyor.</div></div>`,
       tick(e, t) { $(".v-note", e).classList.toggle("on", t > 1.5); } }
   ];
-  const DUR = 10, TOTAL = S.length * DUR;
+  if (sahneler) S.splice(0, S.length, ...sahneler);
+  const DUR = sahneler ? sure : 10, TOTAL = S.length * DUR, sn = x => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, "0")}`;
   el.innerHTML = `<div class="time" aria-hidden="true"></div>${S.map(s => `<div class="scene">${s.html}</div>`).join("")}<div class="cap" aria-live="polite"></div><div class="bar"></div><button class="pause" type="button" hidden aria-label="Videoyu durdur"><span aria-hidden="true">❚❚</span></button><button class="ctrl" type="button" aria-label="Tanıtım videosunu oynat"><span aria-hidden="true">▶</span></button>`;
   const scenes = $$(".scene", el); let t = 0, last = 0, playing = false, raf, cur = -1;
   const capEl = $(".cap", el), capH = () => el.style.setProperty("--cap", capEl.offsetHeight + "px");
@@ -304,7 +305,7 @@ function player(el, { autoplay = false, dongu = false } = {}) {
     const i = Math.min(S.length - 1, Math.floor(t / DUR)); const lt = t - i * DUR;
     if (i !== cur) { scenes.forEach((s, j) => s.classList.toggle("on", j === i)); capEl.textContent = S[i].cap; cur = i; capH(); }
     S[i].tick(scenes[i], lt); $(".bar", el).style.width = (t / TOTAL * 100) + "%";
-    $(".time", el).textContent = `0:${String(Math.floor(t)).padStart(2, "0")} / 1:00`;
+    $(".time", el).textContent = `${sn(t)} / ${sn(TOTAL)}`;
   };
   const loop = now => { if (!playing) return; t += Math.max(0, now - last) / 1000; last = now; if (t >= TOTAL) { if (dongu) { t = 0; cur = -1; } else { t = TOTAL - .01; draw(); stop(true); return; } } draw(); raf = requestAnimationFrame(loop); };
   const start = () => { if (t >= TOTAL - .1) { t = 0; cur = -1; } playing = true; last = performance.now(); $(".ctrl", el).hidden = true; $(".pause", el).hidden = false; raf = requestAnimationFrame(loop); };
@@ -1201,7 +1202,43 @@ async function eklentiyeHesabiBildir() {
 }
 
 /* ---------- Eklenti sayfası ---------- */
+/* ---------- Eklenti kurulum videosu: uygunluk testinden kurum formunun dolmasına kadar adım adım ---------- */
+const kv = (on, x) => on ? x : "";
+const KURULUM_SAHNE = [
+  { cap: "Önce uygunluk testini yapın: çalıştığınız alanı ve işletmenizin büyüklüğünü seçin.", html: `<div class="kv-no">Adım 1</div><div class="t1">Uygunluk testine girin</div>
+      <div class="kv-pen"><div class="kv-adres">fonrota · Uygunluk testi</div><div class="kv-ic"><b class="kv-s">Hangi alanda çalışıyorsunuz?</b>
+      <div class="kv-sec"><i data-a="1">🏭 İmalat</i><i>🌾 Tarım</i><i>💻 Yazılım</i></div><b class="kv-s">Kaç kişi çalışıyor?</b><div class="kv-sec"><i>1–9 Kişi</i><i data-a="2.4">10–49 Kişi</i><i>50–249 Kişi</i></div></div></div>`,
+    tick(e, t) { $$("[data-a]", e).forEach(x => x.classList.toggle("on", t > +x.dataset.a)); } },
+  { cap: "Ücretsiz hesap açın ve firma bilgilerinizi girin; eklenti kurumların formlarını bu bilgilerle doldurur.", html: `<div class="kv-no">Adım 2</div><div class="t1">Hesap açın, firma bilgilerinizi girin</div>
+      <div class="kv-pen"><div class="kv-adres">fonrota · Ücretsiz hesap aç</div><div class="kv-ic kv-form">${[["Firma unvanı", "Örnek Mobilya Ltd. Şti."], ["Vergi no", "1234567890"], ["İl", "Samsun"], ["Çalışan sayısı", "12"]].map(([a, v]) => `<div><span>${a}</span><b data-v="${v}"></b></div>`).join("")}</div></div>`,
+    tick(e, t) { $$("[data-v]", e).forEach((b, i) => { const v = b.dataset.v, n = Math.max(0, Math.floor((t - .8 - i * 1.3) * 18)); b.textContent = v.slice(0, n); }); } },
+  { cap: "Eklenti sayfasındaki düğmeyle fonrota-eklenti.zip dosyasını indirin, çift tıklayıp açın; fonrota-eklenti klasörü çıkar.", html: `<div class="kv-no">Adım 3</div><div class="t1">Eklentiyi indirin ve açın</div>
+      <div class="kv-pen"><div class="kv-adres">fonrota · Eklenti</div><div class="kv-ic"><span class="kv-dug" data-a="1">⬇ Eklentiyi indir (Chrome ve Edge)</span>
+      <div class="kv-indir" data-a="2"><span>📦 fonrota-eklenti.zip</span><em>✓ indirildi</em></div><div class="kv-indir" data-a="4"><span>📁 fonrota-eklenti</span><em>klasör açıldı</em></div></div></div>`,
+    tick(e, t) { $$("[data-a]", e).forEach(x => x.classList.toggle("on", t > +x.dataset.a)); } },
+  { cap: "Chrome’da adres çubuğuna chrome://extensions yazın (Edge’de edge://extensions).", html: `<div class="kv-no">Adım 4</div><div class="t1">Uzantılar sayfasını açın</div>
+      <div class="kv-pen"><div class="kv-adres kv-yaz" data-v="chrome://extensions"></div><div class="kv-ic"><b class="kv-s">Uzantılar</b><p class="kv-acik">Tarayıcınıza kurulu uzantılar burada listelenir.</p></div></div>`,
+    tick(e, t) { const y = $(".kv-yaz", e); y.textContent = "🔒 " + y.dataset.v.slice(0, Math.max(0, Math.floor((t - .6) * 9))); } },
+  { cap: "Sağ üstteki “Geliştirici modu” düğmesini açın.", html: `<div class="kv-no">Adım 5</div><div class="t1">Geliştirici modunu açın</div>
+      <div class="kv-pen"><div class="kv-adres">🔒 chrome://extensions</div><div class="kv-ic"><div class="kv-ust"><b class="kv-s">Uzantılar</b><span class="kv-anahtar" data-a="1.6"><i></i> Geliştirici modu</span></div>
+      <div class="kv-araclar" data-a="2.4"><span>Paketlenmemiş öğe yükle</span><span>Paketle</span><span>Güncelle</span></div></div></div>`,
+    tick(e, t) { $$("[data-a]", e).forEach(x => x.classList.toggle("on", t > +x.dataset.a)); } },
+  { cap: "“Paketlenmemiş öğe yükle”ye basın ve açtığınız fonrota-eklenti klasörünü seçin.", html: `<div class="kv-no">Adım 6</div><div class="t1">Klasörü yükleyin</div>
+      <div class="kv-pen"><div class="kv-adres">🔒 chrome://extensions</div><div class="kv-ic"><div class="kv-araclar on"><span class="kv-bas" data-a="1">Paketlenmemiş öğe yükle</span><span>Paketle</span></div>
+      <div class="kv-indir" data-a="2.2"><span>📁 fonrota-eklenti</span><em>Seç</em></div><div class="kv-uzanti" data-a="3.6"><b>FonRota</b><span>Başvuru formlarını otomatik doldurur · 1.5</span><i></i></div></div></div>`,
+    tick(e, t) { $$("[data-a]", e).forEach(x => x.classList.toggle("on", t > +x.dataset.a)); } },
+  { cap: "Adres çubuğunun yanındaki yapboz simgesinden FonRota’yı sabitleyin; altın halkalı simge görünür.", html: `<div class="kv-no">Adım 7</div><div class="t1">Simgeyi sabitleyin</div>
+      <div class="kv-pen"><div class="kv-adres kv-arac"><span>🔒 ornek-basvuru-sitesi.com</span><span class="kv-simge" data-a="3"></span><span class="kv-yapboz">🧩</span></div>
+      <div class="kv-ic"><div class="kv-menu" data-a="1"><span>FonRota</span><em class="kv-pin" data-a="2.2">📌</em></div></div></div>`,
+    tick(e, t) { $$("[data-a]", e).forEach(x => x.classList.toggle("on", t > +x.dataset.a)); } },
+  { cap: "FonRota’da bir desteğin başvuru sayfasından kurumun sitesini açın: form kendiliğinden dolar, siz kontrol edip gönderirsiniz.", html: `<div class="kv-no">Adım 8</div><div class="t1">Kurumun formu kendiliğinden dolsun</div>
+      <div class="kv-pen"><div class="kv-adres kv-arac"><span>🔒 ornek-basvuru-sitesi.com/basvuru</span><span class="kv-rozet" data-a="4">✓ 5 alan dolduruldu</span><span class="kv-simge on"></span></div><div class="kv-ic kv-form">${[["Firma unvanı", "Örnek Mobilya Ltd. Şti."], ["Vergi numarası", "1234567890"], ["E-posta", "info@ornekmobilya.com"], ["İl", "Samsun"], ["Çalışan sayısı", "12"]].map(([a, v]) => `<div><span>${a}</span><b data-v="${v}"></b></div>`).join("")}</div></div>`,
+    tick(e, t) { $$(".kv-form [data-v]", e).forEach((b, i) => { b.textContent = t > 1 + i * .55 ? b.dataset.v : ""; b.classList.toggle("dolu", t > 1 + i * .55); }); $$("[data-a]", e).forEach(x => x.classList.toggle("on", t > +x.dataset.a)); } }
+];
+
 P.eklenti = async () => {
+  const kvEl = $("#kurulum-video");
+  if (kvEl) player(kvEl, { autoplay: true, dongu: true, sahneler: KURULUM_SAHNE, sure: 7 });
   // En iyi kullanım için adımlar: hesap → firma bilgileri → kurulum → deneme (yapılanlar işaretlenir)
   const kutu = $("#eklenti-adimlar");
   if (kutu) {
