@@ -711,3 +711,9 @@ select::-ms-expand{display:none}
 #g-icerik::-webkit-scrollbar,.kars-icerik::-webkit-scrollbar,.gb-form::-webkit-scrollbar{width:8px}
 #g-icerik::-webkit-scrollbar-thumb,.kars-icerik::-webkit-scrollbar-thumb,.gb-form::-webkit-scrollbar-thumb{background:transparent;border-radius:8px}
 #g-icerik:hover::-webkit-scrollbar-thumb,.kars-icerik:hover::-webkit-scrollbar-thumb,.gb-form:hover::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--ink) 30%,transparent)}
+
+/* Eksik destek bildirme kutusu (Tüm destekler ve sonuç sayfası) */
+.eksik-kutu{display:flex;align-items:center;justify-content:space-between;gap:14px 20px;flex-wrap:wrap;margin:28px 0 8px;padding:18px 20px;border:1.5px dashed var(--line);border-radius:14px;background:var(--surface)}
+.eksik-kutu div{display:grid;gap:4px;flex:1 1 320px;min-width:0}
+.eksik-kutu b{font-size:16px}
+.eksik-kutu span{color:var(--muted);font-size:14.5px}

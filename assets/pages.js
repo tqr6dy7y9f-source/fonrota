@@ -105,16 +105,24 @@ function due(x) { const d = D.daysLeft(x.son_basvuru); return tarihli(x) ? `<spa
 const gbDugme = x => `<button type="button" class="gb-dug" data-gb="${esc(x.id)}" title="Bu destekte yanlış ya da eksik bir bilgi mi var? Bize bildirin.">💬 Geri bildirim</button>`;
 const GB_KONU = ["Son başvuru tarihi yanlış", "Şartlar ya da tutar yanlış", "Başvuru bağlantısı çalışmıyor", "Program kapanmış", "Başka bir şey"];
 async function geriBildirimAc(id) {
-  const x = await D.byId(id); if (!x) return;
+  // "eksik": listede olmayan bir desteği bildirme
+  const eksik = id === "eksik";
+  const x = eksik ? { id: "eksik-destek", ad: "", kurum: "" } : await D.byId(id); if (!x) return;
   let dl = document.getElementById("gb-dlg");
   if (!dl) { dl = Object.assign(document.createElement("dialog"), { id: "gb-dlg" }); document.body.append(dl);
     dl.onclick = e => { if (e.target === dl) dl.close(); }; }
   dl.innerHTML = `<form class="gb-form" method="dialog">
     <button type="button" class="g-kapat" aria-label="Kapat">×</button>
-    <h2>Geri bildirim</h2>
+    ${eksik ? `<h2>Eksik destek bildirin</h2>
+    <p class="small muted">Listemizde olmayan bir hibe, kredi ya da teşvik biliyorsanız bize gönderin; kontrol edip siteye ekleyelim.</p>
+    <input type="hidden" name="konu" value="Eksik destek">
+    <label class="field"><span>Desteğin adı</span><input class="input" name="ad" required placeholder="ör. Kadın Girişimci Destek Programı"></label>
+    <label class="field"><span>Veren kurum (biliyorsanız)</span><input class="input" name="kurum" placeholder="ör. ilinizdeki kalkınma ajansı"></label>
+    <label class="field"><span>Bağlantı (biliyorsanız)</span><input class="input" name="link" type="url" placeholder="https://"></label>
+    <label class="field"><span>Not (isteğe bağlı)</span><textarea class="input" name="mesaj" rows="3" placeholder="Nerede gördünüz, kimlere yönelik?"></textarea></label>` : `<h2>Geri bildirim</h2>
     <p class="small muted"><b>${esc(x.ad)}</b> (${esc(x.kurum)}). Bir bilgiyi yanlış ya da eksik yazdıysak bize bildirin, kontrol edip düzeltelim.</p>
     <fieldset><legend>Sorun ne?</legend>${GB_KONU.map((k, i) => `<label class="check"><input type="radio" name="konu" value="${esc(k)}"${i ? "" : " checked"}> ${esc(k)}</label>`).join("")}</fieldset>
-    <label class="field"><span>Açıklama</span><textarea class="input" name="mesaj" rows="4" required placeholder="Örneğin: Kurumun sitesinde son başvuru tarihi 15 Mart yazıyor."></textarea></label>
+    <label class="field"><span>Açıklama</span><textarea class="input" name="mesaj" rows="4" required placeholder="Örneğin: Kurumun sitesinde son başvuru tarihi 15 Mart yazıyor."></textarea></label>`}
     <label class="field"><span>E-posta (isteğe bağlı, size dönüş yapabilmemiz için)</span><input class="input" type="email" name="eposta" autocomplete="email"></label>
     <div class="actions"><button type="submit" class="btn seal">Gönder</button><button type="button" class="btn ghost" data-kapat>Vazgeç</button></div>
     <p class="gb-durum small" role="status"></p></form>`;
@@ -123,7 +131,11 @@ async function geriBildirimAc(id) {
   f.onsubmit = async e => {
     e.preventDefault();
     const v = { program_id: x.id, program_ad: x.ad, konu: f.konu.value, mesaj: f.mesaj.value.trim(), eposta: f.eposta.value.trim() || null, sayfa: location.href.slice(0, 500) };
-    if (!v.mesaj) { f.mesaj.focus(); return; }
+    if (eksik) {
+      const ad = f.ad.value.trim(); if (!ad) { f.ad.focus(); return; }
+      v.program_ad = ad; v.mesaj = [`Kurum: ${f.kurum.value.trim() || "-"}`, `Bağlantı: ${f.link.value.trim() || "-"}`, v.mesaj].filter(Boolean).join("\n");
+      x.ad = ad; x.kurum = f.kurum.value.trim() || "kurum belirtilmedi";
+    } else if (!v.mesaj) { f.mesaj.focus(); return; }
     const btn = $("[type=submit]", f); btn.disabled = true; btn.textContent = "Gönderiliyor…";
     let tamam = false;
     try { const sb = await D.supa(); if (sb) { const { error } = await sb.from("geri_bildirimler").insert(v); tamam = !error; } } catch { tamam = false; }
@@ -135,7 +147,7 @@ async function geriBildirimAc(id) {
     durum.textContent = `Bildiriminiz e-posta uygulamanızda hazırlandı; göndermeyi unutmayın. Açılmadıysa ${ADRES} adresine yazabilirsiniz.`;
     btn.disabled = false; btn.textContent = "Gönder";
   };
-  dl.showModal(); f.mesaj.focus();
+  dl.showModal(); (eksik ? f.ad : f.mesaj).focus();
 }
 document.addEventListener("click", e => { const b = e.target.closest("[data-gb]"); if (!b) return; e.preventDefault(); e.stopPropagation(); geriBildirimAc(b.dataset.gb); }, true);
 
