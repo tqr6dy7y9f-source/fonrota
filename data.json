@@ -59,7 +59,8 @@
      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9022/yesil-sanayi-destek-programi",
      "baslik": "Yeşil Sanayi Destek Programı",
      "kontrol": "2026-12-01"
-    }
+    },
+    "site": "https://kosgeb.gov.tr/site/tr/genel/destekdetay/9022/yesil-sanayi-destek-programi"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -83,7 +84,14 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "Başvuru Sahibi Türleri ve Koşulları:\n• Küçük ve Orta Ölçekli İşletmeler (KOBİ): Yeşil dönüşüm faaliyetlerini gerçekleştirmeyi hedefleyen işletmeler.\n• Sanayi KOBİ'leri: Yenilenebilir enerji, kaynak verimliliği, atık yönetimi ve döngüsel ekonomi tematik alanlarında faaliyet gösteren sanayi işletmeleri.\n• İmalatçı KOBİ'ler: Ülkemizin yenilenebilir enerji potansiyelini değerlendirme, çevre dostu teknolojiler kullanma, enerji maliyetlerini azaltma ve çevresel sürdürülebilirlik kapasitelerini geliştirme amacı taşıyan imalatçı işletmeler.",
+     "alanlar": "Desteklenen Alanlar ve Destek Unsurları:\n• Sanayide Temiz ve Döngüsel Ekonomi alanındaki projeler: Geri ödemeli destek, %70 destek oranı, üst limit 7.000.000 TL.\n• Enerji Verimliliği Yatırımları: Daha yüksek verimli fırınlar gibi.\n• Su Verimliliği Yatırımları.\n• Hammadde Verimliliği Yatırımları: Süreçlerin yapay zeka optimizasyonu gibi.\n• Sürdürülebilir Atık Geri Dönüşümü Yatırımları: Tekstilde sentetik liflerin geri dönüşümü gibi.\n• Endüstriyel Simbiyoz ve Döngüsel Ekonomi Yatırımları: Gıda atıklarından organik gübre üretimi gibi.\n• Personel Giderleri.\n• Makine ve Teçhizat Giderleri.\n• Yazılım Giderleri.\n• Hizmet Alım Giderleri.",
+     "donem": "Başvuru Dönemi ve Tarihleri:\n• Program çağrı bazlı olarak yürütülmektedir.\n• Mevcut durumda \"2026-01 Sanayide Temiz ve Döngüsel Ekonomi Proje Teklif Çağrısı\" yürürlüktedir.",
+     "yer": "Başvuru Yeri/Sistemi ve Adımları:\n• Başvurular, \"Başvuru İçin Tıklayınız\" bağlantısı üzerinden online olarak yapılmaktadır.\n• Başvuru süreci, Ön Başvuru Formu ve Proje Başvuru Formu gibi çeşitli belgelerin doldurulmasını içermektedir.",
+     "site": "https://kosgeb.gov.tr/site/tr/genel/destekdetay/9022/yesil-sanayi-destek-programi"
+    }
    }
   },
   {
@@ -135,10 +143,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/052cc3c7-77e2-4056-b8fb-389c1449051d",
+    "online": "https://hibedestek.tarimorman.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://hibedestek.tarimorman.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -162,7 +171,14 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "* Gerçek kişiler\n* Türk Ticaret Kanunu'nda tanımlanmış kolektif, limited ve anonim şirketler (ana sözleşmelerinde tarımsal üretim yapabilecekleri belirtilmelidir)\n* Sulama kooperatifleri, tarımsal kalkınma kooperatifleri, tarım kredi kooperatifleri ve sulama birlikleri (ana sözleşmelerinde tarımsal üretim yapabilecekleri belirtilmelidir)",
+     "alanlar": "• Tasarruflu tarımsal sulama sistemleri (damla sulama, yağmurlama, mikro yağmurlama, yüzey altı damla sulama, center pivot/lineer sulama sistemleri, tamburlu sulama sistemleri, güneş enerjili sulama, akıllı sulama/otomasyon sistemleri) desteklenmektedir.\nKonu bazında verilecek hibe oranları şunlardır:\na) Tarla içi damla sulama sistemleri için %50.\nb) Tarla içi yağmurlama sulama sistemleri için %50.\nc) Tarla içi mikro yağmurlama sulama sistemleri için %60.\nç) Tarla içi yüzey altı damla sulama için %70.\nd) Center pivot/Lineer sulama sistemleri ve Tamburlu sulama sistemleri için %60.\ne) Güneş enerjili sulama (sulama sistemleri+panel) için %60.\nf) Akıllı sulama/otomasyon sistemleri (sensör, kontrol, uzaktan yönetim) için %70.\ng) Tarımsal açıdan yeraltı sularının yetersiz seviyede ve su kısıtı ilan edilen olduğunun tespit edildiği havzalarda yapılacak başvurularda tüm konular için %70.\n• Hibeye esas proje tutarı 10.000.000 TL’yi geçemez.",
+     "donem": "Uygulama rehberinde belirtilecek tarihler arasında başvuru yapılacaktır.",
+     "yer": "Başvurular Tarım ve Orman Bakanlığı il müdürlükleri bünyesindeki il proje yürütme birimlerine veya \"www.tarimorman.gov.tr\" internet adresi üzerinden ulaşılan veri giriş sistemi aracılığıyla yapılır.",
+     "site": "https://hibedestek.tarimorman.gov.tr/"
+    }
    }
   },
   {
@@ -222,7 +238,8 @@
      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi",
      "baslik": "Girişimci Destek Programı",
      "kontrol": "2026-12-01"
-    }
+    },
+    "site": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -246,7 +263,14 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "Kimler Başvurabilir:\n• KOSGEB tarafından desteklenen sektörlerde faaliyet gösteren 0-1 yaş aralığındaki işletmeler (İş Kurma Desteği için).\n• NACE koduna göre imalat, telekomünikasyon, bilgisayar programlama, bilişim altyapısı, veri işleme, bilimsel araştırma ve geliştirme faaliyetleri sektörlerinde faaliyet gösteren 0-3 yaş aralığındaki işletmeler (İş Geliştirme Desteği için).\n• Teknogirişim rozeti sahibi işletmeler için İş Geliştirme Desteği'nde yaş şartı aranmaz.\n• İş geliştirme desteği kurul puanı 50 ve üzeri olan, girişimcisi kadın veya genç olan işletmeler (İş Geliştirme Faiz/Kâr Payı Desteği için).\n• KOSGEB Veri Tabanında kayıtlı, aktif durumda ve İşletme Beyanı güncel olan işletmeler.\n• Ortaklık payı en az %50 olan ve işletmeyi münferiden temsile yetkili girişimciler (istisnalar dijital şirket veya teknogirişim rozeti sahipleri için geçerlidir).\n• İşletmesi 0-1 yaş aralığında olanlar hem iş kurma hem de iş geliştirme desteğinden, 1-3 yaş aralığında olanlar ise sadece iş geliştirme desteğinden yararlanabilir.",
+     "alanlar": "Desteklenen Alanlar ve Unsurlar:\n• Platform Giderleri Desteği (İş Kurma Desteği): Sanayi ve Teknoloji Bakanlığınca belirlenen dijital şirket tanımına uygun kurulan işletmelere platform kayıt ücreti kadar %100 oranında (geri ödemesiz) destek sağlanır. Destek süresi 24 aydır.\n• Performans Giderleri Desteği (İş Kurma Desteği): Girişimcisi genç, kadın, engelli, gazi veya birinci derecede şehit yakını olan işletmelere, destek süresince vergi mükellefiyetinin devam etmesi şartıyla 8 brüt asgari ücret kadar (geri ödemesiz) destek sağlanır. Koşul: İlgili dönemdeki satışların en az bir brüt asgari ücret tutarı kadar olması ve 4A sigortalıların SGK prim gün sayıları toplamının 90 ve üzeri olması gerekir (4B kaydı olan girişimcilerin prim gün sayısı da eklenir).\n• Personel Giderleri Desteği (İş Geliştirme Desteği): 2.250.000 TL üst limit ile %80 oranında (geri ödemeli) destek sağlanır. Proje süresi 24 aydır.\n• Makine-Teçhizat ve Kalıp Giderleri Desteği (İş Geliştirme Desteği): 2.250.000 TL üst limit ile %80 oranında (geri ödemeli) destek sağlanır. Proje süresi 24 aydır. (Yeni makine/teçhizat/kalıp giderleri ile onaylanmış, IE2 verim sınıfında elektrik motoru olan ikinci el makineler desteklenir. Mülkiyet işletmeye ait olup 2 yıl boyunca satılamaz, kiralanamaz, devredilemez veya rehin gösterilemez.)\n• Yazılım Giderleri Desteği (İş Geliştirme Desteği): 2.250.000 TL üst limit ile %80 oranında (geri ödemeli) destek sağlanır. Proje süresi 24 aydır.\n• Hizmet Alımı Giderleri Desteği (İş Geliştirme Desteği): Eğitim, danışmanlık ve yönderlik, belgelendirme, test ve analiz, pazarlama, tasarım, sınai mülkiyet hakları giderleri için 2.250.000 TL üst limit ile %80 oranında (geri ödemeli) destek sağlanır. Proje süresi 24 aydır.\n• Ek Destek: Girişimcinin genç, kadın, engelli, gazi veya birinci derecede şehit yakını olması durumunda İş Geliştirme Desteği üst limitine 250.000 TL ilave edilir.\n• İşletme Sermayesi Desteği (İş Geliştirme Faiz/Kâr Payı Desteği): Kredi üst limiti 1.000.000 TL olup, faiz/kâr payı oranının %50'si (geri ödemesiz) karşılanır. Destek süresi ve kredi vadesi 36 aydır. Koşul: İlgili üçer aylık dönemdeki 4A sigortalıların SGK prim gün sayısı toplamının 90 ve üzeri olması ve satışlarının en az bir brüt asgari ücret tutarı kadar olması gerekir (2026/01 ve 2026/02 döneminde satış şartı aranmaz).",
+     "donem": "Başvuru Dönemleri:\n• 16.12.2024 tarihi ve sonrasında kurulan işletmeler, diğer başvuru koşullarını taşımak kaydıyla, “kuruluş tarihinden itibaren 1 yıl içinde başvuru yapma” şartı aranmaksızın 31.12.2026 tarihine kadar İş Kurma Desteği'ne başvurabilirler.\n• İş Geliştirme Faiz/Kâr Payı Desteği için 2026/01 ve 2026/02 başvuru dönemleri belirtilmiştir.\n• İş Geliştirme Faiz/Kâr Payı Desteği'ne, 2026 yılı birinci başvuru dönemi ve sonrasında başvuru yapan işletmeler başvurabilir.\n• Genel olarak başvuru dönemleri içerisinde KOSGEB web sayfası üzerinden e-hizmetler alanı aracılığıyla başvuru yapılabilir.",
+     "yer": "Başvuru Yeri ve Adımları:\n• Başvurular, KOSGEB web sayfası (https://www.kosgeb.gov.tr/) üzerinden sağ üst köşede yer alan e-hizmetler alanından “Girişimci Destek Programı” seçeneğine tıklanarak e-Devlet şifresi ile giriş yapılarak gerçekleştirilir.\n• İş Geliştirme Desteği için Proje Başvurusu sistem üzerinden oluşturulur; proje başvuru formu doldurulur, proje bilgi dokümanı ve diğer ekler yüklenir ve “Başvuruyu onayla” butonuna basılarak tamamlanır.\n• Başvuru dönemi sona ermeden işletme tarafından başvuru düzeltmeye açılabilir, ancak başvurunun başvuru dönemi sona ermeden tekrar onaylanması gerekir. Başvurusu son başvuru tarihinden önce sistemden onaylanmayan işletmelerin projeleri değerlendirmeye alınmaz.",
+     "site": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi"
+    }
    },
    "tur_metin": "Hibe ve geri ödemeli destek"
   },
@@ -497,10 +521,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/56f4e239-e710-4dcf-9c3b-31b14d56e8ed",
+    "online": "https://www.siviltoplum.gov.tr/proje-destek-sistemi-prodes",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://www.siviltoplum.gov.tr/proje-destek-sistemi-prodes"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -524,7 +549,14 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "- 5253 sayılı Dernekler Kanunu ve 4721 sayılı Türk Medeni Kanunu hükümlerine göre kurulan dernekler, federasyon ve konfederasyonlar aranan şartları sağladıkları takdirde başvuruda bulunabilirler.\n- İlk genel kurul toplantısını yapmış ve zorunlu organlarını oluşturmuş dernekler, federasyonlar ve konfederasyonlar.\n- Tüzüğünde belirtilen amacı, toplumun ihtiyaç ve sorunlarını çözmeye ve toplumsal gelişmeye katkıda bulunmaya yönelik olan dernekler, federasyonlar ve konfederasyonlar.",
+     "alanlar": "2026 yılı için desteklenecek proje konuları:\n• Aile kurumunun desteklenmesi ve güçlendirilmesi, kadın hakları ve kadına yönelik şiddetin önlenmesi\n• Sivil toplum kuruluşlarının kapasitelerinin artırılması\n• Kamu-STK iş birliği ve STK'ların karar alma mekanizmalarına aktif katılımının sağlanması\n• İnsan haklarının korunması ve demokrasinin güçlendirilmesi\n• Şehit yakınları ve gazilerin desteklenmesi\n• Uyuşturucu ve madde bağımlılığı ile mücadele\n• Gönüllülüğün teşvik edilmesi\n• Sosyal girişimciliğin desteklenmesi\n• Afet bilincinin artırılması\n• Trafik bilincinin artırılması\n• Toplumsal dayanışmanın ve kalkınmanın desteklenmesi\n• İstihdamın artırılması\n• Engelliler ve sosyal risk altındaki grupların desteklenmesi\n• Eğitim, kültür, sağlık ve spor alanlarının desteklenmesi\n• Tarihi ve kültürel değerlerin korunması\n• Hayvan haklarının korunması\n• Çevrenin ve doğal yaşamın korunması",
+     "donem": "2026 yılı proje dönemi başvuruları 09.02.2026 tarihinde başlamıştır.",
+     "yer": "Online olarak PRODES (Proje Destek Sistemi) üzerinden yapılmalıdır.",
+     "site": "https://www.siviltoplum.gov.tr/proje-destek-sistemi-prodes"
+    }
    }
   },
   {
@@ -616,7 +648,13 @@
       "ad": "teblig-rekabet_oncesi_isbirligi_projeleri_destegigelir_vergisi_stopaji.pdf"
      }
     ],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "Başvuru Sahipleri:\n• En az iki Proje Ortağı bulunmalıdır.\n• Başvuru sahibi proje ortakları, sanayi uygulamalarında kullanılacak insansı robot ile belirlenen kritik teknoloji ve alt bileşenleri geliştirecek veya kullanacak kuruluşlardan oluşmalıdır.\n• Ortaklardan en az biri işletme olmalıdır.\n• Ortaklar arasında işletmeler, üniversiteler ve/veya araştırma kuruluşları yer alabilir.\n• Proje ortaklarından birinin toplam proje bütçesindeki payı %85’i geçmemelidir.\n• Proje Ortakları arasında, ürünün detaylı teknik özelliklerinin, proje kapsamında karşılıklı sorumlulukların ve fikri mülkiyet haklarının paylaşımına dair hususların yer aldığı İşbirliği Anlaşması imzalanmalıdır.",
+     "alanlar": "Destek Unsurları:\n• Proje kapsamında uygun bulunan tüm destek kalemleri için %50 oranında geri ödemesiz (hibe) destek sağlanacaktır.\n• Proje Süresi: En fazla 48 ay süre tanınır.\n• Bütçe Sınırı: Çağrı kapsamında desteklenecek projeler için bütçe sınırı bulunmamaktadır.\n• Desteklenen Alanlar: İmalat sanayinde üretim hatlarına entegre olabilen, karmaşık montaj, lojistik ve hassas işleme görevlerini üstlenebilecek uyarlanabilir, yüksek yetkinlikte özgün insansı robotların ve bu robotlarda gereksinim duyulan kritik alt bileşenlerin tasarım, prototip üretim, test, doğrulama ve gerçek operasyonel üretim ortamlarında kullanım süreçlerine yönelik Rekabet Öncesi İşbirliği Projeleri.\n• Ar-Ge Çalışmaları: THS-3 ile THS-5 seviyelerinden başlayıp en az THS-8 seviyesine kadar ulaşılması hedeflenmelidir.\n• Prototip Üretimi: Asgari olarak Ek-1’de belirtilen teknik özelliklere sahip ön seri en az 5 adet prototip insansı robot üretilmelidir.\n• Geliştirilecek kritik teknoloji veya bileşen sayısı: En az 3 kritik teknoloji veya bileşen proje kapsamında geliştirilmelidir.",
+     "donem": "Başvuru Dönemi:\n• Proje başvurularının en geç 31/12/2026 tarihi sonuna kadar tamamlanması gerekmektedir.",
+     "yer": "Başvuru Yeri ve Adımları:\n• Başvurular, rip.sanayi.gov.tr internet adresinde bulunan Başvuru bölümünden, elektronik ortamda alınacaktır."
+    }
    }
   },
   {
@@ -695,10 +733,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/87175d4c-e7e0-47f6-91c8-de1f3e4cac12",
+    "online": "https://etuys.sanayi.gov.tr/ebelge/",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://etuys.sanayi.gov.tr/ebelge/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -711,6 +750,22 @@
      {
       "baslik": "Program açıklaması",
       "metin": "Destek programının amacı, görece az gelişmiş bölgelerdeki yatırım ortamını canlandırarak istihdam, üretim ve ihracatın artırılması ve bölgeler arası gelişmişlik farklılıklarının azaltılmasına yönelik yatırımların desteklenmesi olup yapılacak değerlendirme sonucunda uygun görülen yatırımlara aşağıda belirtilen teşvikler sağlanacaktır."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "2018/11201 sayılı \"Cazibe Merkezleri Programı Kapsamında Yatırımların Desteklenmesi Hakkında Karar\" kapsamında Cazibe Merkezleri Programı Değerlendirme Komitesi tarafından yapılacak değerlendirme sonucu aşağıdaki illerde organize sanayi bölgesi veya endüstri bölgesinde gerçekleştirilecek olan ve asgari 2 milyon TL yatırım tutarı şartını sağlayan İmalat sanayii (US-97 Kodu: 15-37) yatırımları ile asgari 200 kişilik istihdam sağlayan çağrı merkezleri ve ANSI/TIA-942 veya Uptime Institute TİER-3 veya üstü seviyede olan ve asgari 5.000 m2 beyaz alan ihtiva eden veri merkezi yatırımları yapacak özel sektör işletmeleri yararlanabilirler. Cazibe Merkezleri Programı Değerlendirme Komitesi tarafından yapılacak değerlendirme sonucu Cazibe Merkezleri Programı kapsamında desteklenmeye hak kazanmayan projeler, 2025/9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar çerçevesinde yatırım teşvik belgesi ile sağlanan teşviklerden yararlanabilir.\nKarara geçici madde olarak ilave edilen 6 Şubat 2023 depremlerinden etkilenen il ve ilçelerdeki yatırımlar da Cazibe Merkezi Programı kapsamında değerlendirmeye alınmıştır.\nAdıyaman, Ağrı, Ardahan, Batman, Bayburt, Bingöl, Bitlis, Diyarbakır, Elâzığ, Erzincan, Erzurum, Gümüşhane, Hakkari, Iğdır, Kars, Kilis, Malatya, Mardin, Muş. Siirt, Sivas Demirağ Organize Sanayi Bölgesinde gerçekleştirilecek imalat sanayi yatırımları (US97Kodu: 15-37)), Şanlıurfa, Şırnak, Tunceli, Van"
+     },
+     {
+      "baslik": "Desteklenen alanlar ve destek unsurları",
+      "metin": "Destek programının amacı, görece az gelişmiş bölgelerdeki yatırım ortamını canlandırarak istihdam, üretim ve ihracatın artırılması ve bölgeler arası gelişmişlik farklılıklarının azaltılmasına yönelik yatırımların desteklenmesi olup yapılacak değerlendirme sonucunda uygun görülen yatırımlara aşağıda belirtilen teşvikler sağlanacaktır.\nYatırım Teşvik Belgesi kapsamında 6. Bölge teşvikleri: KDV İstisnası, Gümrük Vergisi Muafiyeti, Vergi İndirimi, Sigorta Primi İşveren Hissesi Desteği, Sigorta Primi Desteği, Faiz/Kar Payı Desteği, Yatırım Yeri Tahsisi, Gelir Vergisi Stopaj Desteği, Teşvik Belgeli yatırımlara sağlanan diğer teşvikler"
+     },
+     {
+      "baslik": "Başvuru dönemi",
+      "metin": "Karar kapsamında 31/12/2026 tarihine kadar yapılacak olan teşvik belgesi müracaatları değerlendirilir."
+     },
+     {
+      "baslik": "Başvuru yeri",
+      "metin": "Başvurular, Elektronik Teşvik Uygulama ve Yabancı Sermaye Bilgi Sistemi (E-TUYS) üzerinden yapılmaktadır."
      }
     ],
     "belgeler": [
@@ -731,7 +786,14 @@
       "ad": "etuyskullanimkilavuzu.pdf"
      }
     ],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-ozet",
+    "ozet": {
+     "kimler": "2018/11201 sayılı \"Cazibe Merkezleri Programı Kapsamında Yatırımların Desteklenmesi Hakkında Karar\" kapsamında Cazibe Merkezleri Programı Değerlendirme Komitesi tarafından yapılacak değerlendirme sonucu aşağıdaki illerde organize sanayi bölgesi veya endüstri bölgesinde gerçekleştirilecek olan ve asgari 2 milyon TL yatırım tutarı şartını sağlayan İmalat sanayii (US-97 Kodu: 15-37) yatırımları ile asgari 200 kişilik istihdam sağlayan çağrı merkezleri ve ANSI/TIA-942 veya Uptime Institute TİER-3 veya üstü seviyede olan ve asgari 5.000 m2 beyaz alan ihtiva eden veri merkezi yatırımları yapacak özel sektör işletmeleri yararlanabilirler. Cazibe Merkezleri Programı Değerlendirme Komitesi tarafından yapılacak değerlendirme sonucu Cazibe Merkezleri Programı kapsamında desteklenmeye hak kazanmayan projeler, 2025/9903 sayılı Yatırımlarda Devlet Yardımları Hakkında Karar çerçevesinde yatırım teşvik belgesi ile sağlanan teşviklerden yararlanabilir.\nKarara geçici madde olarak ilave edilen 6 Şubat 2023 depremlerinden etkilenen il ve ilçelerdeki yatırımlar da Cazibe Merkezi Programı kapsamında değerlendirmeye alınmıştır.\nAdıyaman, Ağrı, Ardahan, Batman, Bayburt, Bingöl, Bitlis, Diyarbakır, Elâzığ, Erzincan, Erzurum, Gümüşhane, Hakkari, Iğdır, Kars, Kilis, Malatya, Mardin, Muş. Siirt, Sivas Demirağ Organize Sanayi Bölgesinde gerçekleştirilecek imalat sanayi yatırımları (US97Kodu: 15-37)), Şanlıurfa, Şırnak, Tunceli, Van",
+     "alanlar": "Destek programının amacı, görece az gelişmiş bölgelerdeki yatırım ortamını canlandırarak istihdam, üretim ve ihracatın artırılması ve bölgeler arası gelişmişlik farklılıklarının azaltılmasına yönelik yatırımların desteklenmesi olup yapılacak değerlendirme sonucunda uygun görülen yatırımlara aşağıda belirtilen teşvikler sağlanacaktır.\nYatırım Teşvik Belgesi kapsamında 6. Bölge teşvikleri: KDV İstisnası, Gümrük Vergisi Muafiyeti, Vergi İndirimi, Sigorta Primi İşveren Hissesi Desteği, Sigorta Primi Desteği, Faiz/Kar Payı Desteği, Yatırım Yeri Tahsisi, Gelir Vergisi Stopaj Desteği, Teşvik Belgeli yatırımlara sağlanan diğer teşvikler",
+     "donem": "Karar kapsamında 31/12/2026 tarihine kadar yapılacak olan teşvik belgesi müracaatları değerlendirilir.",
+     "yer": "Başvurular, Elektronik Teşvik Uygulama ve Yabancı Sermaye Bilgi Sistemi (E-TUYS) üzerinden yapılmaktadır.",
+     "site": "https://etuys.sanayi.gov.tr/ebelge/"
+    }
    },
    "dogrulama": {
     "belge": "Cazibe Merkezleri Programı Kapsamında Yatırımların Desteklenmesi Hakkında Karar",
@@ -798,10 +860,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/8a1cb3cb-ec59-42ab-b45d-3dcb5b8a55ff",
+    "online": "https://hibedestek.tarimorman.gov.tr",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://hibedestek.tarimorman.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -825,7 +888,14 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "* Mikro, küçük ve orta ölçekli işletmeler\n* Tarımsal amaçlı örgütler\n* Kadın girişimciler\n* Genç girişimciler (18-41 yaş arası gerçek kişiler)\n* Gerçek ve tüzel kişiler",
+     "alanlar": "• Projelerin kırsal alanlarda uygulanması gerekmektedir.\n• Yatırım yeri kiralamalarda en az 7 yıllık kiralama şartı aranmaktadır\n• Proje bütçesi KDV hariç hazırlanır. KDV’nin tamamı başvuru sahibi tarafından karşılanır.\n• İnşaat işleri, makine-ekipman giderleri, malzeme alım giderleri desteklenir.\n• Canlı hayvan alımı hibe kapsamında değildir.\n• Kendi yürür makineler desteklenmez.\n• Hibeye esas proje tutarı en fazla 100.000 TL - 30.000.000 TL arasında olmalıdır.\n• Aile işletmesi faaliyetleri kapsamında yapılacak başvurularda hibeye esas proje tutarı en fazla 8.000.000 TL'dir.\n• Katma Değer Vergisi (KDV) dâhil hibeye esas proje tutarının %50’si ile %70’ine kadar ve EK-2’de belirtilen şekildeki oranlarda hibe desteği verilir.\nHibe desteği verilecek yatırım konuları şunlardır:\na) Tarımsal ürünlerin işlenmesi, paketlenmesi ve depolanmasına yönelik yatırım konularında;\n1) Bitkisel ürünlere yönelik yatırımlar,\n2) Hayvansal ürünlere yönelik yatırımlar,\n3) Çelik silo konusuna yönelik yatırımlar,\n4) Soğuk hava deposu konusuna yönelik yatırımlar.\nb) Tarımsal üretime yönelik yatırım konularında;\n1) Kapalı ortamda bitkisel üretime yönelik yatırımlar,\n2) Büyükbaş hayvan yetiştiriciliğine yönelik yatırımlar,\n3) Küçükbaş hayvan yetiştiriciliğine yönelik yatırımlar,\n4) Kanatlı hayvan yetiştiriciliğine yönelik yatırımlar,\n5) Kültür mantarı üretimine yönelik yatırımlar,\n6) Büyükbaş ve küçükbaş hayvan kesimhanelerine yönelik yatırımlar,\n7) Kanatlı hayvan kesimhanelerine yönelik yatırımlar,\n8) Yağmur hasadı için jeomembran gölet yapımına yönelik yatırımlar.\nc) Su ürünleri yetiştiriciliğine yönelik yatırım konularında;\n1) Denizlerde yetiştiriciliğe yönelik yatırımlar,\n2) İç sularda yetiştiriciliğe yönelik yatırımlar,\n3) Tarıma dayalı ihtisas organize sanayi bölgelerinde yetiştiriciliğe yönelik yatırımlar.\nç) Hayvansal ve bitkisel orijinli gübre işlenmesi, paketlenmesi ve depolanmasına yönelik yatırım konularında;\n1) Hayvansal orijinli gübre yatırımları,\n2) Bitkisel orijinli gübre yatırımları.\nd) Tarımsal amaçlı örgütler için ortak makine parkı yatırımları,\ne) Arı yetiştiriciliğine yönelik yatırımlar,\nf) Tarımda dijitalleşme, veri yönetimi, sensör ve nesnelerin interneti (IoT) tabanlı akıllı tarım uygulamalarına\nyönelik yatırımlar,\ng) Yapay zekâ tabanlı karar destek sistemleri ve üretim izleme teknolojilerine yönelik yatırımlar,\nğ) Tarımda robotik kullanımı, otomasyon ve görüntü işleme sistemlerinin kullanımına yönelik yatırımlar,\nh) (f), (g) ve (ğ) bentlerinde belirtilenler dışında kalan diğer tarımsal bilişim sistemlerinin kullanımına yönelik yatırımlar,\nı) İpek böceği yetiştiriciliğine yönelik yatırımlar,\ni) Bu fıkrada yer alan yatırım konularında faaliyet gösteren tesislerin ve tarımsal amaçlı örgütlerin sulama hizmetlerinin gerektirdiği enerji ihtiyacının karşılanmasında kullanılmak üzere yenilenebilir enerji kaynakları kullanımına yönelik yatırımlar.",
+     "donem": "Bakanlıkça yayımlanacak olan uygulama rehberinde ilanen duyurulur.",
+     "yer": "Veri giriş sistemi üzerinden https://hibedestek.tarimorman.gov.tr internet adresinden başvuru yapılabilir.",
+     "site": "https://hibedestek.tarimorman.gov.tr"
+    }
    }
   },
   {
@@ -877,10 +947,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/ee93eb7d-dcf0-44f8-8c5c-f3c0ed2769d7",
+    "online": "https://tubitak.gov.tr/tr/duyuru/eureka-network-turkiye-ispanya-2026-yili-cagrisi-acildi",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://tubitak.gov.tr/tr/duyuru/eureka-network-turkiye-ispanya-2026-yili-cagrisi-acildi"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -904,7 +975,14 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "Başvuru Sahibi Türleri ve Koşulları:\n• Türkiye'de sermaye şirketi statüsündeki firmalar, İspanya'dan en az bir firma ile birlikte doğrudan proje başvurusunda bulunabilirler.\n• Üniversiteler ve araştırma enstitüleri doğrudan başvuru yapamayacak, ancak projelerde hizmet sağlayıcı olarak yer alabileceklerdir.",
+     "alanlar": "Desteklenen Alanlar ve Destek Unsurları:\n• Türkiye ve İspanya arasındaki iş birliğini güçlendirmeye yönelik ortak Ar-Ge faaliyetleri EUREKA Network aracı kapsamında desteklenmektedir.\n• Ticarileşme potansiyeli yüksek, pazara yönelik ürün, süreç ve hizmetlerin geliştirildiği projeler, 1509 - TÜBİTAK Uluslararası Sanayi Ar-Ge Projeleri programı kapsamında desteklenecektir.\n• Çağrı tüm tematik ve uygulama alanlarında Ar-Ge projelerini kapsar. Özellikle önerilen alanlar şunlardır: Akıllı üretim ve endüstriyel dijitalleşme, Enerji ve akıllı altyapılar, Akıllı mobilite, insansız hava araçları ve lojistik, Tarım-gıda.",
+     "donem": "Başvuru Dönemi:\n• Uluslararası Çağrı Açılış Tarihi: 21 Ekim 2026\n• Uluslararası Çağrı Kapanış Tarihi: 3 Mart 2027\n• Türk katılımcıların ön başvuru ve ulusal başvuruya ilişkin tarihler TÜBİTAK tarafından e-posta yoluyla bildirilecektir.",
+     "yer": "Başvuru Yeri ve Adımları:\n• Başvurular uluslararası ve ulusal olmak üzere iki aşamalı olarak yürütülecektir.\n• 1. Aşama (Uluslararası): Tüm ortaklar, çağrı web sayfasında bulunan EUREKA proje başvuru formunu çevrim içi olarak doldurmalıdır. Her başvuru, bu başvuruda yer alan ülkelerin ulusal EUREKA ofisleri tarafından değerlendirilecektir.\n• 2. Aşama (Ulusal): Türk katılımcıların, TÜBİTAK tarafından e-posta yoluyla bildirilecek tarih aralığında, TÜBİTAK 1509–Uluslararası Sanayi Ar-Ge Projeleri Destekleme Programı kapsamında ön başvurularını ve sonrasında ulusal başvurularını https://eteydeb.tubitak.gov.tr/teydebanasayfa.htm internet adresinden çevrim içi göndermeleri gerekmektedir.",
+     "site": "https://tubitak.gov.tr/tr/duyuru/eureka-network-turkiye-ispanya-2026-yili-cagrisi-acildi"
+    }
    }
   },
   {
@@ -1067,10 +1145,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/1ab67b2c-eb6b-4261-a0ec-f60ffa6adb36",
+    "online": "https://agtm.sanayi.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://agtm.sanayi.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1119,7 +1198,14 @@
       "ad": "kilavuz-arge_merkezleri_destegi.pdf"
      }
     ],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "Türkiye’de yerleşik sermaye şirketleri (bir şirket birden çok sayıda Ar-Ge ve/veya Tasarım Merkezi kurabilir.)",
+     "alanlar": "Tanımlar:\nAr-Ge Merkezi: Ar-Ge ve yenilik projelerini veya sözleşme çerçevesinde siparişe dayalı olarak yürütülen ArGe ve yenilik faaliyetlerini gerçekleştirmek üzere kurulan ve dar mükellef kurumların Türkiye’deki işyerleri dâhil, kanunî veya iş merkezi Türkiye’de bulunan sermaye şirketlerinin; organizasyon yapısı içinde ayrı bir birim şeklinde örgütlenmiş, münhasıran yurt içinde araştırma ve geliştirme faaliyetlerinde bulunan ve en az aşağıda belirtilen tam zaman eşdeğer Ar-Ge personeli istihdam eden, yeterli Ar-Ge birikimi ve yeteneği olan birimler “2017/10609 sayılı Ar-Ge Merkezlerinde İstihdam Edilecek Ar-Ge Personeli Sayısının Tespiti hakkında Karar” uyarınca; bazı sektörler hariç tüm sektörler için bir Ar-Ge Merkezinde istihdam edilmesi gereken en az tam zaman eşdeğer Ar-Ge Personel Sayısı 15’tir. NACE Kodu 29.10.01-02-03-04-07, 30.30, 30.40, 30.99 sektörler için bir Ar-Ge Merkezinde istihdam edilmesi gereken en az tam zaman eşdeğer Ar-Ge Personel Sayısı 30’dur.\nTasarım Merkezi: Tasarım projelerini veya sözleşme çerçevesinde siparişe dayalı olarak yürütülen tasarım faaliyetlerini gerçekleştirmek üzere kurulan ve dar mükellef kurumların Türkiye’deki iş yerleri dâhil, kanuni veya iş merkezi Türkiye’de bulunan sermaye şirketlerinin; organizasyon yapısı içinde ayrı bir birim şeklinde örgütlenmiş, münhasıran yurt içinde tasarım faaliyetlerinde bulunan ve en az 10 tam zaman eşdeğer tasarım personeli istihdam eden, yeterli tasarım birikimi ve yeteneği olan birimler\nAr-Ge ve Tasarım Merkezlerine sağlanan teşvik unsurları:\n• Vergiye Tabi Kazancın Tespitinde İndirim\n• Vergiye Tabi Kazancın Tespitinde Performansa Dayalı İlave İndirim\n• Siparişe Dayalı Ar-Ge, Yenilik ve Tasarım Faaliyetlerinin Vergiye Tabi Kazancın Tespitinde İndirim Unsuru Olarak Kabul Edilmesi\n• Personele ait Gelir Vergisi Stopajı Teşviki\n• Desteklenecek Programlar Mezunu Personel İstihdam Desteği (Sadece Ar-Ge Merkezleri için geçerli)\n• Sigorta Primi İşveren Hissesi Desteği\n• Damga Vergisi İstisnası\n• Gümrük Vergisi İstisnası\n• Yeni Alınacak Makine ve Teçhizat alımı için KDV istisnası\n• Yarı veya Tam zamanlı Üniversite Öğretim Elemanı İstihdam İmkânı\n• Yabancı Uyruklu Personel Çalıştırmada Kolaylık",
+     "donem": "5746 sayılı Araştırma, Geliştirme ve Tasarım Faaliyetlerinin Desteklenmesi hakkında Kanun kapsamında sağlanan teşvikler için yürürlük tarihi sonu 31/12/2028 olarak belirlenmiştir.",
+     "yer": "Ar-Ge Merkezi ve/veya Tasarım Merkezi kurmak için başvurular aşağıda linki yer alan T.C. Sanayi ve Teknoloji Bakanlığı Ar-Ge Teşvikleri Genel Müdürlüğü’nün çevrimiçi sistemi üzerinden yapılmaktadır.",
+     "site": "https://agtm.sanayi.gov.tr/"
+    }
    }
   },
   {
@@ -1171,10 +1257,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/821ba676-5f59-48bc-8c96-4826bc915e25",
+    "online": "https://guc.iskur.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://guc.iskur.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1194,7 +1281,14 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "• Ulusal Staj Programı kapsamında stajyer istihdam etmek isteyen işverenler.\n• Meslek lisesi ve meslek yüksekokulu son sınıf öğrencileri.\n• Ne eğitimde ne istihdamda olan gençler (NEET gençler).\n• 18-25 yaş arası ilk işine girecek gençler.\n• Üniversite öğrencileri.",
+     "alanlar": "• Staj Desteği: 3 yılda 800 bin öğrenciye 26.2 milyar TL bütçe ile staj imkanları sunulacaktır. Staj Portalından yönetilecektir. Aktif işgücü programlarından yararlanan işverenlerin, katılımcı sayılarının en az yüzde 10’u kadar stajyer istihdam etmeleri sağlanacaktır.\n• Geleceğim Meslekte: Meslek lisesi ve meslek yüksekokulu son sınıf öğrencilerine yönelik mesleki eğitim, kariyer rehberliği ve işe geçiş desteği. Her yıl 250 bin, 3 yılda toplam 750 bin öğrenciye ulaşılması hedeflenmektedir.\n• NEET İşgücü Uyum Programı (NİUP): Ne eğitimde ne istihdamda olan 450 bin gence sosyal dışlanmanın azaltılması hedeflenmektedir. Yarı zamanlı aktif işgücü programı (haftada 3 güne kadar), günlük 1.375 TL harçlık ve sigorta desteği sağlanmaktadır.\n• İşe İlk Adım Programı: 18-25 yaş arası gençlerin ilk işe girişinde 6 ay boyunca maaş ve sigorta primleri devlet tarafından karşılanacaktır. 3 yılda toplam 750 bin gence ulaşılması hedeflenmektedir.\n• İŞKUR Gençlik Programı: Üniversite öğrencilerine haftada 1-3 güne kadar katılım imkanıyla aylık 6.875 – 19.250 TL gelir ve 30 farklı alanda görev imkanı sunulmaktadır. Noter huzurunda kura ile seçim yapılacaktır.",
+     "donem": "• İŞKUR Gençlik Programı için 2025-2026 yıllarında 150 bin, 2028 sonuna kadar 1 milyon öğrenciye ulaşılması hedeflenmektedir.\n• Diğer programlar için belirtilen hedefler \"Her yıl\" veya \"3 yılda toplam\" şeklindedir, bu da başvuruların sürekli veya belirli dönemlerde tekrar eden fırsatlar şeklinde olabileceğini düşündürmektedir.",
+     "yer": "• Başvurmak için İŞKUR web sitesindeki ilgili program linklerine tıklanması gerekmektedir:\n• Ulusal Staj Programı\n• NEET İşgücü Uyum Programı\n• İşe İlk Adım\n• İş Arıyorum\n• Meslek liseli ve meslek yüksekokullu gençlerin İş ve Meslek Danışmanları tarafından bire bir takip edileceği belirtilmiştir.",
+     "site": "https://guc.iskur.gov.tr/"
+    }
    }
   },
   {
@@ -1290,7 +1384,13 @@
       "ad": "teblig-arge_merkezleri_destegigelir_vergisi_stopaji.pdf"
      }
     ],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "• Ar-Ge, Tasarım ve Yazılım geliştirme odaklı projeleri olan İşletmeler\n• Bir projesi olan ve henüz gelir ve kurumlar vergisine tabi bir işletme kurmamış Girişimciler\n• Teknolojik Ürün Üretimi Yatırımcıları",
+     "alanlar": "Tanımlar:\nTeknoloji Geliştirme Bölgesi (TGB): Yüksek/ileri teknoloji kullanan ya da yeni teknolojilere yönelik firmaların, belirli bir üniversite veya yüksek teknoloji enstitüsü ya da Ar-Ge merkez veya enstitüsünün imkânlarından yararlanarak teknoloji veya yazılım ürettikleri/geliştirdikleri, teknolojik bir buluşu ticari bir ürün, yöntem veya hizmet haline dönüştürmek için faaliyet gösterdikleri ve bu yolla bölgenin kalkınmasına katkıda bulundukları, aynı üniversite, yüksek teknoloji enstitüsü ya da Ar-Ge merkez veya enstitüsü alanı içinde veya yakınında; akademik, ekonomik ve sosyal yapının bütünleştiği siteyi veya bu özelliklere sahip teknopark ya da teknokent\nİhtisas Teknoloji Geliştirme Bölgesi (İhtisas TGB): Aynı sektör grubunda ve bu sektör grubuna dâhil alt sektörlerde faaliyet gösteren girişimcilerin yer aldığı tematik teknoloji geliştirme bölgeleri\nYönetici Şirket: Bölgenin yönetimi ve işletmesinden sorumlu anonim şirket\nGirişimci: Bölgedeki hizmet ve imkânlardan yararlanmak isteyen veya yararlanmakta olan gerçek ve tüzel kişiler\nTGB’lerde yer alan Girişimlere sağlanan teşvik unsurları::\n• Kazançlar için Gelir ve Kurumlar Vergisi İstisnası\n• Personele ait Gelir Vergisi Stopajı Teşviki\n• SGK Primi İşveren Hissesi Desteği\n• Kuluçka merkezinde Yer Alan Girişimler için İndirimli Kira Ücreti uygulaması\n• Desteklenecek Programlar Mezunu Personel İstihdam Desteği\n• Yazılım Satışında KDV İstisnası\n• Yeni Alınacak Makine ve Teçhizat Alımı için KDV İstisnası\n• Gümrük Vergisi İstisnası\n• Damga Vergisi İstisnası\n• Girişim Sermayesi Yatırımlarına Vergisel Teşvik\n• Kamu Kurum ve Kuruluşları ile Üniversite Personeli için TGB’lerde Çalışma İmkânı\n• Üniversite Öğretim Üyeleri için TGB’lerde Şirket Kurma, Ortak Olma ve/veya Yönetimlerinde Görev Alma İmkânı\n• Yabancı Uyruklu Personel Çalıştırmada Kolaylık\n• Teknolojik Ürün Yatırım izni\n• Doktora Öğrenci Desteği\n• Girişim Sermayesi Uygulamaları\n• Bölge Alanları Dışında Açılan Kuluçka Merkezleri\n• Firma Personeline Uzaktan Çalışma İmkânı",
+     "donem": "4691 sayılı Teknoloji Geliştirme Bölgeleri Kanunu’nda ilgili Kanun kapsamında sağlanan teşviklerin 31/12/2028’e kadar yürürlükte olacağı belirtilmiştir.",
+     "yer": "Teknoloji Geliştirme Bölgeleri’nde yer almak için ilgili TGB’nin yönetici şirketine başvuru yapılmaktadır."
+    }
    }
   },
   {
@@ -2728,7 +2828,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Ruhsatlı alanlardaki üreticilere 170 TL/da ödeme yapılır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -2795,7 +2895,8 @@
       "ad": "ck-tarimsal_desteklemeler.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-04123fcb",
@@ -2823,7 +2924,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Şirketlerin sürdürülebilir ihracat artışını sağlama odaklı hedef pazar, yurt dışı pazarlara yönelik finansman ve fiyatlandırma stratejisi, pazarlama ve kanal stratejisi ve bunlara dair aksiyon planı ve bütçelerini içeren pazara giriş projesi hazırlık sürecine dair alacakları danışmanlık ve rapor gid",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -2900,7 +3001,8 @@
       "ad": "5-madde-pazara-giris-projesi-hazirlama-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-0543c637",
@@ -2927,7 +3029,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Üretici firmaların, küresel firmaların tedarik zincirine girebilmelerini teminen; küresel tedarik zinciri yetkinlik projesi kapsamındaki giderleri ve küresel tedarik zincirine yönelik yurt dışı depo kira gideri ile depolama hizmetlerine ilişkin bazı giderleri, 5973 sayılı İhracat Destekleri Hakkında",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -3003,7 +3105,8 @@
       "ad": "10-madde-kuresel-tedarik-zinciri-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-063c448b",
@@ -3031,7 +3134,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Başvurulara İlişkin Genel Koşullar:",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -3097,7 +3200,8 @@
       "ad": "ozet-sinema_filmlerinin_desteklenmesi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-08d93dc5",
@@ -3124,7 +3228,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 5228 sayılı Bazı Kanunlarda ve 178 sayılı Kanun Hükmünde Kararnamede Değişiklik Yapılması Hakkında Kanun ile Genelge 2005/13.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -3189,7 +3293,8 @@
       "ad": "ozet-sponsorluk_destegi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-0fe65745",
@@ -3216,7 +3321,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Lisanslı depoculuk sistemine ürün teslim eden üretici ve üretici örgütlerinin kira, nakliye ve analiz harcamalarının desteklenmesi amaçlanmaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -3283,7 +3388,8 @@
       "ad": "ck-tarimsal_desteklemeler.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-10ccb0b2",
@@ -3310,7 +3416,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Destek Kapsamı",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -3390,7 +3496,8 @@
       "ad": "7-ve-8-madde-yurt-disi-ve-yurt-ici-fuar-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-1331d6ab",
@@ -3418,7 +3525,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Teknik müşavirlik şirketlerinin(TMŞ) yurtdışındaki ofisleri, reklam, tanıtım ve pazarlama faaliyetleri, yurtdışı fuar, seminer ve konferanslara katılımları, pazar araştırması seyahatleri, mesleki sorumluluk sigortası ve yazılım harcamaları, yurtdışı teknik eğitim programlarına ve uluslararası meslek",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -3489,7 +3596,8 @@
       "ad": "teknik-musavirlik-hizmetlerine-saglanacak-devlet-yardimlari-hakkinda-2014_10-sayili-kararin-uue-genelgesi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-14b9ffd9",
@@ -3516,7 +3624,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Bu programla, üniversite/kamu araştırma merkez ve enstitülerindeki bilgi birikimi ve teknolojinin, Türkiye’de yerleşik ve proje sonuçlarını Türkiye’de uygulamayı taahhüt eden kuruluşların ihtiyaçları doğrultusunda, ürüne ya da sürece dönüştürülerek sanayiye aktarılması yoluyla ticarileştirilmesine k",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -3599,7 +3707,8 @@
       "ad": "sss-1505.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-1855e758",
@@ -3626,7 +3735,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Program kapsamında ''araştırma ve deneysel geliştirme (Ar-Ge)'', “teknolojik açıdan yeni veya iyileştirilmiş ürün”, “teknolojik süreç yeniliği” odaklı projeler beklenmektedir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -3701,7 +3810,8 @@
       "ad": "sss-1509.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-1ab5875a",
@@ -3730,7 +3840,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "İhracata yönelik yatırım ve üretimi teşvik etmek, doğrudan yabancı yatırımları ve teknoloji girişini hızlandırmak, işletmeleri ihracata yönlendirmek ve uluslararası ticareti geliştirmek amacıyla kurulan serbest bölgelerde kullanıcılara aşağıda özet bilgileri verilen teşvik ve muafiyetler sağlanabilm",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -3802,7 +3912,8 @@
       "ad": "serbest-bolgeler-uygulama-yonetmeligi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-1b4952f6",
@@ -3829,7 +3940,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Çok kanallı zincir mağaza marka sahibi şirketlerin; yurt dışı marka tescil/yenileme/koruma giderleri yıllık 750.000 TL, pazar araştırması çalışması ve raporları yıllık 2.000.000 TL, tanıtım giderleri ülke başına 5 yıl boyunca yıllık 9.000.000 TL, birim kira gideri birim başına 5 yıl/yıllık 2.000.000",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -3905,7 +4016,8 @@
       "ad": "18-madde-cok-kanalli-zincir-magaza-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-1cb09bf3",
@@ -3964,7 +4076,8 @@
      "url": "https://www.ticaret.gov.tr/destekler/e-ihracat-destekleri",
      "baslik": "E-İhracat Destekleri Bakanlığımızca sunulan e-ihracat desteklerine yönelik mevzuat ve detaylı bilgilere buradan erişebilirsiniz.",
      "kontrol": "2026-12-01"
-    }
+    },
+    "site": "https://ticaret.gov.tr/data/6447baf113b8761694f892bb/E-%C4%B0HRACAT%20DESTEKLER%C4%B0NE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20GENELGE%2016.11.2026.pdf"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3984,7 +4097,14 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "Başvuru Sahibi Türleri ve Koşulları:\n• Türkiye'de kurulmuş ve ticaret siciline kayıtlı sermaye şirketleri başvurabilir.\n• Başvuracak şirketin son üç yıl ortalamasına göre e-ihracat cirosu 10 milyon ABD dolarının altında olmalıdır.\n• Destek başvurusu yapılacak e-ihracat sitesinin %50'den fazla hissesine sahip olunmalıdır.\n• E-ihracat sitesi veya mobil uygulaması en az bir yabancı dilde olmalı ve yurt dışına satış yapmalıdır.\n• Bakanlık tarafından belirlenen e-ihracat stratejilerine uygun olunmalıdır.\n• Türkiye'de e-ihracat faaliyeti yürüten e-ihracat siteleri ve mobil uygulamalar için geçerlidir.",
+     "alanlar": "Desteklenen Alanlar ve Destek Unsurları:\n• E-ihracat Siteleri ve Mobil Uygulama Geliştirme Desteği: %50 hibe desteği, yıllık üst limiti 1.000.000 TL.\n• Yurt Dışı Pazaryerleri Entegrasyon Desteği: %50 hibe desteği, yıllık üst limiti 1.000.000 TL.\n• E-ihracat Tanıtım Faaliyetleri Desteği: %50 hibe desteği, yıllık üst limiti 2.000.000 TL.\n• E-ihracat Danışmanlığı Desteği: %50 hibe desteği, yıllık üst limiti 1.000.000 TL.\n• Yurt Dışı Depo Kira Desteği: Yurt dışı depolama ve fulfillment hizmetleri ile bu hizmetlerin entegrasyonuna yönelik giderler için %50 hibe desteği, yıllık üst limiti 2.000.000 TL.\n• Sipariş Karşılama, İade Lojistiği ve Nihai Tüketiciye Yönelik Uygun Fiyatlı ve Hızlı Kargo Desteği: %50 hibe desteği, yıllık üst limiti 2.000.000 TL.\n• Genelge Ekleri ve Destek Üst Limitleri ni indirin.",
+     "donem": "Destek başvuru dönemi, her yıl Bakanlık tarafından ilan edilmektedir. Bu Genelge'de belirli bir başvuru tarihi bulunmamaktadır.",
+     "yer": "Başvuru Yeri ve Adımları:\n• Desteklerden yararlanmak isteyen sermaye şirketleri, Tebliğ ve bu Genelge kapsamında belirlenen usul ve esaslara uygun olarak DYS'ye (Destek Yönetim Sistemi) e-Devlet üzerinden elektronik ortamda müracaat eder.",
+     "site": "https://ticaret.gov.tr/data/6447baf113b8761694f892bb/E-%C4%B0HRACAT%20DESTEKLER%C4%B0NE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20GENELGE%2016.11.2026.pdf"
+    }
    }
   },
   {
@@ -4013,7 +4133,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-31",
    "ozet": "Yatırım Taahhütlü Avans Kredisi",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -4037,10 +4157,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/1e49211f-8389-4928-ab28-a1c233b67b3a",
+    "online": "https://yatirimkredisi.sanayi.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://yatirimkredisi.sanayi.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4085,8 +4206,16 @@
       "ad": "teknoloji-alanlari-listesi.pdf"
      }
     ],
-    "metin_kaynagi": "platform-kaydi"
-   }
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "• Stratejik ve proje bazlı yatırım teşvikleri ile Teknoloji Odaklı Sanayi Hamlesi Programı kapsamındaki desteklerden yararlananlar.\n• Stratejik Öncelikli Ürün Listesi’nde yer alan ve/veya Teknoloji Alanları Listesi’nde yer alan ürünlerin üretilmesine dönük yatırım yapılmasını hedefleyen projeleri olanlar.\n• Kredi talebi yapılan firma nevinin “Anonim Şirket” olması gerekmektedir.\n• Kredi talebinde bulunan firma/firmaların kredi değerliliğini etkileyecek finansal ya da piyasa istihbari olumsuzlukları bulunmamalıdır.",
+     "alanlar": "• Sanayi ve Teknoloji Bakanlığı ve TCMB işbirliğinde, yüksek katma değerli yatırım projelerine yönelik finansman kredisi sağlanması hedeflenmektedir.\n• Sanayi ve Teknoloji Bakanlığı, TCMB Finansman Programından yararlanmak isteyen yatırımcılar için Teknoloji/Strateji Puanı (TSP) hesaplanacaktır.\n• Yatırımcılar, TSP ile TCMB Programı kapsamında yer alan aracı bankalara başvurabilecektir.\n• TCMB, TSP puanı ve bankalarca yapılan değerlendirmeleri dikkate alarak cazip faizli kredi sağlayabilecektir.\n• Toplam yatırım tutarının en az 1 Milyar TL olmalıdır.\n• Aynı proje kapsamında daha önce TCMB YTAK kredisi kullanılmamış olmalıdır.\n• Yatırım Teşvik Belgesi (YTB) bulunmalıdır (YTB’si bulunmayan yatırımlara ilişkin başvurular Sanayi ve Teknoloji Bakanlığı’ndan alınan ‘’YTB’siz başvuru yapılmasının uygun olduğuna dair bir yazı sunulması kaydıyla’’ değerlendirmeye alınır.)\n• TSP değerlendirmesi asgari 70 puan ve üzerinde olmak kaydıyla belgelendirilmiş olmalıdır.\n• Toplam yatırım tutarının asgari %20’sinin özkaynak ile finanse edilmiş olmalıdır.\n• İmalat sanayi alanı dışındaki yatırımlarda kullanılacak yerli girdi tutarı toplam yatırım tutarının asgari %50 seviyesinde olmadır.\n• Sistemik Risk Veri Takip Sistemi ile ilgili tüm yükümlülüklerinin yerine getirilmiş olmalıdır.\n• Firma bazında kredi/finansman kullanım limiti 5 milyar Türk lirasından fazla olmamak kaydıyla krediye/finansmana konu yatırımın toplam tutarının azami yüzde 70’i ile sınırlıdır.\n• Kredi vadesi azami 10 yıldır (Anapara ödemesi dönem kullandırım tarihinden itibaren en çok 2 yıl).\n• Merkez Bankası, TSP puanı ve bankalarca yapılan değerlendirmeleri dikkate alarak cazip faizli (TSP’nin 85 veya üzerinde olma durumu, yurtdışı finansman düzeyinin toplam finansmanın yüzde 20’si veya üzerinde olma durumu ve yatırımcının finansal sağlamlığı yüksek firma kategorisinde bulunma durumuna göre yüzde 15 ila yüzde 30 arasında faiz oranı) kredi sağlayacaktır.",
+     "donem": "Kredi başvuruya sürekli açık olup, istenildiği zaman başvuru yapılabilmektedir.",
+     "yer": "Başvurular, Tebliğ hükümleri doğrultusunda https://yatirimkredisi.sanayi.gov.tr adresinde yayına açılan elektronik portal üzerinden alınacaktır.",
+     "site": "https://yatirimkredisi.sanayi.gov.tr/"
+    }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-21ed6aad",
@@ -4114,7 +4243,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "TÜBİTAK sanayi teşvikleri başlığında yer alan T.C. Hazine ve Maliye Bakanlığı Ar-Ge Vergi indirimi desteğinde, mükelleflerin, münhasıran yeni teknoloji ve bilgi arayışına yönelik araştırma ve geliştirme faaliyetleri çerçevesinde, işletmeleri bünyesinde 2008 hesap döneminden itibaren yaptıkları harca",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -4194,7 +4323,8 @@
       "ad": "ek-1_ar-ge_projesi_baslikli_dokuman_formati.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-220e65de",
@@ -4253,7 +4383,8 @@
      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi",
      "baslik": "YÖNDE - Yönderlik ve Değerlendirme Destek Programı",
      "kontrol": "2026-12-01"
-    }
+    },
+    "site": "https://edevlet.kosgeb.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4277,7 +4408,14 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "• NACE koduna göre C-İmalat sektöründe faaliyet gösteren,\n• Küçük veya orta büyüklükte işletmeler.",
+     "alanlar": "• Dijital Dönüşüm Değerlendirme Analizi ve Yol Haritası Hizmeti,\n• Sürdürülebilirlik Raporlaması Hizmeti,\n• Yalın Olgunluk Değerlendirme Analizi (YODA) Hizmeti.\nHer bir dijital dönüşüm danışmanlığı hizmeti için destek üst limiti 20.000 TL olmak üzere destek üst limiti 40.000 TL’dir. Her bir sürdürülebilirlik raporlaması hizmeti için destek üst limiti 100.000 TL olmak üzere destek üst limiti 200.000 TL’dir. Her bir YODA hizmeti için destek üst limiti 20.000 TL olmak üzere destek üst limiti 40.000 TL’dir. Destek programı kapsamında geri ödemesiz olarak %80 oranında destek sağlanmaktadır. Destek programının üst limiti 280.000 TL olup süresi 36 aydır.",
+     "donem": "Program sürekli açık olup, istenildiği zaman başvuru yapılabilmektedir.",
+     "yer": "KOSGEB online başvuru",
+     "site": "https://edevlet.kosgeb.gov.tr/"
+    }
    }
   },
   {
@@ -4305,7 +4443,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kredi ile turizm işletmelerinin, özel havayollarının, seyahat acentalarının finansman ihtiyacı karşılanmaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -4372,7 +4510,8 @@
       "ad": "ozet_turizm_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-266b42e1",
@@ -4399,7 +4538,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 3294 sayılı Kanun’un ek 5’inci maddesi, 2018/8 - 2021/18 - 2023/17 sayılı Genelgeler.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -4483,7 +4622,8 @@
       "ad": "sigorta_prim_tesvikleri_sunumu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-2ab98c68",
@@ -4512,7 +4652,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Uygun başvuru sahiplerinin yurt dışı mal ve hizmet ihracı taahhüdü karşılığında finansal kiralama yoluyla yapacakları yatırımların finanse edilmesi amacıyla sunulmaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -4585,7 +4725,8 @@
       "ad": "ozet_finansal_kiralama_sirketlerine_yonelik_kredi_programi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-2d26e987",
@@ -4613,7 +4754,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "T.C. Merkez Bankası ile işbirliği halinde mal ve döviz kazandırıcı hizmet ihracatı yapan firmalar için uygun maliyetle finansman sağlanması amacıyla sunulan TL veya Döviz kredisidir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -4684,7 +4825,8 @@
       "ad": "ozet_reeskont_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-2f124788",
@@ -4711,7 +4853,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Desteğin amacı; ülkemiz ihracatının etkin ve kapsamlı akışını sağlamak, ihracatçılarımızın uluslararası tedarik ve dağıtım zincirlerine daha hızlı ve rekabetçi fiyatlarla nüfuz etmelerini temin etmek ve önemli pazarlardaki ihracat performansımızı istikrarlı kılacak altyapı olanaklarını oluşturmak üz",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -4783,7 +4925,8 @@
       "ad": "5449-sayili-kararin-uygulama-usul-ve-esaslarina-iliskin-genelge.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-3a2ad7af",
@@ -4810,7 +4953,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Desteğin amacı; ülkemizde bitkisel üretimi artırmak, verim ve kaliteyi yükseltmek, sürdürülebilirliği sağlamak ve çevreye duyarlı alternatif tarım tekniklerinin geliştirilmesine yönelik, çiftçileri desteklemektir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -4881,7 +5024,8 @@
       "ad": "ck-tarim_havzalar_listesi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-4163bebe",
@@ -4908,7 +5052,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 4447 sayılı Kanun’un ek 4’üncü maddesi, 31/12/2018 tarihli ve 30642 sayılı Resmi Gazete’de yayımlanan Çok Tehlikeli Sınıfta Yer Alan ve Ondan Fazla Çalışanı Bulunan İşyerlerinde İşsizlik Sigortası Primi İşveren Payı Teşvikinden Yararlanılmasına İlişkin Usul ve Esaslar Hakkında Tebliğ,",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -4985,7 +5129,8 @@
       "ad": "sigorta_prim_tesvikleri_sunumu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-418886e0",
@@ -5013,7 +5158,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Programın amacı; ülkemizde ihtiyaç duyulan, teknolojik dışa bağımlılığımızı azaltacak ve/veya ülkemizin rekabet gücünü artıracak ulusal/uluslararası yeni bir ürün/süreç/yöntem/model geliştirme amacına yönelik uygulamalı araştırma ve/veya deneysel geliştirme projelerinin desteklenmesidir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -5084,7 +5229,8 @@
       "ad": "yonetmelik-tubitak_tarafindan_yurutulen_destek_programlari-2019_4.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-43532d4b",
@@ -5112,7 +5258,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Ormanların korunması, geliştirilmesi, işletilmesi ve genişletilmesi hedeflerine ulaşmak üzere, orman köylülerinin kalkındırılmalarına katkıda bulunmak ve ormanlara olabilecek baskıyı azaltmak için orman köylülerine, kooperatiflere ve kooperatif üst kuruluşlarına hibe ve kredi kullandırılması amaçlan",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -5185,7 +5331,8 @@
       "ad": "tanitim_kitapcigi-orkoy_kredileri.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-45f05725",
@@ -5244,7 +5391,8 @@
      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9327/sektorel-gelisim-merkezi-segem-destek-programi",
      "baslik": "Sektörel Gelişim Merkezi (SEGEM) Destek Programı",
      "kontrol": "2026-12-01"
-    }
+    },
+    "site": "https://edevlet.kosgeb.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5268,7 +5416,14 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "• Model fabrikalar\n• Rekabetçi Sektörler Programı kapsamındaki merkezler\n• Sektörün gelişimine katkı sunan işletmeler",
+     "alanlar": "Program kapsamında personel, yazılım, eğitim, danışmanlık, organizasyon ve tanıtım giderlerine destek sağlanmaktadır.\n• Destek programının süresi 10 yıldır.\n• Destek programı kapsamında her bir işletici kuruluş için yıllık destek üst limiti geri ödemesiz 6..506.000 TL’dir.\n• Personel giderleri desteği kapsamında işletici kuruluş yöneticisi, teknik personel ve uzman personel için destek sağlanmaktadır. Personel aylık destek üst limiti; yönetici personel için 1 aylık brüt asgari ücretin işverene toplam maliyet tutarının 5 katı, uzman ve teknik personel için 1 aylık brüt asgari ücretin işverene toplam maliyet tutarının 4 katıdır.\n• Yazılım giderleri desteği kapsamında yeni alınacak yazılımın lisans bedeli ve/veya buluttan erişim ile zaman sınırlı lisans kullanım bedeli için destek sağlanmaktadır.\n• Eğitim giderleri desteği, işletici kuruluş personeli için yurt içi/yurt dışı kurum/kuruluşlardan alınan eğitim hizmetlerini kapsamaktadır.\n• Danışmanlık giderleri desteği; yalın dönüşüm, üretim, satış, pazarlama, kalite, insan kaynakları, finans, yönetim, sürdürülebilirlik, dijital dönüşüm, yeşil dönüşüm, dış ticaret, kurumsallaşma, şirket birleşmeleri, aile anayasalarının oluşturulması ve benzeri konulardaki hizmetleri kapsamaktadır.\n• Organizasyon ve tanıtım giderleri desteği kapsamında; hızlandırma programları, inovasyon kampları, mentor görüşmeleri, yatırımcılarla buluşma programları, ikili iş görüşmeleri, konferans, kongre, çalıştay gibi organizasyonlara yönelik hizmet alımları ve tanıtıcı materyaller ve çeşitli faaliyetlere yönelik destek sağlanmaktadır.",
+     "donem": "Program sürekli açık olup, istenildiği zaman başvuru yapılabilmektedir.",
+     "yer": "KOSGEB online başvuru",
+     "site": "https://edevlet.kosgeb.gov.tr/"
+    }
    }
   },
   {
@@ -5296,7 +5451,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 5510 Sayılı Kanun’un 81’inci maddesi (j) bendi.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -5372,7 +5527,8 @@
       "ad": "sgk_istihdam_tesvikleri_brosurleri.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-46d56e27",
@@ -5400,7 +5556,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Desteğin amacı; Dünya piyasa fiyatlarından girdi temin edilmesi suretiyle ihracatı artırmak, ihraç ürünlerine uluslararası piyasalarda rekabet gücü kazandırmak, ihraç pazarlarını geliştirme ve ihraç ürünlerini çeşitlendirmektir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -5488,7 +5644,8 @@
       "ad": "2007-2_sayili_dir_otomasyon_tebligi.docx"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-4795c846",
@@ -5539,10 +5696,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/4795c846-f108-4261-ad16-13dafeba34d7",
+    "online": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/ihracat-konsorsiyumu-destegi",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/ihracat-konsorsiyumu-destegi"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5575,7 +5733,14 @@
       "ad": "ekler.rar"
      }
     ],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "Kümelenme anlayışı çerçevesinde en az 3 şirketin ortaklığı ile kurulmuş asgari 5 milyon TL ödenmiş sermayeye sahip şirketler ihracat konsorsiyumu statüsü başvurusu yapabilir. Aralarında organik bağ olan şirketler ve aynı holding/şirketler topluluğu bünyesinde yer alan şirketler, asgari şirket sayısına ilişkin düzenleme çerçevesinde 1 şirket olarak değerlendirilir.",
+     "alanlar": "• Tasarım ve kurumsal kapasite geliştirme\n• Ürünlerin yurt dışında tanıtımı, pazarlanması ve markalaşması\n• Pazara giriş belgeleri ve ruhsatlandırma işlemleri\n• Marka tescili ve korunması\n• Pazara giriş projesi hazırlığı (danışmanlık ve rapor giderleri)\n• Yurt dışı pazar araştırması (ulaşım ve konaklama)\n• Yurt dışı fuar katılımları\n• Pazarlama ve tanıtım faaliyetleri\n• Pazar araştırması ve rapor satın alma\n• Eğitim ve danışmanlık hizmetleri (bilişim danışmanlığı dahil)\nDestek Miktarı, Oranı ve Süresi\n• İhracat konsorsiyumu desteği kapsamına alınan şirketlerin danışmanlık, eğitim, tanıtım, pazar araştırması çalışması ve raporları, depolama hizmeti, birim kira ve temel kurulum/konsept mimari çalışma giderleri her bir hedef pazar için 5 yıl süreyle, %50 oranında ve yıllık 48.000.000 TL’ye kadar desteklenir.\n• Kurumsal altyapı oluşturmaya yönelik danışmanlık ve eğitim giderleri ilk 5 yıllık destek dönemi için desteklenir.\n• Destek üst limiti her takvim yılı başında (TÜFE + Yİ-ÜFE)/2 oranında güncellenir.",
+     "donem": "Faaliyetin başlangıç tarihinden 15 gün önce Bakanlığa başvuru yapılmalı. Harcama belgesi tarihinden itibaren en geç 6 ay içinde ilgili incelemeci kuruluşa ibraz edilmeli.",
+     "yer": "Gerekli özellikleri haiz şirketler, ihracat konsorsiyumu statüsü alabilmek için, Ek-1’de yer alan belgeler ile Ticaret Bakanlığına müracaat eder. Gerçekleştirilen faaliyete ilişkin harcamanın desteklenmesini teminen ödeme belgesi tarihinden itibaren en geç 6 ay içerisinde EK-3’de belirtilen başvuru belgelerinin sistem üzerinden ilgili incelemeci kuruluşa ibraz edilmesi gerekir.",
+     "site": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/ihracat-konsorsiyumu-destegi"
+    }
    }
   },
   {
@@ -5605,7 +5770,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kredi, harcama belgeleri karşılığında kullandırılmaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -5671,7 +5836,8 @@
       "ad": "ozet_yurt_disi_magazalar_yatirim_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-4a73b72d",
@@ -5699,7 +5865,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "İşbirliği kuruluşlarının yurt dışına yönelik pazara giriş stratejileri ile eylem planlarının oluşturulabilmesi ve üyesi şirketlerle paylaşılmak amacıyla satın alınan rapor giderleri 5973 sayılı İhracat Destekleri Hakkında Karar’ın 21. maddesi kapsamında %50 oranında ve yıllık 3.000.000 TL’ye kadar d",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -5775,7 +5941,8 @@
       "ad": "21-madde-pazara-giris-rapor-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-4c0c104e",
@@ -5802,7 +5969,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Dış Ticaret Müsteşarlığınca (İhracat Genel Müdürlüğü) yapılan inceleme sonucunda gerekli şartları haiz olduğu belirlenen şirketlere “Dış Ticaret Sermaye Şirketi” statüsü verilir. Dış Ticaret Sermaye Şirketi Statüsü verilen şirketlerin ticaret unvanları Resmî Gazete’de yayımlanır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -5898,7 +6065,8 @@
       "ad": "teblig-ozel-statulu_sirketler.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-4c625408",
@@ -5957,7 +6125,8 @@
      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi",
      "baslik": "KOBİ Dijital Dönüşüm Destek Programı",
      "kontrol": "2026-12-01"
-    }
+    },
+    "site": "https://edevlet.kosgeb.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5981,7 +6150,14 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "TÜBİTAK Türkiye Sanayi Sevk ve İdare Enstitüsü (TÜSSİDE) tarafından belgelendirilen dijital dönüşüm danışmanlarından dijital dönüşüm danışmanlığı hizmeti almış ve onaylı Dijital Dönüşüm Değerlendirme Analizi ve Yol Haritası Raporu bulunan küçük ve orta büyüklükteki imalat sektöründe faaliyet gösteren işletmeler",
+     "alanlar": "Dijital dönüşüm süreçlerinin desteklenmesi amacıyla makine, teçhizat, yazılım ve donanım giderleri için faiz destekli kredi sağlanır. İşletme başına kullanılan kredi, 1.000.000 TL ile 20.000.000 TL arasında olması gerekmektedir. Program süresi 20 ay ve azami kredi vadesi 36 aydır.",
+     "donem": "Program sürekli açık olup, istenildiği zaman başvuru yapılabilmektedir.",
+     "yer": "KOSGEB online başvuru",
+     "site": "https://edevlet.kosgeb.gov.tr/"
+    }
    }
   },
   {
@@ -6009,7 +6185,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 4447 sayılı İşsizlik Sigortası Kanunu’nun 50’nci maddesinin beşinci fıkrası, 2009/149 sayılı Genelge.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -6085,7 +6261,8 @@
       "ad": "sigorta_prim_tesvikleri_sunumu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-519337fe",
@@ -6112,7 +6289,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-31",
    "ozet": "Verimlilik Artırıcı Proje (VAP) Destek Programı",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -6136,7 +6313,7 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/519337fe-ca75-4a19-b4c8-ab0da4577a04",
+    "online": "https://evdes.enerji.gov.tr/",
     "formlar": [
      {
       "ad": "VAP başvuru dosyası ve ekleri",
@@ -6146,7 +6323,8 @@
      }
     ],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://evdes.enerji.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6199,8 +6377,16 @@
       "ad": "enerji_kay_ve_enerjinin_kul_ver_art_dair_-yon_202202140829.docx"
      }
     ],
-    "metin_kaynagi": "platform-kaydi"
-   }
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "* Gerçek kişiler\n* Tüzel kişiler\n* EVDES’e üye olanlar\n* Enerji yöneticisi görevlendirme yükümlülüğünü yerine getirenler\n* Bilgi verme yükümlülüğünü yerine getirenler\n* TS EN ISO 50001 Enerji Yönetim Sistemi Standardı belgesine sahip olanlar\n* Kojenerasyon sistemlerine yönelik verimlilik artırıcı proje başvurularında, Kojenerasyon Tesisi Verim Belgesi ne sahip olanlar",
+     "alanlar": "VAP destek programı, enerjinin üretiminden nihai tüketimine kadar olan tüm sektörlerde gerçek ve tüzel kişilerin enerji verimliliği uygulama projelerinin yatırım tutarlarını desteklemektedir. Desteklenen projeler arasında enerji tüketen verimsiz ekipmanların (fan, pompa, kazan, fırın, basınçlı hava sistemleri, buhar kapanları, elektrik motorları vb.) değişimi, rehabilitasyon ve proses düzenlemeleriyle enerji verimliliğinin artırılması, ısıtma ve soğutma sistemleri, atık enerjinin geri kazanılması, ısı ve elektrik enerjisinin aynı anda üretildiği kojenerasyon sistemleri ve yenilenebilir enerji kaynaklarına dayalı ısı üretimi konularındaki projeler bulunmaktadır.\nVAP Destek Programı kapsamında geri ödeme süresi azami 7 yıl olan projeler kabul edilecektir. Bununla birlikte, kojenerasyon, atık ısıdan elektrik üretimi ve yenilenebilir enerji kaynaklı ısı üretimi projeleri için geri ödeme süresi azami 10 yıl olarak uygulanacaktır.\nDestek tutarı proje uygulama bedelinin %30'u oranında en fazla 15 Milyon TL'dir. (Yeniden değerleme oranına göre; 2026 yılı için bu tutar 27.092.663 TL'dir.)",
+     "donem": "VAP destek programı kapsamında başvurular yıl içerisinde sürekli veya dönemsel olarak alınmaktadır.",
+     "yer": "Başvurular, https://evdes.enerji.gov.tr adresi üzerinden alınmaktadır.",
+     "site": "https://evdes.enerji.gov.tr/"
+    }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-54bfa568",
@@ -6227,7 +6413,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 5510 Sayılı Kanun’un Geçici 109’uncu maddesi, 2020/10 sayılı Genelge 2025 yılı Ocak ila Aralık ayları/dönemlerinde şartları sağlayan işyerlerinden bildirilen sigortalılara ilişkin toplam prim ödeme gün sayısı ile 33,33 Türk lirasının çarpımı sonucu bulunacak tutar, işverenlerin Kuruma",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -6303,7 +6489,8 @@
       "ad": "sigorta_prim_tesvikleri_sunumu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-55191372",
@@ -6330,7 +6517,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Desteğin amacı; ülkemizde bitkisel üretimi artırmak, verim ve kaliteyi yükseltmek, sürdürülebilirliği sağlamak ve çevreye duyarlı alternatif tarım tekniklerinin geliştirilmesine yönelik çiftçileri desteklemektir. Susam ve yer fıstığı için tüm havzalarda, diğer ürünler için havza listesinde yer alan ",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -6401,7 +6588,8 @@
       "ad": "ck-tarim_havzalar_listesi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-551b993a",
@@ -6429,7 +6617,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Programın amacı, şirketlerin Avrupa Yeşil Mutabakatına uyumunu sağlamak için ihtiyaç duyacağı danışmanlık hizmetlerine ulaşımını kolaylaştırmaktır. Ayrıca, sürdürülebilirlik ve yeşil mutabakat sürecini başarı ile yürüten firmaların üretici ve tüketici nezdinde farkındalığının Responsible® markası il",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -6501,7 +6689,8 @@
       "ad": "yesil-mutabakata-uyum-projesi-destegine-iliskin-genelge---080525.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-5626ea68",
@@ -6528,7 +6717,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Organik tarım ve iyi tarım uygulamaları yapan çiftçilere destek olmak amaçlanmaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -6596,7 +6785,8 @@
       "ad": "ck-tarimsal_desteklemeler.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-5719abc7",
@@ -6623,7 +6813,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu ve Taşınmaz Kültür Varlıklarına Yardım Sağlanmasına Dair Yönetmelik.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -6691,7 +6881,8 @@
       "ad": "teblig-kultur_varligi_olarak_tescilli_tasinmazlara_proje_ve_uygulama_destegi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-5921d965",
@@ -6718,7 +6909,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Programın alt limiti 15.000 ABD dolarıdır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -6782,7 +6973,8 @@
       "ad": "ozet_ihracat_alacaklari_iskonto_programi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-596980c3",
@@ -6809,7 +7001,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Çiftlik Muhasebe Veri Ağı Sistemi Katılım Desteği",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -6833,10 +7025,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/596980c3-b112-4398-8b20-6a51b6a340fc",
+    "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6849,6 +7042,22 @@
      {
       "baslik": "Program açıklaması",
       "metin": "Desteğin amacı, tarımsal işletmelerin yıllık gelirlerinin tespit edilmesi, ekonomik analizlerinin yapılması, tarım sektörü ve tarımsal ürün pazarlarındaki durumun değerlendirilmesi amacıyla; işletmelerden yapısal, fizikî ve malî nitelikte veri ve bilgilerin toplanmasına imkân sağlayan, Avrupa Birliği uygulamaları ile uyumlu bir veri ağı sisteminin, ulusal ihtiyaçlar da göz önünde bulundurularak kurulmasını sağlamaktır."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "Çiftçi Kayıt Sistemine (ÇKS) ve/veya Bakanlık tarafından oluşturulan herhangi bir idari kayıt sistemine kayıtlı olup, ÇMVA sistemine dâhil olan tarımsal işletmeler"
+     },
+     {
+      "baslik": "Desteklenen alanlar ve destek unsurları",
+      "metin": "Desteğin amacı, tarımsal işletmelerin yıllık gelirlerinin tespit edilmesi, ekonomik analizlerinin yapılması, tarım sektörü ve tarımsal ürün pazarlarındaki durumun değerlendirilmesi amacıyla; işletmelerden yapısal, fizikî ve malî nitelikte veri ve bilgilerin toplanmasına imkân sağlayan, Avrupa Birliği uygulamaları ile uyumlu bir veri ağı sisteminin, ulusal ihtiyaçlar da göz önünde bulundurularak kurulmasını sağlamaktır."
+     },
+     {
+      "baslik": "Başvuru dönemi",
+      "metin": "Tebliğ ilanı ile belirlenmektedir."
+     },
+     {
+      "baslik": "Başvuru yeri",
+      "metin": "Tarım ve Orman Bakanlığı, Tarım ve Orman İl Müdürlükleri"
      }
     ],
     "belgeler": [
@@ -6857,8 +7066,16 @@
       "ad": "ck-tarimsal_desteklemeler.pdf"
      }
     ],
-    "metin_kaynagi": "platform-kaydi"
-   }
+    "metin_kaynagi": "platform-ozet",
+    "ozet": {
+     "kimler": "Çiftçi Kayıt Sistemine (ÇKS) ve/veya Bakanlık tarafından oluşturulan herhangi bir idari kayıt sistemine kayıtlı olup, ÇMVA sistemine dâhil olan tarımsal işletmeler",
+     "alanlar": "Desteğin amacı, tarımsal işletmelerin yıllık gelirlerinin tespit edilmesi, ekonomik analizlerinin yapılması, tarım sektörü ve tarımsal ürün pazarlarındaki durumun değerlendirilmesi amacıyla; işletmelerden yapısal, fizikî ve malî nitelikte veri ve bilgilerin toplanmasına imkân sağlayan, Avrupa Birliği uygulamaları ile uyumlu bir veri ağı sisteminin, ulusal ihtiyaçlar da göz önünde bulundurularak kurulmasını sağlamaktır.",
+     "donem": "Tebliğ ilanı ile belirlenmektedir.",
+     "yer": "Tarım ve Orman Bakanlığı, Tarım ve Orman İl Müdürlükleri",
+     "site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
+    }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-59d00469",
@@ -6885,7 +7102,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 6112 sayılı Radyo ve Televizyonların Kuruluş ve Yayın Hizmetleri Hakkında Kanun ile Aile ve Çocuk Dostu Yapım ve Dizilerin Teşvik Edilmesine Dair Usul ve Esaslar Hakkında Yönetmelik.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -6950,7 +7167,8 @@
       "ad": "ozet-aile_cocuk_dostu_yapim_dizilerin_tesvik_edilmesi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-5cfe291c",
@@ -6978,7 +7196,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "İslam Kalkınma Bankası’ndan sağlanan kredide katılım finansman modeli uygulamalarından murabaha yöntemiyle sermaye malı harcamaları finanse edilmektedir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -7050,7 +7268,8 @@
       "ad": "ozet_katilim_finans_yatirim_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-5fa8de23",
@@ -7077,7 +7296,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Geleneksel zeytin bahçesi alanının, en az 1/5’inde, ihtiyaç duyulan ağaçlarda gençleştirme budaması yapacağını tespit ettiren ve gençleştirme budamasını yapan çiftçilere budanan alan üzerinden destekleme yapılması amaçlanmaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -7144,7 +7363,8 @@
       "ad": "ck-tarimsal_desteklemeler.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-60392673",
@@ -7172,7 +7392,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 5510 sayılı Kanun’un 81’inci maddesinin 1’inci fıkrasının (i) bendi – 2013/30 sayılı Genelge.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -7248,7 +7468,8 @@
       "ad": "sigorta_prim_tesvikleri_sunumu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-610b6222",
@@ -7276,7 +7497,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "İşbirliği kuruluşlarınca düzenlenen;",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -7352,7 +7573,8 @@
       "ad": "24-madde-sektorel-ticaret-heyeti-ve-alim-heyeti-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-683ee88e",
@@ -7381,7 +7603,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kredi ile firmaların makine-teçhizat ve aksam harcamaları KDV hariç tutar üzerinden finanse edilmektedir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -7453,7 +7675,8 @@
       "ad": "ozet_ihracat_yonelik_yatirim_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-686210bb",
@@ -7482,7 +7705,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Türkiye Kalkınma ve Yatırım Bankası tarafından sanayi, yenilenebilir enerji, enerji ve kaynak verimliliği, turizm yatırımları, eğitim ve sağlık yatırımları için uygun koşullarda yatırım kredisi sağlanabilmektedir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -7513,7 +7736,8 @@
     "adimlar": [
      "Kalkınma Yatırım Bankasının internet sitesinden ön başvuru alınmaktadır.(Başvuru linki:",
      "https://kalkinma.com.tr/)"
-    ]
+    ],
+    "site": "https://kalkinma.com.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7545,8 +7769,16 @@
       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/ozet_diger_kredi_urunleri.pdf",
       "ad": "ozet_diger_kredi_urunleri.pdf"
      }
-    ]
-   }
+    ],
+    "ozet": {
+     "kimler": "Tüzel Firmalar",
+     "alanlar": "• Türkiye Kalkınma ve Yatırım Bankası tarafından sanayi, yenilenebilir enerji, enerji ve kaynak verimliliği, turizm yatırımları, eğitim ve sağlık yatırımları için uygun koşullarda yatırım kredisi sağlanabilmektedir.\n• Banka kredinin özelliğine göre değişen koşullarda komisyon ve ücret talep edebilmektedir.\n• Kredi değerlendirmesi firma bazında yapılmaktadır.\n• Faiz destek unsuruna haiz yatırım teşvik belgeli yatırımlara belgede yazan oran kadar indirim uygulanmaktadır.",
+     "donem": "Krediler başvuruya sürekli açık olup, istenildiği zaman başvuru yapılabilmektedir.",
+     "yer": "Kalkınma Yatırım Bankasının internet sitesinden ön başvuru alınmaktadır.",
+     "site": "https://kalkinma.com.tr/"
+    }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-6982f936",
@@ -7574,7 +7806,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Program kapsamında Türk Eximbank tarafından sigortalanan vadeli alacaklar teminata alınmaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -7639,7 +7871,8 @@
       "ad": "ozet_sigortali_alacagin_teminatina_dayali_kredi_programi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-6bc8450a",
@@ -7666,7 +7899,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Program ile yurt dışında müteahhitlik faaliyetinde bulunan firmaların mevcut pazarlarda kalıcılığının sağlanması ile birlikte yeni pazarlara açılmalarını teminen yurt dışında üstlenilen projelerin teminat mektubu ile desteklenmesi amaçlanmaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -7730,7 +7963,8 @@
       "ad": "ozet_yurt_disi_muteahhitlik_hizmetleri_teminat_mektubu_programi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-70150dee",
@@ -7758,7 +7992,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 5510 sayılı Kanun’un 81’inci maddesi (k) bendi, 2018/28 sayılı Genelge.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -7834,7 +8068,8 @@
       "ad": "sigorta_prim_tesvikleri_sunumu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-71cab34b",
@@ -7862,7 +8097,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Hızlı Destek Programının amacı, üniversitelerde, araştırma hastanelerinde ve araştırma enstitülerinde/istasyonlarında yürütülecek acil, kısa süreli, küçük bütçeli araştırma ve geliştirme projelerine destek sağlamaktır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -7939,7 +8174,8 @@
       "ad": "yonetmelik-tubitak_tarafindan_yurutulen_destek_programlari-2019_2.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-740d8e1d",
@@ -7967,7 +8203,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yeşil Mutabakata Uyum Kapsamındaki Öncelikli Ar-Ge ve Yenilik Konuları 1704 programı çağrısı kapsamındadır. SAYEM başvurusu yapıldığında hedeflenen ürünün Teknoloji Hazırlık Seviyesi (THS) en az 5, tercihen THS 6 olmalıdır. THS 5 ve üzerindeki teknolojiler kullanılarak ürün veya ürün gruplarının gel",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -8051,7 +8287,8 @@
       "ad": "1601-242sayilibilimkurulu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-74491580",
@@ -8080,7 +8317,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kredi uluslararası piyasalarda yaşanan mali krizin Türk müteahhitlik sektörü üzerindeki etkilerinin azaltılması ve bu alanda faaliyet gösteren firmaların mevcut şantiyelerinin ve mobilizasyon-makine parkının işler durumda muhafaza edilerek bu pazarlardaki yatırımların ve mevcut rekabet gücünün uzun ",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -8144,7 +8381,8 @@
       "ad": "ozet_yurt_disi_muteahhitlik_hizmetleri_kopru_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-7d6feed4",
@@ -8171,7 +8409,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 664 sayılı Atatürk Kültür, Dil ve Tarih Yüksek Kurumu Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararname ile Yüksek Kurum Yönetim Kurulu 07/02/2017 Tarihli ve 734/2 sayılı İlke Kararı Destek Alanları ve Yararlanma Şartları:",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -8238,7 +8476,8 @@
       "ad": "ozet-bilimsel_topl_duz_etkinlik_kazi_yuzey_arastirmalari_destegi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-7deff41e",
@@ -8266,7 +8505,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 5225 sayılı Kültür Yatırımlarını ve Girişimlerini Teşvik Kanunu, Kültür Yatırımlarının ve Girişimlerinin Belgelendirilmesine ve Niteliklerine İlişkin Yönetmelik.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -8343,7 +8582,8 @@
       "ad": "kultur-endustrileri-destek-ve-tesvik-rehberi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-7e37a246",
@@ -8370,7 +8610,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Şirketlerin yurt içi marka tescil belgesine sahip oldukları markalarının yurt dışında tescili ve korunmasına ilişkin giderleri, 5973 sayılı İhracat Destekleri Hakkında Karar’ın 4. maddesi kapsamında %50 oranında ve yıllık 750.000 TL'ye kadar desteklenir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -8446,7 +8686,8 @@
       "ad": "4madde-yurt-disi-marka-tescil-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-816d5b90",
@@ -8473,7 +8714,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 4857 sayılı İş Kanunu’nun 30’uncu maddesi, 2008/77 sayılı Genelge.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -8549,7 +8790,8 @@
       "ad": "sigorta_prim_tesvikleri_sunumu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-83008980",
@@ -8576,7 +8818,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Şirketlerin üretimini ve/veya ihracatını yaptıkları ürünlere ilişkin aldıkları pazara giriş belgeleri ile ruhsatlandırma ve kayıt işlemlerine ilişkin giderleri, 5973 sayılı İhracat Destekleri Hakkında Karar’ın 3. maddesi kapsamında %50 oranında ve şirket başına yıllık 4.000.000 TL'ye kadar desteklen",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -8652,7 +8894,8 @@
       "ad": "3madde-pazara-giris-belgesi-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-8561cc8d",
@@ -8679,7 +8922,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Program kapsamında; yeni bilgiler üretilmesi ve uygulanması, Bilimsel yorumların yapılması, Güncel ve gelecekte karşılaşılması muhtemel teknolojik ve bilimsel problemlerin çözümüne yönelik çalışmalar yapılması, Kavramsal doğrulama, yeni kuramsal çerçeveler oluşturulması amaçlı temel ve/veya uygulama",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -8761,7 +9004,8 @@
       "ad": "sss-1515.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-878f0f16",
@@ -8788,7 +9032,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Program ile uygun başvuru sahiplerinin yurt dışında kalıcı olmalarını sağlamak amacıyla ihtiyaç duyabilecekleri teminat mektupları düzenlenmektedir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -8854,7 +9098,8 @@
       "ad": "ozet_yurt_disi_teminat_mektubu_programi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-8b9044e5",
@@ -8882,7 +9127,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Tasarımcı şirketleri ve tasarım ofislerinin yurt dışında tanınmaları ve markalaşmaları amacıyla marka, patent, faydalı model, endüstriyel tasarım tescili ve marka tescilinin yenilenmesi/korunması giderleri, yurt dışı birim kira, temel kurulum, dekorasyon, konsept mimari çalışmaları ile birimlerin ki",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -8967,7 +9212,8 @@
       "ad": "destek-kapsaminda-degerlendirilen-tanitim-faaliyetleri.docx"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-8d888b97",
@@ -8995,7 +9241,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Devlet Destekli Tarım Sigortaları Sisteminde amaç; doğal afet ve hastalıkların tarım ve hayvancılıkta neden olduğu zararları kar amacı olmadan sigorta prensipleri çerçevesinde ve teknik esaslara dayalı olarak, sürdürebilir bir sistemle kısmi de olsa karşılamak, bu sayede üreticileri uzun vadede geli",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -9062,7 +9308,8 @@
       "ad": "sorular-ve-cevaplar-tarim_sigortasi_destekleri.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-8fbd6a12",
@@ -9090,7 +9337,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "# Teşvik Mevzuatı Teşvik Konusu Teşvik Şartları 12/07/2017 tarih ve 138826 sayılı Bakanlık Çeviri ve Yayım • Edebi eserlerin çevirisi, basımı ve tanıtımı desteği verilmektedir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -9155,7 +9402,8 @@
       "ad": "ozet-ceviri_ve_yayim_edebiyat_eserlerini_destek_projeleri.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-90928b40",
@@ -9182,7 +9430,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Ülkemizin dünya çapında markalaşma potansiyeli olan markalarına ait ürün gruplarının geliştirilmesinden pazarlamasına, satışından satış sonrası verilen hizmetlere kadar bütün süreçlerinin desteklenmesi ve böylece program kapsamındaki Türk markalarının konumlandırılması, konumlarının güçlendirilmesi ",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -9258,7 +9506,8 @@
       "ad": "17-madde-marka-ve-turquality-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-9108afc3",
@@ -9286,7 +9535,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: Çevre Kanunu’nun 29. Maddesi Uyarınca Atık su Arıtma Tesislerinin Teşvik Tedbirlerinden Faydalanmasında Uyulacak Usul Ve Esaslara Dair Yönetmelik Bu teşvik kapsamında atık suların arıtılması amacıyla atık su arıtma tesislerinde kullanılan ve ödemesi yapılan bir önceki yıla ait elektri",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -9362,7 +9611,8 @@
       "ad": "atiksu-aritma-tesisi-enerji-tesviki-yonetmeligi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-91c37357",
@@ -9389,7 +9639,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "İskur Destekleri",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -9413,10 +9663,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/91c37357-a562-44e2-88f2-b17660e48ef3",
+    "online": "https://esube.iskur.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://esube.iskur.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9429,6 +9680,22 @@
      {
       "baslik": "Program açıklaması",
       "metin": "Mesleki Eğitim Kurs Programları: İşbaşı Eğitim Programları: Teşvikler: Kısa Çalışma Ödeneği:"
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "İş arayanlar ve işverenler"
+     },
+     {
+      "baslik": "Desteklenen alanlar ve destek unsurları",
+      "metin": "Mesleki Eğitim Kurs Programları:\n• İşsizlere bir meslek kazandırmak amaçlarıyla iş piyasasının ihtiyaç duyduğu alanlarda düzenlenen mesleki eğitim programlarıdır.\n• İŞKUR’a kayıtlı, en az 16 yaşında, en az ilköğretim mezunu ve kursun niteliğine göre özel şartları sağlayan işsizler katılabilmektedir.\n• Katılımcılara, fiilen katıldıkları günlerde ulaşım, beslenme gibi zaruri ihtiyaçlarını karşılayabilecekleri cep harçlıkları ödemesi yapılabilmektedir, genel sağlık sigortası, iş kazası ve meslek hastalığı sigorta giderleri karşılanmaktadır.\n• Kurslar, günlük 5-8 saat, haftalık en fazla 6 gün 30-45 saat arası, toplamda en fazla 160 gün düzenlenmektedir.\n• İşveren kursiyerlerin en az %60’ını 120 günden az olmamak üzere program süresinin en az 2 katı kadar süreyle istihdam etmeyi taahhüt etmesi gerekmektedir.\n• İşbirliği yöntemi ile özel sektör işyerleri ile düzenlenen mesleki eğitim kurslarında ise ayrıca işverenlerin en az beş sigortalı çalışana sahip olması gerekmektedir.\n• İşverenlerin hâlihazırda çalışanı olan ancak yeterli niteliğe sahip olmayan ve/veya diğer mevzuatlarla belirlenen belgelere sahip olmayan çalışanlarının eğitilmesi ve belge sahibi olması için de işverenlere herhangi bir maliyeti olmadan “Çalışanların Mesleki Eğitimi” adı altında kurslar düzenlenmektedir.\nİmalat sektöründe faaliyet gösteren işyerleri için 31 Aralık 2026 tarihine kadar;\n1. İstihdam Sürecinde Kolaylık\nMesleki eğitim kurslarında kurs süresinin 2 katı olan istihdam yükümlülük oranı 1,5 kata indirildi.\n2. İstihdam Oranında Esneklik\nMesleki eğitim kurslarında istihdam taahhüt oranı %60’dan %50’ye indirildi.\n3. Yeniden Yararlanma Şartlarında Kolaylık\nYeniden mesleki eğitim kursu talebinde bulunan işyerlerinde, en son tamamlanan mesleki eğitim kursunun başladığı dönemdeki sigortalı sayısının azalmaması şartı yeterli hale getirildi.\nİşbaşı Eğitim Programları:\n• İŞKUR’a kayıtlı, en az 16 yaşında işsizler katılabilmektedir.\n• En az 5 çalışanı olan işyerlerinde düzenlenebilmektedir.\n• İşverenin katılımcıların en az %60’ını 60 günden az olmamak üzere program süresinin en az 2 katı kadar süreyle istihdam etmesi gerekmektedir.\n• İşverenler aynı ilde ve aynı vergi numarası altında yer alan işyerlerinde çalıştırdıkları sigortalı sayılarının %30’una kadar katılımcı talep edebilmektedirler.\n• Katılımcılara, meslek çeşidine göre günlük değişen tutarlarda günlük harçlık ödenebilmektedir, genel sağlık sigortası, iş kazası ve meslek hastalığı sigorta primleri karşılanmaktadır. İŞKUR’un yaptığı ödemeler dışında, işveren tarafından yapılan ve aylık brüt asgari ücretin yarısını geçmeyen fiili ödemelerin gelir vergisi kanunu gereğince vergi matrahından indirilmesi imkânı da bulunmaktadır.\n• Türk Meslekler Sözlüğünde meslek ana grubu “Nitelik Gerektirmeyen Meslekler” olarak belirlenen meslekler dışındaki mesleklerde program düzenlenebilecektir.\n• Programlar, günlük 5-8 saat, haftalık en fazla 6 gün / 45 saat olacak şekilde düzenlenir. Bilişim ve imalat sektörlerinde en fazla 6 ay, diğer sektörlerde en fazla 3 ay uygulanmaktadır. Geleceğin meslekleri konularında 9 aya kadar düzenlenebilmektedir.\nTeşvikler:\n• SGK primi işveren payı teşvikleri; Kadın, Genç ve Mesleki Yeterlilik Belgesi Olanların İstihdamı Teşviki, İlave İstihdam Teşviki, İlave İstihdam Ücret Desteği, İşsizlik Ödeneği Alanların İstihdamına Yönelik Teşvik, Asgari Ücret Desteği\nKısa Çalışma Ödeneği:\n• Kriz veya zorlayıcı sebeplerle iş yerinden çalışmanın tamamen veya en az 4 hafta süreyle durdurulması ya da haftalık çalışma süresinin en az 3’te 1 oranında azalması durumunda işçinin ödenemeyen ücretinin İŞKUR tarafından karşılanmasıdır. Kısa çalışma süresi en fazla 3 ay olup, İŞKUR’un çalışana ödediği ücret brüt kazancının %60’ı ile sınırlandırılmıştır. Bu şekilde çalışana ödenen toplam miktar, asgari ücretim 1,5 katını geçemez. Genel sağlık sigortası primleri de karşılanmaktadır."
+     },
+     {
+      "baslik": "Başvuru dönemi",
+      "metin": "Sürekli Aktif"
+     },
+     {
+      "baslik": "Başvuru yeri",
+      "metin": "İŞKUR İl Müdürlükleri, İŞKUR E-Şube"
      }
     ],
     "belgeler": [
@@ -9441,8 +9708,16 @@
       "ad": "genelge-iskur_destekleri.pdf"
      }
     ],
-    "metin_kaynagi": "platform-kaydi"
-   }
+    "metin_kaynagi": "platform-ozet",
+    "ozet": {
+     "kimler": "İş arayanlar ve işverenler",
+     "alanlar": "Mesleki Eğitim Kurs Programları:\n• İşsizlere bir meslek kazandırmak amaçlarıyla iş piyasasının ihtiyaç duyduğu alanlarda düzenlenen mesleki eğitim programlarıdır.\n• İŞKUR’a kayıtlı, en az 16 yaşında, en az ilköğretim mezunu ve kursun niteliğine göre özel şartları sağlayan işsizler katılabilmektedir.\n• Katılımcılara, fiilen katıldıkları günlerde ulaşım, beslenme gibi zaruri ihtiyaçlarını karşılayabilecekleri cep harçlıkları ödemesi yapılabilmektedir, genel sağlık sigortası, iş kazası ve meslek hastalığı sigorta giderleri karşılanmaktadır.\n• Kurslar, günlük 5-8 saat, haftalık en fazla 6 gün 30-45 saat arası, toplamda en fazla 160 gün düzenlenmektedir.\n• İşveren kursiyerlerin en az %60’ını 120 günden az olmamak üzere program süresinin en az 2 katı kadar süreyle istihdam etmeyi taahhüt etmesi gerekmektedir.\n• İşbirliği yöntemi ile özel sektör işyerleri ile düzenlenen mesleki eğitim kurslarında ise ayrıca işverenlerin en az beş sigortalı çalışana sahip olması gerekmektedir.\n• İşverenlerin hâlihazırda çalışanı olan ancak yeterli niteliğe sahip olmayan ve/veya diğer mevzuatlarla belirlenen belgelere sahip olmayan çalışanlarının eğitilmesi ve belge sahibi olması için de işverenlere herhangi bir maliyeti olmadan “Çalışanların Mesleki Eğitimi” adı altında kurslar düzenlenmektedir.\nİmalat sektöründe faaliyet gösteren işyerleri için 31 Aralık 2026 tarihine kadar;\n1. İstihdam Sürecinde Kolaylık\nMesleki eğitim kurslarında kurs süresinin 2 katı olan istihdam yükümlülük oranı 1,5 kata indirildi.\n2. İstihdam Oranında Esneklik\nMesleki eğitim kurslarında istihdam taahhüt oranı %60’dan %50’ye indirildi.\n3. Yeniden Yararlanma Şartlarında Kolaylık\nYeniden mesleki eğitim kursu talebinde bulunan işyerlerinde, en son tamamlanan mesleki eğitim kursunun başladığı dönemdeki sigortalı sayısının azalmaması şartı yeterli hale getirildi.\nİşbaşı Eğitim Programları:\n• İŞKUR’a kayıtlı, en az 16 yaşında işsizler katılabilmektedir.\n• En az 5 çalışanı olan işyerlerinde düzenlenebilmektedir.\n• İşverenin katılımcıların en az %60’ını 60 günden az olmamak üzere program süresinin en az 2 katı kadar süreyle istihdam etmesi gerekmektedir.\n• İşverenler aynı ilde ve aynı vergi numarası altında yer alan işyerlerinde çalıştırdıkları sigortalı sayılarının %30’una kadar katılımcı talep edebilmektedirler.\n• Katılımcılara, meslek çeşidine göre günlük değişen tutarlarda günlük harçlık ödenebilmektedir, genel sağlık sigortası, iş kazası ve meslek hastalığı sigorta primleri karşılanmaktadır. İŞKUR’un yaptığı ödemeler dışında, işveren tarafından yapılan ve aylık brüt asgari ücretin yarısını geçmeyen fiili ödemelerin gelir vergisi kanunu gereğince vergi matrahından indirilmesi imkânı da bulunmaktadır.\n• Türk Meslekler Sözlüğünde meslek ana grubu “Nitelik Gerektirmeyen Meslekler” olarak belirlenen meslekler dışındaki mesleklerde program düzenlenebilecektir.\n• Programlar, günlük 5-8 saat, haftalık en fazla 6 gün / 45 saat olacak şekilde düzenlenir. Bilişim ve imalat sektörlerinde en fazla 6 ay, diğer sektörlerde en fazla 3 ay uygulanmaktadır. Geleceğin meslekleri konularında 9 aya kadar düzenlenebilmektedir.\nTeşvikler:\n• SGK primi işveren payı teşvikleri; Kadın, Genç ve Mesleki Yeterlilik Belgesi Olanların İstihdamı Teşviki, İlave İstihdam Teşviki, İlave İstihdam Ücret Desteği, İşsizlik Ödeneği Alanların İstihdamına Yönelik Teşvik, Asgari Ücret Desteği\nKısa Çalışma Ödeneği:\n• Kriz veya zorlayıcı sebeplerle iş yerinden çalışmanın tamamen veya en az 4 hafta süreyle durdurulması ya da haftalık çalışma süresinin en az 3’te 1 oranında azalması durumunda işçinin ödenemeyen ücretinin İŞKUR tarafından karşılanmasıdır. Kısa çalışma süresi en fazla 3 ay olup, İŞKUR’un çalışana ödediği ücret brüt kazancının %60’ı ile sınırlandırılmıştır. Bu şekilde çalışana ödenen toplam miktar, asgari ücretim 1,5 katını geçemez. Genel sağlık sigortası primleri de karşılanmaktadır.",
+     "donem": "Sürekli Aktif",
+     "yer": "İŞKUR İl Müdürlükleri, İŞKUR E-Şube",
+     "site": "https://esube.iskur.gov.tr/"
+    }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-968b118c",
@@ -9470,7 +9745,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 6331 sayılı İş Sağlığı ve Güvenliği Kanunu’nun 7’nci maddesi, İş Sağlığı ve Güvenliği Hizmetlerinin Desteklenmesi Hakkında Yönetmeliğin 6’ncı maddesi, İş Sağlığı ve Güvenliği Hizmetlerinin Desteklenmesi Hakkında Tebliğ.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -9542,7 +9817,8 @@
       "ad": "sigorta_prim_tesvikleri_sunumu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-9bbb98cc",
@@ -9570,7 +9846,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kredi Türk firmalarının yurt dışına yönelik olarak gerçekleştirecekleri hizmetlerin finansmanına yönelik bir programdır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -9637,7 +9913,8 @@
       "ad": "ozet_doviz_kazandirici_hizmetler_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-9d1a775a",
@@ -9664,7 +9941,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 5510 sayılı Kanun’un 81’inci maddesinin 1’inci fıkrasının (ı) bendi ve geçici 108’inci maddesi - 2008/93 - 2009/139 - 2011/45 - 2020/1 - 2021/26 - 2021/30 - 2025/6 sayılı Genelgeler.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -9765,7 +10042,8 @@
       "ad": "sigorta_prim_tesvikleri_sunumu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-a132ddd4",
@@ -9794,7 +10072,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Şirketlerin, kümelenme anlayışı ile müştereken ihracata yönlendirilmeleri ve düzenli ihracatçı olmaları amacıyla, işbirliği kuruluşlarınca, üyesi şirketlere yönelik olarak yürütülen; amacı, kapsamı, süresi ile bütçesi belirli ihtiyaç analizi, istihdam, eğitim, danışmanlık, tanıtım, yurt dışı pazarla",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -9871,7 +10149,8 @@
       "ad": "19-madde-urge-projesi-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-a1b1d75a",
@@ -9899,7 +10178,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "2016/9495 sayılı \"Yatırımlara Proje Bazlı Devlet Yardımı Verilmesine İlişkin Karar\" tahtında uygulanan Proje Bazlı Teşvik Sistemi, kalkınma planları ve yıllık programlarda öngörülen hedefler doğrultusunda ülkemizin mevcut durumda veya gelecekte ortaya çıkabilecek kritik ihtiyaçlarını karşılayacak, a",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -9979,7 +10258,8 @@
       "ad": "etuyskullanimkilavuzu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-a5569b5f",
@@ -10006,7 +10286,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kredi Türk firmalarının kredi vadesi içinde yapacakları uluslararası kara, hava, deniz taşımacılık hizmetlerine mukabil gerçekleştirmeyi taahhüt ettikleri döviz gelirleri karşılığında sunulmaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -10073,7 +10353,8 @@
       "ad": "ozet_uluslararasi_nakliyat_pazarlama_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-a624034b",
@@ -10102,7 +10383,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Desteğin amacı; şirketler, kurumlar ve işbirliği kuruluşlarının ihracata hazırlanması ve uluslararası pazarlarda rekabet avantajı kazanmaları amacıyla altyapılarının ve kurumsal kapasitelerinin güçlendirilmesi, ürün ve hizmetlerinin yurt dışında tanıtımı, pazarlanması, tutundurulması, markalaşması i",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -10181,7 +10462,8 @@
       "ad": "destekler-sunum.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-aa73efbf",
@@ -10208,7 +10490,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "1702 Patent Lisans Çağrısı ile yükseköğretim kurumları, araştırma altyapıları, kamu kurumları, kamu araştırma merkez ve enstitüleri ve erken aşama teknoloji şirketleri tarafından yürütülen araştırma, geliştirme ve yenilik projeleri sonucunda ortaya çıkan ve patent ile korunan teknolojilerin lisansla",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -10301,7 +10583,8 @@
       "ad": "1702_sss.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-abddf672",
@@ -10328,7 +10611,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "İhraç edilecek malın üretim süreci ya da satış koşulları nedeniyle 12 aydan uzun vadeli finansman ihtiyacı bulunan firmaların yeni pazarlara yeni ürün gibi özellik arz eden ihracat projelerine destek sağlanmaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -10393,7 +10676,8 @@
       "ad": "ozet_ozellikli_ihracat_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-adba4cd2",
@@ -10420,7 +10704,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Belirlenmiş olan tarım havzalarından üretilen ürünlerin miktar bazlı desteklenmesi amaçlanmaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -10491,7 +10775,8 @@
       "ad": "ck-tarim_havzalar_listesi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-b195854f",
@@ -10519,7 +10804,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kredi banka Yönetim Kurulu veya Yönetim Kurulunun kararı çerçevesinde ihdas edilen ilgili kredi komitesi tarafından ABD doları bazında tahsis edimektedir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -10584,7 +10869,8 @@
       "ad": "ozet_dis_ticaret_sirketleri_ihracat_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-b1b3882e",
@@ -10612,7 +10898,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Desteğin amacı; döviz kazandırıcı hizmet ve faaliyetler ile hizmet ihracatının hukuki çerçevesinin oluşturulması, hizmet ihracatımızda sürdürülebilir artışın sağlanması amacıyla ihracata yönelik kurumsal kapasite oluşturulmasına ve kapasitenin güçlendirilmesine, yurt dışı pazarlara erişime, pazarda ",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -10739,7 +11025,8 @@
       "ad": "yonetim-danismanligi-sektorune-sunulan-desteklere-iliskin-ozet-bilgi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-b3c9ded0",
@@ -10767,7 +11054,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Desteğin amacı; döviz kazandırıcı hizmet sektörlerinde faaliyet gösteren ve Türkiye’de yerleşik şirket, kurum ve kuruluşların markalaşmak için gerçekleştirdikleri faaliyetlere ilişkin giderler, Türkiye İhracatçılar Meclisi ve ihracatçı birliklerinin TURQUALITY® Programı kapsamında şirket, kurum ve k",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -10842,7 +11129,8 @@
       "ad": "2564-sayili-karar-ve-karara-iliskin-genelgenin-2024-yili-destek-ust-limitlerixls.xls"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-b6fb2892",
@@ -10869,7 +11157,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Şirketler tarafından gerçekleştirilen pazar araştırma faaliyetine (yeni ihraç pazarları yaratılması ve geleneksel pazarlarda pazar payımızın artırılması için yurt dışı pazarlar hakkında bilgi sağlamak ve potansiyel alıcılarla iş görüşmeleri yapmak amacıyla yurt dışında gerçekleştirilen araştırma sey",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -10945,7 +11233,8 @@
       "ad": "6-madde-yurt-disi-pazar-arastirmasi-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-bac4d7f4",
@@ -10973,7 +11262,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kredi firmaların yurt dışı fuarlara katılımını sağlayarak ürünlerinin tanıtım ve pazarlanmasına katkıda bulunmayı amaçlamaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -11040,7 +11329,8 @@
       "ad": "ozet_yurt_disi_fuar_katilim_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-c10fbf7c",
@@ -11099,7 +11389,8 @@
      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9206/kuresel-rekabetcilik-destek-programi",
      "baslik": "Küresel Rekabetçilik Destek Programı",
      "kontrol": "2026-12-01"
-    }
+    },
+    "site": "https://edevlet.kosgeb.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11123,7 +11414,14 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "• Hızlı büyüyen işletmelerde, orta yüksek ve yüksek teknoloji düzeyinde faaliyet gösteren ve son üç yıl içerisinde her yıl bir önceki yıla göre ihracatını artıran,\n• Hızlı büyüyen işletmelerde, son üç yıl içerisinde her yıl bir önceki yıla göre ihracatını ve Ar-Ge harcamasını artıran,\n• Yüksek teknoloji düzeyinde faaliyet gösteren, orta ölçekli, Teknoloji Odaklı Sanayi Hamlesi Programı kapsamında Sanayi ve Teknoloji Bakanlığı tarafından tebliğ ile belirlenen öncelikli ürünler listesindeki ürünlere ilişkin faaliyet gösteren,\n• Turcorn 100 Programı kapsamına alınan işletmeler.",
+     "alanlar": "Destek programı kapsamında işletmelerin makine-teçhizat, kalıp, yazılım, personel ve hizmet alımı giderleri için finansal kuruluşlardan kullanacakları kredinin faiz/kar payı giderlerine geri ödemesiz destek sağlanır.\n• Proje süresi 24 aydır. Azami kredi vadesi 36 aydır.\n• İşletme başına kredi alt limiti 20.000.000 TL ve işletme başına kredi üst limiti 50.000.000 TL’dir.\n• Faiz/kar payı desteği için destek 20 puandır.",
+     "donem": "Sürekli başvuru yapılabilir.",
+     "yer": "KOSGEB online başvuru",
+     "site": "https://edevlet.kosgeb.gov.tr/"
+    }
    }
   },
   {
@@ -11151,7 +11449,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Destek Kapsamı",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -11230,7 +11528,8 @@
       "ad": "22-ve-23-maddeler-sanal-fuara-katilim-ve-sanal-fuar-organizasyonu-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-c75f8085",
@@ -11257,7 +11556,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-31",
    "ozet": "Enerji Ve Karbon Azaltımı (EKA) Destek Programı",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -11281,10 +11580,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/c75f8085-705d-4440-8267-163497c395ac",
+    "online": "https://evdes.enerji.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://evdes.enerji.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11308,8 +11608,16 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
-   }
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "* Referans dönem için hesaplanan referans karbon yoğunluğu/enerji yoğunluğu/spesifik enerji tüketimini izleme döneminde öngörülen oranda azaltan başvuru sahipleri.",
+     "alanlar": "Başvuru sahiplerinin, Bakanlığın belirlediği kriterler çerçevesinde mevcut duruma göre enerji yoğunluğu, karbon yoğunluğu veya spesifik enerji tüketimi kriterlerinden birini azaltmaları durumunda kriterlerde belirlenen yıla ait enerji giderinin desteklenmesini kapsayan programdır.\n• Enerji yoğunluğunun azaltılması\n• Karbon yoğunluğunun azaltılması\n• Spesifik enerji tüketiminin azaltılması\n• Birden fazla azaltmaya yönelik proje\nDestek tutarı enerji giderlerinin %30'u oranında en fazla 10 Milyon TL'dir. (Yeniden değerleme oranına göre; 2026 yılı için bu tutar 18.061.775 TL'dir.)",
+     "donem": "Başvurular yıl içerisinde sürekli veya dönemsel olarak alınmaktadır.",
+     "yer": "Başvurular, https://evdes.enerji.gov.tr adresi üzerinden alınmaktadır.",
+     "site": "https://evdes.enerji.gov.tr/"
+    }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-ccf28787",
@@ -11336,7 +11644,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-31",
    "ozet": "Teknolojik Ürün Deneyim (TUR) Belgesi Desteği",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -11360,10 +11668,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/ccf28787-ae3a-4f5c-9af4-1daf86ca6589",
+    "online": "https://turbelgesi.sanayi.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "https://turbelgesi.sanayi.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11376,6 +11685,22 @@
      {
       "baslik": "Program açıklaması",
       "metin": "TÜR Belgesi; Teknoloji merkezi işletmelerinde, Ar-Ge merkezlerinde, Teknoloji Geliştirme Bölgelerinde, kamu kurum ve kuruluşları ile kanunla kurulan vakıflar tarafından veya uluslararası fonlarca desteklenen Ar-Ge ve yenilik projelerinde, rekabet öncesi iş birliği projelerinde ve teknogirişim sermaye desteklerinden yararlananlara, yararlandıkları destekler çerçevesinde yürüttükleri proje sonucu ortaya çıkan mal ve hizmetlerin ve bunlar dışında özkaynaklarla geliştirilmiş ve değerlendirilmesi için gerekli usulleri Sanayi ve Teknoloji Bakanlığınca belirlenen ve Türkiye Bilimsel ve Teknolojik Araştırma Kurumu tarafından Ar-Ge projesi neticesinde ortaya çıktığı belgelendirilen ürünlerin piyasaya arz edilmesinden sonra proje sonucu ortaya çıkan hizmetler ile yerli malı belgesine sahip ürünler için Sanayi ve Teknoloji Bakanlığı tarafından Kurumca belirlenen esaslar çerçevesinde düzenlenen ve piyasaya arz tarihinden itibaren beş yıl süreyle kullanılabilecek olan belgelerdir."
+     },
+     {
+      "baslik": "Kimler yararlanabilir?",
+      "metin": "• Teknoloji merkezi işletmeler\n• Ar-Ge merkezleri\n• Kamu kurum ve kuruluşları\n• Kanunla kurulan vakıflar\n• Sanayiciler\n• Girişimciler\n• KOBİ’ler"
+     },
+     {
+      "baslik": "Desteklenen alanlar ve destek unsurları",
+      "metin": "• TÜR Belgesi; Teknoloji merkezi işletmelerinde, Ar-Ge merkezlerinde, Teknoloji Geliştirme Bölgelerinde, kamu kurum ve kuruluşları ile kanunla kurulan vakıflar tarafından veya uluslararası fonlarca desteklenen Ar-Ge ve yenilik projelerinde, rekabet öncesi iş birliği projelerinde ve teknogirişim sermaye desteklerinden yararlananlara, yararlandıkları destekler çerçevesinde yürüttükleri proje sonucu ortaya çıkan mal ve hizmetlerin ve bunlar dışında özkaynaklarla geliştirilmiş ve değerlendirilmesi için gerekli usulleri Sanayi ve Teknoloji Bakanlığınca belirlenen ve Türkiye Bilimsel ve Teknolojik Araştırma Kurumu tarafından Ar-Ge projesi neticesinde ortaya çıktığı belgelendirilen ürünlerin piyasaya arz edilmesinden sonra proje sonucu ortaya çıkan hizmetler ile yerli malı belgesine sahip ürünler için Sanayi ve Teknoloji Bakanlığı tarafından Kurumca belirlenen esaslar çerçevesinde düzenlenen ve piyasaya arz tarihinden itibaren beş yıl süreyle kullanılabilecek olan belgelerdir.\n• Düzenleme kapsamında; Ar-Ge projeleri sonucu ortaya çıkmış olan mal ve hizmetler için Bakanlıkça TÜR Belgesi düzenlenmekte olup, söz konusu mal ve hizmet sahipleri, bu belge ile iş deneyim belgesi olmadan da kamu ihalelerine girebilmektedir."
+     },
+     {
+      "baslik": "Başvuru dönemi",
+      "metin": "Sürekli aktif"
+     },
+     {
+      "baslik": "Başvuru yeri",
+      "metin": "Sanayi ve Teknoloji Bakanlığı; Ar-ge Teşvikleri Genel Müdürlüğü"
      }
     ],
     "belgeler": [
@@ -11392,8 +11717,16 @@
       "ad": "duyuru-teknolojik_urun_deneyim_tur_belgesi_destegi.pdf"
      }
     ],
-    "metin_kaynagi": "platform-kaydi"
-   }
+    "metin_kaynagi": "platform-ozet",
+    "ozet": {
+     "kimler": "• Teknoloji merkezi işletmeler\n• Ar-Ge merkezleri\n• Kamu kurum ve kuruluşları\n• Kanunla kurulan vakıflar\n• Sanayiciler\n• Girişimciler\n• KOBİ’ler",
+     "alanlar": "• TÜR Belgesi; Teknoloji merkezi işletmelerinde, Ar-Ge merkezlerinde, Teknoloji Geliştirme Bölgelerinde, kamu kurum ve kuruluşları ile kanunla kurulan vakıflar tarafından veya uluslararası fonlarca desteklenen Ar-Ge ve yenilik projelerinde, rekabet öncesi iş birliği projelerinde ve teknogirişim sermaye desteklerinden yararlananlara, yararlandıkları destekler çerçevesinde yürüttükleri proje sonucu ortaya çıkan mal ve hizmetlerin ve bunlar dışında özkaynaklarla geliştirilmiş ve değerlendirilmesi için gerekli usulleri Sanayi ve Teknoloji Bakanlığınca belirlenen ve Türkiye Bilimsel ve Teknolojik Araştırma Kurumu tarafından Ar-Ge projesi neticesinde ortaya çıktığı belgelendirilen ürünlerin piyasaya arz edilmesinden sonra proje sonucu ortaya çıkan hizmetler ile yerli malı belgesine sahip ürünler için Sanayi ve Teknoloji Bakanlığı tarafından Kurumca belirlenen esaslar çerçevesinde düzenlenen ve piyasaya arz tarihinden itibaren beş yıl süreyle kullanılabilecek olan belgelerdir.\n• Düzenleme kapsamında; Ar-Ge projeleri sonucu ortaya çıkmış olan mal ve hizmetler için Bakanlıkça TÜR Belgesi düzenlenmekte olup, söz konusu mal ve hizmet sahipleri, bu belge ile iş deneyim belgesi olmadan da kamu ihalelerine girebilmektedir.",
+     "donem": "Sürekli aktif",
+     "yer": "Sanayi ve Teknoloji Bakanlığı; Ar-ge Teşvikleri Genel Müdürlüğü",
+     "site": "https://turbelgesi.sanayi.gov.tr/"
+    }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-ce593411",
@@ -11421,7 +11754,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "1071 programı Araştırma Projeleri Çağrılarının amacı yeni bilgilerin üretilmesi, bilimsel yorumların yapılması veya teknolojik problemlerin çözümlenmesi için sunulan, uluslararası özgünlük içeren ve literatüre katkı sağlayacak araştırma projelerinin desteklenmesidir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -11492,7 +11825,8 @@
       "ad": "1071_web_sayfasi_bilgi_notu-16072020.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-d00a5b2f",
@@ -11519,7 +11853,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 2828 sayılı Kanun’un Ek 1’inci maddesi. 2018/7 sayılı Genelge.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -11595,7 +11929,8 @@
       "ad": "sigorta_prim_tesvikleri_sunumu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-d0597974",
@@ -11624,7 +11959,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kredinin amacı yararlanıcıların ihracatlarını geliştirmeye yardımcı olmak, ihraç edilen mal ve hizmetleri çeşitlendirmek, yeni pazarlar kazandırmak, yurtdışında yapılacak yatırımlar ile ihracata yönelik yatırım malları üretim ve satışını teşvik etmektir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -11706,7 +12041,8 @@
       "ad": "uygulama_esaslari_sevk_oncesi_ihracat_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-d14c839c",
@@ -11733,7 +12069,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kredi Garanti Fonu A.Ş. işletmelerin ihtiyaç duyduğu finansmana belirli şartlar altında kefil olan, ortakları arasında kamu, meslek örgütleri ve özel kurum ve kuruluşların yer aldığı bir fon şirketidir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -11802,7 +12138,8 @@
       "ad": "ozet_kredi_garanti_fonu_urunleri.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-d5b7898e",
@@ -11829,7 +12166,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kredi, ihracatçıların vadeli satış imkanlarının artırılması suretiyle uluslararası rekabet şanslarının genişletilmesi, alacaklarını ticarî ve politik risklerden arındırarak yeni ve hedef pazarlara açılmalarını teşvik etmek amacıyla sunulmaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -11900,7 +12237,8 @@
       "ad": "ozet_sevk_sonrasi_reeskont_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-d929c738",
@@ -11927,7 +12265,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Gemi ve yat sektöründe faaliyet gösteren şirketlerin alacakları tasarım hizmetine ilişkin giderleri, 5973 sayılı İhracat Destekleri Hakkında Kararın 16. maddesine istinaden 5 yıl süresince %50 oranında ve yıllık 3.000.000 TL’ye kadar desteklenir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -12003,7 +12341,8 @@
       "ad": "16-madde-gemi-ve-yat-sektorunde-faaliyet-gosteren-sirketlere-tasarim-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-d9b98dc8",
@@ -12031,7 +12370,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 5225 sayılı Kanun’un 5’inci maddesi, 2010/109 sayılı Genelge.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -12119,7 +12458,8 @@
       "ad": "sigorta_prim_tesvikleri_sunumu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-da11b78f",
@@ -12146,7 +12486,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yurt dışında yerleşik şirketlerin/markaların alımına yönelik mali ve hukuki danışmanlık hizmetlerine ilişkin giderler %50 oranında ve yıllık 3.000.000 TL’ye kadar desteklenir. Yurt dışında yerleşik şirketin ileri teknolojiye sahip ve teknoloji transferi sağlayacak nitelikte olması halinde destek lim",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -12222,7 +12562,8 @@
       "ad": "9-madde-sirket-ve-marka-alim-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-daa0590a",
@@ -12249,7 +12590,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Birime bağlı tanıtım:",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -12325,7 +12666,8 @@
       "ad": "12-madde-tanitim-destegi.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-dc172c71",
@@ -12352,7 +12694,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 2634 Sayılı Turizm Teşvik Kanunu, Destek Alanları ve Yararlanma Şartları:",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -12420,7 +12762,8 @@
       "ad": "turizm_tesvikleri.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-dd76316d",
@@ -12449,7 +12792,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Desteğin amacı, döviz kazandırıcı hizmet sektörleri ile Ar-Ge yoğun, yüksek teknolojili veya katma değeri yüksek mal üretimine yönelik sektörlerin uluslararası rekabet gücünün geliştirilmesi, ihracatının ve hizmet gelirlerinin artırılması için ihtisas serbest bölgesinde faaliyet gösteren kullanıcıla",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -12520,7 +12863,8 @@
       "ad": "ihtisas_serbest_bolgelerinde_saglanacak_destekler_hakkinda_karar.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-dd93b103",
@@ -12548,7 +12892,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Desteğin amacı; ağaçlandırma, rehabilitasyon, erozyon ve sel kontrolü, çığ ve heyelanların önlenmesi, mera ıslahı, ağaç ıslahı, orman ağaç, ağaççık ve florasına ait tohum ve fidan üretimi, fidanlık ve imar-ihya çalışmalarına katkı sağlamaktır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -12632,7 +12976,8 @@
       "ad": "turler_listesi-agaclandirma_destegi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-e033ed4e",
@@ -12691,7 +13036,8 @@
      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi",
      "baslik": "Teknoloji Merkezi Destek Programı",
      "kontrol": "2026-12-01"
-    }
+    },
+    "site": "https://edevlet.kosgeb.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12715,7 +13061,14 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "Üniversite, TGB yönetici şirketi, TTO, OSB yönetimi, kamu kurum/kuruluşları, Türkiye Odalar ve Borsalar Birliği ve birliğe bağlı odalar ve borsalar, Türkiye İhracatçılar Meclisi ve Meclise bağlı ihracatçı birlikleri, araştırma ve geliştirme enstitüleri/merkezleri ile girişimcilik, ar-ge, inovasyon, teknoloji geliştirme, bilimsel araştırma, ticarileşme, iş fikri geliştirme, ekonomik gelişme ve kalkınma vb. alanlar veya TEKMER tema/temaları ile ilgili vakıf, kooperatif, dernek ve birlikler, bireysel katılım yatırımcıları ile firmalar başvuru yapabilir.",
+     "alanlar": "Program kapsamında geri ödemesiz kuruluş, geri ödemesiz performans ve geri ödemeli hızlandırma destekleri verilmektedir.\n• Kuruluş desteğinin üst limiti 19.518.000 TL, performans desteğinin üst limiti 45.542.000 TL ve hızlandırma desteğinin de üst limiti 65.060.000 TL’dir\n• Destekler kapsamında yazılım, personel, eğitim, danışmanlık, organizasyon ve tanıtım giderleri desteklenmektedir.\n• Kuruluş desteğinin süresi 3 yıl, performans desteğinin süresi 7 yıl ve hızlandırma desteğinin süresi 10 yıldır.",
+     "donem": "Program sürekli açık olup, istenildiği zaman başvuru yapılabilmektedir.",
+     "yer": "KOSGEB online başvuru",
+     "site": "https://edevlet.kosgeb.gov.tr/"
+    }
    }
   },
   {
@@ -12744,7 +13097,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-31",
    "ozet": "Yatırım Teşvik Sistemi (9903 Sayılı Karar)",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -12768,10 +13121,11 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://yatirimadestek.gov.tr/program/e1c64f7e-99db-4240-9614-67d8c709c60a",
+    "online": "http://etuys.sanayi.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "site": "http://etuys.sanayi.gov.tr/"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12824,8 +13178,16 @@
       "ad": "tesvik_uygulama_telefon_rehberi.pdf"
      }
     ],
-    "metin_kaynagi": "platform-kaydi"
-   }
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "• Desteklerden yararlanacak yatırımların ek - 3 ’ t e belirtilen yatırım konularına yönelik olması ve bu konular için belirtilen şartları sağlaması gerekir. Türkiye Yüzyılı Kalkınma Hamlesi, Dijital Dönüşüm Programı, Yeşil Dönüşüm Programı ve 9 uncu maddenin birinci fıkrasının ( v ) bendi kapsamında desteklenen yatırımlar için bu şart aranmaz.\n• Asgari sabit yatırım tutarı nın ayrıca belirtilmemiş olduğu hallerde y atırımların destek unsurlarından yararlanabilmesi için asgari sabit yatırım tutarının; 1 inci ve 2 nci bölgelerde 15,1 milyon T L , diğer bölgelerde ise 7,5 milyon TL ol ması gerekir.\n• Finansal kiralama yöntemiyle yapılacak yatırımlarda finansal kiralamaya kon u makine ve teçhizata ait toplam tutarın her bir finansal kiralama şirketi için asgari 3,8 milyon TL olması gerekir.",
+     "alanlar": "• Teşvik sistemi; Türkiye Yüzyılı Kalkınma Hamlesi ve Sektörel Teşvik Sistemi uygulamaları ile bölgesel teşviklerden oluşur.\n• Türkiye Yüzyılı Kalkınma Hamlesi : Teknoloji Hamlesi Programı , Yerel Kalkınma Hamlesi Programı ve Stratejik Hamle Programı olmak üzere 3 program dan oluşur.\n• Sektörel Teşvik Sistemi : Öncelikli Yatırımlar Teşvik Sistemi ve Hedef Yatırımlar Teşvik Sistemi olmak üzere iki teşvik sisteminden oluşur.\n• Teknoloji Hamlesi Programı kapsamında öncelikli ürün l istesindeki ürünlere ya da teknolojilere yönelik yatırımlar desteklenebilir .\n• Yerel Kalkınma Hamlesi Programı kapsamında bölgelerarası gelişmişlik farklarının azaltılması ve bölgelerin rekabet güçlerinin artırılması hedeflenmektedir. Entegre hayvancılık, Entegre gıda işleme yatırımları, Katma değerli imalat yatırımları, gibi illerin potansiyellerine göre seçilecek yatırım konuları desteklenecektir.\n• Stratejik Hamle Programı kapsamında katma değeri yüksek, ülkemizin kritik ihtiyaçlarını karşılayacak, arz güvenliğini sağlayacak, dışa bağımlılığını azaltacak, uluslararası rekabet gücünü artıracak ve araştırma - geliştirme içeriği yüksek imalat sektörü yatırımları ile Dijital Dönüşüm Programı ve Yeşil Dönüşüm Programı kapsamındaki yatırımlar desteklenebilmektedir.\n• Öncelikli Yatırımlar: Yeşil dönüşüm, Dijital dönüşüm, Orta yüksek ve yüksek teknolojili ürün üretimi, Madencilik yatırımları, Lisanssız elektrik üretimi, gibi seçili yatırım konuları desteklenir.\n• Hedef Yatırımlar: İmalat sanayi yatırımları, Hizmet sektörü yatırımları, Seracılık, entegre hayvancılık yatırımları, Enerji ve madencilik yatırım konuları geniş tabanlı olarak desteklenir.",
+     "donem": "Bu Karar kapsamında 31/12/2030 tarihine kadar yapılacak olan teşvik belgesi müracaatları değerlendirilir.",
+     "yer": "Teşvik belgesi, E - TUYS üz erinden elektronik belge olarak düzenlenir ve uygulamalar ile ilgili işlemler elektronik ortamda gerçekleştirilir.",
+     "site": "http://etuys.sanayi.gov.tr/"
+    }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-e2e07cef",
@@ -12853,7 +13215,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Bu çağrı KOBİ’lerin Yeşil Dönüşüm mevzuatlarına uyum kapsamında gereklilikleri karşılamak üzere alacağı teknik yardım hizmetlerini kapsamaktadır. Yeşil teknolojiler konusunda güncel teknolojiler için firmaların teknoloji danışmanlığı, kapasite ya da durum analizi, mevcut problemlerin tespiti ve çözü",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -12967,7 +13329,8 @@
       "ad": "niyet_beyani_formu_231206.docx"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-e3abe6c4",
@@ -12997,7 +13360,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "1. Bu çağrının amacı, TTO’ların asgari düzeyde yukarıda belirtilen kapsamdaki faaliyetleri yürütebilecek yeni TTP’leri istihdam etmeleri veya bünyelerinde çalışmakta olan TTP’lerin sürekliliğini sağlamalarını teşvik etmektir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -13082,7 +13445,8 @@
       "ad": "yonetmelik-teydep.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-e44bcab1",
@@ -13110,7 +13474,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kamu kurumları tarafından tespit edilen sorunların çözümüne ve/veya ihtiyaçlara yönelik olarak ilan edilen çağrılara üniversiteler, kamu Ar-Ge birimleri ve özel kuruluşların bilgi birikimi, yetişmiş insan gücü ve alt yapı imkanları kullanılarak sunulan Ar-Ge nitelikli projeler desteklenmektedir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -13199,7 +13563,8 @@
       "ad": "tubitak-kaynaklarindan-genel-butce-kapsamindaki-kamu-idareleri-ile-ozel-butceli-idarelere-proje-karsiligi-aktarilacak-tut.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-e59440bb",
@@ -13226,7 +13591,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Şirketlerin Türkiye’de üretilen ürünlerin pazarlandığı yurt dışı birimlerinin kira giderleri ile paylaşımlı ofislere ilişkin üyelik giderleri, 5973 sayılı İhracat Destekleri Hakkında Kararın 11.maddesi kapsamında, her bir birim başına yıllık 2.000.000 TL’ye kadar %50 oranında desteklenir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -13302,7 +13667,8 @@
       "ad": "11-madde-birim-kira-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-e9e19357",
@@ -13329,7 +13695,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 5510 sayılı Kanun’un Ek 2’inci maddesi, 2011/54 - 2012/30 - 2012/37 - 2023/23 sayılı Genelgeler.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -13418,7 +13784,8 @@
       "ad": "ozet-3305_sayili_yatirimlarda_devlet_yardimlari_hakkinda_karar_ka.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-ec76bcf6",
@@ -13445,7 +13812,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "İşyeri Yönünden Zorunlu Şartlar:",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -13513,7 +13880,8 @@
       "ad": "sigorta_prim_tesvikleri_sunumu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-ee86a6c3",
@@ -13540,7 +13908,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Desteğin amacı; bitkisel üretimde kimyasal mücadele yerine alternatif mücadele tekniklerinin uygulanmasıyla kimyasal ilaç kullanımının azaltılması, insan sağlığının ve doğal dengenin korunması için biyolojik ve/veya biyoteknik mücadele yapan üreticilere desteklemektir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -13607,7 +13975,8 @@
       "ad": "ck-tarimsal_desteklemeler.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-eeac8332",
@@ -13634,7 +14003,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Program ile Türkiye kaynaklı ulusal ve uluslararası patent başvuru ve tescil sayısının artırılması, gerçek ve tüzel kişilerin patent başvurusu yapmaya teşvik edilmesi ve Türkiye menşeli patent sayısının artırılması hedeflenmektedir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -13716,7 +14085,8 @@
       "ad": "1602-hibe-destek-tutarlari-tablosu.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-ef00dc39",
@@ -13744,7 +14114,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Programın amacı yurt dışında yerleşik markaların satın alınması ve Türkiye’de yerleşik markaların yurt dışında tutundurulması kapsamında yapılacak/yapılmış harcamalara finansman sağlamaktır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -13817,7 +14187,8 @@
       "ad": "ozet_marka_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-efb89ac8",
@@ -13845,7 +14216,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kredi ile gemi inşa/ihraç edecek firmaların gemi inşa aşamasındaki finansman ihtiyaçları karşılanmaktadır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -13909,7 +14280,8 @@
       "ad": "ozet_gemi_insa_ve_ihracati_finansman_programi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-efc2d75d",
@@ -13937,7 +14309,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Kredinin amacı firmaların uluslararası piyasadaki rekabet güçlerini artırarak ihracata hazırlık aşamasındaki finansman ihtiyacını gidermektir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -14007,7 +14379,8 @@
       "ad": "ozet_ihracata_hazirlik_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-f0015114",
@@ -14034,7 +14407,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Program kapsamında ihracata hazırlık amacıyla 5 milyon ABD Dolarına kadar kredi kullandırılabilmektedir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -14099,7 +14472,8 @@
       "ad": "ozet_kobi_ihracata_hazirlik_kredisi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-f209bb25",
@@ -14126,7 +14500,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Desteğin amacı; su ürünleri yetiştiricilik belgesine sahip olan ve ürünlerini Tarım ve Orman Bakanlığı (Bakanlık)’nca onaylı işleme ve değerlendirme tesislerinde dondurulmuş veya soğutulmuş olarak işleyip paketleyerek iç piyasada tüketilmek üzere satan yetiştiricilerin, 1 yıl süreyle desteklenerek s",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -14209,7 +14583,8 @@
       "ad": "teblig-islenmis_su_urunlerinin_desteklenmesi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-f4e77887",
@@ -14236,7 +14611,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: Yurt Dışı Turizm Fuarlarına Katılımın ve Turizm Tanıtma ve Pazarlama Faaliyetlerinin Desteklenmesine İlişkin Tebliğ, Destek Alanları ve Yararlanma Şartları:",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -14301,7 +14676,8 @@
       "ad": "ozet-turizm_tanitma_ve_pazarlama_faaliyetlerinin_desteklenmesi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-f5f1d3a3",
@@ -14328,7 +14704,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-31",
    "ozet": "OSB'lere Uygulanan Teşvik Ve Muafiyetler",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -14379,8 +14755,15 @@
      }
     ],
     "belgeler": [],
-    "metin_kaynagi": "platform-kaydi"
-   }
+    "metin_kaynagi": "platform-kaydi",
+    "ozet": {
+     "kimler": "• T.C. Sanayi ve Teknoloji Bakanlığı tarafından tescil edilen Organize Sanayi Bölgeleri (OSB) tüzel kişilikleri\n• Organize Sanayi Bölgesi Firmaları",
+     "alanlar": "OSB Tüzel Kişiliklerine Uygulanan Teşvikler\n• Kredi ve Kredi Faiz Desteği\n• Emlak Vergisi Muafiyeti\n• Kurumlar Vergisi İstisnası\n• KDV İstisnası\n• Damga Vergisi İstisnası\n• Harç İstisnası\n• Yapı Denetim Kuruluşlarına Ödenecek Hizmet Bedeli İndirimi\n• Parsel Tahsislerinde Bakanlık Desteği ile İndirim Yapma İmkânı\nOSB Firmalarına Uygulanan Teşvikler\n• Parsel Tahsislerinde İndirimli Bedel Uygulaması\n• Arsa ve İşyeri tahsisinde KDV İstisnası\n• Arsa tahsisinde Damga Vergisi İstisnası\n• Arsa tahsisinde Tapu Harcı İstisnası\n• İnşaat ve Yapı Kullanma İzin Harçlarından İstisna\n• Emlak Vergisi İstisnası\n• Yapı Denetim Kuruluşlarına Ödenecek Hizmet Bedeli İndirimi\n• Yatırım Teşvik Belgeli Yatırımlara sağlanan avantajlar",
+     "donem": "Kredi ve Kredi Faiz Desteği için, başvurunun yatırımın başlayacağı yıldan önceki yıl içinde yapılması gerekmektedir.",
+     "yer": "Kredi ve Kredi Faiz Desteği ile OSB'lerde tamamen veya kısmen bedelsiz tahsis uygulamalarında başvuru adresi Sanayi ve Teknoloji Bakanlığı'dır."
+    }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-f774d310",
@@ -14408,7 +14791,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Bakanlık koordinasyonunda işbirliği kuruluşlarınca düzenlenen sanal ticaret heyeti faaliyetlerine ilişkin giderler, 5973 sayılı İhracat Destekleri Hakkında Karar’ın 25. maddesi kapsamında, %50 oranında ve faaliyet başına 1.000.000 TL'ye kadar desteklenir.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -14484,7 +14867,8 @@
       "ad": "25-madde-sanal-ticaret-heyeti-destegi-limiti.jpg"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-f77a0bca",
@@ -14512,7 +14896,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 664 sayılı Atatürk Kültür, Dil ve Tarih Yüksek Kurumu Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararname ile Atatürk Kültür Dil ve Tarih Yüksek Kurumu Bilimsel Araştırma ve Çeviri Projeleri Yönergesi Destek Alanları ve Yararlanma Şartları:",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -14585,7 +14969,8 @@
       "ad": "bilimsel_arastirma_ve_ceviri_projeleri_yonergesi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-f8540d98",
@@ -14612,7 +14997,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Bu programla, üniversite/kamu araştırma merkez ve enstitülerindeki bilgi birikimi ve teknolojinin, Türkiye’de yerleşik ve proje sonuçlarını Türkiye’de uygulamayı taahhüt eden kuruluşların ihtiyaçları doğrultusunda, ürüne ya da sürece dönüştürülerek sanayiye aktarılması yoluyla ticarileştirilmesine k",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -14693,7 +15078,8 @@
       "ad": "sss-1503_proje_pazarlari_destekleme_programi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-fa4ab389",
@@ -14720,7 +15106,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Ufuk2020, 80 Milyar Avro’luk dev finansmanıyla dünyanın en büyük bütçeli araştırma ve inovasyon programıdır. Ufuk2020 kapsamında aşağıdaki sayılan destek mekanizmalarıyla sağlık, enerji, ulaşım, bilgi ve iletişim teknolojileri, ileri imalat teknolojileri, gıda, biyoteknoloji, güvenlik, sosyal biliml",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -14783,7 +15169,8 @@
       "ad": "ozet-ufuk_2020_destek_programlari.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-fc85b4fe",
@@ -14810,7 +15197,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 5/12/1951 tarihli ve 5846 sayılı Fikir ve Sanat Eserleri Kanunu Fikir ve Sanat Eserlerini İçeren Taşıyıcı Materyaller ile Bu Eserlerin Çoğaltılmasına Yarayan Teknik Cihazların Bedellerinden Yapılan Kesintilerin Kullanımına İlişkin Usul ve Esaslar Hakkında Yönetmelik. 5846 Sayılı Kanun",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -14874,7 +15261,8 @@
       "ad": "ozet-fikri_mulkiyet_ve_kultur_endustrilerine_yonelik_destekler.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   },
   {
    "id": "yd-fe5df282",
@@ -14901,7 +15289,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2030-12-30",
    "ozet": "Yasal Dayanak: 1 No’lu Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi’nin 9. Bölüm 277. Maddesi a, b, d ve e bendi ile 285. Maddesi’nin f bendi, 2013 yılından itibaren Resmî Gazete’de yayımlanan yatırım programları, “Kamu Eliyle Yapılan Kültür Yatırımlarına Destek Projesi Hakkında ",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -14965,7 +15353,8 @@
       "ad": "ozet-kultur_merkezleri_yapim_destegi.pdf"
      }
     ]
-   }
+   },
+   "son_basvuru_kaynak": "platform"
   }
  ]
 }

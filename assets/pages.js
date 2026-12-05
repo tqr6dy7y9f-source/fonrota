@@ -64,7 +64,8 @@ function money(x) { return limitMetni(x) ? `<span class="money">${limitMetni(x)}
 const tarihli = x => x.son_basvuru && x.son_basvuru < "2030-01-01";
 const sonTarih = x => tarihli(x) ? x.son_basvuru : "9999";  // sıralama için: yer tutucu (2030) tarihler "sürekli" sayılır
 // Son başvuru tarihi olmayan destekler için tek tip ifade
-function tarihYok(x) { return x.son_basvuru ? "Sürekli başvuru alınıyor" : x.sayfa ? "Başvuru tarihi kurumun duyurusunda" : "Başvuru tarihi belirtilmemiş"; }
+const trTarih = t => new Date(t).toLocaleDateString("tr-TR");
+function tarihYok(x) { return x.son_basvuru ? "Son başvuru: " + trTarih(x.son_basvuru) : x.sayfa ? "Başvuru tarihi kurumun duyurusunda" : "Başvuru tarihi belirtilmemiş"; }
 // Destek türü: düzeltmede özel metin varsa o (ör. "Hibe ve geri ödemeli destek")
 function turMetni(x) { return x.tur_metin || TUR[x.tur] || x.tur; }
 // Özet: programın adını tekrar ediyorsa resmi açıklamadan; yarıda kesilmişse kelime sonunda "…" ile
@@ -100,11 +101,49 @@ function tamCumle(s, n = 260) {
   return out.trim();
 }
 function due(x) { const d = D.daysLeft(x.son_basvuru); return tarihli(x) ? `<span class="due ${d <= 21 ? "soon" : ""}">Son başvuru: ${d <= 0 ? "bugün" : d + " gün kaldı"}</span>` : `<span class="due">${tarihYok(x)}</span>`; }
+/* Geri bildirim: bir destekte yanlış ya da eksik bilgi görülürse bildirilir */
+const gbDugme = x => `<button type="button" class="gb-dug" data-gb="${esc(x.id)}" title="Bu destekte yanlış ya da eksik bir bilgi mi var? Bize bildirin.">💬 Geri bildirim</button>`;
+const GB_KONU = ["Son başvuru tarihi yanlış", "Şartlar ya da tutar yanlış", "Başvuru bağlantısı çalışmıyor", "Program kapanmış", "Başka bir şey"];
+async function geriBildirimAc(id) {
+  const x = await D.byId(id); if (!x) return;
+  let dl = document.getElementById("gb-dlg");
+  if (!dl) { dl = Object.assign(document.createElement("dialog"), { id: "gb-dlg" }); document.body.append(dl);
+    dl.onclick = e => { if (e.target === dl) dl.close(); }; }
+  dl.innerHTML = `<form class="gb-form" method="dialog">
+    <button type="button" class="g-kapat" aria-label="Kapat">×</button>
+    <h2>Geri bildirim</h2>
+    <p class="small muted"><b>${esc(x.ad)}</b> (${esc(x.kurum)}). Bir bilgiyi yanlış ya da eksik yazdıysak bize bildirin, kontrol edip düzeltelim.</p>
+    <fieldset><legend>Sorun ne?</legend>${GB_KONU.map((k, i) => `<label class="check"><input type="radio" name="konu" value="${esc(k)}"${i ? "" : " checked"}> ${esc(k)}</label>`).join("")}</fieldset>
+    <label class="field"><span>Açıklama</span><textarea class="input" name="mesaj" rows="4" required placeholder="Örneğin: Kurumun sitesinde son başvuru tarihi 15 Mart yazıyor."></textarea></label>
+    <label class="field"><span>E-posta (isteğe bağlı, size dönüş yapabilmemiz için)</span><input class="input" type="email" name="eposta" autocomplete="email"></label>
+    <div class="actions"><button type="submit" class="btn seal">Gönder</button><button type="button" class="btn ghost" data-kapat>Vazgeç</button></div>
+    <p class="gb-durum small" role="status"></p></form>`;
+  const f = $("form", dl), durum = $(".gb-durum", dl);
+  $$(".g-kapat,[data-kapat]", dl).forEach(b => b.onclick = () => dl.close());
+  f.onsubmit = async e => {
+    e.preventDefault();
+    const v = { program_id: x.id, program_ad: x.ad, konu: f.konu.value, mesaj: f.mesaj.value.trim(), eposta: f.eposta.value.trim() || null, sayfa: location.href.slice(0, 500) };
+    if (!v.mesaj) { f.mesaj.focus(); return; }
+    const btn = $("[type=submit]", f); btn.disabled = true; btn.textContent = "Gönderiliyor…";
+    let tamam = false;
+    try { const sb = await D.supa(); if (sb) { const { error } = await sb.from("geri_bildirimler").insert(v); tamam = !error; } } catch { tamam = false; }
+    if (tamam) { f.innerHTML = `<button type="button" class="g-kapat" aria-label="Kapat">×</button><h2>Teşekkürler</h2><p>Geri bildiriminiz bize ulaştı. Kontrol edip gerekiyorsa düzelteceğiz.</p><div class="actions"><button type="button" class="btn seal" data-kapat>Kapat</button></div>`;
+      $$(".g-kapat,[data-kapat]", dl).forEach(b => b.onclick = () => dl.close()); return; }
+    // Sunucuya yazılamadıysa e-posta uygulamasıyla gönderilir; "alındı" denmez
+    const ADRES = "destek@fonrota.com";
+    location.href = `mailto:${ADRES}?subject=${encodeURIComponent("Geri bildirim: " + x.ad)}&body=${encodeURIComponent(`Destek: ${x.ad} (${x.kurum})\nKimlik: ${x.id}\nKonu: ${v.konu}\n\n${v.mesaj}`)}`;
+    durum.textContent = `Bildiriminiz e-posta uygulamanızda hazırlandı; göndermeyi unutmayın. Açılmadıysa ${ADRES} adresine yazabilirsiniz.`;
+    btn.disabled = false; btn.textContent = "Gönder";
+  };
+  dl.showModal(); f.mesaj.focus();
+}
+document.addEventListener("click", e => { const b = e.target.closest("[data-gb]"); if (!b) return; e.preventDefault(); e.stopPropagation(); geriBildirimAc(b.dataset.gb); }, true);
+
 function itemRow(x, c) {
   return `<li class="item"><a ${link("destek", "id=" + x.id)}>
     <h3>${esc(x.ad)}</h3><span class="meta">${esc(x.kurum)}, ${D.low(turMetni(x))}</span>
     <span class="ozet">${esc(ozetMetni(x))}</span>
-    <span class="side">${money(x)}${LEVEL_TAG[c.level]}${due(x)}</span></a></li>`;
+    <span class="side">${money(x)}${LEVEL_TAG[c.level]}${due(x)}</span></a>${gbDugme(x)}</li>`;
 }
 function fieldHTML(k, v, opt = {}) {
   const a = ALANLAR[k] || { e: k }; const id = (opt.pre || "f-") + k; const req = (opt.req ? " required" : "") + (a.ac ? ` autocomplete="${a.ac}"` : "");
@@ -600,7 +639,7 @@ function kolonlar(root, goal, groups, butce, acik, kilit = new Set()) {
           <span class="k-ad" aria-hidden="true">${esc(x.ad)}</span><span class="k-tutar" aria-hidden="true">${esc(amount(x, butce))}</span>
           <span class="k-kilit">🔒 Hesap açınca görünür</span></button>` : `<button type="button" class="kart" data-id="${esc(x.id)}" style="border-left-color:${col[c.level]}">
           <span class="k-ad">${esc(x.ad)}</span><span class="k-tutar">${esc(amount(x, butce))}</span>
-          <span class="k-alt">${x.resmi ? "Resmi özet var" : x.sayfa ? "Kurum sayfasından" : ""}${tarihli(x) ? ` · ${D.daysLeft(x.son_basvuru)} gün kaldı` : x.resmi ? " · Sürekli açık" : ""}</span></button>`).join("")}
+          <span class="k-alt">${x.resmi ? "Resmi özet var" : x.sayfa ? "Kurum sayfasından" : ""}${tarihli(x) ? ` · ${D.daysLeft(x.son_basvuru)} gün kaldı` : x.son_basvuru ? ` · Son başvuru ${trTarih(x.son_basvuru)}` : x.resmi ? " · Sürekli açık" : ""}</span></button>`).join("")}
         ${g.items.length > ILK ? `<button type="button" class="k-daha" data-k="${esc(g.k)}">${hepsi ? "Daha az göster" : `+${g.items.length - ILK} tane daha`}</button>` : ""}
       </section>`; }).join("")}</div></div>`;
 }
@@ -735,7 +774,7 @@ async function karsBar() {
     const d = await D.data(); const p = await Store.profile(); const L = k.map(id => d.destekler.find(z => z.id === id)).filter(Boolean);
     const bolum = (x, ad) => x.resmi && (x.resmi.bolumler.find(b => b.baslik.startsWith(ad)) || {}).metin;
     const satir = [["Kurum", x => esc(x.kurum)], ["Tür", x => esc(turMetni(x))], ["Destek oranı", x => esc(x.oran_metin || (x.destek_orani ? "%" + x.destek_orani : "Resmi metne bak")) + (x.geri_odemeli ? " (geri ödemeli)" : "")],
-      ["Son başvuru", x => tarihli(x) ? new Date(x.son_basvuru).toLocaleDateString("tr-TR") : x.resmi ? "Sürekli açık" : "Kurumun sayfasına bak"],
+      ["Son başvuru", x => x.son_basvuru ? trTarih(x.son_basvuru) : x.resmi ? "Sürekli açık" : "Kurumun sayfasına bak"],
       ["Kimler başvurabilir", x => esc(D.kitleMetni(x) || "Genel (şirketler / tüm işletmeler)")],
       ["Ön koşullar", x => D.onKosullar(x).map(id => esc(D.ON_KOSUL[id].ad)).join("<br>") || "—"],
       ["Uygunluğunuz", x => p ? (D.LEVEL_TAG[D.check(x, p).level] || "—") + (sartDurum(x) === "tam" ? "<br><small>Uyduğunuzu belirttiniz</small>" : sartDurum(x) === "hayir" ? "<br><small>Uymadığınızı belirttiniz</small>" : "") : "Uygunluk testini yap"],
@@ -774,7 +813,7 @@ function gerekenlerHTML(x) {
   const bolum = ad => x.resmi && (x.resmi.bolumler.find(b => b.baslik.startsWith(ad)) || {}).metin;
   const sorular = satir.map((r, i) => r.baslik ? `<p class="s-baslik">${esc(r.metin)}</p>` :
     `<fieldset class="soru${r.alt ? " alt" : ""}${r.zorunlu ? " zorunlu" : ""}" aria-labelledby="sq${i}"><p class="s-metin" id="sq${i}">${r.zorunlu ? `<span class="s-zor">Zorunlu şart</span> ` : ""}${D.terim(r.metin)}</p>${[["e", "Evet"], ["h", "Hayır"], ["b", "Emin değilim"]].map(([v, t]) => `<label><input type="radio" name="s${i}" value="${v}"${cev[i] === v ? " checked" : ""}> ${t}</label>`).join("")}</fieldset>`).join("");
-  return `<p class="crumb">${esc(x.kurum)}</p><h2 id="g-baslik">${esc(x.ad)}</h2><div id="g-ilk"></div>
+  return `<p class="crumb">${esc(x.kurum)}</p><div class="baslik-gb"><h2 id="g-baslik">${esc(x.ad)}</h2>${gbDugme(x)}</div><div id="g-ilk"></div>
     <p class="small muted">${x.resmi ? `Sorular Bakanlığın özet bilgi formundaki “Kimler yararlanabilir?” maddelerinden <strong>aynen</strong> alındı.` : `Bu program için Bakanlığın özet formu yok; şartları kurumun sayfasından kontrol edin.`}</p>
     ${satir.length ? `<h3>Hangileri size uyuyor?</h3><p class="small muted">Bu listedeki maddeler çoğunlukla alternatif başvuru sahibi türleridir: <strong>birine uyman yeterli</strong>. “Zorunlu şart” diye işaretli maddeleri ise mutlaka karşılaman gerekir.</p><form id="g-form">${sorular}</form><div id="g-sonuc" aria-live="polite"></div>` : ""}
     <div id="g-hazir"></div>
@@ -943,6 +982,19 @@ P.sonuclar = async () => {
 };
 
 /* ---------- Destek ayrıntısı ---------- */
+/* Destekler Platformu'ndaki "Özet Bilgi": kimler, desteklenen alanlar, dönem, başvuru yeri ve başvuru sitesi */
+function ozetBilgiHTML(x) {
+  const o = x.resmi?.ozet; if (!o) return "";
+  const sat = [["👥 Kimler yararlanabilir?", o.kimler], ["🎯 Desteklenen alanlar", o.alanlar], ["📅 Başvuru dönemi", o.donem], ["📍 Başvuru yeri", o.yer]].filter(r => r[1]);
+  const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } };
+  return `<section class="ozet-bilgi" aria-labelledby="ob-baslik">
+    <h2 id="ob-baslik">Özet bilgi</h2>
+    <dl>${sat.map(([b, m]) => `<div><dt>${b}</dt><dd>${D.terim(tamCumle(m, 420))}</dd></div>`).join("")}</dl>
+    ${o.site ? `<a class="btn seal" href="${esc(o.site)}" target="_blank" rel="noopener">Başvuru sitesine git (${esc(host(o.site))}) ↗</a>` : ""}
+    <p class="small muted">Kaynak: <a href="${esc(x.resmi.sayfa)}" target="_blank" rel="noopener">${esc(x.resmi.kaynak)}</a>, programın özet bilgisi.${x.son_basvuru && !tarihli(x) ? " Son başvuru tarihi de platformda yazdığı gibidir." : ""}</p>
+  </section>`;
+}
+
 /* Nereye, nasıl başvurulur: kurumun kendi program sayfası + başvuru sistemi + resmi özet formu */
 function basvuruKutusu(x) {
   const b = x.basvuru || {}, sis = D.basvuruSistemi(x);
@@ -965,7 +1017,7 @@ function basvuruKutusu(x) {
     ${kisa ? `<blockquote class="bk-yer"><span class="small muted">Resmi metinde “Başvuru yeri”:</span>${D.terim(kisa)}</blockquote>` : ""}
     ${dugmeler.length ? `<div class="actions">${dugmeler.join("")}</div>` : `<p class="small muted">Kurumun bu program için ayrı bir başvuru sayfası bulamadık. Ayrıntılar aşağıdaki resmi özet formunda.</p>`}
     ${ks ? `<p class="small muted bk-kaynak">Bu sayfayı ${esc(x.kurum)} sitesinde programın adıyla birebir eşleştirdik; ${new Date(ks.kontrol).toLocaleDateString("tr-TR")} tarihinde açıldığını kontrol ettik.</p>` : ""}
-    ${platform ? `<p class="small bk-kaynak"><a href="${esc(platform)}" target="_blank" rel="noopener">${x.resmi.metin_kaynagi === "platform-kaydi" ? "Bakanlığın program sayfası" : "Bakanlığın resmi özet bilgi formu"} ↗</a></p>` : ""}
+    ${platform ? `<p class="small bk-kaynak"><a href="${esc(platform)}" target="_blank" rel="noopener">${/^platform-/.test(x.resmi.metin_kaynagi || "") ? "Bakanlığın program sayfası" : "Bakanlığın resmi özet bilgi formu"} ↗</a></p>` : ""}
   </section>`;
 }
 
@@ -978,15 +1030,16 @@ P.destek = async () => {
   $("#detay").innerHTML = `
     <p class="crumb"><a ${link("destekler")}>Tüm destekler</a> / ${esc(x.kurum)}</p>
     <div class="two"><div>
-      <h1 style="font-size:clamp(26px,4vw,38px)">${esc(x.ad)}</h1>
+      <div class="baslik-gb"><h1 style="font-size:clamp(26px,4vw,38px)">${esc(x.ad)}</h1>${gbDugme(x)}</div>
       <p class="muted">${esc(x.kurum)} ${LEVEL_TAG[c.level]}</p>
       <dl class="facts">
         <div><dt>Destek türü</dt><dd>${esc(turMetni(x))}</dd></div>
         <div><dt>Üst limit</dt><dd>${limitMetni(x, true) ? esc(limitMetni(x, true)) : x.resmi ? "Resmi metne bak" : "Projeye göre"}</dd></div>
         <div><dt>Destek oranı</dt><dd>${x.oran_metin || (x.destek_orani ? "%" + x.destek_orani : "Belirtilmemiş")}${x.geri_odemeli ? " (geri ödemeli)" : ""}</dd></div>
-        <div><dt>Son başvuru</dt><dd>${tarihli(x) ? new Date(x.son_basvuru).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" }) : tarihYok(x)}</dd></div>
+        <div><dt>Son başvuru</dt><dd>${x.son_basvuru ? new Date(x.son_basvuru).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" }) : tarihYok(x)}</dd></div>
       </dl>
       ${ozetMetni(x) ? `<p style="font-size:17px">${esc(ozetMetni(x))}</p>` : ""}
+      ${ozetBilgiHTML(x)}
       ${x.resmi ? basvuruKutusu(x) : ""}
       <div id="ilk-adim"></div>
       <div id="hazir-kutu"></div>
@@ -995,10 +1048,10 @@ P.destek = async () => {
         <div data-panel="sade">${kurumSade(x, p)}</div>` : ""}<div data-panel="resmi">
         <p class="small muted">Bu program Bakanlığın Destekler Platformu’nda yok; bilgiler <a href="${esc(x.sayfa.url)}" target="_blank" rel="noopener">${esc(x.sayfa.kaynak)} sayfasından</a> otomatik alındı ve <strong>değiştirilmeden</strong> gösteriliyor. Başvuru tarihleri ve şartlar için kurumun sayfasını mutlaka kontrol edin. Son kontrol: ${new Date(x.sayfa.kontrol).toLocaleDateString("tr-TR")}.</p>
         ${x.sayfa.metin ? `<div class="resmi-metin">${D.terim(x.sayfa.metin)}</div>` : ""}</div></section>` : ""}
-      ${x.resmi ? `<section class="sec resmi" id="resmi-bolum"><h2>${x.resmi.metin_kaynagi === "platform-kaydi" ? "Resmi program bilgisi" : "Resmi özet bilgi formu"}</h2>
+      ${x.resmi ? `<section class="sec resmi" id="resmi-bolum"><h2>${/^platform-/.test(x.resmi.metin_kaynagi || "") ? "Resmi program bilgisi" : "Resmi özet bilgi formu"}</h2>
         ${x.resmi.bolumler.length && sadeHTML(x, p) ? `<div class="seg gorunum" role="tablist" aria-label="Metin görünümü"><button type="button" role="tab" data-gorunum="sade">Sade anlatım</button><button type="button" role="tab" data-gorunum="resmi">Resmi metin (değiştirilmemiş)</button></div>
         <div data-panel="sade">${sadeHTML(x, p)}</div>` : ""}
-        <div data-panel="resmi">${x.resmi.bolumler.length ? `<p class="small muted">Aşağıdaki metin <a href="${esc(x.resmi.sayfa)}" target="_blank" rel="noopener">${esc(x.resmi.kaynak)}</a> ${x.resmi.metin_kaynagi === "platform-kaydi" ? "sayfasındaki program kaydından (bu program için özet bilgi formu yayımlanmıyor)" : "sayfasındaki özet bilgi formundan"} <strong>değiştirilmeden</strong> alınmıştır.${x.resmi.guncelleme ? ` Kaynağın güncellenme tarihi: ${new Date(x.resmi.guncelleme).toLocaleDateString("tr-TR")}.` : ""} Son kontrol: ${new Date(x.resmi.kontrol).toLocaleDateString("tr-TR")}.</p>`
+        <div data-panel="resmi">${x.resmi.bolumler.length ? `<p class="small muted">Aşağıdaki metin <a href="${esc(x.resmi.sayfa)}" target="_blank" rel="noopener">${esc(x.resmi.kaynak)}</a> ${x.resmi.metin_kaynagi === "platform-kaydi" ? "sayfasındaki program kaydından (bu program için özet bilgi formu yayımlanmıyor)" : x.resmi.metin_kaynagi === "platform-ozet" ? "sayfasındaki program kaydından ve özet bilgisinden" : "sayfasındaki özet bilgi formundan"} <strong>değiştirilmeden</strong> alınmıştır.${x.resmi.guncelleme ? ` Kaynağın güncellenme tarihi: ${new Date(x.resmi.guncelleme).toLocaleDateString("tr-TR")}.` : ""} Son kontrol: ${new Date(x.resmi.kontrol).toLocaleDateString("tr-TR")}.</p>`
           + x.resmi.bolumler.map(b => `<h3>${esc(b.baslik)}</h3><div class="resmi-metin">${D.terim(b.metin)}</div>`).join("")
           : x.dogrulama ? `<p class="small muted"><a href="${esc(x.resmi.sayfa)}" target="_blank" rel="noopener">${esc(x.resmi.kaynak)}</a> bu program için özet bilgi formu yayımlamıyor. Kapsam aşağıda resmi belgeden (<a href="${esc(x.dogrulama.url)}" target="_blank" rel="noopener">${esc(x.dogrulama.belge)}</a>) <strong>değiştirilmeden</strong> alınmıştır. Son kontrol: ${new Date(x.dogrulama.kontrol).toLocaleDateString("tr-TR")}.</p>`
             + x.dogrulama.bolumler.map(b => `<h3>${esc(b.baslik)}</h3><div class="resmi-metin">${D.terim(b.metin)}</div>`).join("")

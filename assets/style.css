@@ -679,3 +679,27 @@ select::-ms-expand{display:none}
 .player .kv-rozet{margin-left:auto;background:#DCEFE5;color:#1f5a40;font-weight:700;border-radius:99px;padding:.3cqw 1.2cqw;opacity:0;transition:opacity .35s}
 .player .kv-rozet.on{opacity:1}
 .player .kv-rozet+.kv-simge{margin-left:0}
+
+/* Özet bilgi kutusu (Destekler Platformu'ndaki özet) */
+.ozet-bilgi{margin:20px 0;border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--surface)}
+.ozet-bilgi h2{margin:0 0 10px;font-size:20px}
+.ozet-bilgi dl{margin:0 0 14px;display:grid;gap:12px}
+.ozet-bilgi dt{font-weight:700;font-size:14px;margin-bottom:2px}
+.ozet-bilgi dd{margin:0;line-height:1.5}
+.ozet-bilgi .btn{margin-bottom:6px}
+/* Geri bildirim düğmesi ve penceresi */
+.gb-dug{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:5px 11px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
+.gb-dug:hover{border-color:var(--seal)}
+.list .item{position:relative}
+.list .item>.gb-dug{position:absolute;right:12px;bottom:10px;font-size:12px;padding:3px 9px;opacity:.85}
+.baslik-gb{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.baslik-gb h1{flex:1 1 320px;min-width:0;margin-bottom:0}
+.baslik-gb .gb-dug{margin-top:8px}
+#gb-dlg{border:none;border-radius:16px;padding:0;width:min(520px,94vw);max-height:90vh;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+#gb-dlg::backdrop{background:rgba(10,20,25,.55)}
+.gb-form{padding:20px;overflow:auto;max-height:90vh}
+.gb-form h2{margin:0 0 6px}
+.gb-form fieldset{border:none;padding:0;margin:12px 0;display:grid;gap:6px}
+.gb-form legend{font-weight:700;margin-bottom:6px}
+.gb-form .field{margin-top:10px}
+.gb-durum{margin-top:8px;color:var(--seal-ink,inherit)}

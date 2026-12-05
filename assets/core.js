@@ -905,6 +905,8 @@ function basvuruSistemi(x) {
   else if (/TEDA/.test(x.ad)) s = PORTAL.teda;
   else if (/e-Devlet üzerinden/i.test(yer)) s = PORTAL.edevlet;
   if (s) return { ...s, kaynak: "sistem" };
+  // Destekler Platformu'nun özet bilgisinde yazan başvuru sitesi
+  if (x.basvuru?.site) return { ad: "Başvuru sitesi", url: x.basvuru.site, giris: "", kaynak: "platform" };
   // Başvuru yeri metnindeki bağlantı (genelge/PDF değil)
   const l = (yer.match(/https?:\/\/[^\s,;)]+|www\.[^\s,;)]+/g) || []).map(u => u.replace(/[.]+$/, "")).find(u => !/\.(pdf|docx?)$/i.test(u));
   if (l) return { ad: "Kurumun başvuru sayfası", url: /^http/.test(l) ? l : "https://" + l, giris: "", kaynak: "metin" };
@@ -954,5 +956,5 @@ async function naceAra(q, n = 8) {
   return r.filter(o => o.p >= en * .55).slice(0, n).map(o => o.x);
 }
 
-window.DB = { belgeDoldur, formlar, C, BUNDLE, $, $$, esc, low, tl, short, num, sfx, toast, today, ILLER, OLCEK, SEKTOR, AMAC, TUR, SIRKET, ALANLAR, params, href, link, go, data, byId, LS, Store, classify, check, LEVEL_TAG, daysLeft, ruleAnalyze, aiAvailable, ai, saveFile, fillForm, infoPdf, writePdf, pdfLibs, fonts, plan, chartSVG, ozChart, checkNew, enablePush, asset, lang, setLang, kitleUyar, kitleMetni, ON_KOSUL, onKosullar, TEMEL_BELGE, istenenBelgeler, yonetici, basvuruSistemi, naceAra, naceVeri, SOZLUK, terim, icsDosya, indir, siteUrl, profilDoluluk };
+window.DB = { supa, belgeDoldur, formlar, C, BUNDLE, $, $$, esc, low, tl, short, num, sfx, toast, today, ILLER, OLCEK, SEKTOR, AMAC, TUR, SIRKET, ALANLAR, params, href, link, go, data, byId, LS, Store, classify, check, LEVEL_TAG, daysLeft, ruleAnalyze, aiAvailable, ai, saveFile, fillForm, infoPdf, writePdf, pdfLibs, fonts, plan, chartSVG, ozChart, checkNew, enablePush, asset, lang, setLang, kitleUyar, kitleMetni, ON_KOSUL, onKosullar, TEMEL_BELGE, istenenBelgeler, yonetici, basvuruSistemi, naceAra, naceVeri, SOZLUK, terim, icsDosya, indir, siteUrl, profilDoluluk };
 })();

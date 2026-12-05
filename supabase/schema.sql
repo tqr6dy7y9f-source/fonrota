@@ -65,3 +65,18 @@ create trigger kullanici_olusunca after insert on auth.users
 -- Tüm kayıtlı hesapları görmek için (SQL Editor'de):
 --   select email, ad, data->>'firmaUnvani' as firma, data->>'telefon' as telefon, created_at
 --   from profiles order by created_at desc;
+
+-- Geri bildirimler: ziyaretçiler bir destekteki yanlış/eksik bilgiyi bildirir. Herkes ekleyebilir, kimse okuyamaz
+-- (okumak için Supabase > Table Editor > geri_bildirimler).
+create table if not exists geri_bildirimler (
+  id bigint generated always as identity primary key,
+  program_id text not null,
+  program_ad text,
+  konu text,
+  mesaj text not null check (char_length(mesaj) between 1 and 4000),
+  eposta text,
+  sayfa text,
+  created_at timestamptz not null default now()
+);
+alter table geri_bildirimler enable row level security;
+create policy "herkes geri bildirim gönderebilir" on geri_bildirimler for insert to anon, authenticated with check (true);
