@@ -362,7 +362,7 @@ main[data-page="iletisim"] .iletisim{margin-top:40px}
 .serit-ray>.vkart{transition:width .45s cubic-bezier(.2,.7,.2,1),height .45s cubic-bezier(.2,.7,.2,1),opacity .35s,box-shadow .35s,--z .45s cubic-bezier(.2,.7,.2,1)}
 .serit.adimli .serit-ray>.vkart:not(.aktif){opacity:.6}
 .serit-ray>.vkart.aktif{box-shadow:0 18px 34px -14px rgba(18,52,59,.7);z-index:3}
-@media (min-width:821px){.serit-ray>.vkart.aktif{--z:.62}}
+@media (min-width:821px){.serit-ray>.vkart.aktif{--z:.74}.serit .serit-ray{min-height:336px}}
 /* Ana sayfa: eklenti tanıtımı ve dikkat çekici eklenti düğmesi */
 .hero2 .lead-eklenti{max-width:620px;margin:6px auto 22px;font-size:15px;line-height:1.55;color:var(--muted)}
 .hero2 .lead-eklenti b{color:var(--ink)}
@@ -402,3 +402,33 @@ main[data-page="iletisim"] .iletisim{margin-top:40px}
 .a3-kart.hayir em{background:#F2DEDE;color:#8F3A3A}
 @media (max-width:820px){.vkart-a1,.vkart-a2,.vkart-a3{display:flex}}
 @media (max-width:560px){.serit-ray>.vkart-a1,.serit-ray>.vkart-a2,.serit-ray>.vkart-a3{display:none!important}}
+
+/* Başvuru formu kartında FonRota düğmesi, alanlar birden dolar */
+.vkart-pdf .pdf-sayfa{font-size:14px}
+.vkart-pdf .pdf-bas{font-size:13px}
+.vkart-pdf .pdf-alan{grid-template-columns:92px minmax(0,1fr)}
+.vkart-pdf .pdf-alan span{font-size:12.5px}
+.vkart-pdf.doldu .pdf-alan i{background:#F4E7CF;transition:background .3s}
+.vkart-pdf.bitti .pdf-alan i{background:transparent}
+.fr-dug{display:flex;justify-content:flex-end;margin:8px 0 4px}
+.fr-dug span{background:#B9832A;color:#1b1305;font-weight:700;font-size:13px;border-radius:9px;padding:7px 12px;box-shadow:0 6px 14px -6px rgba(0,0,0,.35);transition:transform .15s}
+.vkart-pdf.bas .fr-dug span{transform:scale(.9)}
+.vkart-pdf.doldu .fr-dug span{background:#2F7D5B;color:#fff}
+/* Word formu kartı */
+.vkart-word{background:linear-gradient(160deg,#1F4E8C,#12343B)}
+.w-birak{margin-top:14px;border:2px dashed rgba(255,255,255,.5);border-radius:12px;padding:16px 12px;text-align:center;display:grid;gap:8px;transition:opacity .35s,max-height .4s;max-height:120px;overflow:hidden}
+.w-birak em{font-style:normal;font-size:13px;opacity:.8}
+.w-dosya{justify-self:center;background:#fff;color:#1F4E8C;font-weight:700;font-size:14px;border-radius:9px;padding:7px 12px;transform:translateY(-34px);opacity:0;transition:transform .6s cubic-bezier(.2,.7,.2,1),opacity .3s}
+.vkart-word.dus .w-dosya{transform:none;opacity:1}
+.vkart-word.acik .w-birak{opacity:0;max-height:0;padding:0;border-width:0;margin-top:0}
+.w-belge{margin-top:12px;background:#fff;color:#12343B;border-radius:8px;padding:14px;font-family:Calibri,Figtree,sans-serif;font-size:14px;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s;box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.vkart-word.acik .w-belge{opacity:1;transform:none}
+.w-bas{display:block;text-align:center;font-size:13px;letter-spacing:.06em;margin-bottom:8px}
+.w-satir{display:grid;grid-template-columns:104px minmax(0,1fr);gap:8px;padding:6px 0;border-bottom:1px solid #D3DCD8}
+.w-satir span{color:#5B7068;font-size:12.5px}
+.w-satir i{font-style:normal;font-weight:600;min-height:18px;white-space:nowrap;overflow:hidden}
+.vkart-word.doldu .w-satir i{background:#DDE8F6}
+.vkart-word.bitti .w-satir i{background:transparent;transition:background .6s}
+.w-tamam{margin-top:12px;text-align:center;background:#DCEFE5;color:#1f5a40;font-weight:700;font-size:13px;border-radius:999px;padding:7px 12px;opacity:0;transition:opacity .35s}
+.vkart-word.bitti .w-tamam{opacity:1}
+@media (max-width:560px){.serit-ray>.vkart-word{display:none!important}}

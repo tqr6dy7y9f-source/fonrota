@@ -17,8 +17,8 @@
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612051338">
-<link rel="stylesheet" href="assets/ana.css?v=202612051338">
+<link rel="stylesheet" href="assets/style.css?v=202612051346">
+<link rel="stylesheet" href="assets/ana.css?v=202612051346">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -31,7 +31,7 @@
         <div class="vkart-ic">
           <div class="vk-et"><b>1</b> İşiniz ve hedefiniz</div>
           <div class="a1-yazi" data-v="Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz."></div>
-          <div class="vk-et kucuk">Yapay zekâ çıkardı</div>
+          <div class="vk-et kucuk">Analiz edildi</div>
           <div class="a1-cipler"><i>Mobilya imalatı</i><i>Makine alımı</i><i>İhracat</i><i>Samsun</i></div>
         </div>
       </div>
@@ -64,8 +64,23 @@
             <div class="pdf-alan"><span>Çalışan sayısı</span><i data-v="12"></i></div>
             <div class="pdf-alan"><span>İşletme ölçeği</span><i data-v="Küçük işletme"></i></div>
             <div class="pdf-alan"><span>Proje adı</span><i data-v="CNC ile verimli mobilya üretimi"></i></div>
+            <div class="fr-dug"><span>🧩 FonRota ile doldur</span></div>
           </div>
           <div class="pdf-tamam">✓ 5 alan dolduruldu</div>
+        </div>
+      </div>
+      <div class="vkart vkart-word" aria-hidden="true">
+        <div class="vkart-ic">
+          <div class="vk-et"><b>5</b> Word formu da dolsun</div>
+          <div class="w-birak"><span class="w-dosya">📝 basvuru-formu.docx</span><em>Word formunu buraya bırakın</em></div>
+          <div class="w-belge">
+            <b class="w-bas">BAŞVURU FORMU</b>
+            <div class="w-satir"><span>Başvuru sahibi</span><i data-v="Örnek Mobilya Ltd. Şti."></i></div>
+            <div class="w-satir"><span>Vergi kimlik no</span><i data-v="1234567890"></i></div>
+            <div class="w-satir"><span>Adres / İl</span><i data-v="Samsun"></i></div>
+            <div class="w-satir"><span>Yetkili</span><i data-v="Ayşe Yılmaz"></i></div>
+          </div>
+          <div class="w-tamam">✓ Word formu dolduruldu · indir</div>
         </div>
       </div>
       </div>
@@ -100,7 +115,7 @@
         <div class="yol-gorsel demo d-anlat" aria-hidden="true">
           <div class="d-baslik">İşiniz ve hedefiniz</div>
           <div class="d-yazi"><span class="d-imlec">Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.</span></div>
-          <div class="d-baslik">Yapay zekâ çıkardı</div>
+          <div class="d-baslik">Analiz edildi</div>
           <div class="mk-cipler d-cip"><i>Mobilya imalatı</i><i>Makine alımı</i><i>İhracat</i><i>Samsun</i></div>
         </div>
       </div>
@@ -214,10 +229,10 @@
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612051338"></script>
-<script src="assets/prompts.js?v=202612051338"></script>
-<script src="assets/core.js?v=202612051338"></script>
-<script src="assets/pages.js?v=202612051338"></script>
+<script src="config.js?v=202612051346"></script>
+<script src="assets/prompts.js?v=202612051346"></script>
+<script src="assets/core.js?v=202612051346"></script>
+<script src="assets/pages.js?v=202612051346"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -228,6 +243,7 @@
   var a2=$1(".vkart-a2"),a2Cal=$1(".a2-cal");
   var a3=$1(".vkart-a3"),a3Say=$1(".a3-say"),a3K=$a(".a3-kart");
   var pdf=$1(".vkart-pdf"),alanlar=$a(".pdf-alan i");
+  var wk=$1(".vkart-word"),wAl=$a(".w-satir i");
   function yaz(i,v){i.textContent=v}
   async function harf(i,v,ms){i.classList.add("yaziyor");for(var n=1;n<=v.length;n++){yaz(i,v.slice(0,n));await bekle(ms);}i.classList.remove("yaziyor");}
   /* Bitmiş hal: kart oynamazken böyle durur */
@@ -235,24 +251,32 @@
   function a2Son(){yaz(a2Cal,a2Cal.dataset.v);a2.classList.add("bitti")}
   function a3Son(){a3Say.textContent="13";a3K.forEach(function(k){k.classList.add("on")})}
   function pdfSon(){alanlar.forEach(function(i){yaz(i,i.dataset.v)});pdf.classList.add("gir","bitti")}
-  a1Son();a2Son();a3Son();pdfSon();
-  async function a1Oyna(){yaz(a1Y,"");a1C.forEach(function(c){c.classList.remove("on")});await bekle(500);
-    await harf(a1Y,a1Y.dataset.v,32);await bekle(400);
-    for(var k=0;k<a1C.length;k++){a1C[k].classList.add("on");await bekle(450);}
-    await bekle(2200);}
-  async function a2Oyna(){a2.classList.remove("bitti");yaz(a2Cal,"");await bekle(600);
-    await harf(a2Cal,a2Cal.dataset.v,250);await bekle(500);a2.classList.add("bitti");await bekle(2600);}
+  function wSon(){wAl.forEach(function(i){yaz(i,i.dataset.v)});wk.classList.add("acik","bitti")}
+  a1Son();a2Son();a3Son();pdfSon();wSon();
+  async function a1Oyna(){yaz(a1Y,"");a1C.forEach(function(c){c.classList.remove("on")});await bekle(350);
+    await harf(a1Y,a1Y.dataset.v,20);await bekle(250);
+    for(var k=0;k<a1C.length;k++){a1C[k].classList.add("on");await bekle(280);}
+    await bekle(1500);}
+  async function a2Oyna(){a2.classList.remove("bitti");yaz(a2Cal,"");await bekle(400);
+    await harf(a2Cal,a2Cal.dataset.v,150);await bekle(300);a2.classList.add("bitti");await bekle(1800);}
   async function a3Oyna(){a3K.forEach(function(k){k.classList.remove("on")});
-    for(var n=0;n<=13;n++){a3Say.textContent=n;await bekle(70);}
-    await bekle(300);for(var k=0;k<a3K.length;k++){a3K[k].classList.add("on");await bekle(700);}
-    await bekle(2200);}
-  async function pdfOyna(){pdf.classList.remove("gir","bitti");alanlar.forEach(function(i){yaz(i,"")});
-    await bekle(500);pdf.classList.add("gir");await bekle(800);
-    for(var k=0;k<alanlar.length;k++){await harf(alanlar[k],alanlar[k].dataset.v,40);await bekle(120);}
-    pdf.classList.add("bitti");await bekle(2200);}
+    for(var n=0;n<=13;n++){a3Say.textContent=n;await bekle(45);}
+    await bekle(200);for(var k=0;k<a3K.length;k++){a3K[k].classList.add("on");await bekle(450);}
+    await bekle(1600);}
+  /* Başvuru formu: boş form gelir, FonRota düğmesine basılır, bütün alanlar birden dolar */
+  async function pdfOyna(){pdf.classList.remove("gir","bitti","bas","doldu");alanlar.forEach(function(i){yaz(i,"")});
+    await bekle(350);pdf.classList.add("gir");await bekle(900);
+    pdf.classList.add("bas");await bekle(300);pdf.classList.remove("bas");
+    alanlar.forEach(function(i){yaz(i,i.dataset.v)});pdf.classList.add("doldu");await bekle(500);
+    pdf.classList.add("bitti");await bekle(1700);}
+  /* Word formu: dosya bırakılır, belge açılır, alanlar birden dolar */
+  async function wOyna(){wk.classList.remove("acik","bitti","dus","doldu");wAl.forEach(function(i){yaz(i,"")});
+    await bekle(350);wk.classList.add("dus");await bekle(900);wk.classList.add("acik");await bekle(600);
+    wAl.forEach(function(i){yaz(i,i.dataset.v)});wk.classList.add("doldu");await bekle(500);
+    wk.classList.add("bitti");await bekle(1700);}
   /* Adım adım tanıtım: kartlar "Nasıl çalışır?" bölümündeki 4 adımla aynıdır ve soldan sağa sırayla kendiliğinden oynar;
      oynayan kart büyür, diğerleri soluklaşır. Fareyle üstüne gelmek ya da tıklamak oynatmaz. */
-  var SIRA=[[a1,a1Oyna,a1Son],[a2,a2Oyna,a2Son],[a3,a3Oyna,a3Son],[pdf,pdfOyna,pdfSon]];
+  var SIRA=[[a1,a1Oyna,a1Son],[a2,a2Oyna,a2Son],[a3,a3Oyna,a3Son],[pdf,pdfOyna,pdfSon],[wk,wOyna,wSon]];
   var ray=$1(".serit-ray"),ana=$1(".vkart-ana"),x=0,hedef=0,dar=matchMedia("(max-width:820px)"),aktifEl=null,gorunur=true;
   function sinir(){return ray.scrollWidth-serit.clientWidth}
   function merkezle(el){var m=sinir();if(m<=0)return -m/2;var orta=el.offsetLeft+el.offsetWidth/2-serit.clientWidth/2;return -Math.max(0,Math.min(m,orta));}
@@ -272,7 +296,7 @@
       hedef=merkezle(aktifEl);setTimeout(function(){hedef=merkezle(aktifEl)},450);
       await c[1]();
       i=(i+1)%SIRA.length;
-      await bekle(500);
+      await bekle(250);
     }
   })();
 })();
