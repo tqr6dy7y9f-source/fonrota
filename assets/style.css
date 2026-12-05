@@ -717,3 +717,8 @@ select::-ms-expand{display:none}
 .eksik-kutu div{display:grid;gap:4px;flex:1 1 320px;min-width:0}
 .eksik-kutu b{font-size:16px}
 .eksik-kutu span{color:var(--muted);font-size:14.5px}
+
+/* Profil: başvuru formlarında sık istenen ek bilgiler */
+.profil-ek-baslik{margin:30px 0 4px;font-size:20px}
+.profil-uzun{margin-top:4px}
+.profil-uzun textarea{min-height:90px}

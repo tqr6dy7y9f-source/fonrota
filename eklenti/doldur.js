@@ -9,6 +9,11 @@
   // Profil alanı -> etiket kalıpları (sade yazımla). Sıra önemli: özel olan önce.
   const ALAN = [
     ["vergiBirlikte", [/vergi daire(si)? ?(ve|\/)? ?(no|numara)/]],  // "Vergi dairesi/numarası" tek alanda
+    ["sicilNo", [/ticaret sicil/, /sicil (no|numara)/]],
+    ["kep", [/\bkep\b/, /kayitli elektronik posta/]],
+    ["bilanco", [/bilanco/, /aktif toplam/]],
+    ["oncekiDestekler", [/(daha once|onceden|gecmiste)[a-z ]*(destek|hibe|yardim)/, /(yararlanilan|alinan|aldiginiz) (destek|hibe|devlet yardim)/]],
+    ["yetkiliUnvan", [/(yetkili|imza sahibi|temsilci|yonetici)[a-z]*( [a-z]+)? (unvan|gorev)/]],
     ["vkn", [/vergi kimlik/, /vergi (no|numara)/, /\bvkn\b/, /\btckn? ?\/? ?vkn\b/]],
     ["vergiDairesi", [/vergi daire/]],
     ["ihracat", [/ihracat yap(mis|iyor|ti|ma)/, /yurt ?disina (ihracat|satis)/]],
@@ -51,7 +56,7 @@
     return p.filter(Boolean).map(sade).filter(Boolean);
   }
   function alanBul(el) {
-    if (el.type === "email") return "eposta";
+    if (el.type === "email") return etiket(el).some(t => /\bkep\b|kayitli elektronik/.test(t)) ? "kep" : "eposta";
     if (el.type === "tel") return "telefon";
     const ad = etiket(el); if (!ad.length || ad.some(t => ATLA.test(t))) return null;
     for (const [k, kal] of ALAN) if (ad.some(t => kal.some(r => r.test(t)))) return k;

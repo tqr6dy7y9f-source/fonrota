@@ -36,6 +36,13 @@ const ALANLAR = {
   eposta: { e: "E-posta", k: true, t: "email", ac: "email" },
   il: { e: "İl", k: true, sec: ILLER, ac: "address-level1" },
   adres: { e: "Adres", k: true, ac: "street-address", nerede: "Vergi levhandaki iş yeri adresi. Başvurularda genellikle bu adres istenir." },
+  // Başvuru formlarında sık istenen ek bilgiler (VAP, TÜBİTAK, Ticaret Bakanlığı, kalkınma ajansı formlarından)
+  yetkiliUnvan: { e: "Yetkilinin unvanı / görevi", k: true, ph: "ör. Şirket müdürü", ac: "organization-title", nerede: "İmza sirkülerinde yetkilinin adının yanında yazar (ör. Şirket Müdürü, Yönetim Kurulu Başkanı)." },
+  sicilNo: { e: "Ticaret sicil no", k: true, nerede: "Ticaret sicil gazetesinde ve oda kayıt belgenizde yazar. MERSİS’te (mersis.gtb.gov.tr) de görebilirsiniz." },
+  kep: { e: "KEP adresi", k: true, ph: "ör. ornekmobilya@hs01.kep.tr", nerede: "Kayıtlı Elektronik Posta adresiniz. KEP hizmeti aldığınız firmanın (PTT, TÜRKKEP vb.) sözleşmesinde yazar." },
+  bilanco: { e: "Mali bilanço toplamı (TL)", k: true, t: "number", nerede: "Son kapanan yılın bilançosundaki aktif (varlıklar) toplamı. Muhasebecinizden alabilirsiniz. KOBİ beyanında ciroyla birlikte istenir." },
+  isletmeTuru: { e: "İşletme türü (KOBİ beyanı)", k: true, sec: ["Bağımsız işletme", "Ortak işletme", "Bağlı işletme"], nerede: "Başka bir şirkette %25 ile %50 arası payınız varsa ya da başka bir şirket sizde bu kadar paya sahipse ortak işletme, %50’den fazlaysa bağlı işletmesiniz; hiçbiri değilse bağımsız işletme." },
+  oncekiDestekler: { e: "Daha önce alınan destekler", uzun: true, ph: "ör. KOSGEB Girişimci Destek Programı, 2023, 150.000 TL", nerede: "Son yıllarda aldığınız hibe, kredi ve teşvikleri programın adı, yılı ve tutarıyla yazın. Birçok formda istenir; aynı harcamaya iki kez destek verilmez." },
   projeAdi: { e: "Proje adı" },
   projeOzeti: { e: "Proje özeti", uzun: true },
   projeSuresi: { e: "Proje süresi (ay)", t: "number" },

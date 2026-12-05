@@ -1457,6 +1457,9 @@ P.hesap = async () => {
     const alan = ["firmaUnvani", "vkn", "vergiDairesi", "sirketTuru", "kurulusYili", "naceKodu", "calisan", "ciro", "yetkili", "telefon", "eposta", "il", "adres"];
     const dl = D.profilDoluluk(p);
     tab.innerHTML = `<form id="pf" class="narrow"><div class="doluluk"><div class="dol-bar"><i style="width:${dl.yuzde}%"></i></div><span>Profiliniz %${dl.yuzde} dolu.${dl.eksik.length ? ` Eksik: ${esc(dl.eksik.join(", "))}. Eksik alanlar başvuru hazırlık formlarına boş geçer.` : " Tüm bilgiler tamam."}</span></div><p class="muted">Ölçeğiniz: <strong>${esc(OLCEK[p.olcek] || "henüz belirlenmedi")}</strong>. Sektör ve ihtiyaçlarınızı değiştirmek için <a ${link("bul")}>uygunluk testini</a> tekrar yap.</p><div class="row">${alan.map(k => fieldHTML(k, p[k])).join("")}</div>
+      <h2 class="profil-ek-baslik">Başvuru formlarında sık istenenler</h2><p class="small muted">VAP, TÜBİTAK, Ticaret Bakanlığı ve kalkınma ajansı formlarında sıkça istenen bilgiler. Girerseniz başvuru formları ve eklenti bunları da doldurur. Hepsi isteğe bağlıdır.</p>
+      <div class="row">${["yetkiliUnvan", "sicilNo", "kep", "bilanco", "isletmeTuru"].map(k => fieldHTML(k, p[k])).join("")}</div>
+      <div class="profil-uzun">${fieldHTML("oncekiDestekler", p.oncekiDestekler)}</div>
       <div class="actions"><button class="btn seal" type="submit">Kaydet</button><button class="btn ghost" type="button" id="cikis">Çıkış yap</button></div>
       ${eklentiVar() ? "" : `<div class="eklenti-bant"><b>🧩 Bu bilgileri kurum formlarına kendiliğinden yazdırın</b><span>FonRota eklentisi, online başvuru formlarındaki unvan, vergi no, adres gibi alanları bu profilden doldurur. <a ${link("eklenti")}>Eklentiyi kurun →</a></span></div>`}</form>`;
     $("#pf").onsubmit = async e => { e.preventDefault(); await Store.saveProfile(formValues(e.target)); toast("Profilin kaydedildi."); };
