@@ -23,10 +23,10 @@ const SIRKET = ["Şahıs şirketi", "Limited şirket", "Anonim şirket", "Kooper
 
 /* Profil alanları: etiket, tür, kayıtta sorulur mu */
 const ALANLAR = {
-  firmaUnvani: { e: "Firma ünvanı", k: true, ac: "organization", nerede: "Vergi levhanızda ve ticaret sicil gazetenizde yazan tam ünvan (ör. “… Mobilya Sanayi ve Ticaret Ltd. Şti.”). Kısaltmadan, aynen yazın." },
+  firmaUnvani: { e: "Firma unvanı", k: true, ac: "organization", nerede: "Vergi levhanızda ve ticaret sicil gazetenizde yazan tam unvan (ör. “… Mobilya Sanayi ve Ticaret Ltd. Şti.”). Kısaltmadan, aynen yazın." },
   vkn: { e: "Vergi kimlik no", k: true, ph: "10 haneli", nerede: "Vergi levhanızın üst kısmında “Vergi Kimlik No” olarak yazar; şirketlerde 10 hanelidir. Şahıs işletmelerinde T.C. kimlik numaranız vergi kimlik numarası yerine geçer." },
   vergiDairesi: { e: "Vergi dairesi", k: true, nerede: "Vergi levhanızda, bağlı olduğunuz vergi dairesinin adı yazar. Levhanız elinizde yoksa Gelir İdaresi’nin internet vergi dairesinden indirebilir ya da muhasebecinizden isteyebilirsiniz." },
-  sirketTuru: { e: "Şirket türü", k: true, sec: SIRKET, nerede: "Ünvanınızın sonundan anlaşılır: “Ltd. Şti.” limited, “A.Ş.” anonim şirkettir. Ünvanınızda bunlar yoksa genellikle şahıs işletmesidir. Ticaret sicil gazetenizde de yazar." },
+  sirketTuru: { e: "Şirket türü", k: true, sec: SIRKET, nerede: "Unvanınızın sonundan anlaşılır: “Ltd. Şti.” limited, “A.Ş.” anonim şirkettir. Unvanınızda bunlar yoksa genellikle şahıs işletmesidir. Ticaret sicil gazetenizde de yazar." },
   kurulusYili: { e: "Kuruluş yılı", k: true, t: "number", nerede: "Şirketin kurulduğu yıl. Ticaret sicil gazetenizde tescil tarihi, vergi levhanızda “işe başlama tarihi” olarak görebilirsiniz." },
   naceKodu: { e: "NACE kodu", k: true, ph: "ör. 31.00.01", nerede: "Vergi levhanızda faaliyet kodu olarak 6 haneli yazar (ör. 31.00.01). İlk 4 hane (31.00) faaliyet sınıfını gösterir; formda kaç haneli istendiyse onu yazın. Bilmiyorsanız aşağıdaki “NACE kodumu bul” ile işinize yakın kodları görebilirsiniz; kesin kodunuz vergi levhanızdakidir." },
   calisan: { e: "Çalışan sayısı", k: true, t: "number", nerede: "SGK’ya bildirdiğiniz sigortalı çalışan sayısı. Muhasebeciniz veya SGK işveren sistemindeki aylık bildirgelerden öğrenebilirsiniz. KOBİ hesabında yıllık ortalama çalışan sayısı esas alınır." },

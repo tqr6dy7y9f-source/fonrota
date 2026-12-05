@@ -1,6 +1,6 @@
 /*! FonRota eklentisi — hesap ve profil (Supabase). Profil yalnızca bu tarayıcıdaki eklenti deposunda tutulur; "Çıkış" siler. */
 // AYAR: tools/eklenti.py config.js'den yazar (ayar.js)
-const ALAN_ADI = { firmaUnvani: "Firma ünvanı", vkn: "Vergi kimlik no", vergiDairesi: "Vergi dairesi", sirketTuru: "Şirket türü", kurulusYili: "Kuruluş yılı",
+const ALAN_ADI = { firmaUnvani: "Firma unvanı", vkn: "Vergi kimlik no", vergiDairesi: "Vergi dairesi", sirketTuru: "Şirket türü", kurulusYili: "Kuruluş yılı",
   naceKodu: "NACE kodu", calisan: "Çalışan sayısı", ciro: "Yıllık net satış", yetkili: "Yetkili adı soyadı", telefon: "Telefon", eposta: "E-posta", il: "İl", adres: "Adres", isTanimi: "İş tanımı", ihracat: "İhracat durumu" };
 
 async function sb(yol, { method = "GET", body, token } = {}) {

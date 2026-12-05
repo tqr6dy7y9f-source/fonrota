@@ -3,7 +3,7 @@
    Dosya hiçbir sunucuya gönderilmez; her şey tarayıcıda yapılır. Kurumun formu değiştirilmez, yalnızca
    boş alanlara yazılır.
    - Doldurulabilir PDF (AcroForm): alan adlarından tanır.
-   - Düz PDF (kurumların çoğu): sayfadaki etiketleri ("İşletme Ünvanı" gibi) ve tablo çizgilerini bulur,
+   - Düz PDF (kurumların çoğu): sayfadaki etiketleri ("İşletme Unvanı" gibi) ve tablo çizgilerini bulur,
      değeri etiketin sağındaki boş hücreye ya da etiketin yanına yazar.
    - Word (.docx): tabloda etiketin yanındaki boş hücreyi ve "Etiket: ……" satırlarını doldurur.
    Gerekenler: window.__fonrota (doldur.js: etiket kuralları), PDFLib + fontkit, pdfjsLib, JSZip. */
@@ -188,7 +188,7 @@
     const yol = "word/document.xml"; const xml = new DOMParser().parseFromString(await zip.file(yol).async("string"), "application/xml");
     const dolan = [], bos = new Set();
     // 1) Tablo: etiket hücresi + sağındaki boş hücre
-    // Kişi bloğu ("Adı Soyadı" satırından hemen sonra gelen tek başına "Unvanı") kişinin görev unvanıdır, firma ünvanı değil.
+    // Kişi bloğu ("Adı Soyadı" satırından hemen sonra gelen tek başına "Unvanı") kişinin görev unvanıdır, firma unvanı değil.
     let kisiSatiri = -9, satirNo = 0;
     const yalinUnvan = t => /^(unvan|unvani|unvanı)$/i.test(String(t).trim().replace(/[:\s]+$/, "").toLocaleLowerCase("tr-TR").replace(/ı/g, "i").replace(/ü/g, "u"));
     for (const tr of [...xml.getElementsByTagNameNS(W, "tr")]) {
