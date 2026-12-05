@@ -432,3 +432,21 @@ main[data-page="iletisim"] .iletisim{margin-top:40px}
 .w-tamam{margin-top:12px;text-align:center;background:#DCEFE5;color:#1f5a40;font-weight:700;font-size:13px;border-radius:999px;padding:7px 12px;opacity:0;transition:opacity .35s}
 .vkart-word.bitti .w-tamam{opacity:1}
 @media (max-width:560px){.serit-ray>.vkart-word{display:none!important}}
+
+/* 1. adım: alan seçimi (uygunluk testinin ilk adımı gibi) — video şeridindeki kart */
+.a1-alan{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.a1-alan i{font-style:normal;display:flex;align-items:center;gap:8px;background:#fff;color:#12343B;border-radius:12px;padding:20px 10px;font-size:17px;font-weight:600;border:2px solid transparent;opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s,border-color .3s,background .3s}
+.a1-alan i svg{width:24px;height:24px;flex:none;color:#2F7D5B}
+.a1-alan i.on{opacity:1;transform:none}
+.vkart-a1.bas .a1-hedef{transform:scale(.94)}
+.vkart-a1.secildi .a1-hedef{border-color:#E0AE57;background:#FFF6E4;box-shadow:0 0 0 2px #E0AE57}
+.a1-not{margin-top:14px;text-align:center;background:#DCEFE5;color:#1f5a40;font-weight:700;font-size:14px;border-radius:999px;padding:8px 12px;opacity:0;transition:opacity .35s}
+.vkart-a1.secildi .a1-not{opacity:1}
+/* "Nasıl çalışır?" 1. adım görseli */
+.d-alan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.d-alan i{font-style:normal;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 6px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface,#fff);font-size:13px;font-weight:600;transition:border-color .4s 1.2s,background .4s 1.2s,box-shadow .4s 1.2s}
+.d-alan i svg{width:22px;height:22px;color:var(--ok)}
+.d-alan i.d-secili{border-color:var(--seal);background:var(--seal-soft,#FFF6E4);box-shadow:0 0 0 2px var(--seal)}
+.js-acilis .yol-adim:not(.gor) .d-alan i.d-secili{border-color:var(--line);background:var(--surface,#fff);box-shadow:none}
+.d-alan-not{margin-top:10px;font-size:13px;font-weight:700;color:var(--ok);transition:opacity .4s 1.6s}
+.js-acilis .yol-adim:not(.gor) .d-alan-not{opacity:0}
