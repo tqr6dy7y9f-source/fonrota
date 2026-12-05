@@ -372,7 +372,7 @@ main[data-page="iletisim"] .iletisim{margin-top:40px}
 /* Video şeridindeki adım kartları ("Nasıl çalışır?" ile aynı 4 adım) */
 .vkart-a1{background:linear-gradient(160deg,#A86F1E,#3B2710)}
 .vkart-a2{background:linear-gradient(160deg,#2B5F73,#12343B)}
-.vkart-a3{background:linear-gradient(160deg,#0F1C1F,#12343B)}
+.vkart-a3{background:linear-gradient(160deg,#A23B55,#3A1424)}
 .vk-et b,.pdf-no{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#E0AE57;color:#1b1305;font-size:14px;margin-right:6px;vertical-align:middle}
 .pdf-no{width:20px;height:20px;font-size:11px;margin-right:4px}
 .vk-et.kucuk{margin-top:16px;font-size:11px;opacity:.8}
