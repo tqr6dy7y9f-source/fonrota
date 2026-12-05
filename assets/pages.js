@@ -430,7 +430,11 @@ P.bul = async () => {
       <p class="muted">En yakın olanı seçin; iki alanda çalışıyorsanız ikisini de seçebilirsiniz.</p>
       <div class="secim-kartlar" role="group" aria-label="Çalıştığınız alan">${Object.entries(SEKTOR).filter(([k]) => k !== "tumu").map(([k, v]) => `<button type="button" class="secim-kart" data-v="${k}" aria-pressed="${secS.includes(k)}">
         <span class="sk-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${IKON[k] || ""}</svg></span>
-        <span class="sk-metin"><b>${v}</b><small>${ACIK[k] || ""}</small></span><span class="sk-tik" aria-hidden="true"></span></button>`).join("")}</div>
+        <span class="sk-metin"><b>${v}</b><small>${ACIK[k] || ""}</small></span><span class="sk-tik" aria-hidden="true"></span></button>`).join("")}
+        <button type="button" class="secim-kart" data-v="diger" aria-pressed="${!!draft.alanDiger}">
+        <span class="sk-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg></span>
+        <span class="sk-metin"><b>Listede yok / Diğer</b><small>Alanınızı kendiniz yazın</small></span><span class="sk-tik" aria-hidden="true"></span></button></div>
+      <label class="field alan-diger" for="alan-diger" ${draft.alanDiger ? "" : "hidden"}><span>Hangi alanda çalışıyorsunuz?</span><input class="input" id="alan-diger" value="${esc(draft.alanDiger || "")}" placeholder="ör. matbaa, kuyumculuk, oto servis, eğitim kursu"><small>Uygunluğu bu bilgiyle değerlendiririz; 3. adımda işinizi biraz daha anlatabilirsiniz.</small></label>
       <p class="small muted secim-say" id="secim-say" aria-live="polite"></p>
       <div class="nav-btns"><span></span><button class="btn seal" type="button" id="ileri">Devam et</button></div>`;
     const say = () => { const n = $$(".secim-kart[aria-pressed=true]").length;
@@ -439,9 +443,19 @@ P.bul = async () => {
       const ac = b.getAttribute("aria-pressed") !== "true";
       // En fazla iki alan: üçüncüsü seçilince en eski seçim kalkar
       if (ac) { const secili = $$(".secim-kart[aria-pressed=true]"); if (secili.length >= 2) secili[0].setAttribute("aria-pressed", "false"); }
-      b.setAttribute("aria-pressed", String(ac)); say(); });
+      b.setAttribute("aria-pressed", String(ac));
+      const diger = $(".secim-kart[data-v=diger]").getAttribute("aria-pressed") === "true";
+      $(".alan-diger").hidden = !diger; if (diger && b.dataset.v === "diger") $("#alan-diger").focus();
+      say(); });
     say();
-    $("#ileri").onclick = () => { save({ sektorler: $$(".secim-kart[aria-pressed=true]").map(c => c.dataset.v) }); go("bul", "adim=2"); };
+    $("#ileri").onclick = () => {
+      const diger = $(".secim-kart[data-v=diger]").getAttribute("aria-pressed") === "true", alan = diger ? $("#alan-diger").value.trim() : "";
+      if (diger && !alan) { toast("Hangi alanda çalıştığınızı yazın."); $("#alan-diger").focus(); return; }
+      // Listede olmayan alan: yazılan metinden bilinen bir sektör çıkıyorsa o da işaretlenir; metin 3. adımdaki iş tanımına taşınır
+      const secS2 = $$(".secim-kart[aria-pressed=true]").map(c => c.dataset.v).filter(v => v !== "diger");
+      const cikan = alan ? (D.ruleAnalyze(alan).sektorler || []).filter(k => SEKTOR[k]) : [];
+      const ek = alan && !(draft.isTanimi || "").trim() ? { isTanimi: `${alan[0].toLocaleUpperCase("tr")}${alan.slice(1)} alanında çalışıyoruz.` } : {};
+      save({ sektorler: [...new Set([...secS2, ...cikan])].slice(0, 2), alanDiger: alan, ...ek }); go("bul", "adim=2"); };
   }
   if (adim === 2) {
     const CAL = [["0", "Yalnızca Ben", "Çalışanım Yok", 0], ["1-9", "1–9 Kişi", "", 5], ["10-49", "10–49 Kişi", "", 25], ["50-249", "50–249 Kişi", "", 100], ["250+", "250 Kişi ve Üzeri", "", 300]];
@@ -824,7 +838,7 @@ P.sonuclar = async () => {
   // Başlıktaki sayı sütunlarda/listede gösterilenlerle aynı: uygun + kısmen uygun
   $("#baslik").textContent = hedefli ? `Hedefinize uyan ${hedefN([...fit, ...mid])} destek bulduk.` : `Size uyabilecek ${fit.length + mid.length} destek bulduk.`;
   // Kısa profil satırı: ölçek · alan · il; ayrıntılı açıklamalar sonuçları kalabalıklaştırmasın
-  $("#profil").innerHTML = `${esc(OLCEK[p.olcek])} · ${esc((p.sektorler || []).map(s => SEKTOR[s]).join(", ") || "Tüm sektörler")} · ${`<span translate="no">${esc(p.il)}</span>`} · <a ${link("bul")}>Bilgileri değiştir</a>`;
+  $("#profil").innerHTML = `${esc(OLCEK[p.olcek])} · ${esc([...(p.sektorler || []).map(s => SEKTOR[s]), ...(p.alanDiger ? [p.alanDiger] : [])].join(", ") || "Tüm sektörler")} · ${`<span translate="no">${esc(p.il)}</span>`} · <a ${link("bul")}>Bilgileri değiştir</a>`;
   const kurumAdi = k => k.replace(/^Türk Eximbank$/, "Eximbank").replace(/ ve anlaşmalı bankalar$/, "").replace(/^SGK \/ İŞKUR$/, "SGK");
   const okN = g => g.items.filter(r => r.c.level === "ok").length;
   const groupBy = list => { const m = {}; list.forEach(r => { const k = kurumAdi(r.x.kurum); (m[k] = m[k] || []).push(r); }); return Object.entries(m).map(([k, items]) => ({ k, items: items.sort((a, b) => (a.c.level === "ok" ? 0 : 1) - (b.c.level === "ok" ? 0 : 1) || b.c.score - a.c.score) })).sort((a, b) => okN(b) - okN(a) || b.items.length - a.items.length); };

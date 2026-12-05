@@ -614,3 +614,6 @@ select::-ms-expand{display:none}
 .secim-baslik.ilk{margin-top:18px}
 .secim-nereden{margin:-6px 0 12px}
 .aralik.ortala{align-items:center;text-align:center}
+
+.alan-diger{margin-top:4px}
+.alan-diger[hidden]{display:none}
