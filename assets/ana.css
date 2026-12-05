@@ -370,7 +370,7 @@ main[data-page="iletisim"] .iletisim{margin-top:40px}
 .hero2 .btn.eklenti-cta:hover{filter:brightness(1.08);background:#2F7D5B;color:#fff}
 
 /* Video şeridindeki adım kartları ("Nasıl çalışır?" ile aynı 4 adım) */
-.vkart-a1{background:linear-gradient(160deg,#2F7D5B,#12343B)}
+.vkart-a1{background:linear-gradient(160deg,#A86F1E,#3B2710)}
 .vkart-a2{background:linear-gradient(160deg,#2B5F73,#12343B)}
 .vkart-a3{background:linear-gradient(160deg,#0F1C1F,#12343B)}
 .vk-et b,.pdf-no{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#E0AE57;color:#1b1305;font-size:14px;margin-right:6px;vertical-align:middle}
@@ -452,6 +452,6 @@ main[data-page="iletisim"] .iletisim{margin-top:40px}
 .js-acilis .yol-adim:not(.gor) .d-alan-not{opacity:0}
 
 /* 2. adım kartı: işinizi anlatın (yazıyla analiz) */
-.vkart-an{background:linear-gradient(160deg,#3B6E5A,#12343B)}
+.vkart-an{background:linear-gradient(160deg,#5B4A9E,#1F1A3D)}
 @media (max-width:820px){.vkart-an{display:flex}}
 @media (max-width:560px){.serit-ray>.vkart-an{display:none!important}}
