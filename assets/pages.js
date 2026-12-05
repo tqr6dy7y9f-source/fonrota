@@ -985,17 +985,16 @@ P.sonuclar = async () => {
 /* Destekler Platformu'ndaki "Özet Bilgi": kimler, desteklenen alanlar, dönem, başvuru yeri ve başvuru sitesi */
 function ozetBilgiHTML(x) {
   const o = x.resmi?.ozet; if (!o) return "";
-  const sat = [["👥 Kimler yararlanabilir?", o.kimler], ["🎯 Desteklenen alanlar", o.alanlar], ["📅 Başvuru dönemi", o.donem], ["📍 Başvuru yeri", o.yer]].filter(r => r[1]);
-  const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } };
+  const sat = [["👥 Kimler yararlanabilir?", o.kimler], ["🎯 Desteklenen alanlar", o.alanlar], ["📅 Başvuru dönemi", o.donem]].filter(r => r[1]);
   return `<section class="ozet-bilgi" aria-labelledby="ob-baslik">
     <h2 id="ob-baslik">Özet bilgi</h2>
     <dl>${sat.map(([b, m]) => `<div><dt>${b}</dt><dd>${D.terim(tamCumle(m, 420))}</dd></div>`).join("")}</dl>
-    ${o.site ? `<a class="btn seal" href="${esc(o.site)}" target="_blank" rel="noopener">Başvuru sitesine git (${esc(host(o.site))}) ↗</a>` : ""}
     <p class="small muted">Kaynak: <a href="${esc(x.resmi.sayfa)}" target="_blank" rel="noopener">${esc(x.resmi.kaynak)}</a>, programın özet bilgisi.${x.son_basvuru && !tarihli(x) ? " Son başvuru tarihi de platformda yazdığı gibidir." : ""}</p>
   </section>`;
 }
 
 /* Nereye, nasıl başvurulur: kurumun kendi program sayfası + başvuru sistemi + resmi özet formu */
+const alanAdi = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } };
 function basvuruKutusu(x) {
   const b = x.basvuru || {}, sis = D.basvuruSistemi(x);
   const yer = (x.resmi?.bolumler || []).find(k => /^Başvuru yeri/i.test(k.baslik))?.metin || "";
@@ -1005,7 +1004,7 @@ function basvuruKutusu(x) {
   const anaSayfa = u => { try { return new URL(u).pathname.replace(/\/+$/, "") === ""; } catch { return false; } };
   const cevrimiciYok = /online başvuru yapılama|çevrim ?içi başvuru yapılama/i.test(yer);
   if (sis.kaynak !== "sayfa" && sis.url && (!ks || sis.url !== ks.url) && !cevrimiciYok && !(ks && sis.kaynak === "metin" && anaSayfa(sis.url)))
-    dugmeler.push(`<a class="btn ${ks || b.sekil === "otomatik" ? "ghost" : "seal"}" href="${esc(sis.url)}" target="_blank" rel="noopener">${esc(sis.kaynak === "metin" && anaSayfa(sis.url) ? x.kurum + " sitesi" : sis.ad)} ↗</a>`);
+    dugmeler.push(`<a class="btn ${ks || b.sekil === "otomatik" ? "ghost" : "seal"}" href="${esc(sis.url)}" target="_blank" rel="noopener">${esc(sis.kaynak === "platform" ? `Başvuru sitesine git (${alanAdi(sis.url)})` : sis.kaynak === "metin" && anaSayfa(sis.url) ? x.kurum + " sitesi" : sis.ad)} ↗</a>`);
   if (!dugmeler.length && b.online && b.online !== platform)
     dugmeler.push(`<a class="btn seal" href="${esc(b.online)}" target="_blank" rel="noopener">Kurumun sitesine git ↗</a>`);
   const not = b.sekil === "otomatik" ? `<p class="bk-not ok">Bu destek için ayrıca başvuru gerekmiyor: şartları sağlıyorsanız kurumun sistemi otomatik uygular.</p>`
