@@ -422,9 +422,9 @@ P.bul = async () => {
       insaat: '<path d="M2 20h20"/><path d="M5 20V8h6v12M11 12h8v8"/><path d="M5 8l3-4 3 4"/>',
       lojistik: '<rect x="2" y="7" width="12" height="10" rx="1"/><path d="M14 10h4l3 3v4h-7"/><circle cx="6.5" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/>'
     };
-    const ACIK = { imalat: "Fabrika, atölye, üretim", tarim: "Tarım, hayvancılık, gıda işleme", bilisim: "Yazılım, uygulama, BT hizmeti", turizm: "Otel, restoran, seyahat",
-      enerji: "Güneş, rüzgâr, enerji verimliliği", saglik: "Klinik, medikal ürün, ilaç", ticaret: "Mağaza, toptan, e-ticaret", hizmet: "Danışmanlık, eğitim, tasarım",
-      insaat: "Yapı, taahhüt, yapı malzemesi", lojistik: "Nakliye, depolama, kargo" };
+    const ACIK = { imalat: "Fabrika, atölye, üretim.", tarim: "Tarım, hayvancılık, gıda işleme.", bilisim: "Yazılım, uygulama, BT hizmeti.", turizm: "Otel, restoran, seyahat.",
+      enerji: "Güneş, rüzgâr, enerji verimliliği.", saglik: "Klinik, medikal ürün, ilaç.", ticaret: "Mağaza, toptan, e-ticaret.", hizmet: "Danışmanlık, eğitim, tasarım.",
+      insaat: "Yapı, taahhüt, yapı malzemesi.", lojistik: "Nakliye, depolama, kargo." };
     const secS = draft.sektorler || [];
     box.innerHTML = `<h1>Hangi alanda çalışıyorsunuz?</h1>
       <p class="muted">En yakın olanı seçin; iki alanda çalışıyorsanız ikisini de seçebilirsiniz.</p>
@@ -433,12 +433,12 @@ P.bul = async () => {
         <span class="sk-metin"><b>${v}</b><small>${ACIK[k] || ""}</small></span><span class="sk-tik" aria-hidden="true"></span></button>`).join("")}
         <button type="button" class="secim-kart" data-v="diger" aria-pressed="${!!draft.alanDiger}">
         <span class="sk-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg></span>
-        <span class="sk-metin"><b>Listede yok / Diğer</b><small>Alanınızı kendiniz yazın</small></span><span class="sk-tik" aria-hidden="true"></span></button></div>
+        <span class="sk-metin"><b>Listede yok / Diğer</b><small>Alanınızı kendiniz yazın.</small></span><span class="sk-tik" aria-hidden="true"></span></button></div>
       <label class="field alan-diger" for="alan-diger" ${draft.alanDiger ? "" : "hidden"}><span>Hangi alanda çalışıyorsunuz?</span><input class="input" id="alan-diger" value="${esc(draft.alanDiger || "")}" placeholder="ör. matbaa, kuyumculuk, oto servis, eğitim kursu"><small>Uygunluğu bu bilgiyle değerlendiririz; 3. adımda işinizi biraz daha anlatabilirsiniz.</small></label>
       <p class="small muted secim-say" id="secim-say" aria-live="polite"></p>
       <div class="nav-btns"><span></span><button class="btn seal" type="button" id="ileri">Devam et</button></div>`;
     const say = () => { const n = $$(".secim-kart[aria-pressed=true]").length;
-      $("#secim-say").textContent = n ? `${n} alan seçildi` : "Emin değilseniz seçmeden de devam edebilirsiniz"; };
+      $("#secim-say").textContent = n ? `${n} alan seçildi.` : "Emin değilseniz seçmeden de devam edebilirsiniz."; };
     $$(".secim-kart").forEach(b => b.onclick = () => {
       const ac = b.getAttribute("aria-pressed") !== "true";
       // En fazla iki alan: üçüncüsü seçilince en eski seçim kalkar
@@ -458,7 +458,7 @@ P.bul = async () => {
       save({ sektorler: [...new Set([...secS2, ...cikan])].slice(0, 2), alanDiger: alan, ...ek }); go("bul", "adim=2"); };
   }
   if (adim === 2) {
-    const CAL = [["0", "Yalnızca Ben", "Çalışanım Yok", 0], ["1-9", "1–9 Kişi", "", 5], ["10-49", "10–49 Kişi", "", 25], ["50-249", "50–249 Kişi", "", 100], ["250+", "250 Kişi ve Üzeri", "", 300]];
+    const CAL = [["0", "Yalnızca Ben", "Çalışanım yok.", 0], ["1-9", "1–9 Kişi", "", 5], ["10-49", "10–49 Kişi", "", 25], ["50-249", "50–249 Kişi", "", 100], ["250+", "250 Kişi ve Üzeri", "", 300]];
     const CIRO = [["0-10m", "10 Milyon TL’ye Kadar", "", 5e6], ["10m-100m", "10–100 Milyon TL", "", 5e7], ["100m-1b", "100 Milyon – 1 Milyar TL", "", 5e8], ["1b+", "1 Milyar TL Üzeri", "", 2e9], ["bilmiyorum", "Bilmiyorum", "", null]];
     // Daha önce tam rakam girildiyse ilgili aralık seçili gelir
     const calA = draft.calisanAralik || (num(draft.calisan) == null ? "" : (n => n === 0 ? "0" : n < 10 ? "1-9" : n < 50 ? "10-49" : n < 250 ? "50-249" : "250+")(num(draft.calisan)));
