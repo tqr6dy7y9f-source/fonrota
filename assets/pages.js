@@ -399,15 +399,15 @@ P.destekler = async () => {
 };
 
 // Testte seçilen aralıkların okunur adı (rapor ve profil için)
-const ARALIK_AD = { "0": "Çalışan yok", "1-9": "1–9 kişi", "10-49": "10–49 kişi", "50-249": "50–249 kişi", "250+": "250 kişi ve üzeri",
-  "0-10m": "10 milyon TL’ye kadar", "10m-100m": "10 – 100 milyon TL", "100m-1b": "100 milyon – 1 milyar TL", "1b+": "1 milyar TL üzeri" };
-/* ---------- Uygunluk testi (5 adım: alan, büyüklük, ihtiyaç, iş tanımı, son bilgiler) ---------- */
+const ARALIK_AD = { "0": "Çalışan yok", "1-9": "1–9 Kişi", "10-49": "10–49 Kişi", "50-249": "50–249 Kişi", "250+": "250 Kişi ve Üzeri",
+  "0-10m": "10 Milyon TL’ye Kadar", "10m-100m": "10 – 100 milyon TL", "100m-1b": "100 Milyon – 1 Milyar TL", "1b+": "1 Milyar TL Üzeri" };
+/* ---------- Uygunluk testi (4 adım: alan, büyüklük, iş tanımı, son bilgiler) ---------- */
 P.bul = async () => {
-  const adim = Math.min(5, Math.max(1, +params().get("adim") || 1));
+  const adim = Math.min(4, Math.max(1, +params().get("adim") || 1));
   const draft = { ...(await Store.profile() || {}), ...D.LS.get("draft", {}) };
   const save = v => D.LS.set("draft", { ...D.LS.get("draft", {}), ...v });
   $$(".progress i").forEach((i, n) => i.classList.toggle("on", n < adim));
-  $("#adim-no").textContent = `Adım ${adim} / 5`;
+  $("#adim-no").textContent = `Adım ${adim} / 4`;
   const box = $("#wizard");
   if (adim === 1) {
     const IKON = {
@@ -444,8 +444,8 @@ P.bul = async () => {
     $("#ileri").onclick = () => { save({ sektorler: $$(".secim-kart[aria-pressed=true]").map(c => c.dataset.v) }); go("bul", "adim=2"); };
   }
   if (adim === 2) {
-    const CAL = [["0", "Yalnızca ben", "Çalışanım yok", 0], ["1-9", "1–9 kişi", "", 5], ["10-49", "10–49 kişi", "", 25], ["50-249", "50–249 kişi", "", 100], ["250+", "250 kişi ve üzeri", "", 300]];
-    const CIRO = [["0-10m", "10 milyon TL’ye kadar", "", 5e6], ["10m-100m", "10–100 milyon TL", "", 5e7], ["100m-1b", "100 milyon – 1 milyar TL", "", 5e8], ["1b+", "1 milyar TL üzeri", "", 2e9], ["bilmiyorum", "Bilmiyorum", "", null]];
+    const CAL = [["0", "Yalnızca Ben", "Çalışanım Yok", 0], ["1-9", "1–9 Kişi", "", 5], ["10-49", "10–49 Kişi", "", 25], ["50-249", "50–249 Kişi", "", 100], ["250+", "250 Kişi ve Üzeri", "", 300]];
+    const CIRO = [["0-10m", "10 Milyon TL’ye Kadar", "", 5e6], ["10m-100m", "10–100 Milyon TL", "", 5e7], ["100m-1b", "100 Milyon – 1 Milyar TL", "", 5e8], ["1b+", "1 Milyar TL Üzeri", "", 2e9], ["bilmiyorum", "Bilmiyorum", "", null]];
     // Daha önce tam rakam girildiyse ilgili aralık seçili gelir
     const calA = draft.calisanAralik || (num(draft.calisan) == null ? "" : (n => n === 0 ? "0" : n < 10 ? "1-9" : n < 50 ? "10-49" : n < 250 ? "50-249" : "250+")(num(draft.calisan)));
     const ciroA = draft.ciroAralik || (num(draft.ciro) == null ? "" : (n => n <= 1e7 ? "0-10m" : n <= 1e8 ? "10m-100m" : n <= 1e9 ? "100m-1b" : "1b+")(num(draft.ciro)));
@@ -491,36 +491,6 @@ P.bul = async () => {
     };
   }
   if (adim === 3) {
-    const IKON = {
-      yatirim: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/>',
-      arge: '<path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.5L14 9V3"/><path d="M7 15h10"/>',
-      dijital: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
-      ihracat: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
-      istihdam: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5a5 5 0 0 1 5.5 5"/>',
-      finansman: '<rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6.5 15h4"/>',
-      vergi: '<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 15l6-6"/><circle cx="9.5" cy="9.5" r=".8"/><circle cx="14.5" cy="14.5" r=".8"/>',
-      yesil: '<path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19c3-4 6-7 10-9"/>',
-      kurulus: '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
-      bolgesel: '<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>'
-    };
-    const ACIK = { yatirim: "Makine, tesis, kapasite artırımı", arge: "Yeni ürün, patent, prototip", dijital: "Yazılım, e-ticaret, otomasyon", ihracat: "Fuar, pazara giriş, yurt dışı satış", istihdam: "Eleman alımı, personel eğitimi", finansman: "Uygun faizli kredi, işletme sermayesi", vergi: "Vergi indirimi, SGK prim desteği", yesil: "Güneş enerjisi, verimlilik, atık", kurulus: "Yeni kurulan ve büyüyen işletmeler", bolgesel: "Kalkınma ajansı çağrıları" };
-    const secA = draft.amaclar || [], secS = draft.sektorler || [];
-    box.innerHTML = `<h1>Bugünlerde en çok neye ihtiyacınız var?</h1>
-      <p class="muted">Birden fazla seçebilirsiniz. Seçtiklerinize göre desteklerden size uyanları öne çıkarırız.</p>
-      <div class="secim-kartlar" role="group" aria-label="İhtiyaçların">${Object.entries(AMAC).map(([k, v]) => `<button type="button" class="secim-kart" data-v="${k}" aria-pressed="${secA.includes(k)}">
-        <span class="sk-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${IKON[k] || ""}</svg></span>
-        <span class="sk-metin"><b>${v}</b><small>${ACIK[k] || ""}</small></span><span class="sk-tik" aria-hidden="true"></span></button>`).join("")}</div>
-      <p class="small muted secim-say" id="secim-say" aria-live="polite"></p><div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=2")}>Geri</a><button class="btn seal" type="button" id="ileri">Devam et</button></div>`;
-    const say = () => { const a = $$(".secim-kart[aria-pressed=true]").length;
-      $("#secim-say").textContent = a ? `${a} ihtiyaç seçildi` : "Seçmeden de devam edebilirsiniz"; };
-    $$(".secim-kart").forEach(b => b.onclick = () => { b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") !== "true"); say(); });
-    say();
-    $("#ileri").onclick = () => {
-      save({ amaclar: $$(".secim-kart[aria-pressed=true]").map(c => c.dataset.v) });
-      go("bul", "adim=4");
-    };
-  }
-  if (adim === 4) {
     // Alan (1. adım) ve ihtiyaçlar (3. adım) burada tekrar sorulmaz; analiz yalnızca yeni önerileri gösterir
     const secA = draft.amaclar || [], secS = draft.sektorler || [];
     const birles = (a, b) => [...new Set([...(a || []), ...(b || [])])];
@@ -530,7 +500,7 @@ P.bul = async () => {
         <small id="metin-not">Yazmak zorunda değilsiniz; boş bırakıp <strong>Devam et</strong>’e basabilirsiniz. Yazarsanız sonuçları size göre daha iyi daraltırız.</small></label>
       <div class="actions"><button class="btn seal" type="button" id="analiz">İşimi analiz et</button></div>
       <div id="sonuc" aria-live="polite"></div>
-      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=3")}>Geri</a><button class="btn" type="button" id="ileri">Devam et</button></div>`;
+      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=2")}>Geri</a><button class="btn" type="button" id="ileri">Devam et</button></div>`;
     let oneri = null;
     const goster = r => {
       oneri = r;
@@ -560,10 +530,10 @@ P.bul = async () => {
       const ek = t => $$(`#oneriler .chip[data-tur=${t}][aria-pressed=true]`).map(c => c.dataset.v);
       save({ isTanimi: metin, sektorler: birles(secS, ek("s")), amaclar: birles(secA, ek("a")),
         ...(oneri ? { isOzet: oneri.ozet, naceOneri: oneri.nace_onerisi } : {}) });
-      go("bul", "adim=5");
+      go("bul", "adim=4");
     };
   }
-  if (adim === 5) {
+  if (adim === 4) {
     box.innerHTML = `<h1>Son birkaç bilgi.</h1>
       <p class="muted">Desteklerin çoğu yalnızca belirli kuruluşlara açık (ör. ihracatçılar, çiftçiler, işbirliği kuruluşları). Bu bilgilerle size uymayanları eleriz.</p>
       <div class="row">${fieldHTML("il", draft.il)}${fieldHTML("kurulusYili", draft.kurulusYili)}</div>
@@ -573,7 +543,7 @@ P.bul = async () => {
       <p class="small muted" style="margin:16px 0 6px">Sizde hangileri var? (varsa işaretleyin)</p>
       <div class="chips" id="ozel">${[["serbest", "Serbest bölgede faaliyet"], ["argemerkezi", "Ar-Ge/tasarım merkezi veya teknoparktayız"], ["turizm", "Turizm belgeli işletme"], ["medya", "Film, medya, yayıncılık veya kültür"], ["muteahhit", "Yurt dışında müteahhitlik"], ["lojistik", "Uluslararası nakliyat/lojistik"], ["gemi", "Gemi/yat inşa"], ["dts", "Dış ticaret şirketiyiz (DTSŞ/SDTŞ)"]].map(([v, t]) => `<button type="button" class="chip" data-v="${v}" aria-pressed="${(draft.ozelDurum || []).includes(v)}">${t}</button>`).join("")}</div>
       <label class="check"><input type="checkbox" id="borcYok" ${draft.borcYok !== false ? "checked" : ""}> Vergi ve SGK borcumuz yok (veya yapılandırılmış)</label>
-      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=4")}>Geri</a><button class="btn seal" type="button" id="bitir">Uygun destekleri göster</button></div>`;
+      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=3")}>Geri</a><button class="btn seal" type="button" id="bitir">Uygun destekleri göster</button></div>`;
     $$("#ozel .chip").forEach(c => c.onclick = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"));
     $("#bitir").onclick = async () => {
       if (!$("#f-il").value) { toast("İlinizi seçin."); $("#f-il").focus(); return; }
