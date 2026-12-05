@@ -248,7 +248,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 #gerekenler::backdrop{background:rgba(10,20,25,.55)}
 #g-icerik{padding:22px 22px 18px;overflow:auto;max-height:88vh}
 #g-icerik h2{font-size:clamp(20px,3vw,26px);margin:2px 34px 6px 0}#g-icerik h3{margin:18px 0 8px;font-size:16px}
-.g-kapat{position:sticky;float:right;top:10px;margin:10px 10px 0 0;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:22px;cursor:pointer;z-index:2}
+.g-kapat{position:sticky;float:right;top:12px;margin:12px 24px 0 0;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:22px;cursor:pointer;z-index:2}
 .soru{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 8px;background:var(--surface)}
 .soru.alt{margin-left:18px}.s-metin{margin:0 0 2px;font-size:14.5px;line-height:1.45;overflow-wrap:anywhere}
 .soru.zorunlu{border-color:var(--seal)}.s-zor{display:inline-block;font-size:11.5px;font-weight:700;color:var(--seal-ink);background:var(--seal-soft);border-radius:99px;padding:1px 8px;margin-right:4px;vertical-align:1px}
@@ -703,3 +703,10 @@ select::-ms-expand{display:none}
 .gb-form legend{font-weight:700;margin-bottom:6px}
 .gb-form .field{margin-top:10px}
 .gb-durum{margin-top:8px;color:var(--seal-ink,inherit)}
+
+/* Pencerelerdeki kaydırma çubuğu: ince, yalnızca fare pencerenin üzerindeyken görünür */
+#g-icerik,.kars-icerik,.gb-form{scrollbar-width:thin;scrollbar-color:transparent transparent}
+#g-icerik:hover,.kars-icerik:hover,.gb-form:hover{scrollbar-color:color-mix(in srgb,var(--ink) 30%,transparent) transparent}
+#g-icerik::-webkit-scrollbar,.kars-icerik::-webkit-scrollbar,.gb-form::-webkit-scrollbar{width:8px}
+#g-icerik::-webkit-scrollbar-thumb,.kars-icerik::-webkit-scrollbar-thumb,.gb-form::-webkit-scrollbar-thumb{background:transparent;border-radius:8px}
+#g-icerik:hover::-webkit-scrollbar-thumb,.kars-icerik:hover::-webkit-scrollbar-thumb,.gb-form:hover::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--ink) 30%,transparent)}

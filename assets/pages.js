@@ -550,7 +550,7 @@ P.bul = async () => {
     // Alan (1. adım) ve ihtiyaçlar (3. adım) burada tekrar sorulmaz; analiz yalnızca yeni önerileri gösterir
     const secA = draft.amaclar || [], secS = draft.sektorler || [];
     const birles = (a, b) => [...new Set([...(a || []), ...(b || [])])];
-    box.innerHTML = `<h1>İşinizi birkaç cümleyle anlatın.</h1>
+    box.innerHTML = `<h1>İşinizi birkaç cümleyle anlatın</h1>
       <p class="muted">İsterseniz ne ürettiğinizi veya sattığınızı ve ne yapmak istediğinizi yazın; gözden kaçan bir ihtiyaç varsa ekleyelim, faaliyet kodunuzu (NACE) önerelim.</p>
       <label class="field" for="metin"><span>İşiniz ve hedefiniz <em class="opsiyonel">(zorunlu değil)</em></span><textarea class="input" id="metin" rows="5" aria-describedby="metin-not" placeholder="ör. Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.">${esc(draft.isTanimi)}</textarea>
         <small id="metin-not">Yazmak zorunda değilsiniz; boş bırakıp <strong>Devam et</strong>’e basabilirsiniz. Yazarsanız sonuçları size göre daha iyi daraltırız.</small></label>
@@ -590,7 +590,7 @@ P.bul = async () => {
     };
   }
   if (adim === 4) {
-    box.innerHTML = `<h1>Son birkaç bilgi.</h1>
+    box.innerHTML = `<h1>Son birkaç bilgi</h1>
       <p class="muted">Desteklerin çoğu yalnızca belirli kuruluşlara açık (ör. ihracatçılar, çiftçiler, işbirliği kuruluşları). Bu bilgilerle size uymayanları eleriz.</p>
       <div class="row">${fieldHTML("il", draft.il)}${fieldHTML("kurulusYili", draft.kurulusYili)}</div>
       ${fieldHTML("sirketTuru", draft.sirketTuru)}
