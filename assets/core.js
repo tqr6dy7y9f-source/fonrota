@@ -109,6 +109,10 @@ if (lang() === "en") {
   (document.body || document.documentElement).appendChild(box);
   window.gtInit = () => new google.translate.TranslateElement({ pageLanguage: "tr", includedLanguages: "en", autoDisplay: false }, "gt");
   loadScript("https://translate.google.com/translate_a/element.js?cb=gtInit").catch(() => {});
+  // Sayfa, kalan metinler (kurumların resmi metinleri) Google ile çevrilene kadar gizli; en çok 1,2 saniye
+  const ac = () => document.documentElement.classList.remove("en-bekle");
+  new MutationObserver((_, o) => { if (document.documentElement.classList.contains("translated-ltr")) { ac(); o.disconnect(); } }).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+  setTimeout(ac, 1200);
 }
 
 /* ---------- Hesap ve kayıtlar: Supabase varsa orada, yoksa tarayıcıda (demo) ---------- */
@@ -287,6 +291,7 @@ const _SOZ_RE = (() => { const v = []; Object.keys(SOZLUK).forEach(k => { v.push
   v.sort((a, b) => b.length - a.length);
   return new RegExp("(^|[^\\p{L}])(" + v.map(s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + (s === s.toLocaleUpperCase("tr") ? "(?![\\p{Lu}])" : "")).join("|") + ")", "gu"); })();
 function terim(t) {
+  if (lang() === "en") return esc(t);  // İngilizcede terim baloncukları yok: cümle bölünmeden çevrilir
   const kul = new Set();
   return esc(t).replace(_SOZ_RE, (m, on, w) => {
     const key = Object.keys(SOZLUK).find(k => k.toLocaleLowerCase("tr") === w.toLocaleLowerCase("tr"));

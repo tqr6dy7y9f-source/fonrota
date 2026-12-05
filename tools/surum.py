@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 V = datetime.now().strftime("%Y%m%d%H%M")
-PAT = re.compile(r'((?:href|src)="(?:assets/(?:style\.css|ana\.css|prompts\.js|core\.js|pages\.js)|config\.js))(?:\?v=\d+)?"')
+PAT = re.compile(r'((?:href|src)="(?:assets/(?:style\.css|ana\.css|prompts\.js|core\.js|pages\.js|en\.js|en-sozluk\.js)|config\.js))(?:\?v=\d+)?"')
 n = 0
 for f in sorted(ROOT.glob("*.html")):
     s = f.read_text(encoding="utf-8")
