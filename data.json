@@ -143,11 +143,13 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://hibedestek.tarimorman.gov.tr/",
+    "online": "https://www.tarimorman.gov.tr",
     "formlar": [],
     "adimlar": [],
     "sekil": null,
-    "site": "https://hibedestek.tarimorman.gov.tr/"
+    "site": "https://hibedestek.tarimorman.gov.tr/",
+    "site_acilmiyor": true,
+    "site_ana": "https://www.tarimorman.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -860,11 +862,13 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://hibedestek.tarimorman.gov.tr",
+    "online": "https://www.tarimorman.gov.tr",
     "formlar": [],
     "adimlar": [],
     "sekil": null,
-    "site": "https://hibedestek.tarimorman.gov.tr"
+    "site": "https://hibedestek.tarimorman.gov.tr",
+    "site_acilmiyor": true,
+    "site_ana": "https://www.tarimorman.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",

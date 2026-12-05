@@ -17,7 +17,8 @@ servisinde (api.yatirimadestek.gov.tr) "support_program_summaries" tablosunda, s
 
 Kullanım: python scraper/platform_ozet.py
 """
-import html, json, re, sys
+import html, json, os, re, sys
+from urllib.parse import urlparse
 from datetime import date
 from pathlib import Path
 
@@ -38,6 +39,31 @@ def duz(h):
     t = html.unescape(re.sub(r"<[^>]+>", "", t)).replace("\xa0", " ")
     satir = [re.sub(r"[ \t]+", " ", l).strip() for l in t.split("\n")]
     return "\n".join(l for l in satir if l and l != "•")
+
+
+# Doğrudan bağlantıyla açılmadığı bildirilen başvuru sistemleri: düğme kurumun ana sitesine gider,
+# sistemin adresi yalnızca yazı olarak gösterilir ("ana siteden giriş yaparak ulaşın").
+ACILMAYAN = {"hibedestek.tarimorman.gov.tr"}
+
+
+def ana_site(u):
+    """https://hibedestek.tarimorman.gov.tr/ -> https://www.tarimorman.gov.tr"""
+    h = urlparse(u).hostname or ""
+    parca = h.split(".")
+    kok = ".".join(parca[-3:]) if h.endswith((".gov.tr", ".org.tr", ".com.tr")) else ".".join(parca[-2:])
+    return "https://www." + kok
+
+
+def acilir(u):
+    """Başvuru sistemi açılıyor mu? Yalnızca GitHub Actions'ta denenir (yerelde ağ kısıtlı olabilir)."""
+    h = urlparse(u).hostname or ""
+    if h in ACILMAYAN: return False
+    if not os.environ.get("GITHUB_ACTIONS"): return True
+    try:
+        r = S.get(u, timeout=25, allow_redirects=True)
+        return r.status_code < 500 and r.status_code not in (404, 410)
+    except requests.RequestException:
+        return False
 
 
 def hepsi(tablo, sec):
@@ -71,9 +97,13 @@ def main():
         if not oz: continue
         r["ozet"] = oz; n_oz += 1
         b = x.setdefault("basvuru", {})
+        b.pop("site_acilmiyor", None); b.pop("site_ana", None)
         if oz.get("site"):
             b["site"] = oz["site"]; n_site += 1
-            if not b.get("online") or "yatirimadestek.gov.tr" in b["online"]: b["online"] = oz["site"]
+            hedef = oz["site"]
+            if not acilir(oz["site"]):
+                b["site_acilmiyor"] = True; b["site_ana"] = hedef = ana_site(oz["site"])
+            if not b.get("online") or "yatirimadestek.gov.tr" in b["online"] or b["online"] == oz["site"]: b["online"] = hedef
         # Özet bilgi formu (PDF) okunamamışsa bölümler platformun özetinden gelir
         eski = r.get("bolumler") or []
         if not any((k.get("baslik") or "").startswith("Kimler yararlanabilir?") and "platform" not in k["baslik"] for k in eski):

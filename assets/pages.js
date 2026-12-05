@@ -997,14 +997,14 @@ function ozetBilgiHTML(x) {
 const alanAdi = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } };
 function basvuruKutusu(x) {
   const b = x.basvuru || {}, sis = D.basvuruSistemi(x);
-  const yer = (x.resmi?.bolumler || []).find(k => /^Başvuru yeri/i.test(k.baslik))?.metin || "";
+  const yer = (x.resmi?.bolumler || []).find(k => /^Başvuru yeri/i.test(k.baslik))?.metin || x.resmi?.ozet?.yer || "";
   const ks = b.kurum_sayfasi, platform = x.resmi?.sayfa;
   const dugmeler = [];
   if (ks) dugmeler.push(`<a class="btn seal" href="${esc(ks.url)}" target="_blank" rel="noopener">${esc(x.kurum)} sayfasında aç ↗</a>`);
   const anaSayfa = u => { try { return new URL(u).pathname.replace(/\/+$/, "") === ""; } catch { return false; } };
   const cevrimiciYok = /online başvuru yapılama|çevrim ?içi başvuru yapılama/i.test(yer);
   if (sis.kaynak !== "sayfa" && sis.url && (!ks || sis.url !== ks.url) && !cevrimiciYok && !(ks && sis.kaynak === "metin" && anaSayfa(sis.url)))
-    dugmeler.push(`<a class="btn ${ks || b.sekil === "otomatik" ? "ghost" : "seal"}" href="${esc(sis.url)}" target="_blank" rel="noopener">${esc(sis.kaynak === "platform" ? `Başvuru sitesine git (${alanAdi(sis.url)})` : sis.kaynak === "metin" && anaSayfa(sis.url) ? x.kurum + " sitesi" : sis.ad)} ↗</a>`);
+    dugmeler.push(`<a class="btn ${ks || b.sekil === "otomatik" ? "ghost" : "seal"}" href="${esc(sis.url)}" target="_blank" rel="noopener">${esc(sis.kaynak === "platform" ? (sis.sistem ? `${alanAdi(sis.url)} sitesine git` : `Başvuru sitesine git (${alanAdi(sis.url)})`) : sis.kaynak === "metin" && anaSayfa(sis.url) ? x.kurum + " sitesi" : sis.ad)} ↗</a>`);
   if (!dugmeler.length && b.online && b.online !== platform)
     dugmeler.push(`<a class="btn seal" href="${esc(b.online)}" target="_blank" rel="noopener">Kurumun sitesine git ↗</a>`);
   const not = b.sekil === "otomatik" ? `<p class="bk-not ok">Bu destek için ayrıca başvuru gerekmiyor: şartları sağlıyorsanız kurumun sistemi otomatik uygular.</p>`
@@ -1013,6 +1013,7 @@ function basvuruKutusu(x) {
   return `<section class="basvuru-kutu" aria-labelledby="bk-baslik">
     <h2 id="bk-baslik">Nereye, nasıl başvurulur?</h2>
     ${not}
+    ${sis.sistem ? `<p class="bk-not">Başvuru sistemi (<b translate="no">${esc(alanAdi(sis.sistem))}</b>) doğrudan bağlantıyla açılmayabiliyor. ${esc(alanAdi(sis.url))} sitesine girip oradan başvuru sistemine giriş yaparak ulaşın.</p>` : ""}
     ${kisa ? `<blockquote class="bk-yer"><span class="small muted">Resmi metinde “Başvuru yeri”:</span>${D.terim(kisa)}</blockquote>` : ""}
     ${dugmeler.length ? `<div class="actions">${dugmeler.join("")}</div>` : `<p class="small muted">Kurumun bu program için ayrı bir başvuru sayfası bulamadık. Ayrıntılar aşağıdaki resmi özet formunda.</p>`}
     ${ks ? `<p class="small muted bk-kaynak">Bu sayfayı ${esc(x.kurum)} sitesinde programın adıyla birebir eşleştirdik; ${new Date(ks.kontrol).toLocaleDateString("tr-TR")} tarihinde açıldığını kontrol ettik.</p>` : ""}
