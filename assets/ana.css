@@ -455,3 +455,6 @@ main[data-page="iletisim"] .iletisim{margin-top:40px}
 .vkart-an{background:linear-gradient(160deg,#5B4A9E,#1F1A3D)}
 @media (max-width:820px){.vkart-an{display:flex}}
 @media (max-width:560px){.serit-ray>.vkart-an{display:none!important}}
+/* Kartlardaki adım başlıkları ("İşinizi anlatın" vb.): daha büyük, başlık yazı tipiyle */
+.vkart .vk-et:not(.kucuk){font-family:"Bricolage Grotesque",Figtree,sans-serif;font-size:19px;line-height:1.2;letter-spacing:-.01em;text-transform:none;opacity:1;display:flex;align-items:center;gap:2px}
+.vkart .vk-et:not(.kucuk) b{flex:none;width:28px;height:28px;font-size:15px;font-family:Figtree,sans-serif}
