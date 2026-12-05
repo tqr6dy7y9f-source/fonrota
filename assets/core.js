@@ -153,7 +153,8 @@ const Store = {
   async signUp({ email, password, ad, profil }) {
     const s = await supa();
     if (!s) { const accounts = LS.get("accounts", {}); if (accounts[email]) throw new Error("Bu e-posta ile zaten bir hesap var. Giriş yapın."); accounts[email] = { ad, password }; LS.set("accounts", accounts); LS.set("user", { email, ad, ...(yonetici(email) ? { rol: "admin" } : {}) }); await this.saveProfile(profil); return; }
-    const p = { ...profil }; const c = classify(num(p.calisan), num(p.ciro), num(p.bilanco)); if (c) { p.olcek = c.olcek; p.olcekAdi = OLCEK[c.olcek]; }
+    // Hesapsızken yapılan uygunluk testinin bilgileri ve şart cevapları da hesaba gider (e-posta onayı gerekse bile)
+    const p = { ...profil, sartlar: { ...misafirSartlari(), ...(profil.sartlar || {}) } }; const c = classify(num(p.calisan), num(p.ciro), num(p.bilanco)); if (c) { p.olcek = c.olcek; p.olcekAdi = OLCEK[c.olcek]; }
     // Profil, kayıtla birlikte gönderilir; veritabanındaki tetikleyici hesabı ve profili birlikte kaydeder.
     const { data, error } = await s.auth.signUp({ email, password, options: { data: { ad, full_name: ad, display_name: ad, profil: p }, emailRedirectTo: location.origin + location.pathname.replace(/[^/]*$/, "") + "hesap.html" } });
     if (error) throw new Error(/registered|exists/i.test(error.message) ? "Bu e-posta ile zaten bir hesap var. Giriş yapın." : /password/i.test(error.message) ? "Şifre çok zayıf. Daha uzun bir şifre seçin." : sbHata(error.message));

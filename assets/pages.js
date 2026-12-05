@@ -1422,6 +1422,7 @@ P.hesap = async () => {
         ${kayit ? `<label class="field" for="ad"><span>Adınız soyadınız</span><input class="input" id="ad" name="ad" autocomplete="name" required value="${esc(draft.yetkili)}"></label>` : ""}
         <label class="field" for="email"><span>E-posta</span><input class="input" id="email" name="email" type="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
         <label class="field" for="pw"><span>Şifre</span><input class="input" id="pw" name="password" type="password" autocomplete="${kayit ? "new-password" : "current-password"}" minlength="6" required>${kayit ? "<small>En az 6 karakter.</small>" : ""}</label>
+        ${kayit && draft.olcek ? `<div class="test-aktar">✓ <span>Uygunluk testinde girdiğiniz bilgiler (alan, ölçek${draft.il ? ", il" : ""}, iş tanımı ve şart cevapları) hesabınıza otomatik kaydedilecek; testi yeniden yapmanız gerekmez.</span></div>` : ""}
         ${kayit ? `<h2 style="margin-top:28px">Firma bilgileriniz</h2><p class="muted small">${eklentiIcin ? "<b>Eklentinin formları eksiksiz doldurması için bu bilgileri girin.</b> " : ""}Başvuru formlarınız bu bilgilerle otomatik dolar. Hepsi isteğe bağlıdır, sonra da değiştirebilirsiniz.</p><div class="row">${kayitAlan.map(k => fieldHTML(k, draft[k], { pre: "k-" })).join("")}</div>
           <label class="check"><input type="checkbox" id="bAnlik" checked> Bana uygun yeni destek çıkınca anlık bildirim gönder</label>
           <label class="check"><input type="checkbox" id="bEposta" checked> E-posta ile de haber ver</label>
