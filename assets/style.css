@@ -725,3 +725,7 @@ select::-ms-expand{display:none}
 
 .test-aktar{display:flex;gap:8px;margin:20px 0 0;padding:12px 14px;border-radius:12px;background:var(--ok-soft);color:var(--ink);font-size:14.5px}
 .test-aktar>:first-child{color:var(--ok);font-weight:700}
+/* Geri bildirim penceresi: kapat düğmesi sağ üst köşede sabit */
+#gb-dlg{position:fixed}
+#gb-dlg .g-kapat{position:absolute;float:none;top:14px;right:14px;margin:0}
+#gb-dlg .gb-form>h2,#gb-dlg .gb-form>h2+p{padding-right:46px}

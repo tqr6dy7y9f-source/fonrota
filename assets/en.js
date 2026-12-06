@@ -54,7 +54,8 @@
     const yigin = [kok];
     while (yigin.length) {
       const el = yigin.pop();
-      if (el.nodeType !== 1 || el.matches(ATLA)) continue;
+      if (el.nodeType !== 1) continue;
+      if (el.matches(ATLA)) { if (el.matches("textarea")) ozn(el); continue; }
       ozn(el);
       const k = norm(metin(el));
       if (!k) { yigin.push(...el.children); continue; }
