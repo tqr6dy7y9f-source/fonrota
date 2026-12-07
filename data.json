@@ -16095,6 +16095,666 @@
     ],
     "nerede": "Garanti BBVA şubeleri."
    }
+  },
+  {
+   "id": "tob-aricilik",
+   "ad": "Arıcılık Desteklemesi",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Aricilik/Arili-Kovan",
+   "tur": "hibe",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": "Hayvan, kovan ya da kg başına sabit ödeme",
+   "amac": [
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "tarim"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Arıcılara arılı kovan başına ödeme yapılır; 2025’te birlik üyelerine kovan başına 250–550 TL, kadın/genç ve gezginci arıcılara ilave destek.",
+   "kisa_ozet": "Arıcılara arılı kovan başına ödeme yapılır; 2025’te birlik üyelerine kovan başına 250–550 TL, kadın/genç ve gezginci arıcılara ilave destek.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Tarım ve Orman Bakanlığı",
+    "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Aricilik/Arili-Kovan",
+    "kontrol": "2026-12-07",
+    "metin": "Arıcılık Desteklemesi Birim Fiyatları\nVerilecek desteklemeler temel ve ilave arıcılık desteği \n2025 yılı için arılı kovan başına  \nBirlik üyesi(250) + kadın/genç(100) + gezginci(75) + 1. derece birlik üyesi(50) + tam izole bölge(75) 550 TL \nBirlik üyesi(250) + kadın/genç(100) + gezginci(75) + tam izole bölge(75) 500 TL \nBirlik üyesi(250) + kadın/genç(100) + 1. derece birlik üyesi(50) + tam izole bölge(75) 475 TL \nBirlik üyesi(250) + gezginci(75) + 1. derece birlik üyesi(50) + tam izole bölge(75) 450 TL \nBirlik üyesi(250) + kadın/genç(100) + tam izole bölge(75)                   425 TL \nBirlik üyesi(250) + gezginci(75) + tam izole bölge(75) 400 TL \nBirlik üyesi(250) + 1. derece birlik üyesi(50) + tam izole bölge(75) 375 TL \nBirlik üyesi(250) + tam izole bölge(75) 325 TL \nBirlik üyesi(250) 250 TL \nÜye olmayan(200) + kadın/genç(80) + gezginci(60) + tam izole bölge(60) 400 TL \nÜye olmayan(200) + kadın/genç(80) + tam izole bölge(60) 340 TL \nÜye olmayan(200) + gezginci(60) + tam izole bölge(60) 320 TL \nÜye olmayan(200) + tam izole bölge(60) 260 TL \nÜye olmayan(200) 200 TL \nArıcılık Desteklemesi Başvuru Süreçleri\nARICILIK DESTEKLEMESİ \nBakanlığımız kayıt sistemi olan Arıcılık Kayıt Sistemi (AKS) ye kayıtlı birlik üyesi olan veya üye olmayan üreticilere arılı kovan başına verilen bir desteklemedir. Temel ve Yönlendirici destekleme olarak verilmektedir.\nTemel Arıcılık Desteği: \nBirlik üyesi arıcılara arılı kovan başına 250 TL\nBirik üyesi olmayanlara arılı kovan başına 200 TL\nYönlendirici ilave Arıcılık Desteği: \n-Kadınlara/genç üreticilere (40 yaş ve altı) temel arıcılığa verilen desteğin 0,4 katsayısı\n-Gezginci arıcılık yapan üreticilere temel arıcılığa verilen desteğin 0,3 katsayısı\n-Birinci derece birliklere üye üreticilere temel arıcılığa verilen desteğin 0,2 katsayısı \n-Tam izole bölgelerdeki arı gen kaynağını koruyan üreticilere temel arıcılığa verilen desteğin 0,2 katsayısı \nBaşvuru Süreci: \n1-Birlik üyesi arıcılar, üyesi oldukları yetiştirici/üretici örgütüne, üye olmayanlar ise il/ilçe müdürlüklerine müracaat ederek AKS'den alınacak destekleme başvuru dilekçesinde belirtilen bilgilerin doğruluğunu beyan ederek başvuruda bulunur.\n2.Destekleme başvurusu yapılan arılı kovanların tespitleri, AKS'deki kayıtlar esas alınarak, en az iki il/ilçe müdürlüğü personeli tarafından arılıkta yapılır.\n3.Gezginci arıcılık yapan arıcıların tespitleri, gezginci olarak gittikleri il/ilçe müdürlükleri tarafından yapılarak AKS ye işlenir. Arı nakil ve konaklama işlemlerini ilgili mevzuat hükümlerine göre yapmamış olan gezginci arıcıların tespit ve destekleme işlemi yapılmaz.\n4.Arıcıların kayıtlı oldukları il/ilçe müdürlükleri tarafından hazırlanan icmaller askıya çıkarılır.\n5.Askıya çıkarılan listelere itirazlar, il/ilçe müdürlüklerine yapılır. Askı süresince herhangi bir itiraz olmaz ise icmaller kesinleşmiş kabul edilir. Kesinleşen listeler Genel Müdürlüğe gönderilir.\n6.Destekleme ödemeleri üreticilerin hesaplarına aktarılır."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Aricilik/Arili-Kovan",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "Arıcılara arılı kovan başına ödeme yapılır; 2025’te birlik üyelerine kovan başına 250–550 TL, kadın/genç ve gezginci arıcılara ilave destek.",
+    "kim": [
+     "Arıcılık Kayıt Sistemine (AKS) kayıtlı arıcılar"
+    ],
+    "tutar": [
+     "Kovan başına temel ve ilave destek (2025: birlik üyelerine 250–550 TL, üye olmayanlara daha düşük tutar)."
+    ],
+    "nerede": "Arıcılar birliği ya da il/ilçe tarım ve orman müdürlüğü."
+   }
+  },
+  {
+   "id": "tob-besilik-erkek-sigir",
+   "ad": "Besilik Erkek Sığır Desteği",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Besilik-Erkek-Sigir-Destegi",
+   "tur": "hibe",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": "Hayvan, kovan ya da kg başına sabit ödeme",
+   "amac": [
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "tarim"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Besiye alınıp kesilen erkek sığırlar için baş başına 500 TL temel destek; aile işletmesi, karkas ağırlığı, kadın/genç üretici ve örgüt üyeliğine göre ilave ödeme.",
+   "kisa_ozet": "Besiye alınıp kesilen erkek sığırlar için baş başına 500 TL temel destek; aile işletmesi, karkas ağırlığı, kadın/genç üretici ve örgüt üyeliğine göre ilave ödeme.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Tarım ve Orman Bakanlığı",
+    "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Besilik-Erkek-Sigir-Destegi",
+    "kontrol": "2026-12-07",
+    "metin": "Besilik Erkek Sığır Desteği Birim Fiyatları\nBesilik Erkek Sığır (Karkas) Destekleme modelinde temel destek 500 TL olup, temel destek şartlarını karşılayan üreticilere aşağıda belirtilen katsayılar uygulanarak ilave destek verilecektir.\n-Besi süresini doğduğu işletmede tamamlamış ve aile işletmesinde bulunan hayvanlar için ilave 4 katsayı (2.000 TL/Baş),\n-Genç ve kadın üreticilere ilave 0,3 katsayı (150 TL/Baş),\n-En az 270 kg elde edilen sütçü ırk ve melezleri hayvanlar için ilave 0,6 katsayı (300 TL/Baş),\n-En az 300 kg elde edilen kombine ırk ve melezleri hayvanlar için ilave 0,8 katsayı (400 TL/Baş),\n-En az 320 kg elde edilen etçi ırk ve melezleri hayvanlar için ilave 1 katsayı (500 TL/Baş),\n-Birinci derece tarımsal amaçlı örgütlere üye olan üreticilerin hayvanları için ilave 0,2 katsayı (100 TL/Baş) uygulanacaktır.\nBesilik Erkek Sığır Başvuru Süreçleri\nBESİLİK ERKEK SIĞIR DESTEKLEMESİ \nDESTEK ŞARTLARI- SÜREÇLERİ \nMADDE 10 - (1) Besilik erkek sığır desteklemesi, Bakanlık tarafından gerekli görülen hallerde,\nüretim maliyeti dikkate alınarak belirlenecek aylık kesim dönemleri itibarıyla uygulanır.\n(2) Temel besilik erkek sığır desteklemesi şartları şunlardır: \na) Besilik erkek sığırlar, 12 aylık yaştan büyük, yurt içinde doğmuş, küpelenmiş, TÜRKVET'e\nkaydedilmiş ve destekleme yılı içerisinde mevzuata uygun kesimhanede kesilmiş olmak zorundadır.\nBir yetiştirici her bir destekleme yılı içerisinde en fazla 200 baş sığırı için destekten yararlandırılır.\nb) 1-20 baş arası büyükbaş hayvanı bulunan işletmelerin, Kararda belirtilen aile işletmesi ilave\ndesteklemesinden, her bir destekleme yılı için en fazla 10 baş hayvanı yararlandırılır. Bu hayvanlar,\nbesi süresini doğduğu işletmede tamamlamış olmak zorundadır.\nc) Temel destek için kesimi yapılan sığırların asgari karkas ağırlığı 200 kg/baş olmak zorundadır.\nKararda belirtilen ilave desteklemeden yararlanmak için, sütçü ırk ve melezleri en az 270 kg/baş,\nkombine ırk ve melezleri en az 300 kg/baş, etçi ırk ve melezleri en az 320 kg/baş olmak zorundadır.\nç) Kesimi yapılan sığırlar, kesim tarihi itibarıyla geriye dönük 90 günlük besi süresini TÜRKVET\nkayıtlarına göre, müracaatçının işletmesinde tamamlamış olmak zorundadır. Bu süre;\n1) TÜRKVET'e ilk tanımlandığı işletmeden kesime sevk edilen sığırlarda, kesim tarihi ile\nTÜRKVET'e kayıt tarihi arasıdır.\n2) 5996 sayılı Kanunun 36 ncı maddesi hükümlerine göre idari para cezası sonucunda işletmeye\nkayıt edilen ve bu işletmeden kesime gönderilen sığırlarda, kesim tarihi ile TÜRKVET'e kayıt tarihi\narasıdır.\n3) Satış yoluyla ikinci, üçüncü işletmelere nakledildikten sonra kesime sevk edilen sığırlarda,\nkesim tarihi ile TÜRKVET'teki son işletmeye geliş tarihi arasıdır.\n4) Destekleme şartlarını taşıyan kurbanlık hayvanların, geçici kurban satış yerinde geçen\nsüreleri de besi süresine dahil edilir. Kurbanlık hayvanların destekten yararlanması için mevzuata\nuygun kesimhanede kesilmiş olması gerekir.\n5) Başvuru sahibinin farklı işletmelerinde geçen süreler de besi süresine dâhil edilir.\nd) Kesim bilgileri, Bakanlık veri tabanlarına kaydedilmiş olmak zorundadır.\ne) Bakanlıkça mecburi kesime tabi tutulan erkek sığırlar ile kesim sonrası muayenede karkasın\nimhasına veya şarta tabi tüketimine izin verilen erkek sığırlar için destekleme ödemesi yapılmaz.\n(3) Başvuru yeri, şekli ve zamanı: \na) Destekleme yapılacak aylık kesim dönemleri ve başvuru tarihleri, HAYGEM tarafından\ntalimat ile bildirilir. Üreticiler, il/ilçe tarım orman müdürlüklerine veya kırmızı et üretici birliğinin\nolduğu yerlerde birliğe, TCKN/VKN, işletme numarası ve adres bilgilerinin yer aldığı dilekçe ile\nbaşvurur. Birlikler destekleme için başvuru yapan üreticilerden veri girişi ya da başka bir ad altında\nücret talep edemez. Yılı içinde destekleme şartlarını taşıyan 6 baş ve üzeri sayıda hayvan kestiren\nüreticiler, desteklemeden faydalanmak için varsa üretim yaptıkları yerdeki kırmızı et üretici birliğine\nüye olmak zorundadır. Başvuru dilekçesi ekinde sunulacak belgeler şunlardır:\n1) Kesim ücreti faturası/alındı makbuzu/kesilecek hayvan veya karkasının alım satımına ilişkin\nsatış belgesinin aslı, e-fatura veya aslı/dip koçanı il/ilçe müdürlüğü tarafından görülerek onaylanmış\nsuretleri.\n2) TÜRKVET'ten alınmış kesim (düşüm) raporu.\nb) (Değişik:RG-4/11/2025-33067)1 Birlikler ve il/ilçe müdürlükleri, başvuruların KES'e\nzamanında kaydedilmesinden sorumludur.\nc) (Mülga:RG-4/11/2025-33067)1\n(4) Başvuruların değerlendirilmesi, itiraz ve icmallerin düzenlenmesine dair usul ve esaslar \n"
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Besilik-Erkek-Sigir-Destegi",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "Besiye alınıp kesilen erkek sığırlar için baş başına 500 TL temel destek; aile işletmesi, karkas ağırlığı, kadın/genç üretici ve örgüt üyeliğine göre ilave ödeme.",
+    "kim": [
+     "TÜRKVET’e kayıtlı işletmede besi yapan üreticiler"
+    ],
+    "tutar": [
+     "Temel destek 500 TL/baş; doğduğu aile işletmesinde besisi tamamlanan hayvanlara ilave 2.000 TL/baş ve diğer ilave katsayılar."
+    ],
+    "nerede": "İl/ilçe tarım ve orman müdürlüğü."
+   }
+  },
+  {
+   "id": "tob-cig-sut",
+   "ad": "Çiğ Süt Desteği",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Cig-Sutun-Degerlendirilmesi",
+   "tur": "hibe",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": "Hayvan, kovan ya da kg başına sabit ödeme",
+   "amac": [
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "tarim"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Ürettiği çiğ sütü sözleşmeyle süt işleme tesislerine satan, tarımsal örgüt üyesi üreticilere litre başına destek ödenir.",
+   "kisa_ozet": "Ürettiği çiğ sütü sözleşmeyle süt işleme tesislerine satan, tarımsal örgüt üyesi üreticilere litre başına destek ödenir.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Tarım ve Orman Bakanlığı",
+    "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Cig-Sutun-Degerlendirilmesi",
+    "kontrol": "2026-12-07",
+    "metin": "Çiğ Süt Desteği Birim Fiyatları\nÇİĞ SÜT DESTEĞİNDEN KİMLER YARARLANABİLİR? \nÇiğ süt desteğinden yararlanabilmek için üreticilerin; \nTarımsal amaçlı bir örgüte üye veya ortak olması,\nÜrettiği çiğ sütü, sözleşme ve satış belgesi karşılığında süt işleme tesislerine satması,\nSüt satışlarının Bakanlık Süt Kayıt Sistemi (BSKS)'ne aylık olarak kaydedilmesini sağlaması,\nİşletmesinin ve süt üretiminde kullanılan hayvanlarının TARSİM ve TÜRKVET kayıtlarının aynı işletme adına bulunması,\nİşletmesinin bulunduğu ilçe bazında BSKS'ye kayıtlı olması gerekmektedir.\nÇiğ süt satışı; üreticinin kendisi, üyesi veya ortağı olduğu tarımsal amaçlı örgüt, bu örgütlerin sermayesinin yüzde 50'sinden fazlasına sahip olduğu ortaklıklar veya süt işleme tesisi tarafından noter aracılığıyla yetkilendirilmiş ve onay belgesine sahip süt toplama merkezleri üzerinden gerçekleştirilebilir.\nDESTEKLEME TUTARI NASIL BELİRLENİR? \nÇiğ süt desteği, Bakanlık tarafından belirlenen dönem ve kriterler ile süt türü, niteliği, pazarlama şekli ve üretim maliyetleri dikkate alınarak belirlenen temel destek tutarı üzerinden hesaplanır.\nTemel destek şartlarını sağlayan üreticilere, aşağıda belirtilen şartları taşımaları halinde ilave katsayı uygulanır.\nTEMEL DESTEK VE İLAVE DESTEK KATSAYILARI \nTemel Destek 0,30 TL \nDestekleme kriteri İlave Katsayı \nGünlük en fazla 430 litre inek ve manda sütü veya 100 litre koyun ve keçi sütü üreten aile işletmeleri için 0,3 \nKadın üreticiler veya destekleme takvim yılının son günü itibarıyla 41 yaşından gün almamış genç üreticiler için 0,3 \nAmasya, Çorum, Tokat, Bingöl, Bitlis, Elazığ, Erzincan, Erzurum, Muş ve Tunceli illerinde üretilen süt için 0,4 \nManda, koyun ve keçi sütü için 0,8 \nÜreticinin kendi tankında soğutarak doğrudan onaylı süt işleme tesisine sattığı süt için 2 \nBirinci derece tarımsal amaçlı örgütler üzerinden pazarlanan soğutulmuş çiğ süt için 2 \nBirinci derece olmayan tarımsal amaçlı örgütler üzerinden pazarlanan soğutulmuş çiğ süt için 1,5 \nHastalıktan ari veya AB onaylı işletmelerde üretilen süt için 3 \nMeslekî Yeterlilik Belgesine sahip çiğ süt toplama ve/veya depolama sorumluları tarafından toplanarak işleme tesislerine satılan, üreticilerin soğutulmuş çiğ sütü için 0,3 \nKatsayıların uygulanmasında dikkat edilecek hususlar: \nAile işletmesi, kadın veya genç üretici, süt havzası ve manda-koyun-keçi sütü kriterlerine ilişkin katsayılar, ilgili şartların sağlanması halinde birlikte değerlendirilir.\nÜreticinin kendi tankında soğutulmuş süt satması, tarımsal amaçlı örgüt üzerinden soğutulmuş süt pazarlaması veya hastalıktan Ari/AB onaylı işletme şartlarından birden fazlasını taşıması halinde ise bu üç kriterden yalnızca en yüksek katsayı uygulanır.\nİlave destek tutarı, ilgili katsayının temel destek tutarı ile çarpılması suretiyle hesaplanır.\nBaşvuru Süreçleri\nÇİĞ SÜT DESTEKLEMESİ \nNe Zaman Başvurulur; \nYetiştiriciler 2025-2026 yıllarında bu desteklemeye başvurabilirler.\nYetiştiriciler 2025-2026 yıllarında bu desteklemeye 26/7/2024 tarihli ve 8760 sayılı Cumhurbaşkanı Kararı ile yürürlüğe konulan 2024-2026 Yıllarında Yapılacak Hayvancılık Desteklemelerine İlişkin Karar\" ile yürürlüğe giren ve 22 Şubat 2025 tarihli ve 32821 sayılı Resmi Gazetede yayımlanan \"Çiğ Süt Desteği ve Süt Piyasasının Düzenlenmesi Uygulama Tebliği (Tebliğ No: 2024/53) ile 15/9/2023 tarihli ve 32310 sayılı Resmi Gazete 'de yayımlanan Sözleşmeli Üretimin Usul ve Esasları Hakkında Yönetmelik kapsamında; başvurabilirler.\nKimler Başvurabilir; \nÇiğ süt desteklemesine; \n(1) Üretmiş olduğu çiğ sütü, süt işleme tesislerine, sözleşme ile satış belgesi karşılığında; kendisi, tarımsal amaçlı örgüt veya bunların %50'nin üzerinde paya sahip oldukları ortaklıkları, süt işleme tesisinin noter kanalı ile yetkilendirdiği onay belgesine sahip süt toplama merkezi vasıtasıyla satan ve BSKS veri tabanına aylık olarak kaydettiren bir tarımsal amaçlı örgüte üye/ortak olan üreticilere temel destek ödemesi yapılır.\n(2) Hazırlanan ödeme icmalleri esas alınarak; manda, koyun, keçi sütü ile niteliğine ve pazarlama şekline göre inek sütüne, Bakanlığın belirleyeceği dönemler ve kriterler ile üretim maliyeti dikkate alınarak belirlenen birim tutarlar üzerinden temel destek belirlenir. Temel destek şartlarını sağlayan üreticilere aşağıda belirtilen katsayıların temel destek tutarı ile çarpımından elde edilen tutar ilave edilerek ödenir. (d), (e) ve (f) numaralı alt bentlerdeki şartları sağlayanlar, bu katsayıların sadece en yükseğinden yararlandırılır.\na) Destekleme amaçlı veri"
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Cig-Sutun-Degerlendirilmesi",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "Ürettiği çiğ sütü sözleşmeyle süt işleme tesislerine satan, tarımsal örgüt üyesi üreticilere litre başına destek ödenir.",
+    "kim": [
+     "Tarımsal amaçlı bir örgüte üye ya da ortak olan, sütünü sözleşme ve satış belgesiyle işleme tesisine satan ve Süt Kayıt Sistemine (BSKS) kayıtlı üreticiler"
+    ],
+    "tutar": [
+     "Satılan süt miktarına göre litre başına destek; tutar Bakanlıkça belirlenir."
+    ],
+    "nerede": "Üye olunan üretici örgütü."
+   }
+  },
+  {
+   "id": "tob-ipek-bocegi",
+   "ad": "İpek Böceği (Yaş Koza) Desteklemesi",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Ipek-Bocegi",
+   "tur": "hibe",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": "Hayvan, kovan ya da kg başına sabit ödeme",
+   "amac": [
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "tarim"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "İpek böceği yetiştirip yaş kozasını Kozabirlik’e satan üreticilere kg başına destek ödenir ve tohum ücretsiz verilir; kadın/genç üreticilere ilave destek.",
+   "kisa_ozet": "İpek böceği yetiştirip yaş kozasını Kozabirlik’e satan üreticilere kg başına destek ödenir ve tohum ücretsiz verilir; kadın/genç üreticilere ilave destek.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Tarım ve Orman Bakanlığı",
+    "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Ipek-Bocegi",
+    "kontrol": "2026-12-07",
+    "metin": "İpek Böceği (Yaş Koza) Desteklemesi Birim Fiyatları\n\n2024 Yılı İpek Böceği Destekleme Birim Fiyatı \nİpek Böceği Desteği (yaş koza) Birim Destek \nTemel Destek  1000 TL/kg \nGenç/Kadın Yönlendirici Destek (ilave) 400 TL/kg \n \nİpek Böceği (Yaş Koza) Desteklemesi Başvuru Süreçleri\nİPEK BÖCEĞİ DESTEKLEMESİ \nİpek böceği desteğinden yaş koza üretimi yapan gerçek/tüzel kişiler yararlanmakta olup 81 ilde uygulanmaktadır. İpekböceği üreticilerine destekleme kapsamında tohum ücretsiz olarak dağıtılır, Bakanlığımız İpekböcekçiliği Kayıt Sistemi (İKS) ne kayıtlı üreticilere ürettiği yaş kozayı Kozabirlik/kooperatifleri ve faaliyet alanı flatürle ipek çekimi olan Kulp Koza Üreticileri Kooperatifine satan üreticilere kg başına destekleme ödemesi yapılır,\nTemel İpek Böceği Desteği: \n-Yaş koza kg başına 1100 TL\nYönlendirici İlave İpek Böceği Desteği: \n-Kadın/genç üreticilere (40 yaş ve altı) 0,4 katsayı uygulanarak yaş koza kg başına 1440 TL\nBaşvuru yeri, şekli ve zamanı: \nİpekböceği yaş koza desteğine başvurular, üreticiler tarafından dilekçe ile yaş koza satışının yapılacağı kooperatif/işletmeye yapılır. Kooperatif/işletme satın aldığı yaş koza miktarı ve üreticilere ilişkin verileri İKS'ye girerek desteklemeye esas listeyi oluşturur. İKS'den alınan “Desteklemeye Esas Yaş Koza Ürün Alım Bordrosu\" kooperatif/işletme tarafından kooperatif/işletmenin bulunduğu il/ilçe müdürlüğüne teslim edilir, ilgili il/ilçe müdürlüğünce düzenlenen “Yaş Koza Desteklemesi Hak Ediş Belgesi\" onaylanarak HAYGEM'e gönderilir. Veri girişi ve bilgilerin doğruluğundan kooperatif/işletme sorumludur.\nİpekböceği tohumu üretim ve dağıtımı Koza Tarım Satış Kooperatifleri Birliği (Kozabirlik) tarafından yapılır, tohum dağıtımı ve İKS veri girişi ise Kozabirlik/kooperatifleri tarafından girilir. İpekböceği yaş koza desteğinden İKS'ye kayıtlı üreticiler yararlandırılır. Üretici, ürettiği yaş kozayı Kozabirlik/kooperatifler veya faaliyet alanı kozadan flatürle ipek çekimi olan işletmelere satmış ve bu satışlar, müstahsil makbuzu ile belgelendirilmiş olmalıdır. Ayrıca satılan yaş koza miktarı ile dağıtılan tohum kutu adedi teknik ve bilimsel yönden uyumlu ve yılı kozası olmalıdır."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Ipek-Bocegi",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "İpek böceği yetiştirip yaş kozasını Kozabirlik’e satan üreticilere kg başına destek ödenir ve tohum ücretsiz verilir; kadın/genç üreticilere ilave destek.",
+    "kim": [
+     "İpekböcekçiliği Kayıt Sistemine kayıtlı, yaş kozasını Kozabirlik ya da kooperatiflere satan üreticiler"
+    ],
+    "tutar": [
+     "2024: yaş koza başına temel destek 1.000 TL/kg, kadın/genç üreticilere ilave 400 TL/kg; ipek böceği tohumu ücretsiz."
+    ],
+    "nerede": "Kozabirlik ya da il/ilçe tarım ve orman müdürlüğü."
+   }
+  },
+  {
+   "id": "tob-suru-yoneticisi",
+   "ad": "Sürü Yöneticisi (Çoban) İstihdam Desteği",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Suru-Yoneticisi-Istihdam-Destegi",
+   "tur": "hibe",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": "Hayvan, kovan ya da kg başına sabit ödeme",
+   "amac": [
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "tarim"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "En az 150 kuzu/oğlağı olan ve sertifikalı çoban çalıştıran küçükbaş işletmelerine yılda bir kez ödeme yapılır (2026’da işletme başına 116.100 TL).",
+   "kisa_ozet": "En az 150 kuzu/oğlağı olan ve sertifikalı çoban çalıştıran küçükbaş işletmelerine yılda bir kez ödeme yapılır (2026’da işletme başına 116.100 TL).",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Tarım ve Orman Bakanlığı",
+    "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Suru-Yoneticisi-Istihdam-Destegi",
+    "kontrol": "2026-12-07",
+    "metin": "Sürü Yöneticisi İstihdam Desteği Başvuru Süreçleri\n SÜRÜ YÖNETİCİSİ İSTİHDAM DESTEĞİ \nKüçükbaş hayvancılık işletmelerinden; temel destek şartlarını sağlayan en az 150 baş kuzu/oğlağı bulunan işletmelere en fazla bir sürü yöneticisi için ve sadece 150 baş üzerinden sertifikalı çoban istihdamı yapmış olan ve istihdamı yapılan çobanın Sosyal Güvenlik Kurumu sigorta primlerini yıl içinde 5 ay süre ile yatıranlar desteklemeye başvuruda bulunabilmektedir.\nSürü Yöneticisi (çoban) İstihdam Desteği kapsamında, 2024 yılında başvuruda bulunmuş ve desteklemeyi hak etmiş her işletme için yılda bir defa olmak üzere 36.000 TL destekleme ödemesi yapılmıştır. 2025 yılında ise bir çoban için işletme başına 81.000 TL destekleme ödemesi yapılacaktır.\nDesteklemeden yararlanacak işletmenin t emel destek şartlarını sağlayan en az 150 baş kuzu/oğlak  varlığına sahip olması gerekmektedir.\nDesteklemeye başvurular, Küçükbaş Hayvancılık Desteklemesine başvuru yapılması ile başlamaktadır. Küçükbaş Hayvancılık Desteklemesine başvuru yapan işletmeler aynı zamanda “Sürü Yöneticisi istihdamı Desteği \"ne de başvurmuş sayılmaktadır. \nTebliğ'de yer alan hükümler kapsamında istenen belgelerin ve ek belgelerin, başvuru dilekçesi (ek-1) ve diğer ek (ek-2, ek-3, ek-4) belgeler  https://www.tarimorman.gov.tr/HAYGEM  adresinde duyurular bölümünde yayınlanmakta olup başvuru yapacak işletme sahibi bu adresten ulaşabilmektedir. \nBu ek belgeler de düzenlenerek, başvuru dilekçesini (ek-1) e-belgeden kaydettirerek ekinde İl/İlçe Tarım ve Orman Müdürlüklerine bizzat işletme sahibi tarafından teslim edilecektir."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Suru-Yoneticisi-Istihdam-Destegi",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "En az 150 kuzu/oğlağı olan ve sertifikalı çoban çalıştıran küçükbaş işletmelerine yılda bir kez ödeme yapılır (2026’da işletme başına 116.100 TL).",
+    "kim": [
+     "En az 150 baş kuzu/oğlağı bulunan ve sertifikalı sürü yöneticisini en az 5 ay sigortalı çalıştıran küçükbaş işletmeleri"
+    ],
+    "tutar": [
+     "İşletme başına yılda bir kez, bir çoban için ödeme (2025: 81.000 TL; 2026 küçükbaş destek tablosunda 116.100 TL)."
+    ],
+    "nerede": "Küçükbaş hayvancılık destek başvurusuyla birlikte il/ilçe müdürlüğü."
+   }
+  },
+  {
+   "id": "tob-tiftik",
+   "ad": "Tiftik Üretim Desteği",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Tiftik-Uretim",
+   "tur": "hibe",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": "Hayvan, kovan ya da kg başına sabit ödeme",
+   "amac": [
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "tarim"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Tiftik keçisi yetiştirip tiftiğini kayıtlı yün işleme tesisine satan yetiştiricilere kg başına destek ödenir (2025: temel 160 TL/kg, ilavelerle daha fazla).",
+   "kisa_ozet": "Tiftik keçisi yetiştirip tiftiğini kayıtlı yün işleme tesisine satan yetiştiricilere kg başına destek ödenir (2025: temel 160 TL/kg, ilavelerle daha fazla).",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Tarım ve Orman Bakanlığı",
+    "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Tiftik-Uretim",
+    "kontrol": "2026-12-07",
+    "metin": "Tiftik Üretim Birim Fiyatları\n\nTiftik Keçisi Yetiştiriciliğinin ve Tiftik Üretiminin Desteklenmesi Birime Destek\n(2025 Yılı) \nT emel Tiftik Desteği (TL/kg)  \n160\nOğlak Tiftiği İlave Desteği (TL/kg)\n304\nAnamal Tiftiği İlave Desteği (TL/kg)\n272\nGenç ve Kadın Yetiştirici Desteği (TL/kg)\n48\nBirinci Derece Örgüt Üyeliği Sözleşmeli Üretim Yapılması İlave Desteği (TL/kg)\n160\nDiğer Örgütlerle Sözleşmeli Üretim Yapılması İlave Desteği (TL/kg)\n144\nTiftik Üretim Başvuru Süreçleri\nTİFTİK ÜRETİMİNİN DESTEKLENMESİ \nTiftik keçisi yetiştiriciliğinin teşvik edilmesi ve tiftik üretiminin artırılması için 2007 yılı itibariyle tiftik desteklemesi yapılmaktadır.\nHayvancılık Desteklemeleri kapsamında uygulamaya konulan Tiftik Üretimi Desteği başvuruları; Yetiştirici tarafından üretmiş olduğu tiftiğini Bakanlığa kayıtlı yün işleme tesisine satmış ise işletmesinin kayıtlı olduğu il/ilçe müdürlüğüne ve/veya tiftik satışını yaptığı Tiftikbirlik, bağlı kooperatifler veya damızlık koyun keçi yetiştiricileri birliklerine, dilekçe ile birlikte destekleme yılının Ekim ayı içerisinde yapar.\nTiftikbirlik, bağlı kooperatifler veya damızlık koyun keçi yetiştiricileri birliklerinden gelen desteklemeye esas başvurular ile tiftiğini Bakanlığa kayıtlı yün işleme tesisine satan ve il/ilçe müdürlüğüne başvuran üreticilerin başvuruları, il/ilçe müdürlükleri tarafından satış yapılan tiftik miktarı ile 2025 yılı için 30 Mayıs tarihinde alınan TÜRKVET yedeği, diğer destekleme yılları için ise destekleme yılının Mayıs ayının son haftasında alınan TÜRKVET yedeğindeki işletmede bulunan hayvan sayıları yönünden kontrol edilir. Uygun bulunanların bilgileri Genel Müdürlükçe belirlenen süre içerisinde Bakanlık ilgili kayıt sistemlerine kaydedilerek icmaller düzenlenir.\nDesteklemeye başvuru için başvuru dilekçesi ve diğer ek belgeler https://www.tarimorman.gov.tr/HAYGEM   adresinde duyurular bölümünde yayınlanmakta olup başvuru yapacak işletme sahibi bu adresten dilekçe formuna ulaşabilmektedir."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Tiftik-Uretim",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "Tiftik keçisi yetiştirip tiftiğini kayıtlı yün işleme tesisine satan yetiştiricilere kg başına destek ödenir (2025: temel 160 TL/kg, ilavelerle daha fazla).",
+    "kim": [
+     "Tiftiğini Bakanlığa kayıtlı yün işleme tesisine satan tiftik keçisi yetiştiricileri"
+    ],
+    "tutar": [
+     "2025: temel destek 160 TL/kg; oğlak ve anamal tiftiği, kadın/genç yetiştirici ve sözleşmeli üretim için ilave destek."
+    ],
+    "nerede": "İl/ilçe tarım ve orman müdürlüğü."
+   }
+  },
+  {
+   "id": "tob-atik",
+   "ad": "Atık (Yavru Atma) Desteği",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/atık-desteği",
+   "tur": "hibe",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": "Hayvan, kovan ya da kg başına sabit ödeme",
+   "amac": [
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "tarim"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Hayvanı yavru atan yetiştiricilere 2026’da büyükbaş başına 20.000 TL, küçükbaş başına 4.000 TL destek ödenir; artık tüm nedenlerle olan atıklar kapsamda.",
+   "kisa_ozet": "Hayvanı yavru atan yetiştiricilere 2026’da büyükbaş başına 20.000 TL, küçükbaş başına 4.000 TL destek ödenir; artık tüm nedenlerle olan atıklar kapsamda.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Tarım ve Orman Bakanlığı",
+    "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/atık-desteği",
+    "kontrol": "2026-12-07",
+    "metin": "Atık Desteği Birim Fiyatları\n \n2026 yılında Atık Desteği birim fiyatları %100 oranında artırılmış olup,\nBüyükbaş hayvan başına 20.000 TL,\nKüçükbaş hayvan başına 4.000 TL olarak belirlenmiştir.\nAtık Desteği ödemesi Genel Müdürlükçe belirlenen ödeme takvimi doğrultusunda yapılır.\nAtık Desteği Başvuru Süreçleri\n\nATIK DESTEĞİ \n2016 yılında başlatılan Atık Desteği, 2026 yılına kadar yalnızca aşılamaya bağlı olarak meydana gelen atıklar için uygulanmıştır. 8 Eylül 2026 tarihli ve 33364 sayılı Resmî Gazete'de yayımlanan 11782 sayılı Cumhurbaşkanı Kararı ile aşılamaya bağlı atıkların yanı sıra, tüm nedenlerle meydana gelen atıklar da 2026 yılı Atık Desteği kapsamına alınmıştır.\nAtık Desteği ödenebilmesi için aşağıdaki şartların sağlanması gerekir: \nAtık yapan hayvanın tanımlı olması, TÜRKVET'e kayıtlı bulunması ve atığın meydana geldiği tarihte hayvan sahibinin işletmesinde kayıtlı olması,\nAtığın, resmî veteriner hekim tarafından görülmesi ve atığın meydana geldiğine ilişkin tespit tutanağının düzenlenmesi,\nTespit tutanağında; atığın meydana geldiği işletmenin numarası, hayvanın küpe numarası ve hayvanın gebelik süresinin kaçıncı ayında olduğunun belirtilmesi,\nAtık (fetüs) veya atıktan alınan numunenin incelenmek üzere il/ilçe müdürlüğü tarafından ilgili Bölge Veteriner Kontrol Enstitüsü Müdürlüğüne gönderilmesi."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/atık-desteği",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "Hayvanı yavru atan yetiştiricilere 2026’da büyükbaş başına 20.000 TL, küçükbaş başına 4.000 TL destek ödenir; artık tüm nedenlerle olan atıklar kapsamda.",
+    "kim": [
+     "TÜRKVET’e kayıtlı hayvanı resmi veteriner hekim tespitiyle yavru atan yetiştiriciler"
+    ],
+    "tutar": [
+     "2026: büyükbaş 20.000 TL/baş, küçükbaş 4.000 TL/baş."
+    ],
+    "nerede": "İl/ilçe tarım ve orman müdürlüğü."
+   }
+  },
+  {
+   "id": "tob-buyukbas",
+   "ad": "Büyükbaş Hayvancılık Desteklemeleri (Buzağı/Malak)",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/büyükbaş-hayvancılık-desteklemeleri",
+   "tur": "hibe",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": "Hayvan, kovan ya da kg başına sabit ödeme",
+   "amac": [
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "tarim"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "TÜRKVET’e kayıtlı buzağı ve malaklar için 2026’da baş başına 2.000–4.000 TL temel destek; aile işletmesi, kadın/genç yetiştirici, suni tohumlama ve soy kütüğü için ilave ödemeler.",
+   "kisa_ozet": "TÜRKVET’e kayıtlı buzağı ve malaklar için 2026’da baş başına 2.000–4.000 TL temel destek; aile işletmesi, kadın/genç yetiştirici, suni tohumlama ve soy kütüğü için ilave ödemeler.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Tarım ve Orman Bakanlığı",
+    "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/büyükbaş-hayvancılık-desteklemeleri",
+    "kontrol": "2026-12-07",
+    "metin": "Büyükbaş Hayvancılık Desteklemeleri Birim Fiyatları\n2026 Yılı Büyükbaş Hayvancılık Destekleri Buzağı Malak \nTemel destek birim tutarı 2.000 4.000 \nAile işletmesi ilave desteği 2.000 4.000 \nKadın veya genç yetiştirici ilave desteği 1.400 2.800 \nPlanlama bölgesi ilave desteği 1.000 2.000 \nBirinci derece örgüt üyesi ilave desteği 400 800 \nSuni tohumlama desteği 2.000 4.000 \nGüçlü besi güçlü üretim projesi kapsamında doğan buzağı 1.000   \nEmbriyo transferi/Cinsiyeti belirli sperma uygulaması 5.000 10.000 \nYerli sperma kullanımı ilave desteği 1.000 2.000 \nSoy kütüğü desteği A,B sınıfı 4.000   \nSoy kütüğü desteği C sınıfı 2.000 4.000 \nAB Onaylı süt işletmesi ilave desteği (dişi buzağı/dişi malak) 1.200 2.400 \nAri işletme ilave desteği (dişi buzağı/dişi malak) 8.000 16.000 \nGenomik test desteği (dişi buzağı) 4.000  \nBüyükbaş Hayvancılık Desteklemeleri Başvuru Süreçleri\nBUZAĞI/MALAK DESTEĞİ \na) Buzağı/malağın TÜRKVET'te kayıtlı, destekleme yılı içinde ülkemizde doğmuş ve doğduğu işletme numarası ile cinsiyeti, ana kulak numarası ve doğum tarihi bilgilerinin mevcut olması gerekir.\nb) Buzağı/malak TÜRKVET kayıtlarına göre en az 4 ay (120 gün) süreyle yaşamış olmak zorundadır.\nc) Buzağı/malakların programlı aşıları (dişilerde brusella ve şap, erkeklerde şap) yapılmış ve VETBİS'e kaydedilmiş olmak zorundadır. Hastalıktan ari işletmelerde brusella aşı şartı aranmaz. Bakanlıkça belirlenen aşılarda güncelleme olması halinde, yapılması gereken aşılar, HAYGEM tarafından talimatla belirlenerek internet sayfasında yayımlanır. \n \nBaşvuru Süreçleri \na) Buzağı desteği için yetiştiriciler;\n1) Desteklemeyi hangi tarımsal amaçlı örgüt üzerinden almak istiyorlarsa almak istedikleri örgüt üzerinden, kooperatifler aracılığıyla almak isteyenler bölge veya il üst birlikleri üzerinden, soy kütüğü ilave desteklemesi için damızlık sığır yetiştiricileri il birlikleri üzerinden,\n2) Herhangi bir örgüte üye olmayanlar ise doğrudan il/ilçe müdürlüklerine, başvurularını yapabilirler.\nb) Malak desteği için, damızlık manda yetiştiricileri birliğine üye olan yetiştiriciler birlikler aracılığıyla, üye olmayan yetiştiriciler ise il/ilçe müdürlüklerine yazılı olarak başvuruda bulunabilirler."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/büyükbaş-hayvancılık-desteklemeleri",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "TÜRKVET’e kayıtlı buzağı ve malaklar için 2026’da baş başına 2.000–4.000 TL temel destek; aile işletmesi, kadın/genç yetiştirici, suni tohumlama ve soy kütüğü için ilave ödemeler.",
+    "kim": [
+     "Buzağı/malakları TÜRKVET’e kayıtlı büyükbaş yetiştiricileri"
+    ],
+    "tutar": [
+     "2026: buzağı 2.000 TL, malak 4.000 TL temel destek; aile işletmesi, kadın/genç, örgüt üyeliği, suni tohumlama, embriyo transferi, soy kütüğü ve ari işletme için ilave."
+    ],
+    "nerede": "İl/ilçe tarım ve orman müdürlüğü."
+   }
+  },
+  {
+   "id": "tob-hayvan-suru-sagligi",
+   "ad": "Hayvan ve Sürü Sağlığı Desteği",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/hayvan-ve-sürü-sağlığı-desteği",
+   "tur": "hibe",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": "Hayvan, kovan ya da kg başına sabit ödeme",
+   "amac": [
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "tarim"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "2026’da ilk kez uygulanan destekle, büyükbaş ve küçükbaş hayvanlarına küpe taktıran ve programlı aşılarını yaptıran yetiştiricilere ödeme yapılır.",
+   "kisa_ozet": "2026’da ilk kez uygulanan destekle, büyükbaş ve küçükbaş hayvanlarına küpe taktıran ve programlı aşılarını yaptıran yetiştiricilere ödeme yapılır.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Tarım ve Orman Bakanlığı",
+    "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/hayvan-ve-sürü-sağlığı-desteği",
+    "kontrol": "2026-12-07",
+    "metin": "Hayvan ve Sürü Sağlığı Desteği\n\n2026 yılında ilk kez uygulanan “ Hayvan ve Sürü Sağlığı Desteği \" kapsamında, büyükbaş ve küçükbaş hayvanlarını kimliklendiren ve Bakanlık tarafından belirlenen programlı aşıları yaptıran yetiştiricilere destekleme ödemesi yapılmaktadır.\nBakanlık tarafından belirlenen aşı ve küpe uygulamalarının yapıldığı işletmelerin TÜRKVET 'te kayıtlı olması gerekmekte olup,\nUygulamanın; \nResmi Veteriner Hekimler, Veteriner Sağlık Teknikerleri/Teknisyenleri ile İl Müdürlükleri tarafından protokolle yetki devri yapılan gerçek kişiler ile tüzel kişiler adına uygulama yapan personel tarafından yapılması gerekmektedir.\nHayvan ve sürü sağlığı desteği kapsamına giren aşı ve küpe uygulamaları Bakanlık tarafından belirlenmekte olup, bu uygulamalar karşılığında ödenecek birim destekleme miktarları, her destekleme dönemi için Genel Müdürlüğümüz tarafından belirlenmekte ve resmi internet sitesinden duyurulmaktadır. Hayvan ve Sürü Sağlığı Desteği yıl içinde üçer aylık dört dönem halinde ödenmektedir."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/hayvan-ve-sürü-sağlığı-desteği",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "2026’da ilk kez uygulanan destekle, büyükbaş ve küçükbaş hayvanlarına küpe taktıran ve programlı aşılarını yaptıran yetiştiricilere ödeme yapılır.",
+    "kim": [
+     "Hayvanları TÜRKVET’e kayıtlı ve Bakanlığın belirlediği aşı ve küpe uygulamalarını yaptıran yetiştiriciler"
+    ],
+    "tutar": [
+     "Aşı ve küpe uygulaması başına ödeme; tutarlar her dönem Bakanlıkça duyurulur."
+    ],
+    "nerede": "İl/ilçe tarım ve orman müdürlüğü."
+   }
+  },
+  {
+   "id": "tob-kucukbas",
+   "ad": "Küçükbaş Hayvancılık Desteklemeleri (Kuzu/Oğlak)",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/küçükbaş-hayvancılık-desteklemeleri",
+   "tur": "hibe",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": "Hayvan, kovan ya da kg başına sabit ödeme",
+   "amac": [
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "tarim"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "En az 4 ay yaşamış, kayıtlı kuzu ve oğlaklar için 2026’da baş başına 430 TL temel destek; aile işletmesi, kadın/genç yetiştirici, göçer ve ari işletmeye ilave ödeme.",
+   "kisa_ozet": "En az 4 ay yaşamış, kayıtlı kuzu ve oğlaklar için 2026’da baş başına 430 TL temel destek; aile işletmesi, kadın/genç yetiştirici, göçer ve ari işletmeye ilave ödeme.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Tarım ve Orman Bakanlığı",
+    "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/küçükbaş-hayvancılık-desteklemeleri",
+    "kontrol": "2026-12-07",
+    "metin": "Küçükbaş Hayvancılık Desteklemeleri Birim Fiyatları\n2026 Yılı Kuzu/Oğlak Destekleri TL/Baş \n4 ay ve üzeri kuzu-oğlak temel desteği 430 \nAile işletmesi ilave desteği 430 \nKadın veya genç yetiştirici ilave desteği 301 \nBirinci Derece örgüt üyesi ilave desteği 86 \nGöçer sevk noktasında doğan kuzu/oğlak ilave desteği 215 \nAri işletme ilave desteği 860 \n2026 yılı sürü yöneticisi istihdamı ilave desteği TL/İşletme \nTemel destek şartlarını sağlayan en az 150 baş kuzu/oğlağı bulunan işletmelere en fazla bir sürü yöneticisi için ve sadece 150 baş üzerinden ilave 1,8 katsayı 116.100\nKüçükbaş Hayvancılık Desteklemeleri Başvuru Süreçleri\nKUZU/OĞLAK DESTEĞİ \nKuzu/oğlak desteği verilebilmesinin şartları şunlardır:\na) Desteklemeden yararlanacak kuzu ve oğlaklar; destekleme takvim yılı içerisinde doğmuş, küpelenmiş, TÜRKVET'e kayıtlı en az 4 ay (120 gün) süreyle yaşamış olmak zorundadır. \nb) 5996 sayılı Kanunun 36 ncı maddesi hükümlerine göre idari para cezası sonucunda işletmeye kayıt edilen kuzu ve oğlaklar destekleme kapsamına alınmaz.\nc) Yetiştirici, damızlık koyun keçi yetiştiricileri birliğine üye olmalıdır. İl birliği olmayan illerde bu şart aranmaz.\nç) Kuzu ve oğlakların tümüne koyun-keçi vebası ve koyun-keçi çiçeği aşısı yapılmış ve VETBİS'e kaydedilmiş olmak zorundadır. Edirne, Kırklareli, Tekirdağ illeri ile İstanbul ve Çanakkale (Gökçeada dahil) illerinin Avrupa yakası ilçelerinde (Trakya) bulunan işletmelerde koyun-keçi vebası aşısı, Çanakkale ili Gökçeada ilçesinde bulunan işletmelerde koyun-keçi çiçeği aşısı şartı aranmaz. Bakanlıkça belirlenen aşılarda güncelleme olması halinde, yapılması gereken aşılar, HAYGEM tarafından talimatla belirlenerek internet sayfasında yayımlanır.\n \nBaşvuru Süreçleri \na) Başvurular birinci dönem için, destekleme yılı Eylül ayının ilk iş gününde başlar, Aralık ayının ilk iş gününe kadar devam eder. İkinci dönem için bir sonraki yılın Nisan ayının ilk iş gününde başlar ve 15 Haziran tarihine kadar devam eder. Üçüncü dönem için ise bir sonraki yılın Kasım ayının ilk iş günü başlar ve Kasım ayının üçüncü haftası son iş gününe kadar devam eder. Yetiştiriciler destekleme başvurusunu üyesi oldukları damızlık koyun keçi yetiştiricileri birliğine dilekçe ile yapar. Birinci dönemde başvurusu olan yetiştiriciler, ikinci ve üçüncü dönemler içinde başvuru yapmış sayılır. Birinci dönemde başvuru yapamayanlar ikinci veya üçüncü dönemlerde başvuru yapabilir. Birinci dönemde başvuruda bulunduğu halde, eksikleri nedeniyle desteklemeden yararlanamayanlar, ikinci veya üçüncü dönemlerde eksikliğin giderilmesi halinde desteklemeden yararlandırılır. Damızlık koyun keçi yetiştiricileri birliğinin bulunmadığı illerde başvurular, dilekçe ile il/ilçe müdürlüklerine yapılır.\nb) Süresi içerisinde başvuru dilekçesi olduğu halde HDS'ye tanımlanmamış başvurular, birinci dönem için Şubat ayının ikinci haftasının son iş günü, ikinci dönem için ise Temmuz ayının son iş gününe kadar HDS'ye girilir. Üçüncü dönem başvuru süresi geçtikten sonra yapılan tüm başvurular geçersizdir. Başvurular, destekleme yılı için geçerlidir.\nc) Damızlık koyun keçi yetiştiricileri il birlikleri, kendilerinde başvuru dilekçesi bulunan üyelerinin başvurularına ait listelerin HDS'ye kaydedilmesi için il /ilçe müdürlüklerine eksiksiz olarak teslim edilmesinden sorumludur. Damızlık koyun keçi yetiştiricileri il birlikleri, her ne sebeple olursa olsun üyesinin yazılı destekleme başvurusunu geri çeviremez. Üyesinin destekleme başvuru dilekçesi bulunmayan il birlikleri, bu üyeleri adına başvuru yapamaz.\nç) İl/ilçe müdürlükleri, il birlikleri tarafından kendilerine teslim edilen başvuruların ve il birliği bulunmayan illerdeki yetiştiricilerin başvuru dilekçelerinin HDS'ye zamanında ve doğru kayıt edilmesinden sorumludur.\nd) Damızlık koyun keçi yetiştiricileri birlikleri, başvurularını aldıkları yetiştiricilerin kişi, işletme ve hayvan bilgilerinin doğruluğunun (aktif/pasif durumu, vergi numarası, T.C. kimlik numarası, sahiplik bilgisi, anaç hayvan sayısı ve benzeri) kontrolünü TÜRKVET'ten yaparak hatalı veya eksik kayıtların olması durumunda il/ilçe müdürlüklerine bildirmek suretiyle TÜRKVET'te gerekli düzeltmelerin yapılmasını sağlar.\ne) Göçer hayvancılık yapanlar hariç, farklı illerde birden fazla işletmesi olan yetiştiriciler, her bir işletmesinin bulunduğu ilde ayrı ayrı başvuruda bulunur. Aynı ilde birden fazla işletmesi bulunan yetiştiricilerin tek başvuru yapması yeterlidir."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/küçükbaş-hayvancılık-desteklemeleri",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "sade": {
+    "amac": "En az 4 ay yaşamış, kayıtlı kuzu ve oğlaklar için 2026’da baş başına 430 TL temel destek; aile işletmesi, kadın/genç yetiştirici, göçer ve ari işletmeye ilave ödeme.",
+    "kim": [
+     "Kuzu/oğlakları küpelenmiş ve TÜRKVET’e kayıtlı küçükbaş yetiştiricileri"
+    ],
+    "tutar": [
+     "2026: 430 TL/baş temel destek; aile işletmesi 430 TL, kadın/genç 301 TL, örgüt üyeliği 86 TL, göçer 215 TL, ari işletme 860 TL ilave."
+    ],
+    "nerede": "İl/ilçe tarım ve orman müdürlüğü."
+   }
   }
  ]
 }
