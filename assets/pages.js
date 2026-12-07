@@ -46,7 +46,7 @@ async function layout(page) {
   if (n) $("#nav-hesap").insertAdjacentHTML("beforeend", `<span class="badge" aria-label="${n} yeni bildirim">${n}</span>`);
   const ft = $("#footer");
   if (ft) { const d = await D.data(); ft.innerHTML = `<div class="wrap"><span>Destek listesi son güncelleme: ${new Date(d.guncelleme).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" })}</span>
-      <p class="alt-baglanti"><a ${link("eklenti")}>🧩 FonRota eklentisi: başvuru formlarını otomatik doldur</a> · <a ${link("nasil")}>Nasıl çalışır?</a> · <a ${link("hesaplayici")}>Hibe hesaplayıcı</a> · <a ${link("iletisim")}>Bize ulaşın</a> · <a ${link("gizlilik")}>Gizlilik ve KVKK</a></p>
+      <p class="alt-baglanti"><a ${link("iletisim")}>Bize ulaşın</a> · <a ${link("gizlilik")}>Gizlilik ve KVKK</a></p>
       <p class="proje-notu">Bu web sitesi bir bitirme/ders projesi kapsamında geliştirilmiş prototiptir. Destek bilgileri gerçektir; T.C. Sanayi ve Teknoloji Bakanlığı Destekler Platformu’ndan ve kurumların resmi sitelerinden her hafta otomatik olarak çekilir. Sitenin resmi bir devlet kurumu bağı yoktur.</p>
       <p class="telif">© ${new Date().getFullYear()} ${esc(C.SITE_ADI)}${C.SAHIP && !/^\[/.test(C.SAHIP) ? " · " + esc(C.SAHIP) : ""}. Tüm hakları saklıdır.</p></div>`; }
 }

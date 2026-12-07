@@ -735,3 +735,7 @@ select::-ms-expand{display:none}
 @keyframes sesNabiz{0%,100%{box-shadow:0 0 0 0 rgba(179,38,30,.45)}50%{box-shadow:0 0 0 8px rgba(179,38,30,0)}}
 @media (prefers-reduced-motion:reduce){.ses-dug.dinliyor{animation:none}}
 .ses-durum{margin:8px 0 0;color:var(--muted)}
+/* Kapat düğmesi: çarpı yazı karakteri yerine çizgiyle çizilir, dairenin tam ortasında durur */
+.g-kapat{padding:0;font-size:0;line-height:0}
+.g-kapat::before,.g-kapat::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;border-radius:2px;background:currentColor;transform:translate(-50%,-50%) rotate(45deg)}
+.g-kapat::after{transform:translate(-50%,-50%) rotate(-45deg)}
