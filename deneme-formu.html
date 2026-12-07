@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612070817"><\/script><script src="assets/en.js?v=202612070817"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612070824"><\/script><script src="assets/en.js?v=202612070824"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deneme başvuru formu – FonRota eklentisi</title>
 <meta property="og:type" content="website">
@@ -42,17 +42,18 @@ button{background:var(--vurgu);color:#fff;border:none;border-radius:6px;padding:
 <main>
   <div class="kart">
     <h1>Örnek Destek Programı – Online Başvuru Formu</h1>
-    <p class="soluk">Kurumların online başvuru formlarında sık görülen alanlar ve yazım biçimleri. FonRota’daki <b>“Deneme formunda otomatik doldurmayı deneyin”</b> ile açtıysanız form kendiliğinden dolar; kendiniz açtıysanız eklenti simgesinden <b>“Bu sayfayı doldur”</b>a basın.</p>
+    <p class="soluk">Bu form, kurumların online başvuru ekranlarında sık görülen alanları ve yazım biçimlerini bir araya getirir. FonRota’daki <b>“Deneme formunda otomatik doldurmayı deneyin”</b> ile açtıysanız form kendiliğinden dolar; kendiniz açtıysanız eklenti simgesinden <b>“Bu sayfayı doldur”</b>a basın.</p>
   </div>
   <form id="form" class="kart" autocomplete="off">
     <h2>1. Başvuru sahibi işletme</h2>
-    <label for="unvan">Firma Unvanı *</label><input id="unvan" name="firma_unvani">
+    <p class="soluk" style="margin-top:-4px">* ile işaretli alanların doldurulması zorunludur.</p>
+    <label for="unvan">Firma Unvanı *</label><input id="unvan" name="firma_unvani" required>
     <div class="iki">
-      <div><label>Vergi Kimlik No * <input name="vkn" inputmode="numeric"></label></div>
+      <div><label>Vergi Kimlik No * <input name="vkn" inputmode="numeric" required></label></div>
       <div><label for="vd">Bağlı Olduğu Vergi Dairesi</label><input id="vd" name="vergi_dairesi"></div>
     </div>
     <div class="iki">
-      <div><label for="tur">Şirket Türü</label><select id="tur" name="sirket_turu"><option value="">Seçiniz</option><option>Şahıs şirketi</option><option>Limited şirket</option><option>Anonim şirket</option><option>Kooperatif</option></select></div>
+      <div><label for="tur">Şirket Türü</label><select id="tur" name="sirket_turu"><option value="">Seçiniz</option><option>Şahıs şirketi</option><option>Limited şirket</option><option>Anonim şirket</option><option>Kollektif şirket</option><option>Komandit şirket</option><option>Kooperatif</option><option>Diğer</option></select></div>
       <div><label for="yil">Kuruluş Yılı</label><input id="yil" name="kurulus_yili" type="number"></div>
     </div>
     <label for="nace">Ana Faaliyet (NACE) Kodu</label><input id="nace" name="nace">
@@ -68,15 +69,15 @@ button{background:var(--vurgu);color:#fff;border:none;border-radius:6px;padding:
       <div><input name="yetkili" placeholder="Yetkili Adı Soyadı"></div>
       <div><input name="tel" placeholder="Telefon"></div>
     </div>
-    <div class="soru" role="listitem"><div role="heading" id="q1">E-posta adresiniz</div><input aria-labelledby="q1" name="entry.1001"></div>
-    <div class="soru" role="listitem"><div role="heading" id="q2">İşletmenin bulunduğu il</div><select aria-labelledby="q2" name="entry.1002"><option value="">Seçiniz</option><option>Ankara</option><option>İstanbul</option><option>İzmir</option><option>Samsun</option><option>Trabzon</option></select></div>
+    <div class="soru" role="listitem"><div role="heading" id="q1">E-posta adresiniz *</div><input aria-labelledby="q1" name="entry.1001" type="email" required></div>
+    <div class="soru" role="listitem"><div role="heading" id="q2">İşletmenin bulunduğu il *</div><select aria-labelledby="q2" name="entry.1002" required><option value="">Seçiniz</option><option>Adana</option><option>Adıyaman</option><option>Afyonkarahisar</option><option>Ağrı</option><option>Aksaray</option><option>Amasya</option><option>Ankara</option><option>Antalya</option><option>Ardahan</option><option>Artvin</option><option>Aydın</option><option>Balıkesir</option><option>Bartın</option><option>Batman</option><option>Bayburt</option><option>Bilecik</option><option>Bingöl</option><option>Bitlis</option><option>Bolu</option><option>Burdur</option><option>Bursa</option><option>Çanakkale</option><option>Çankırı</option><option>Çorum</option><option>Denizli</option><option>Diyarbakır</option><option>Düzce</option><option>Edirne</option><option>Elazığ</option><option>Erzincan</option><option>Erzurum</option><option>Eskişehir</option><option>Gaziantep</option><option>Giresun</option><option>Gümüşhane</option><option>Hakkari</option><option>Hatay</option><option>Iğdır</option><option>Isparta</option><option>İstanbul</option><option>İzmir</option><option>Kahramanmaraş</option><option>Karabük</option><option>Karaman</option><option>Kars</option><option>Kastamonu</option><option>Kayseri</option><option>Kilis</option><option>Kırıkkale</option><option>Kırklareli</option><option>Kırşehir</option><option>Kocaeli</option><option>Konya</option><option>Kütahya</option><option>Malatya</option><option>Manisa</option><option>Mardin</option><option>Mersin</option><option>Muğla</option><option>Muş</option><option>Nevşehir</option><option>Niğde</option><option>Ordu</option><option>Osmaniye</option><option>Rize</option><option>Sakarya</option><option>Samsun</option><option>Şanlıurfa</option><option>Siirt</option><option>Sinop</option><option>Şırnak</option><option>Sivas</option><option>Tekirdağ</option><option>Tokat</option><option>Trabzon</option><option>Tunceli</option><option>Uşak</option><option>Van</option><option>Yalova</option><option>Yozgat</option><option>Zonguldak</option></select></div>
     <label for="adr">Açık Adres</label><textarea id="adr" name="adres"></textarea>
 
     <h2 style="margin-top:22px">4. Proje</h2>
-    <label for="proje">Proje Adı</label><input id="proje" name="proje_adi">
+    <label for="proje">Proje Adı *</label><input id="proje" name="proje_adi" required>
     <label for="ozet">Proje Özeti</label><textarea id="ozet" name="proje_ozeti"></textarea>
     <label for="sifre">Başvuru takip şifresi belirleyin</label><input id="sifre" type="password" name="sifre">
-    <label class="onay"><input type="checkbox" name="kvkk"> Kişisel verilerin işlenmesine ilişkin aydınlatma metnini okudum.</label>
+    <label class="onay"><input type="checkbox" name="kvkk" required> Kişisel verilerin işlenmesine ilişkin aydınlatma metnini okudum. *</label>
     <p style="margin-top:16px"><button type="submit">Başvuruyu gönder</button></p>
     <div id="gonderildi" role="status">Deneme formu: bilgiler hiçbir yere gönderilmedi. Eklentinin doldurduğu alanlar altın renkle işaretli.</div>
   </form>
