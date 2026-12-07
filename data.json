@@ -1423,7 +1423,7 @@
    "il": [
     "tumu"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2026-12-31",
    "ozet": "Teknoloji ve yenilik odaklı işletmelerin yapay zekâ teknolojilerini iş süreçlerinde etkin şekilde kullanmalarını sağlamak, dijital kapasitelerini ve üretim yetkinliklerini geliştirmek.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -1555,81 +1555,6 @@
      "Proje süresi 24 ay. Diğer destek kalemleri için kurumun metnine bak."
     ],
     "nerede": "Önce Sanayi ve Teknoloji Bakanlığı’na ön başvuru yapılır; kesin başvuruya davet edilen işletmeler Program Portalı üzerinden KOSGEB’e yönlendirilir."
-   }
-  },
-  {
-   "id": "tubitak-0ffc035a",
-   "ad": "1612 - BiGG - 1.Aşama Uygulayıcı Kuruluş Çağrısı",
-   "kurum": "TÜBİTAK",
-   "url": "https://www.tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1612-bigg-1asama-uygulayici-kurulus-cagrisi",
-   "tur": "hibe",
-   "ust_limit": null,
-   "destek_orani": null,
-   "oran_metin": null,
-   "amac": [
-    "arge",
-    "kurulus"
-   ],
-   "olcek": [
-    "mikro",
-    "kucuk",
-    "orta",
-    "buyuk"
-   ],
-   "sektor": [
-    "tumu"
-   ],
-   "il": [
-    "tumu"
-   ],
-   "son_basvuru": null,
-   "ozet": "2012 yılından itibaren TÜBİTAK, BiGG Programı kapsamında girişimcilerin teknoloji ve yenilik odaklı iş fikirlerini, kuracakları AR-GE potansiyeli olan firmalarda ticari değeri yüksek ürün ve hizmetlere dönüştürebilmeleri için, fikir aşamasından pazara kadar olan süreçleri desteklemektedir.",
-   "firma_yasi_max": null,
-   "ihracat_gerekli": false,
-   "kosullar": [],
-   "belgeler": [],
-   "sayfa": {
-    "kaynak": "TÜBİTAK",
-    "url": "https://www.tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1612-bigg-1asama-uygulayici-kurulus-cagrisi",
-    "kontrol": "2026-11-30",
-    "metin": "2012 yılından itibaren TÜBİTAK, BiGG Programı kapsamında girişimcilerin teknoloji ve yenilik odaklı iş fikirlerini, kuracakları AR-GE potansiyeli olan firmalarda ticari değeri yüksek ürün ve hizmetlere dönüştürebilmeleri için, fikir aşamasından pazara kadar olan süreçleri desteklemektedir.\n2015 yılından bu yana BiGG Programının birinci aşaması Uygulayıcı Kuruluşlar tarafından yürütülmektedir.\nGirişimcilik ekosisteminde etkin rol alan teknoloji geliştirme bölgeleri ve teknoloji transfer ofislerinin yanı sıra finans kurumlarının, özel sektörün ve araştırma altyapılarının da girişimcilere destek olmak üzere, iş birliğine dayanan yenilikçi modeller geliştirmeleri teşvik edilmektedir. Bankaların, fonların ve yatırımcı ağlarının hızlandırma sürecine dahil olması ile girişimcilerin finansa erişiminin kolaylaşması ve BiGG desteği ile kurulan işletmelerin büyüme potansiyellerinin hızla hayata geçirilmesi hedeflenmektedir.\nYetkinliklerini birleştirerek girişimcilik ekosistemini geliştirmeyi amaçlayan ve 2026-2028 döneminde BiGG Programı 1. aşama süreçlerini yürütecek kuruluşlar, girişimcilerin teknoloji odaklı iş fikri başvurularını toplayarak değerlendirecek, uygun buldukları iş fikirlerini ön kuluçkaya alarak iş fikri doğrulama süreçlerinden geçirerek, nitelikli iş planı hazırlama hususunda girişimcilere destek olacaktır.\n1812 Yatırım Tabanlı Girişimcilik Destek Programı (BiGG Yatırım) çerçevesinde 2026-2028 döneminde 1. aşama faaliyetlerini yürütecek Uygulayıcı Kuruluşlar belirlenmiştir.\nBu çağrı ile belirlenen Hızlandırma Programında yer alan Uygulayıcı Kuruluşlardan, 1812 Yatırım Tabanlı Girişimcilik Destek Programı kapsamında açılan tüm çağrılarda belirlenen tematik alanlarda girişimcilerin iş fikri başvurularını toplaması ve değerlendirmesi, başarılı bir girişime dönüşme potansiyeli olan iş fikirleri için iş planı hazırlama desteği vermesi beklenmektedir.\nUygulayıcı kuruluşların yürüteceği hızlandırma programlarının çerçevesi, BiGG Yatırım Hızlandırma Programı Aşaması (Aşama 1) Uygulayıcı Kuruluş Kılavuzu ile belirlenmiştir. Bu çağrı sonucunda Uygulayıcı Kuruluşların, Kılavuzda belirtilen çerçevede girişimcilerin iş fikirlerini nitelikli iş planlarına dönüştürecekleri özgün, etkili ve uygulanabilir mekanizmalar ile hızlandırma programları yürütmeleri hedeflenmektedir."
-   },
-   "alanlar": [
-    "firmaUnvani",
-    "vkn",
-    "vergiDairesi",
-    "yetkili",
-    "telefon",
-    "eposta",
-    "adres",
-    "il",
-    "kurulusYili",
-    "sirketTuru",
-    "naceKodu",
-    "calisan",
-    "ciro",
-    "projeAdi",
-    "projeOzeti",
-    "projeSuresi",
-    "projeButcesi",
-    "talepTutari"
-   ],
-   "basvuru": {
-    "yontem": "pdf",
-    "form": "forms/tubitak-0ffc035a.pdf",
-    "online": "https://www.tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari",
-    "adimlar": []
-   },
-   "kredi": null,
-   "kaynak": "kurum-sitesi",
-   "sade": {
-    "amac": "BiGG girişimcilik programının 1. aşamasını yürütecek “uygulayıcı kuruluşları” belirlemek. Bu kuruluşlar girişimcilerin iş fikirlerini toplar, değerlendirir ve iş planı hazırlamalarına destek olur.",
-    "kim": [
-     "Teknoloji geliştirme bölgeleri, teknoloji transfer ofisleri, finans kurumları, özel sektör ve araştırma altyapıları gibi girişimcilere destek veren kuruluşlar",
-     "İşletmeler ve girişimciler bu çağrıya doğrudan başvurmaz"
-    ],
-    "not": "Kurum sayfasına göre 2026–2028 dönemi uygulayıcı kuruluşları belirlenmiş durumda; yeni başvuru olup olmadığını TÜBİTAK sayfasından kontrol et.",
-    "nerede": "TÜBİTAK"
    }
   },
   {
@@ -1787,87 +1712,6 @@
      "Katılımcıya, katıldığı her gün için 1.375 TL cep harçlığı (1 Ocak 2026 itibarıyla)."
     ],
     "nerede": "İŞKUR"
-   }
-  },
-  {
-   "id": "iskur-6946cec9",
-   "ad": "İŞKUR Gençlik Programı",
-   "kurum": "İŞKUR",
-   "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/iskur-genclik-programi/",
-   "tur": "hibe",
-   "ust_limit": null,
-   "destek_orani": null,
-   "oran_metin": null,
-   "amac": [
-    "istihdam"
-   ],
-   "olcek": [
-    "mikro",
-    "kucuk",
-    "orta",
-    "buyuk"
-   ],
-   "sektor": [
-    "tumu"
-   ],
-   "il": [
-    "tumu"
-   ],
-   "son_basvuru": null,
-   "ozet": "İŞKUR Gençlik Programı; Üniversite öğrencilerinin istihdam edilebilirliğini artıracak bilgi, beceri, çalışma alışkanlığı ve disiplinini kazandırmak üzere Türkiye İş Kurumu tarafından 10.12.2003 tarihli ve 25326 sayılı Resmî Gazete’de yayımlanan 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununun ekl",
-   "firma_yasi_max": null,
-   "ihracat_gerekli": false,
-   "kosullar": [],
-   "belgeler": [],
-   "sayfa": {
-    "kaynak": "İŞKUR",
-    "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/iskur-genclik-programi/",
-    "kontrol": "2026-11-30",
-    "metin": "İŞKUR Gençlik Programı; Üniversite öğrencilerinin istihdam edilebilirliğini artıracak bilgi, beceri, çalışma alışkanlığı ve disiplinini kazandırmak üzere Türkiye İş Kurumu tarafından 10.12.2003 tarihli ve 25326 sayılı Resmî Gazete’de yayımlanan 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununun ekli listesinde yer alan devlet üniversiteleri ile iş birliği yapılarak düzenlenen ve işgücü uyum programı uygulaması olan bir aktif işgücü programıdır.\nTürkiye İş Kurumu olarak, devlet üniversiteleri ile birlikte, öğrencilerimizin istihdam edilebilirliğinin artırılmasına katkı sağlamak, onlara bilgi, beceri, çalışma alışkanlığı ve disiplinini kazandırmak amacıyla İŞKUR Gençlik Programı’nı düzenliyoruz. Program kapsamında, katılımcılara hem iş gücü deneyimi hem de gelir desteği sağlıyoruz.\nAyrıca program kapsamında katılımcılara bireysel danışmanlığın yanı sıra iş arama, finansal okuryazarlık, öz geçmiş hazırlama, mülakat teknikleri gibi konularda eğitimler vererek iş gücüne katılmaları noktasında destekleyici faaliyetler gerçekleştiriyoruz.\nİŞKUR Gençlik Programı'ndan kimler faydalanabilir?\nDevlet üniversitelerinin ön lisans, lisans, yüksek lisans ve doktora örgün eğitimlerinde yer alan aktif öğrenciler yararlanabilir. (Açık öğretim ve uzaktan eğitim öğrencileri programdan faydalanamaz.)\nİŞKUR Gençlik Programı Katılım Şartları Nelerdir? a) Türkiye Cumhuriyeti vatandaşı olmak, b) Kuruma kayıtlı olmak, c) 18 yaşını tamamlamış olmak, ç) Yaşlılık veya malullük aylığı almamak, d) Program talep tarihinden önceki bir yıl içerisinde ve programın fiilen başlayacağı tarihe kadar yüklenicinin veya bağlı, ilgili, ilişkili ve yan kuruluşlarının çalışanı olmamak, e) Başvuru tarihinden önceki son bir aylık sürede 5510 sayılı Kanunun 4 üncü maddesi kapsamında sigortalı olarak bildirilmemiş olmak veya sigortalı sayılmamak, f) Başvuru tarihi itibarıyla 5510 sayılı Kanunun 5 inci maddesi kapsamında sigortalı olarak bildirilmemiş olmak veya sigortalı sayılmamak, g) Hane gelir şartını sağlamak, ğ) Kurum tarafından sunulan aktif işgücü veya işsizlik sigortası programlarının yararlanıcısı olmamak, h) Yüklenici üniversitenin öğrencisi olmak (açık öğretim veya uzaktan öğretim öğrencisi olmamak kaydını dondurmuş ve/veya pasif durumda olmamak)"
-   },
-   "alanlar": [
-    "firmaUnvani",
-    "vkn",
-    "vergiDairesi",
-    "yetkili",
-    "telefon",
-    "eposta",
-    "adres",
-    "il",
-    "kurulusYili",
-    "sirketTuru",
-    "naceKodu",
-    "calisan",
-    "ciro",
-    "projeAdi",
-    "projeOzeti",
-    "projeSuresi",
-    "projeButcesi",
-    "talepTutari"
-   ],
-   "basvuru": {
-    "yontem": "bilgi",
-    "form": null,
-    "online": "https://www.iskur.gov.tr/isveren/",
-    "adimlar": []
-   },
-   "kredi": null,
-   "kaynak": "kurum-sitesi",
-   "sade": {
-    "amac": "Devlet üniversitesi öğrencilerine iş deneyimi, eğitim (iş arama, öz geçmiş, mülakat, finansal okuryazarlık) ve gelir desteği sağlamak.",
-    "kim": [
-     "Devlet üniversitelerinde örgün eğitim gören ön lisans, lisans, yüksek lisans veya doktora öğrencisi olmak (açık öğretim ve uzaktan eğitim öğrencileri yararlanamaz)",
-     "Programı yürüten üniversitenin öğrencisi olmak",
-     "Türkiye Cumhuriyeti vatandaşı, İŞKUR’a kayıtlı ve 18 yaşını doldurmuş olmak",
-     "Son bir ayda sigortalı çalışmamış olmak",
-     "Hane gelir şartını sağlamak"
-    ],
-    "hepsi": true,
-    "not": "Bu program işletmeler için değil, üniversite öğrencileri içindir.",
-    "tutar": [
-     "Katılımcılara gelir desteği verilir; tutar kurumun bu sayfasında belirtilmemiş."
-    ],
-    "nerede": "İŞKUR ve ilgili devlet üniversitesi"
    }
   },
   {
@@ -2674,7 +2518,7 @@
     "Sivas",
     "Yozgat"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2026-12-24",
    "ozet": "Orta Anadolu Kalkınma Ajansı tarafından Bölgedeki yerel aktörlerin bölgesel kalkınma açısından önem arz eden, ancak kurumsal kapasite eksikliği nedeniyle hazırlık ve uygulama aşamalarında sıkıntı ile karşılaşılan çalışmalarına eğitim verme, program ve proje hazırlanmasına katkı sağlama, geçici uzman",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,

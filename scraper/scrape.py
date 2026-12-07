@@ -447,6 +447,13 @@ def main():
     if not active and OUT.exists():
         print("Yeni kayıt yok, mevcut data.json korunuyor.")
         return
+    # Elle kontrol: sayfasında tarih yazmayan kurum programları (kapananlar çıkar, bilinen son tarih eklenir)
+    elle = json.loads((ROOT / "elle_kontrol.json").read_text(encoding="utf-8")) if (ROOT / "elle_kontrol.json").exists() else {}
+    active = [i for i in active if not (elle.get(i["id"]) or {}).get("kapali")]
+    for i in active:
+        e = elle.get(i["id"]) or {}
+        if e.get("son_basvuru") and not i.get("son_basvuru"): i["son_basvuru"] = e["son_basvuru"]
+    active = [i for i in active if not i.get("son_basvuru") or i["son_basvuru"] >= date.today().isoformat()]
     from eleme import ad_duzelt
     for i in active: i["ad"] = ad_duzelt(i["ad"])   # "İskur" -> "İŞKUR", "Ar-Ge Ve Tasarım" -> "Ar-Ge ve Tasarım"
     OUT.write_text(json.dumps({

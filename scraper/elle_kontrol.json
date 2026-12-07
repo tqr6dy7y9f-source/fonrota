@@ -1,0 +1,7 @@
+{
+ "_aciklama": "Kurumların kendi sitelerinden alınan ve sayfasında son başvuru tarihi yazmayan programlar için elle yapılan kontrol. kapali: true olan program listeden çıkarılır; son_basvuru yazılan programa o tarih eklenir (tarih geçince site kendiliğinden gizler). Yeni dönem açılırsa kaydı silin.",
+ "iskur-6946cec9": {"kapali": true, "not": "İŞKUR Gençlik Programı 2026-2027 dönemi başvuruları üniversitelere göre 20-30 Ekim 2026 arasında kapandı.", "kontrol": "2026-12-07"},
+ "tubitak-0ffc035a": {"kapali": true, "not": "1612 BiGG Aşama 1 uygulayıcı kuruluş çağrısı (2026-2028 dönemi) 28 Ağustos 2025'te açıldı; ön kayıt son tarihi 10.10.2025, eksik belge 31.10.2025.", "kontrol": "2026-12-07"},
+ "kosgeb-ba79ca0b": {"son_basvuru": "2026-12-31", "not": "KOSGEB duyurusu: başvurular 9 Temmuz - 31 Aralık 2026.", "kontrol": "2026-12-07"},
+ "oran-d54a4f64": {"son_basvuru": "2026-12-24", "not": "ORAN 2026 Teknik Destek Programı son dönemi 1 Kasım - 24 Aralık 2026 (taahhütname 31 Aralık).", "kontrol": "2026-12-07"}
+}
