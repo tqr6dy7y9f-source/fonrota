@@ -473,20 +473,25 @@ function dahaFazla(ul, n = 12) {
 P.destekler = async () => {
   const d = await D.data(); const prof = await Store.profile(); const girisli = !!(await Store.user());
   $("#notice").innerHTML = sampleNotice(d);
-  const st = { tur: "", il: prof?.il || "", olcek: prof?.olcek || "", q: "", sort: "uygun" };
+  // Test yapılmadıysa "en uygun" sıralamanın dayanağı yok: son başvurusu yakın olan önce gelir
+  const st = { tur: "", kurum: "", il: prof?.il || "", olcek: prof?.olcek || "", q: "", sort: prof ? "uygun" : "tarih" };
+  if (!prof) { const o = $("#f-sort option[value=uygun]"); if (o) o.remove(); $("#f-sort").value = "tarih"; }
+  const kurumSay = {}; d.destekler.forEach(x => kurumSay[x.kurum] = (kurumSay[x.kurum] || 0) + 1);
+  $("#f-kurum").innerHTML = `<option value="">Tüm kurumlar</option>` + Object.keys(kurumSay).sort((a, b) => a.localeCompare(b, "tr")).map(k => `<option value="${esc(k)}">${esc(k)} (${kurumSay[k]})</option>`).join("");
   $("#f-il").innerHTML = `<option value="">Tüm iller</option>` + ILLER.map(i => `<option${i === st.il ? " selected" : ""} translate="no">${i}</option>`).join("");
   $("#f-olcek").innerHTML = `<option value="">Tüm ölçekler</option>` + Object.entries(OLCEK).map(([k, v]) => `<option value="${k}"${k === st.olcek ? " selected" : ""}>${v}</option>`).join("");
   const render = () => {
     const p = st.il || st.olcek ? { ...(prof || {}), il: st.il, olcek: st.olcek } : prof;
-    let rows = d.destekler.map(x => ({ x, c: D.check(x, p) })).filter(({ x }) => (!st.tur || x.tur === st.tur) && (!st.q || D.low(x.ad + " " + x.kurum + " " + x.ozet).includes(D.low(st.q))));
+    let rows = d.destekler.map(x => ({ x, c: D.check(x, p) })).filter(({ x }) => (!st.tur || x.tur === st.tur) && (!st.kurum || x.kurum === st.kurum) && (!st.q || D.low(x.ad + " " + x.kurum + " " + x.ozet).includes(D.low(st.q))));
     rows.sort((a, b) => st.sort === "tarih" ? sonTarih(a.x).localeCompare(sonTarih(b.x)) : st.sort === "tutar" ? (b.x.ust_limit || 0) - (a.x.ust_limit || 0) : b.c.score - a.c.score);
     const hedefe = r => !(prof?.amaclar || []).length || (prof?.amaclar || []).some(a => (r.x.amac || []).includes(a));
-    $("#count").innerHTML = `${rows.length} destek listeleniyor.` + (p ? (() => { const uy = rows.filter(r => hedefe(r) && ["ok", "kontrol", "mid"].includes(r.c.level)); const kn = uy.filter(r => r.c.level !== "ok").length; return ` Uygunluk testindeki bilgilerinize göre <strong>${uy.length}</strong> tanesi hedefinize uyuyor${kn ? ` (${kn} tanesinde kontrol etmeniz gereken bir şart var)` : ""}. Kesin şartlar her desteğin resmi metninde.${girisli ? "" : ` <a href="#" id="profil-sil">Test bilgilerimi sil</a>`}`; })() : "");
+    $("#count").innerHTML = (rows.length < d.destekler.length ? `${d.destekler.length} destekten ${rows.length} tanesi listeleniyor.` : `${rows.length} destek listeleniyor.`) + (p ? (() => { const uy = rows.filter(r => hedefe(r) && ["ok", "kontrol", "mid"].includes(r.c.level)); const kn = uy.filter(r => r.c.level !== "ok").length; return ` Uygunluk testindeki bilgilerinize göre <strong>${uy.length}</strong> tanesi hedefinize uyuyor${kn ? ` (${kn} tanesinde kontrol etmeniz gereken bir şart var)` : ""}. Kesin şartlar her desteğin resmi metninde.${girisli ? "" : ` <a href="#" id="profil-sil">Test bilgilerimi sil</a>`}`; })() : "");
     const ps = $("#profil-sil"); if (ps) ps.onclick = async e => { e.preventDefault(); D.LS.del("profile"); D.LS.del("draft"); D.LS.del("mmFiltre"); toast("Test bilgileriniz bu tarayıcıdan silindi."); setTimeout(() => location.reload(), 600); };
     $("#list").innerHTML = rows.length ? rows.map(r => itemRow(r.x, r.c)).join("") : `<li class="empty">Bu filtrelerle eşleşen destek yok.</li>`;
     dahaFazla($("#list"), 15);
   };
   $$("#f-tur .chip").forEach(b => b.onclick = () => { $$("#f-tur .chip").forEach(c => c.setAttribute("aria-pressed", c === b)); st.tur = b.dataset.v; render(); });
+  $("#f-kurum").onchange = e => { st.kurum = e.target.value; render(); };
   $("#f-il").onchange = e => { st.il = e.target.value; render(); };
   $("#f-olcek").onchange = e => { st.olcek = e.target.value; render(); };
   $("#f-q").oninput = e => { st.q = e.target.value; render(); };
