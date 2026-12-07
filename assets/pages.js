@@ -42,8 +42,8 @@ async function layout(page) {
   mm.addEventListener("click", e => { if (e.target.closest("a")) menuKapat(); });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !mm.hidden) { menuKapat(); mb.focus(); } });
   karsBar();
-  const n = await D.checkNew();
-  if (n) $("#nav-hesap").insertAdjacentHTML("beforeend", `<span class="badge" aria-label="${n} yeni bildirim">${n}</span>`);
+  // Bildirim sayısı sunucudan gelir; sayfa onu beklemeden çizilir, sayı gelince menüye eklenir
+  D.checkNew().then(n => { const h = $("#nav-hesap"); if (n && h && !$(".badge", h)) h.insertAdjacentHTML("beforeend", `<span class="badge" aria-label="${n} yeni bildirim">${n}</span>`); }).catch(() => {});
   const ft = $("#footer");
   if (ft) { const d = await D.data(); ft.innerHTML = `<div class="wrap"><span>Destek listesi son güncelleme: ${new Date(d.guncelleme).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" })}</span>
       <p class="alt-baglanti"><a ${link("iletisim")}>Bize ulaşın</a> · <a ${link("gizlilik")}>Gizlilik ve KVKK</a></p>
@@ -1353,8 +1353,6 @@ const KURULUM_SAHNE = [
 ];
 
 P.eklenti = async () => {
-  const kvEl = $("#kurulum-video");
-  if (kvEl) player(kvEl, { autoplay: true, dongu: true, sahneler: KURULUM_SAHNE, sure: 7 });
   // En iyi kullanım için adımlar: hesap → firma bilgileri → kurulum → deneme (yapılanlar işaretlenir)
   const kutu = $("#eklenti-adimlar");
   if (kutu) {
@@ -1380,6 +1378,9 @@ P.eklenti = async () => {
     if (!r.tamam) { toast(r.hata || "Eklenti açamadı."); open(dene.href, "_blank"); }
   };
 };
+
+// Kurulum videosu hesap bilgisini beklemeden başlar (giriş yapılmışken sunucu yavaş kalsa da boş görünmez)
+P.eklenti.erken = () => { const kvEl = $("#kurulum-video"); if (kvEl && !kvEl.dataset.basladi) { kvEl.dataset.basladi = 1; player(kvEl, { autoplay: true, dongu: true, sahneler: KURULUM_SAHNE, sure: 7 }); } };
 
 P.rapor = async () => {
   const p = await Store.profile(); const d = await D.data();
@@ -1571,6 +1572,7 @@ async function run(page) {
   window.scrollTo(0, 0);
   ROOT = document.querySelector(`main[data-page="${page}"]`) || document;
   await layout(page);
+  try { P[page]?.erken?.(); } catch (e) { console.error(e); }
   try {
     if (!Store.demo) { const u = await Store.user(); SART.hesap = u ? { ...(((await Store.profile()) || {}).sartlar || {}) } : null; }
     eklentiyeHesabiBildir();
