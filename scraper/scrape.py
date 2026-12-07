@@ -447,6 +447,8 @@ def main():
     if not active and OUT.exists():
         print("Yeni kayıt yok, mevcut data.json korunuyor.")
         return
+    from eleme import ad_duzelt
+    for i in active: i["ad"] = ad_duzelt(i["ad"])   # "İskur" -> "İŞKUR", "Ar-Ge Ve Tasarım" -> "Ar-Ge ve Tasarım"
     OUT.write_text(json.dumps({
         "guncelleme": datetime.now().isoformat(timespec="minutes"),
         "ornek": False,

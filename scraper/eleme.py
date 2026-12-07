@@ -60,3 +60,28 @@ def benzer(a, b):
     if na and nb: return na == nb
     if not wa or not wb: return False
     return len(wa & wb) / min(len(wa), len(wb)) >= 0.75
+
+
+# Program adlarının yazımı: platform her kelimenin baş harfini büyük yazıyor ("İskur Destekleri", "Ar-Ge Ve Tasarım").
+# Kısaltmalar büyük harfle, cümle içindeki bağlaçlar küçük harfle yazılır.
+_KISALTMA_AD = {"iskur": "İŞKUR", "işkur": "İŞKUR", "kosgeb": "KOSGEB", "tübitak": "TÜBİTAK", "tubitak": "TÜBİTAK", "kobi": "KOBİ",
+                "sgk": "SGK", "turqualıty": "TURQUALITY", "turquality": "TURQUALITY", "e-turqualıty": "E-TURQUALITY", "e-turquality": "E-TURQUALITY"}
+_BAGLAC = {"ve": "ve", "ile": "ile", "için": "için", "icin": "için", "veya": "veya", "ya": "ya", "da": "da", "de": "de"}
+
+
+def ad_duzelt(ad):
+    import re
+    def kucuk(w): return w.replace("I", "ı").replace("İ", "i").lower()
+    parca = re.split(r"(\s+)", ad or "")
+    out = []
+    for i, w in enumerate(parca):
+        if not w.strip(): out.append(w); continue
+        on, oz, son = re.match(r"^([(\"“]*)(.*?)([)\"”.,:;]*)$", w).groups()
+        k = kucuk(oz)
+        if k in _KISALTMA_AD: oz = _KISALTMA_AD[k]
+        elif i > 0 and k in _BAGLAC and oz[:1].isupper() and oz[1:] == oz[1:].lower() and not on:
+            # "Ya Da" gibi ikili bağlaç ya da tek bağlaç; ilk kelime değilse küçük harf
+            if k not in ("ya", "da", "de") or (k == "ya" and i + 2 < len(parca) and kucuk(parca[i + 2]) == "da") or (k in ("da", "de") and i >= 2 and kucuk(parca[i - 2]) == "ya"):
+                oz = _BAGLAC[k]
+        out.append(on + oz + son)
+    return "".join(out)
