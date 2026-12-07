@@ -70,6 +70,7 @@ function tarihYok(x) { return x.son_basvuru ? "Son başvuru: " + trTarih(x.son_b
 function turMetni(x) { return x.tur_metin || TUR[x.tur] || x.tur; }
 // Özet: programın adını tekrar ediyorsa resmi açıklamadan; yarıda kesilmişse kelime sonunda "…" ile
 function ozetMetni(x) {
+  if (x.kisa_ozet) return x.kisa_ozet;   // elle yazılmış 1-2 cümlelik özet
   const n = t => D.low(String(t || "")).replace(/[^a-zçğıöşü0-9]+/g, " ").trim();
   let o = String(x.ozet || "").trim();
   // Özet boşsa, adın tekrarıysa, bir başlık/madde girişi gibiyse ("Destek Kapsamı", "Yasal Dayanak: …", "…:" ile bitiyorsa)
@@ -89,7 +90,10 @@ function ozetMetni(x) {
     y = tamCumle(y, 300);
     if (y.length > o.length || n(o) === n(x.ad) || /[:;,]$/.test(o)) o = y;
   }
-  return tamCumle(o, 320);
+  // Kısa tut (en çok 2 cümle, ~220 harf); kaynakta yarıda kesilmiş metin kelime ortasında bitmesin
+  o = tamCumle(o, 220);
+  if (o.length > 220 || !/[.!?…)]$/.test(o)) { o = o.slice(0, 220).replace(/[\s,;:–-]+\S*$/, "").replace(/[\s,;:–-]+$/, ""); o += "…"; }
+  return o;
 }
 // Metni tam cümlelerle kısaltır: sığan cümleler alınır, ilk cümle uzun olsa da yarıda kesilmez
 function tamCumle(s, n = 260) {

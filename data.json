@@ -92,7 +92,8 @@
      "yer": "Başvuru Yeri/Sistemi ve Adımları:\n• Başvurular, \"Başvuru İçin Tıklayınız\" bağlantısı üzerinden online olarak yapılmaktadır.\n• Başvuru süreci, Ön Başvuru Formu ve Proje Başvuru Formu gibi çeşitli belgelerin doldurulmasını içermektedir.",
      "site": "https://kosgeb.gov.tr/site/tr/genel/destekdetay/9022/yesil-sanayi-destek-programi"
     }
-   }
+   },
+   "kisa_ozet": "KOBİ’lerin yenilenebilir enerji, kaynak verimliliği, atık yönetimi ve döngüsel ekonomi gibi yeşil dönüşüm yatırımlarını destekler. Dünya Bankası desteğiyle KOSGEB, TÜBİTAK ve Sanayi ve Teknoloji Bakanlığı birlikte yürütür."
   },
   {
    "id": "yd-052cc3c7",
@@ -181,7 +182,8 @@
      "yer": "Başvurular Tarım ve Orman Bakanlığı il müdürlükleri bünyesindeki il proje yürütme birimlerine veya \"www.tarimorman.gov.tr\" internet adresi üzerinden ulaşılan veri giriş sistemi aracılığıyla yapılır.",
      "site": "https://hibedestek.tarimorman.gov.tr/"
     }
-   }
+   },
+   "kisa_ozet": "Damla, yağmurlama, güneş enerjili ve akıllı sulama gibi tasarruflu tarımsal sulama sistemlerinin kurulumuna %50–70 hibe verir. Proje tutarı en fazla 10 milyon TL’dir."
   },
   {
    "id": "yd-0a207d3a",
@@ -274,7 +276,8 @@
      "site": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi"
     }
    },
-   "tur_metin": "Hibe ve geri ödemeli destek"
+   "tur_metin": "Hibe ve geri ödemeli destek",
+   "kisa_ozet": "Stratejik sektörlerde yeni kurulan işletmelere iş kurma ve iş geliştirme desteği ile faiz/kâr payı desteği sağlar."
   },
   {
    "id": "yd-0f2ffa7d",
@@ -369,7 +372,8 @@
       "ad": "ck-hayvancilik_destekleri.pdf"
      }
     ]
-   }
+   },
+   "kisa_ozet": "Büyükbaş, küçükbaş ve arıcılık gibi hayvancılık faaliyetlerinde yetiştiricilere hayvan başına ödemeler ve hastalıkla mücadele destekleri verir."
   },
   {
    "id": "yd-3c193217",
@@ -472,7 +476,8 @@
       "ad": "ck-dusuk_faizli_tarimsal_krediler.pdf"
      }
     ]
-   }
+   },
+   "kisa_ozet": "Tarımsal üretim yapan üreticilere Ziraat Bankası ve Tarım Kredi Kooperatifleri üzerinden faiz indirimli yatırım ve işletme kredisi sağlar. İndirim konuya göre %100’e kadar çıkabilir."
   },
   {
    "id": "yd-56f4e239",
@@ -559,7 +564,8 @@
      "yer": "Online olarak PRODES (Proje Destek Sistemi) üzerinden yapılmalıdır.",
      "site": "https://www.siviltoplum.gov.tr/proje-destek-sistemi-prodes"
     }
-   }
+   },
+   "kisa_ozet": "Derneklerin hazırladığı projelere her yıl bütçe imkânlarına göre mali destek verir."
   },
   {
    "id": "yd-5b1ab195",
@@ -657,7 +663,8 @@
      "donem": "Başvuru Dönemi:\n• Proje başvurularının en geç 31/12/2026 tarihi sonuna kadar tamamlanması gerekmektedir.",
      "yer": "Başvuru Yeri ve Adımları:\n• Başvurular, rip.sanayi.gov.tr internet adresinde bulunan Başvuru bölümünden, elektronik ortamda alınacaktır."
     }
-   }
+   },
+   "kisa_ozet": "Sanayide kullanılacak insansı robotların yerli olarak geliştirilmesi için firmaların iş birliğiyle yürüttüğü Ar-Ge projelerini destekler."
   },
   {
    "id": "yd-87175d4c",
@@ -811,7 +818,8 @@
       "metin": "1. Adıyaman\n2. Ağrı\n3. Ardahan\n4. Batman\n5. Bayburt\n6. Bingöl\n7. Bitlis\n8. Diyarbakır\n9. Elazığ\n10. Erzincan\n11. Erzurum\n12. Gümüşhane\n13. Hakkâri\n14. Iğdır\n15. Kars\n16. Kilis\n17. Malatya\n18. Mardin\n19. Muş\n20. Siirt\n21. (Ek: RG-29/12/2021-31704) Sivas (Demirağ Organize Sanayi Bölgesinde gerçekleştirilecek imalat sanayii yatırımları (US-97 Kodu: 15-37))\n22. Şanlıurfa\n23. Şırnak\n24. Tunceli\n25. Van"
      }
     ]
-   }
+   },
+   "kisa_ozet": "Görece az gelişmiş illerde istihdam, üretim ve ihracat artıracak yatırımlara hibe, faiz desteği ve vergi avantajları sağlar."
   },
   {
    "id": "yd-8a1cb3cb",
@@ -900,7 +908,8 @@
      "yer": "Veri giriş sistemi üzerinden https://hibedestek.tarimorman.gov.tr internet adresinden başvuru yapılabilir.",
      "site": "https://hibedestek.tarimorman.gov.tr"
     }
-   }
+   },
+   "kisa_ozet": "Kırsal alanda tarımsal ürün işleme, depolama, seracılık, hayvancılık ve akıllı tarım gibi yatırımlara %50–70 hibe verir."
   },
   {
    "id": "yd-ee93eb7d",
@@ -987,7 +996,8 @@
      "yer": "Başvuru Yeri ve Adımları:\n• Başvurular uluslararası ve ulusal olmak üzere iki aşamalı olarak yürütülecektir.\n• 1. Aşama (Uluslararası): Tüm ortaklar, çağrı web sayfasında bulunan EUREKA proje başvuru formunu çevrim içi olarak doldurmalıdır. Her başvuru, bu başvuruda yer alan ülkelerin ulusal EUREKA ofisleri tarafından değerlendirilecektir.\n• 2. Aşama (Ulusal): Türk katılımcıların, TÜBİTAK tarafından e-posta yoluyla bildirilecek tarih aralığında, TÜBİTAK 1509–Uluslararası Sanayi Ar-Ge Projeleri Destekleme Programı kapsamında ön başvurularını ve sonrasında ulusal başvurularını https://eteydeb.tubitak.gov.tr/teydebanasayfa.htm internet adresinden çevrim içi göndermeleri gerekmektedir.",
      "site": "https://tubitak.gov.tr/tr/duyuru/eureka-network-turkiye-ispanya-2026-yili-cagrisi-acildi"
     }
-   }
+   },
+   "kisa_ozet": "Türk ve İspanyol firmaların birlikte yürüteceği Ar-Ge projelerini EUREKA ağı kapsamında destekler."
   },
   {
    "id": "yd-62c07a76",
@@ -1098,7 +1108,8 @@
       "ad": "sigorta_prim_tesvikleri_sunumu.pdf"
      }
     ]
-   }
+   },
+   "kisa_ozet": "Ar-Ge ve tasarım personelinin ücretleri üzerinden hesaplanan sigorta primi işveren hissesinin yarısını 2028 sonuna kadar devlet karşılar."
   },
   {
    "id": "yd-1ab67b2c",
@@ -1210,7 +1221,8 @@
      "yer": "Ar-Ge Merkezi ve/veya Tasarım Merkezi kurmak için başvurular aşağıda linki yer alan T.C. Sanayi ve Teknoloji Bakanlığı Ar-Ge Teşvikleri Genel Müdürlüğü’nün çevrimiçi sistemi üzerinden yapılmaktadır.",
      "site": "https://agtm.sanayi.gov.tr/"
     }
-   }
+   },
+   "kisa_ozet": "Ar-Ge ve tasarım merkezi belgesi alan işletmelere vergi indirimi, gelir vergisi stopajı ve sigorta primi teşvikleri sağlar."
   },
   {
    "id": "yd-821ba676",
@@ -1293,7 +1305,8 @@
      "yer": "• Başvurmak için İŞKUR web sitesindeki ilgili program linklerine tıklanması gerekmektedir:\n• Ulusal Staj Programı\n• NEET İşgücü Uyum Programı\n• İşe İlk Adım\n• İş Arıyorum\n• Meslek liseli ve meslek yüksekokullu gençlerin İş ve Meslek Danışmanları tarafından bire bir takip edileceği belirtilmiştir.",
      "site": "https://guc.iskur.gov.tr/"
     }
-   }
+   },
+   "kisa_ozet": "Gençlerin kayıtlı ve nitelikli istihdama girmesi için staj, ilk iş ve işbaşı eğitimi gibi programları bir araya getiren genç istihdam hamlesidir."
   },
   {
    "id": "yd-9606be0e",
@@ -1395,7 +1408,8 @@
      "donem": "4691 sayılı Teknoloji Geliştirme Bölgeleri Kanunu’nda ilgili Kanun kapsamında sağlanan teşviklerin 31/12/2028’e kadar yürürlükte olacağı belirtilmiştir.",
      "yer": "Teknoloji Geliştirme Bölgeleri’nde yer almak için ilgili TGB’nin yönetici şirketine başvuru yapılmaktadır."
     }
-   }
+   },
+   "kisa_ozet": "Teknoloji Geliştirme Bölgelerinde (teknopark) faaliyet gösteren firmalara kazanç, gelir vergisi ve sigorta primi istisnaları sağlar."
   },
   {
    "id": "kosgeb-ba79ca0b",
@@ -1475,7 +1489,8 @@
      "Kredi yalnızca KOSGEB’in listesindeki hizmet sağlayıcılardan alınan hizmetlere harcanabilir."
     ],
     "nerede": "KOSGEB bilgi sistemi (kosgeb.gov.tr) veya e-Devlet üzerinden online başvuru; uygunluk sistemce otomatik kontrol edilir."
-   }
+   },
+   "kisa_ozet": "Teknogirişim rozetli işletmelerin yapay zekâ teknolojilerini kullanmasına 500 bin – 5 milyon TL faizsiz kredi verir. Başvurular KOSGEB sistemi üzerinden alınır."
   },
   {
    "id": "kosgeb-9ac0d2af",
@@ -1555,7 +1570,8 @@
      "Proje süresi 24 ay. Diğer destek kalemleri için kurumun metnine bak."
     ],
     "nerede": "Önce Sanayi ve Teknoloji Bakanlığı’na ön başvuru yapılır; kesin başvuruya davet edilen işletmeler Program Portalı üzerinden KOSGEB’e yönlendirilir."
-   }
+   },
+   "kisa_ozet": "Orta-yüksek ve yüksek teknolojili stratejik ürünlerin Türkiye’de üretimine yönelik yatırımlara hibe ve geri ödemeli destek verir."
   },
   {
    "id": "tubitak-be36a690",
@@ -1631,7 +1647,8 @@
     ],
     "ne_zaman": "TÜBİTAK yeni bir duyuru yapana kadar sürekli açık; başvurular dönemler hâlinde toplanıp panelde değerlendirilir.",
     "nerede": "TÜBİTAK"
-   }
+   },
+   "kisa_ozet": "Üniversite teknoloji transfer ofislerinde çalışacak teknoloji transferi profesyonellerinin istihdamını destekler."
   },
   {
    "id": "iskur-e87abe4e",
@@ -1712,7 +1729,8 @@
      "Katılımcıya, katıldığı her gün için 1.375 TL cep harçlığı (1 Ocak 2026 itibarıyla)."
     ],
     "nerede": "İŞKUR"
-   }
+   },
+   "kisa_ozet": "İşsizlerin kamu kurumlarında geçici olarak çalışarak iş deneyimi ve beceri kazanmasını sağlayan İŞKUR programıdır."
   },
   {
    "id": "iskur-d76ef715",
@@ -1795,7 +1813,8 @@
      "Karşılanan giderler için kurumun metnine bak."
     ],
     "nerede": "İŞKUR"
-   }
+   },
+   "kisa_ozet": "İŞKUR ve TOBB iş birliğiyle işverenlerin ihtiyaç duyduğu nitelikli işgücünü mesleki eğitimle yetiştirir."
   },
   {
    "id": "iskur-b7c52fef",
@@ -1873,7 +1892,8 @@
     ],
     "il_metin": "2026 yılında yalnızca Hatay’da uygulanıyor.",
     "nerede": "Çalışma ve İş Kurumu il müdürlükleri, hizmet merkezleri veya İŞKUR e-Şube."
-   }
+   },
+   "kisa_ozet": "İşverenler, işe almayı düşündükleri kişileri maliyetine katlanmadan kendi iş yerlerinde yetiştirebilir; katılımcı ödemesini İŞKUR yapar."
   },
   {
    "id": "iskur-a1360bf6",
@@ -1953,7 +1973,8 @@
      "En fazla 3 aylık temel ücret alacağı ödenir; ödeme, prime esas günlük kazanç üst sınırını aşamaz."
     ],
     "nerede": "İŞKUR birimine şahsen: talep dilekçesi, işverenin ödeme güçlüğünü gösteren belge (aciz vesikası, iflas, konkordato kararı vb.) ve işçi alacak belgesiyle."
-   }
+   },
+   "kisa_ozet": "İşveren konkordato, iflas ya da aciz nedeniyle ödeme güçlüğüne düşerse işçilerin ödenmeyen 3 aylık ücretini karşılar."
   },
   {
    "id": "eximbank-b08cd2a7",
@@ -2030,7 +2051,8 @@
      "Kesin teminat mektubu karşılığında kullandırılır; faiz/kâr payı vade, tutar ve para birimine göre belirlenir."
     ],
     "nerede": "Türk Eximbank’a başvurulur; talepler bankanın çevresel, sosyal ve jeolojik risk değerlendirmesinden geçer."
-   }
+   },
+   "kisa_ozet": "AB’nin Sınırda Karbon Düzenlemesinden (CBAM) etkilenecek demir-çelik, alüminyum, çimento gibi sektörlerdeki ihracatçılara yeşil dönüşüm yatırımı kredisi verir."
   },
   {
    "id": "eximbank-e1713d64",
@@ -2107,7 +2129,8 @@
     ],
     "nerede": "Türk Eximbank’a başvurulur; talepler bankanın çevresel, sosyal ve jeolojik risk değerlendirmesinden geçer.",
     "not": "Bu kredi 250–3.000 çalışanlı işletmeler içindir; daha küçük işletmeler yararlanamaz."
-   }
+   },
+   "kisa_ozet": "İhracatçıların yenilenebilir enerji ve enerji verimliliği yatırımlarını Avrupa Yatırım Bankası kaynaklı orta-uzun vadeli kredilerle finanse eder."
   },
   {
    "id": "eximbank-e2762321",
@@ -2184,7 +2207,8 @@
      "Kredi kadar ihracat veya döviz kazandırıcı hizmet geliri 24 ay içinde (vade daha uzunsa vade sonuna kadar) gerçekleştirilmelidir."
     ],
     "nerede": "Önce TSE’den Kadın Girişimci Belgesi alınır; TİM WINGS bilgi talep ve kayıt formu doldurulur; ayrıntı için Eximbank şubeleri veya İhracat Destek Hizmetleri Merkezi."
-   }
+   },
+   "kisa_ozet": "Kadın ihracatçıların finansmana erişimini ve ihracat kapasitesini artırmak için kredi ve eğitim desteği sunar."
   },
   {
    "id": "eximbank-bd2fdf4a",
@@ -2257,7 +2281,8 @@
     ],
     "nerede": "Başvuru formu ve ekleri (imza sirküleri, son üç yılın tasdikli bilanço ve gelir tabloları, varsa satış sözleşmesi; 500.000 ABD dolarını aşan satışlarda alıcının bağımsız denetimli mali tabloları) Türk Eximbank’a gönderilir. Vadesi 24 ay ve üzeri işlemlerde çevresel ve sosyal etki bilgi formu da istenir.",
     "not": "Kurumun sayfası bu ürün için yalnızca başvuru belgelerini listeliyor; sigorta kapsamı ve oranları için Eximbank’a danış."
-   }
+   },
+   "kisa_ozet": "Orta ve uzun vadeli ihracat satışlarında alıcının ödememe riskine karşı ihracatçıyı sigortalar."
   },
   {
    "id": "eximbank-738703eb",
@@ -2331,7 +2356,8 @@
     ],
     "nerede": "Yüklenici veya proje alıcısı Eximbank ile iletişime geçer; başvuru mektubu, sözleşme ve fizibilite raporuyla borçlu tarafından yapılır. Başvurunun sözleşme imzalanmadan önce yapılması tavsiye edilir.",
     "not": "Yurt içindeki bir KOBİ’nin kendi adına başvurduğu bir kredi değildir; yurt dışı müteahhitlik projeleri içindir."
-   }
+   },
+   "kisa_ozet": "Yurt dışındaki projelerde Türk yüklenicilerin mal ve hizmet ihracatını, yabancı alıcıya verilen Eximbank kredisiyle finanse eder."
   },
   {
    "id": "eximbank-9db40df6",
@@ -2407,7 +2433,8 @@
      "Faizsiz (katılım esaslı) finansmandır; fon kaynağının koşullarına uygunluk aranır."
     ],
     "nerede": "Türk Eximbank’a başvurulur."
-   }
+   },
+   "kisa_ozet": "İhracatçılara ve döviz kazandıran hizmet firmalarına faizsiz bankacılık ilkelerine uygun ihracat finansmanı sağlar."
   },
   {
    "id": "mevka-1faf4813",
@@ -2489,7 +2516,8 @@
     "nerede": "Mevlana Kalkınma Ajansı ve ICMPD; ayrıntılı başvuru rehberi için ajansın sitesine bakın.",
     "il_metin": "Konya, Karaman",
     "not": "Bu bilgiler ajansın tanıtım haberinden alındı; uygunluk şartlarının tamamı başvuru rehberinde yer alır."
-   }
+   },
+   "kisa_ozet": "Konya ve Karaman’daki işletmelere ENHANCER Pro projesi kapsamında hızlandırma ve orta ölçekli işletme hibeleri verir."
   },
   {
    "id": "oran-d54a4f64",
@@ -2576,7 +2604,8 @@
     "nerede": "Kalkınma Ajansları Yönetim Sistemi (KAYS) üzerinden.",
     "il_metin": "Kayseri, Sivas, Yozgat (TR72 bölgesi)",
     "not": "Şirketler bu programa başvuramaz; kamu kurumları, belediyeler, üniversiteler, STK’lar, birlikler ve kooperatifler başvurabilir."
-   }
+   },
+   "kisa_ozet": "Kayseri, Sivas ve Yozgat’taki kurumların kırsal kalkınma projelerine eğitim, danışmanlık ve proje hazırlama gibi teknik destek verir; doğrudan para ödenmez."
   },
   {
    "id": "dika-56463dbe",
@@ -2649,7 +2678,8 @@
     ],
     "il_metin": "Dicle Kalkınma Ajansı bölgesinde yalnızca Mardin’de uygulanıyor.",
     "nerede": "Dicle Kalkınma Ajansı"
-   }
+   },
+   "kisa_ozet": "Göç veren bölgelerdeki cazibe merkezi şehirlerde katma değerli üretim, ihracat ve istihdam yaratacak yatırımları destekler."
   },
   {
    "id": "yd-036f0e8c",
@@ -2744,7 +2774,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Ruhsatlı fındık bahçesi olan üreticilere dekar başına alan bazlı gelir desteği ödenir."
   },
   {
    "id": "yd-04123fcb",
@@ -2850,7 +2881,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Şirketlerin hedef pazar, fiyatlandırma ve pazarlama stratejisini içeren pazara giriş projesi için aldığı danışmanlık ve rapor giderlerinin %50’si karşılanır."
   },
   {
    "id": "yd-0543c637",
@@ -2954,7 +2986,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Üretici firmaların küresel tedarik zincirlerine girmesi için yetkinlik projesi, yurt dışı depo kirası ve depolama giderlerini destekler."
   },
   {
    "id": "yd-063c448b",
@@ -3049,7 +3082,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yerli sinema filmlerinin senaryo, yapım, post-prodüksiyon ve dağıtım aşamalarına destek verir."
   },
   {
    "id": "yd-08d93dc5",
@@ -3142,7 +3176,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Bakanlığın desteklediği kültür ve turizm faaliyetlerine yapılan sponsorluk harcamalarının tamamı vergi matrahından düşülebilir."
   },
   {
    "id": "yd-0fe65745",
@@ -3237,7 +3272,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Lisanslı depoya ürün teslim eden üretici ve üretici örgütlerinin kira, nakliye ve analiz giderlerine ödeme yapılır."
   },
   {
    "id": "yd-10ccb0b2",
@@ -3345,7 +3381,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhracatçıların yurt dışı ve yurt içi fuarlara katılım giderlerini (stant, tanıtım, ulaşım) destekler."
   },
   {
    "id": "yd-1331d6ab",
@@ -3445,7 +3482,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Teknik müşavirlik firmalarının yurt dışı ofis, tanıtım, fuar, sigorta ve yazılım gibi giderlerini destekler."
   },
   {
    "id": "yd-14b9ffd9",
@@ -3556,7 +3594,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Üniversite ve kamu araştırma merkezlerindeki bilgi birikiminin firmalar için ürüne ya da sürece dönüştürüldüğü ortak projeleri destekler. Proje süresi en fazla 24 aydır."
   },
   {
    "id": "yd-1855e758",
@@ -3659,7 +3698,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Uluslararası iş birliğiyle yürütülen sanayi Ar-Ge projelerine hibe verir: KOBİ’lere %75, büyük firmalara %60."
   },
   {
    "id": "yd-1ab5875a",
@@ -3761,7 +3801,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Serbest bölgelerde faaliyet gösteren firmalara gümrük, vergi ve harç muafiyetleri sağlar."
   },
   {
    "id": "yd-1b4952f6",
@@ -3865,7 +3906,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yurt dışında mağaza açan Türk zincir mağaza markalarının marka tescili, pazar araştırması, tanıtım, kira ve dekorasyon giderlerini destekler."
   },
   {
    "id": "yd-1cb09bf3",
@@ -3953,7 +3995,8 @@
      "yer": "Başvuru Yeri ve Adımları:\n• Desteklerden yararlanmak isteyen sermaye şirketleri, Tebliğ ve bu Genelge kapsamında belirlenen usul ve esaslara uygun olarak DYS'ye (Destek Yönetim Sistemi) e-Devlet üzerinden elektronik ortamda müracaat eder.",
      "site": "https://ticaret.gov.tr/data/6447baf113b8761694f892bb/E-%C4%B0HRACAT%20DESTEKLER%C4%B0NE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20GENELGE%2016.11.2026.pdf"
     }
-   }
+   },
+   "kisa_ozet": "E-ihracat yapan firmaların yurt dışı pazaryeri entegrasyonu, tanıtım, danışmanlık, yurt dışı depolama ve kargo giderlerini destekler."
   },
   {
    "id": "yd-1e49211f",
@@ -4063,7 +4106,8 @@
      "site": "https://yatirimkredisi.sanayi.gov.tr/"
     }
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yüksek katma değerli yatırım projelerine Merkez Bankası kaynağıyla, aracı bankalar üzerinden uygun koşullu yatırım kredisi sağlar."
   },
   {
    "id": "yd-21ed6aad",
@@ -4172,7 +4216,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Şirketlerin yeni teknoloji ve bilgi arayışına yönelik Ar-Ge harcamalarının tamamı kurumlar vergisi matrahından indirilebilir."
   },
   {
    "id": "yd-220e65de",
@@ -4264,7 +4309,8 @@
      "yer": "KOSGEB online başvuru",
      "site": "https://edevlet.kosgeb.gov.tr/"
     }
-   }
+   },
+   "kisa_ozet": "KOBİ’lerin dijital dönüşüm, sürdürülebilirlik gibi konularda mevcut durumunu analiz eden ve yol haritası çıkaran danışmanlık hizmetlerini destekler."
   },
   {
    "id": "yd-22fe7e4e",
@@ -4359,7 +4405,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Turizm işletmeleri, seyahat acenteleri ve özel havayollarına 25 milyon dolara kadar döviz kredisi verir."
   },
   {
    "id": "yd-266b42e1",
@@ -4471,7 +4518,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Sosyal yardım alan hanelerden kişileri işe alan özel sektör işverenlerinin sigorta primi işveren hissesini devlet karşılar."
   },
   {
    "id": "yd-2ab98c68",
@@ -4574,7 +4622,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhracat taahhüdü olan firmaların finansal kiralama (leasing) yoluyla yaptığı yatırımları, firma başına 2,5 milyon dolara kadar finanse eder."
   },
   {
    "id": "yd-2d26e987",
@@ -4674,7 +4723,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Mal ve döviz kazandırıcı hizmet ihracatı yapan firmalara Merkez Bankası iş birliğiyle uygun maliyetli TL ya da döviz kredisi sağlar."
   },
   {
    "id": "yd-2f124788",
@@ -4774,7 +4824,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhracatçıların yurt dışında lojistik dağıtım ağı (depo, dağıtım merkezi) kurma ve işletme giderlerini destekler."
   },
   {
    "id": "yd-3a2ad7af",
@@ -4873,7 +4924,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Çiftçilere ekilen ürüne göre dekar başına mazot, gübre ve toprak analizi desteği ödenir."
   },
   {
    "id": "yd-4163bebe",
@@ -4978,7 +5030,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Çok tehlikeli sınıftaki ve 10’dan fazla çalışanı olan iş yerlerinde, iş kazası olmaması şartıyla işsizlik sigortası işveren primi indirilir."
   },
   {
    "id": "yd-418886e0",
@@ -5078,7 +5131,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Teknolojik dışa bağımlılığı azaltacak yeni ürün, süreç ya da yöntem geliştirmeye yönelik uygulamalı araştırma projelerini destekler."
   },
   {
    "id": "yd-43532d4b",
@@ -5180,7 +5234,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Orman köylülerine ve kooperatiflerine gelir getirici faaliyetler için hibe ve uygun koşullu kredi verir."
   },
   {
    "id": "yd-45f05725",
@@ -5272,7 +5327,8 @@
      "yer": "KOSGEB online başvuru",
      "site": "https://edevlet.kosgeb.gov.tr/"
     }
-   }
+   },
+   "kisa_ozet": "Sektörel gelişim merkezlerinin işletmelere kurumsallaşma, verimlilik ve teknoloji uyumu konularında verdiği eğitim ve danışmanlıkları destekler."
   },
   {
    "id": "yd-46d52585",
@@ -5376,7 +5432,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Primlerini zamanında ödeyen Bağ-Kur’lu (4B) sigortalıların malullük, yaşlılık ve ölüm primlerinin 5 puanlık kısmını devlet karşılar."
   },
   {
    "id": "yd-46d56e27",
@@ -5493,7 +5550,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhraç edilecek ürünlerde kullanılan ithal girdiler gümrük vergisi ve diğer vergiler ödenmeden ya da iadeli olarak getirilebilir."
   },
   {
    "id": "yd-4795c846",
@@ -5589,7 +5647,8 @@
      "yer": "Gerekli özellikleri haiz şirketler, ihracat konsorsiyumu statüsü alabilmek için, Ek-1’de yer alan belgeler ile Ticaret Bakanlığına müracaat eder. Gerçekleştirilen faaliyete ilişkin harcamanın desteklenmesini teminen ödeme belgesi tarihinden itibaren en geç 6 ay içerisinde EK-3’de belirtilen başvuru belgelerinin sistem üzerinden ilgili incelemeci kuruluşa ibraz edilmesi gerekir.",
      "site": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/ihracat-konsorsiyumu-destegi"
     }
-   }
+   },
+   "kisa_ozet": "Birlikte ihracat yapmak için konsorsiyum kuran firmaların tasarım, tanıtım, pazarlama ve markalaşma giderlerini destekler."
   },
   {
    "id": "yd-479b35fa",
@@ -5685,7 +5744,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yurt dışında Türk ürünleri satacak mağaza yatırımlarını 25 milyon dolara kadar kredilendirir."
   },
   {
    "id": "yd-4a73b72d",
@@ -5790,7 +5850,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhracatçı birlikleri gibi kuruluşların üyeleriyle paylaşmak üzere satın aldığı pazara giriş raporlarının giderlerinin %50’sini karşılar."
   },
   {
    "id": "yd-4c0c104e",
@@ -5914,7 +5975,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Şartları sağlayan şirketlere Dış Ticaret Sermaye Şirketi statüsü verilir; bu şirketler ihracat desteklerinden daha geniş yararlanır."
   },
   {
    "id": "yd-4c625408",
@@ -6006,7 +6068,8 @@
      "yer": "KOSGEB online başvuru",
      "site": "https://edevlet.kosgeb.gov.tr/"
     }
-   }
+   },
+   "kisa_ozet": "KOBİ’lerin iş süreçlerini dijitalleştirmek için yapacağı yazılım, donanım ve danışmanlık yatırımlarını destekler."
   },
   {
    "id": "yd-508d186b",
@@ -6110,7 +6173,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İşsizlik ödeneği alan kişileri işe alan işverenlerin bu kişiler için ödeyeceği sigorta primlerini, ödenek süresi boyunca devlet karşılar."
   },
   {
    "id": "yd-519337fe",
@@ -6234,7 +6298,8 @@
      "site": "https://evdes.enerji.gov.tr/"
     }
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Sanayide ve binalarda enerji verimliliğini artıracak projelerin yatırım tutarının %30’u, 15 milyon TL’ye kadar hibe olarak verilir."
   },
   {
    "id": "yd-54bfa568",
@@ -6338,7 +6403,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Şartları sağlayan işverenlerin sigorta primlerinden, çalışan başına günlük belirli bir tutar düşülür."
   },
   {
    "id": "yd-55191372",
@@ -6437,7 +6503,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Sertifikalı tohum ve fidan kullanan ya da sertifikalı tohum üreten çiftçilere dekar başına destek ödenir."
   },
   {
    "id": "yd-551b993a",
@@ -6538,7 +6605,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Şirketlerin Avrupa Yeşil Mutabakatına uyum için aldığı analiz ve danışmanlık hizmetlerini destekler."
   },
   {
    "id": "yd-5626ea68",
@@ -6634,7 +6702,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Organik tarım ve iyi tarım uygulamaları yapan çiftçilere sertifikalı alan başına destek ödenir."
   },
   {
    "id": "yd-5719abc7",
@@ -6730,7 +6799,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Tescilli tarihi yapıların restorasyon ve proje giderlerine maddi ve teknik yardım verir."
   },
   {
    "id": "yd-5921d965",
@@ -6822,7 +6892,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Türk Eximbank, ihracatçıların vadeli ihracat alacaklarını iskonto ederek peşin ödeme imkânı sağlar."
   },
   {
    "id": "yd-596980c3",
@@ -6923,7 +6994,8 @@
      "site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
     }
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Çiftlik muhasebe veri ağı sistemine katılıp gelir-gider verilerini paylaşan tarımsal işletmelere destek ödenir."
   },
   {
    "id": "yd-59d00469",
@@ -7016,7 +7088,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Aile ve çocuk dostu televizyon yapımları ve dizileri teşvik edilir."
   },
   {
    "id": "yd-5cfe291c",
@@ -7117,7 +7190,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İslam Kalkınma Bankası kaynağıyla, faizsiz (murabaha) yöntemle makine ve ekipman yatırımlarını 10 yıla kadar vadeyle finanse eder."
   },
   {
    "id": "yd-5fa8de23",
@@ -7212,7 +7286,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Geleneksel zeytin bahçelerinde gençleştirme budaması yapan çiftçilere dekar başına destek ödenir."
   },
   {
    "id": "yd-60392673",
@@ -7317,7 +7392,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yurt dışındaki iş yerlerinde çalıştırılmak üzere gönderilen sigortalıların genel sağlık sigortası işveren priminde 5 puan indirim yapılır."
   },
   {
    "id": "yd-610b6222",
@@ -7422,7 +7498,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhracatçı birlikleri gibi kuruluşların düzenlediği ticaret ve alım heyetlerinin ulaşım, konaklama ve tanıtım giderlerinin %50’sini karşılar."
   },
   {
    "id": "yd-683ee88e",
@@ -7524,7 +7601,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhracat yapan ya da yapacak firmaların makine ve teçhizat yatırımlarını 50 milyon dolara kadar kredilendirir."
   },
   {
    "id": "yd-686210bb",
@@ -7626,7 +7704,8 @@
      "site": "https://kalkinma.com.tr/"
     }
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Sanayi, yenilenebilir enerji, verimlilik, turizm, eğitim ve sağlık yatırımlarına uygun koşullu yatırım kredisi sağlar."
   },
   {
    "id": "yd-6982f936",
@@ -7720,7 +7799,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Eximbank’ta sigortalanan ihracat alacakları teminat gösterilerek, sevkiyat vadesinden bağımsız olarak 1 yıla kadar kredi kullanılabilir."
   },
   {
    "id": "yd-6bc8450a",
@@ -7812,7 +7892,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yurt dışında müteahhitlik yapan firmaların ihalelere katılımı ve projeleri için gereken teminat mektuplarını Eximbank desteğiyle sağlar."
   },
   {
    "id": "yd-70150dee",
@@ -7917,7 +7998,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "18–29 yaş arasında ilk kez şirket kuran genç girişimcilerin Bağ-Kur primlerini ilk 12 ay devlet karşılar."
   },
   {
    "id": "yd-71cab34b",
@@ -8023,7 +8105,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Üniversite, araştırma hastanesi ve enstitülerde yürütülecek acil, kısa süreli ve küçük bütçeli araştırma projelerini destekler."
   },
   {
    "id": "yd-740d8e1d",
@@ -8136,7 +8219,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Sanayicilerin Avrupa Yeşil Mutabakatına uyum için birlikte yürüttüğü, ticarileşmeye yakın yeşil dönüşüm Ar-Ge ve yenilik projelerini destekler."
   },
   {
    "id": "yd-74491580",
@@ -8230,7 +8314,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yurt dışında şantiyesi süren Türk müteahhitlerin mevcut işlerini ve makine parkını ayakta tutmak için köprü kredisi sağlar."
   },
   {
    "id": "yd-7d6feed4",
@@ -8325,7 +8410,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Bilimsel toplantı düzenleme, bilimsel etkinliklere katılım ve kazı ile yüzey araştırmalarına destek verir."
   },
   {
    "id": "yd-7deff41e",
@@ -8431,7 +8517,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Kültür yatırım ve girişim belgesi alanlara gelir vergisi stopajı, sigorta primi, su ve enerji indirimleri ile taşınmaz tahsisi sağlar."
   },
   {
    "id": "yd-7e37a246",
@@ -8535,7 +8622,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yurt içinde tescilli markaların yurt dışında tescil ve korunma giderlerinin %50’si, yıllık 750.000 TL’ye kadar karşılanır."
   },
   {
    "id": "yd-816d5b90",
@@ -8639,7 +8727,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Engelli çalışan istihdam eden özel sektör işverenlerinin bu çalışanlar için ödeyeceği sigorta primi işveren hissesinin tamamını devlet karşılar."
   },
   {
    "id": "yd-83008980",
@@ -8743,7 +8832,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhraç ürünleri için alınan pazara giriş belgeleri, ruhsat ve kayıt giderlerinin %50’si, yıllık 4 milyon TL’ye kadar karşılanır."
   },
   {
    "id": "yd-8561cc8d",
@@ -8853,7 +8943,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Firmaların temel ve uygulamalı araştırma yapan öncül Ar-Ge laboratuvarlarının faaliyetlerini destekler."
   },
   {
    "id": "yd-878f0f16",
@@ -8947,7 +9038,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yurt dışı ihale ve projelerde ihtiyaç duyulan geçici, kesin ve avans teminat mektuplarını Eximbank düzenler."
   },
   {
    "id": "yd-8b9044e5",
@@ -9061,7 +9153,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Tasarımcı şirketler ve tasarım ofislerinin yurt dışında markalaşma, tescil, ofis kirası, tanıtım ve danışmanlık giderlerini destekler."
   },
   {
    "id": "yd-8d888b97",
@@ -9157,7 +9250,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Çiftçilerin doğal afet ve hastalıklara karşı yaptırdığı tarım ve hayvan sigortası primlerinin bir kısmını devlet karşılar."
   },
   {
    "id": "yd-8fbd6a12",
@@ -9251,7 +9345,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Türk edebiyat eserlerinin yabancı dillere çevirisi ve yurt dışında yayımlanması için destek verir."
   },
   {
    "id": "yd-90928b40",
@@ -9355,7 +9450,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Dünya markası olma potansiyeli olan Türk markalarının yurt dışında tasarım, tanıtım, pazarlama ve mağazalaşma giderlerini destekler."
   },
   {
    "id": "yd-9108afc3",
@@ -9460,7 +9556,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Atık su arıtma tesisi işleten kuruluşların bir önceki yıla ait elektrik giderinin bir kısmı geri ödenir."
   },
   {
    "id": "yd-91c37357",
@@ -9565,7 +9662,8 @@
      "site": "https://esube.iskur.gov.tr/"
     }
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İŞKUR’un mesleki eğitim kursları, işbaşı eğitim programları, istihdam teşvikleri ve kısa çalışma ödeneği gibi desteklerini kapsar."
   },
   {
    "id": "yd-968b118c",
@@ -9666,7 +9764,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "10’dan az çalışanı olan tehlikeli ve çok tehlikeli sınıftaki iş yerlerinin iş sağlığı ve güvenliği hizmet giderlerini devlet karşılar."
   },
   {
    "id": "yd-9bbb98cc",
@@ -9762,7 +9861,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yurt dışına hizmet satan Türk firmalarına 25 milyon dolara kadar kredi verir."
   },
   {
    "id": "yd-9d1a775a",
@@ -9891,7 +9991,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Özel sektör işverenlerinin malullük, yaşlılık ve ölüm sigortası primi işveren hissesinin 4 puanlık kısmını devlet karşılar."
   },
   {
    "id": "yd-a132ddd4",
@@ -9998,7 +10099,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhracatçı birliklerinin kümelenme projeleriyle üye firmalara verdiği eğitim, danışmanlık, tanıtım ve yurt dışı pazarlama faaliyetlerini destekler."
   },
   {
    "id": "yd-a1b1d75a",
@@ -10107,7 +10209,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Kritik ihtiyaçları karşılayacak, dışa bağımlılığı azaltacak büyük yatırımlara proje bazında vergi, hibe ve finansman destekleri sağlar."
   },
   {
    "id": "yd-a5569b5f",
@@ -10202,7 +10305,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Uluslararası kara, hava ve deniz taşımacılığı yapan firmalara 25 milyon dolara kadar kredi verir."
   },
   {
    "id": "yd-a624034b",
@@ -10311,7 +10415,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Bilişim şirketlerinin yurt dışında tanıtım, pazarlama, markalaşma ve kurumsal kapasite geliştirme giderlerini destekler."
   },
   {
    "id": "yd-aa73efbf",
@@ -10432,7 +10537,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Üniversite ve araştırma kurumlarında geliştirilen patentli teknolojilerin lisans ya da devirle Türk şirketlerine aktarılmasını destekler."
   },
   {
    "id": "yd-abddf672",
@@ -10525,7 +10631,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yeni pazarlara yönelik, 12 aydan uzun vadeli finansman gerektiren özellikli ihracat projelerine kredi sağlar."
   },
   {
    "id": "yd-adba4cd2",
@@ -10624,7 +10731,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Belirlenen tarım havzalarında üretilen buğday, arpa, mısır, pamuk gibi ürünler için kilogram başına fark ödemesi yapılır."
   },
   {
    "id": "yd-b195854f",
@@ -10718,7 +10826,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Dış ticaret şirketlerine ihracat finansmanı için döviz kredisi sağlar."
   },
   {
    "id": "yd-b1b3882e",
@@ -10874,7 +10983,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Döviz kazandıran hizmet sektörlerindeki firmaların yurt dışı pazarlara erişim ve tanıtım giderlerini destekler."
   },
   {
    "id": "yd-b3c9ded0",
@@ -10978,7 +11088,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Döviz kazandıran hizmet sektörlerindeki şirketlerin markalaşma ve tanıtım faaliyetlerini TURQUALITY® kapsamında destekler."
   },
   {
    "id": "yd-b6fb2892",
@@ -11082,7 +11193,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yeni ihraç pazarları bulmak için yurt dışına yapılan pazar araştırması gezilerinin ulaşım ve konaklama giderlerini destekler."
   },
   {
    "id": "yd-bac4d7f4",
@@ -11178,7 +11290,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yurt dışı fuarlara katılacak firmalara ve fuar organizatörlerine fuar katılım kredisi verir."
   },
   {
    "id": "yd-c10fbf7c",
@@ -11270,7 +11383,8 @@
      "yer": "KOSGEB online başvuru",
      "site": "https://edevlet.kosgeb.gov.tr/"
     }
-   }
+   },
+   "kisa_ozet": "KOBİ’lerin yenilikçi ürün geliştirme, verimlilik, dijital ve yeşil dönüşüm ile ihracat odaklı projelerini destekler."
   },
   {
    "id": "yd-c74eef87",
@@ -11377,7 +11491,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Uluslararası sanal fuarlara katılım organizasyonu giderlerinin %50’si, faaliyet başına 750.000 TL’ye kadar karşılanır."
   },
   {
    "id": "yd-c75f8085",
@@ -11465,7 +11580,8 @@
      "site": "https://evdes.enerji.gov.tr/"
     }
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Enerji ya da karbon yoğunluğunu azaltan işletmelerin enerji giderinin bir kısmı destek olarak ödenir."
   },
   {
    "id": "yd-ccf28787",
@@ -11574,7 +11690,8 @@
      "site": "https://turbelgesi.sanayi.gov.tr/"
     }
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Ar-Ge projelerinden çıkan yerli teknolojik ürünlere, kamu alımlarında avantaj sağlayan TÜR belgesi verilir."
   },
   {
    "id": "yd-ce593411",
@@ -11674,7 +11791,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Uluslararası iş birliği içeren, literatüre katkı sağlayacak özgün araştırma projelerini %100 oranında destekler."
   },
   {
    "id": "yd-d00a5b2f",
@@ -11778,7 +11896,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Sosyal hizmetlerden yararlanan kişileri işe alan özel sektör işverenlerinin bu kişiler için ödeyeceği sigorta primlerinin tamamını devlet karşılar."
   },
   {
    "id": "yd-d0597974",
@@ -11890,7 +12009,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhracatçılara malı göndermeden önce, aracı bankalar üzerinden uygun maliyetli ihracat kredisi sağlar."
   },
   {
    "id": "yd-d14c839c",
@@ -11987,7 +12107,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yeterli teminatı olmayan işletmelerin banka kredilerine Kredi Garanti Fonu kefil olur."
   },
   {
    "id": "yd-d5b7898e",
@@ -12086,7 +12207,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Vadeli satış yapan ihracatçıların ihracat alacaklarını Merkez Bankası iş birliğiyle reeskont ederek finansman sağlar."
   },
   {
    "id": "yd-d929c738",
@@ -12190,7 +12312,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Gemi ve yat sektöründeki şirketlerin aldığı tasarım hizmeti giderlerinin %50’si, 5 yıl boyunca yıllık 3 milyon TL’ye kadar karşılanır."
   },
   {
    "id": "yd-d9b98dc8",
@@ -12307,7 +12430,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Kültür yatırım ya da girişim belgesi olan iş yerlerinde çalışanların sigorta primi işveren hissesinin bir kısmını devlet karşılar."
   },
   {
    "id": "yd-da11b78f",
@@ -12411,7 +12535,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yurt dışındaki şirket ya da marka alımı için alınan mali ve hukuki danışmanlık giderlerinin %50’si karşılanır."
   },
   {
    "id": "yd-daa0590a",
@@ -12515,7 +12640,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Türkiye’de üretilen ürünlerin yurt dışındaki tanıtım ve pazarlama giderlerinin %50’si karşılanır."
   },
   {
    "id": "yd-dc172c71",
@@ -12611,7 +12737,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Turizm belgeli yatırım ve işletmelere arazi tahsisi, turizm kredisi, fuar katılımı ve çeşitli vergi kolaylıkları sağlar."
   },
   {
    "id": "yd-dd76316d",
@@ -12712,7 +12839,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhtisas serbest bölgelerindeki yüksek teknolojili ve döviz kazandırıcı hizmet firmalarının bazı giderlerini destekler."
   },
   {
    "id": "yd-dd93b103",
@@ -12825,7 +12953,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Ağaçlandırma, erozyon kontrolü ve fidan üretimi gibi çalışmalar yapanlara destek verir."
   },
   {
    "id": "yd-e033ed4e",
@@ -12917,7 +13046,8 @@
      "yer": "KOSGEB online başvuru",
      "site": "https://edevlet.kosgeb.gov.tr/"
     }
-   }
+   },
+   "kisa_ozet": "Ar-Ge ve teknoloji odaklı girişimlerin kurulup büyüdüğü teknoloji merkezlerinin (TEKMER) kuruluş ve işletme giderlerini destekler."
   },
   {
    "id": "yd-e1c64f7e",
@@ -13035,7 +13165,8 @@
      "site": "http://etuys.sanayi.gov.tr/"
     }
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Teşvik belgesi alan yatırımlara KDV ve gümrük muafiyeti, vergi indirimi, sigorta primi desteği ve faiz desteği gibi teşvikler sağlar."
   },
   {
    "id": "yd-e2e07cef",
@@ -13178,7 +13309,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "KOBİ’lerin yeşil dönüşüm mevzuatına uyum için alacağı teknoloji danışmanlığı, durum analizi ve yol haritası hizmetlerini destekler."
   },
   {
    "id": "yd-e3abe6c4",
@@ -13294,7 +13426,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Üniversite teknoloji transfer ofislerinin teknoloji transferi profesyoneli istihdamını destekler."
   },
   {
    "id": "yd-e44bcab1",
@@ -13412,7 +13545,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Kamu kurumlarının ihtiyaçlarına yönelik açılan çağrılarda üniversite ve özel kuruluşların yürüttüğü Ar-Ge projelerini destekler."
   },
   {
    "id": "yd-e59440bb",
@@ -13516,7 +13650,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yurt dışındaki mağaza, depo ve ofis kiralarının %50’si, birim başına yıllık 2 milyon TL’ye kadar karşılanır."
   },
   {
    "id": "yd-e9e19357",
@@ -13633,7 +13768,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Teşvik belgeli yatırımlarda işe alınan çalışanların sigorta primi işveren hissesini belirli süre devlet karşılar."
   },
   {
    "id": "yd-ec76bcf6",
@@ -13729,7 +13865,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "SGK’nın işverenlere sunduğu tüm prim teşviklerini ve bunlardan yararlanmanın genel şartlarını kapsar."
   },
   {
    "id": "yd-ee86a6c3",
@@ -13824,7 +13961,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Kimyasal ilaç yerine biyolojik ya da biyoteknik mücadele yapan üreticilere dekar başına destek ödenir."
   },
   {
    "id": "yd-eeac8332",
@@ -13934,7 +14072,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Türkiye kaynaklı ulusal ve uluslararası patent başvurularının masraflarını destekler."
   },
   {
    "id": "yd-ef00dc39",
@@ -14036,7 +14175,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yurt dışında marka satın alma ve Türk markalarını yurt dışında tanıtma harcamalarını 75 milyon dolara kadar kredilendirir."
   },
   {
    "id": "yd-efb89ac8",
@@ -14129,7 +14269,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Gemi inşa eden ve ihraç eden firmalara inşa aşamasında, kontrat bedelinin %85’ine kadar kredi ya da teminat mektubu sağlar."
   },
   {
    "id": "yd-efc2d75d",
@@ -14228,7 +14369,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhracata hazırlanan firmalara 25 milyon dolara kadar kısa vadeli kredi verir."
   },
   {
    "id": "yd-f0015114",
@@ -14321,7 +14463,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhracata hazırlanan KOBİ’lere 5 milyon dolara kadar TL ya da döviz kredisi verir."
   },
   {
    "id": "yd-f209bb25",
@@ -14432,7 +14575,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yetiştirdiği su ürünlerini onaylı tesislerde işleyip paketleyerek iç piyasada satan yetiştiricilere 1 yıl destek verir."
   },
   {
    "id": "yd-f4e77887",
@@ -14525,7 +14669,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Yurt dışı turizm fuarlarına katılım ile turizm tanıtım ve pazarlama faaliyetlerini destekler."
   },
   {
    "id": "yd-f5f1d3a3",
@@ -14611,7 +14756,8 @@
      "yer": "Kredi ve Kredi Faiz Desteği ile OSB'lerde tamamen veya kısmen bedelsiz tahsis uygulamalarında başvuru adresi Sanayi ve Teknoloji Bakanlığı'dır."
     }
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Organize sanayi bölgelerine kredi ve faiz desteği ile emlak, kurumlar ve KDV gibi vergi muafiyetleri sağlar."
   },
   {
    "id": "yd-f774d310",
@@ -14716,7 +14862,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "İhracatçı birliklerinin düzenlediği sanal ticaret heyetlerinin giderlerinin %50’si, faaliyet başına 1 milyon TL’ye kadar karşılanır."
   },
   {
    "id": "yd-f77a0bca",
@@ -14818,7 +14965,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Atatürk Kültür, Dil ve Tarih Yüksek Kurumunun alanına giren bilimsel araştırma ve çeviri projelerini destekler."
   },
   {
    "id": "yd-f8540d98",
@@ -14927,7 +15075,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Üniversite ve sanayiyi buluşturan proje pazarı etkinliklerinin düzenlenmesini destekler."
   },
   {
    "id": "yd-fa4ab389",
@@ -15018,7 +15167,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "AB’nin araştırma ve yenilik programı Ufuk Avrupa’ya katılmak isteyen Türk kurumlarına TÜBİTAK’ın bilgilendirme ve başvuru destekleridir."
   },
   {
    "id": "yd-fc85b4fe",
@@ -15110,7 +15260,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Fikri mülkiyet ve kültür endüstrileri alanındaki projelere destek verir."
   },
   {
    "id": "yd-fe5df282",
@@ -15202,7 +15353,8 @@
      }
     ]
    },
-   "son_basvuru_kaynak": "platform"
+   "son_basvuru_kaynak": "platform",
+   "kisa_ozet": "Kültür merkezi yapım projelerine Bakanlık katkı sağlar."
   }
  ]
 }

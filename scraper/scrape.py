@@ -454,6 +454,10 @@ def main():
         e = elle.get(i["id"]) or {}
         if e.get("son_basvuru") and not i.get("son_basvuru"): i["son_basvuru"] = e["son_basvuru"]
     active = [i for i in active if not i.get("son_basvuru") or i["son_basvuru"] >= date.today().isoformat()]
+    # Elle yazılmış 1-2 cümlelik kısa özetler (listede ve destek sayfasında gösterilir)
+    kisa = json.loads((ROOT / "kisa_ozet.json").read_text(encoding="utf-8")) if (ROOT / "kisa_ozet.json").exists() else {}
+    for i in active:
+        if kisa.get(i["id"]): i["kisa_ozet"] = kisa[i["id"]]
     from eleme import ad_duzelt
     for i in active: i["ad"] = ad_duzelt(i["ad"])   # "İskur" -> "İŞKUR", "Ar-Ge Ve Tasarım" -> "Ar-Ge ve Tasarım"
     OUT.write_text(json.dumps({
