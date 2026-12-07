@@ -279,7 +279,7 @@ function sadeHTML(x, p, parca) {
     ${ilMetin ? `<div class="sade-kutu"><h3>📍 Hangi illerde?</h3><p>${esc(ilMetin)}${p && p.il ? (x.il.includes(p.il) ? ` <span class="sade-ok">✓ ${`<span translate="no">${esc(p.il)}</span>`} kapsamda.</span>` : ` <span class="sade-no">✗ ${`<span translate="no">${esc(p.il)}</span>`} kapsamda değil.</span>`) : ""}</p></div>` : ""}
     ${il ? `<div class="sade-kutu"><h3>📍 Hangi illerde?</h3><p><b>${il.length} ilde</b> geçerli.${p && p.il ? (il.includes(p.il) ? ` <span class="sade-ok">✓ ${`<span translate="no">${esc(p.il)}</span>`} listede.</span>` : ` <span class="sade-no">✗ ${`<span translate="no">${esc(p.il)}</span>`} listede yok.</span>`) : ""}</p><details><summary class="small">İlleri göster</summary><p class="small">${esc(il.join(", "))}</p></details></div>` : ""}
     ${donem.length || yer.length ? `<div class="sade-kutu"><h3>📅 Ne zaman, nereye?</h3><ul>${donem.length ? `<li><b>Başvuru dönemi:</b> ${D.terim(sadeCumle(kisalt(donem[0], 160)))}</li>` : ""}${yer.length ? `<li><b>Başvuru yeri:</b> ${linkli(yer.join(" "))}</li>` : ""}</ul></div>` : ""}
-    <p class="small muted">${el ? "Bu sade anlatım kurumun sayfasındaki metne bakılarak hazırlandı; kurum metni değişirse kendiliğinden kaldırılır." : "Bu sade anlatım resmi metinden otomatik çıkarıldı; bazı ayrıntılar kısaltıldı."} Kesin bilgi için <a href="#" data-gorunum="resmi">${parca ? "Kurumun metni" : "Resmi metin"}</a> sekmesine bak.</p>
+    <p class="small muted">${el ? "Bu sade anlatım kurumun sayfasındaki metne bakılarak hazırlandı; kurum metni değişirse kendiliğinden kaldırılır." : "Bu sade anlatım resmi metinden otomatik çıkarıldı; bazı ayrıntılar kısaltıldı."} Kesin bilgi için <a href="#" data-gorunum="resmi">${parca ? "Kurumun metni" : "Resmi metin"}</a> sekmesine bakın.</p>
   </div>`;
 }
 
@@ -554,13 +554,13 @@ P.bul = async () => {
     $("#ileri").onclick = () => {
       const diger = $(".secim-kart[data-v=diger]").getAttribute("aria-pressed") === "true", alan = diger ? $("#alan-diger").value.trim() : "";
       if (diger && !alan) { toast("Hangi alanda çalıştığınızı yazın."); $("#alan-diger").focus(); return; }
-      // Listede olmayan alan: yazılan metinden bilinen bir sektör çıkıyorsa o da işaretlenir; metin 3. adımdaki iş tanımına taşınır
+      // Listede olmayan alan: yazılan metinden bilinen bir sektör çıkıyorsa o da işaretlenir; metin 2. adımdaki iş tanımına taşınır
       const secS2 = $$(".secim-kart[aria-pressed=true]").map(c => c.dataset.v).filter(v => v !== "diger");
       const cikan = alan ? (D.ruleAnalyze(alan).sektorler || []).filter(k => SEKTOR[k]) : [];
       const ek = alan && !(draft.isTanimi || "").trim() ? { isTanimi: `${alan[0].toLocaleUpperCase("tr")}${alan.slice(1)} alanında çalışıyoruz.` } : {};
       save({ sektorler: [...new Set([...secS2, ...cikan])].slice(0, 2), alanDiger: alan, ...ek }); go("bul", "adim=2"); };
   }
-  if (adim === 2) {
+  if (adim === 3) {  // ölçek (ana sayfadaki sırayla: 1 alan, 2 işinizi anlatın, 3 ölçek, 4 son bilgiler)
     const CAL = [["0", "Yalnızca Ben", "Çalışanım yok.", 0], ["1-9", "1–9 Kişi", "", 5], ["10-49", "10–49 Kişi", "", 25], ["50-249", "50–249 Kişi", "", 100], ["250+", "250 Kişi ve Üzeri", "", 300]];
     const CIRO = [["0-10m", "10 Milyon TL’ye Kadar", "", 5e6], ["10m-100m", "10–100 Milyon TL", "", 5e7], ["100m-1b", "100 Milyon – 1 Milyar TL", "", 5e8], ["1b+", "1 Milyar TL Üzeri", "", 2e9], ["bilmiyorum", "Bilmiyorum", "", null]];
     // Daha önce tam rakam girildiyse ilgili aralık seçili gelir
@@ -583,7 +583,7 @@ P.bul = async () => {
         <label class="field" for="f-bilanco"><span>Yıllık bilanço toplamı (TL, isteğe bağlı)</span><input class="input" id="f-bilanco" type="number" inputmode="numeric" min="0" value="${esc(draft.bilanco)}"></label>
       </details>
       <div id="olcek" aria-live="polite"></div>
-      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=1")}>Geri</a><button class="btn seal" type="button" id="ileri">Devam et</button></div>`;
+      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=2")}>Geri</a><button class="btn seal" type="button" id="ileri">Devam et</button></div>`;
     const secili = g => $(`.aralik[data-grup=${g}][aria-checked=true]`)?.dataset.v || "";
     const deger = () => {
       const tc = num($("#f-calisan").value), tr = num($("#f-ciro").value), tb = num($("#f-bilanco").value);
@@ -606,11 +606,11 @@ P.bul = async () => {
       save({ calisan: v.tam ? $("#f-calisan").value : "", calisanAralik: v.tam ? "" : secili("cal"),
         ciro: tamCiro ? $("#f-ciro").value : "", ciroAralik: tamCiro ? "" : secili("ciro"), bilanco: $("#f-bilanco").value,
         ...(c ? { olcek: c.olcek, olcekAdi: OLCEK[c.olcek] } : {}) });
-      go("bul", "adim=3");
+      go("bul", "adim=4");
     };
   }
-  if (adim === 3) {
-    // Alan (1. adım) ve ihtiyaçlar (3. adım) burada tekrar sorulmaz; analiz yalnızca yeni önerileri gösterir
+  if (adim === 2) {
+    // Alan (1. adım) ve ihtiyaçlar burada tekrar sorulmaz; analiz yalnızca yeni önerileri gösterir
     const secA = draft.amaclar || [], secS = draft.sektorler || [];
     const birles = (a, b) => [...new Set([...(a || []), ...(b || [])])];
     box.innerHTML = `<h1>İşinizi birkaç cümleyle anlatın</h1>
@@ -620,7 +620,7 @@ P.bul = async () => {
       <div class="actions"><button class="btn ghost ses-dug" type="button" id="ses" hidden aria-pressed="false">🎤 Sesli anlatın</button><button class="btn seal" type="button" id="analiz">İşimi analiz et</button></div>
       <p class="small ses-durum" id="ses-durum" aria-live="polite" hidden></p>
       <div id="sonuc" aria-live="polite"></div>
-      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=2")}>Geri</a><button class="btn" type="button" id="ileri">Devam et</button></div>`;
+      <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=1")}>Geri</a><button class="btn" type="button" id="ileri">Devam et</button></div>`;
     let oneri = null;
     const goster = r => {
       oneri = r;
@@ -651,7 +651,7 @@ P.bul = async () => {
       const ek = t => $$(`#oneriler .chip[data-tur=${t}][aria-pressed=true]`).map(c => c.dataset.v);
       save({ isTanimi: metin, sektorler: birles(secS, ek("s")), amaclar: birles(secA, ek("a")),
         ...(oneri ? { isOzet: oneri.ozet, naceOneri: oneri.nace_onerisi } : {}) });
-      go("bul", "adim=4");
+      go("bul", "adim=3");
     };
   }
   if (adim === 4) {
@@ -798,7 +798,7 @@ function ilkAdim(x, p) {
   const s = sartDurum(x);
   if (s === "hayir") return { t: "Bu desteğe uymadığınızı belirttiniz", d: "Cevaplarınıza göre şu an uygun görünmüyorsunuz. Tam metni kontrol edin ya da başka desteklere bakın.", kotu: true };
   if (sartSatirlari(x).length && s !== "tam") return { t: "Size uyan maddeyi işaretleyin", d: "“Kimler yararlanabilir?” listesinde sizi tanımlayan maddeye “Evet” deyin; zorunlu şart varsa onu da cevaplayın." };
-  return { t: "Hazırlık formunu indirin ve başvurun", d: `Bilgilerinizle doldurulmuş formu indirin, başvuruyu ${x.kurum} sisteminden yap.` };
+  return { t: "Hazırlık formunu indirin ve başvurun", d: `Bilgilerinizle doldurulmuş formu indirin, başvuruyu ${x.kurum} sisteminden yapın.` };
 }
 function ilkAdimHTML(x, p) { const a = ilkAdim(x, p); return `<div class="ilk-adim${a.kotu ? " kotu" : ""}"><span>Bugün yapabileceğiniz ilk adım</span><b>${esc(a.t)}</b><p>${D.terim(a.d)}</p></div>`; }
 function eylemHTML(x) {
@@ -1579,7 +1579,7 @@ P.hesap = async () => {
   if (s === "profil") {
     const alan = ["firmaUnvani", "vkn", "vergiDairesi", "sirketTuru", "kurulusYili", "naceKodu", "calisan", "ciro", "yetkili", "telefon", "eposta", "il", "adres"];
     const dl = D.profilDoluluk(p);
-    tab.innerHTML = `<form id="pf" class="narrow"><div class="doluluk"><div class="dol-bar"><i style="width:${dl.yuzde}%"></i></div><span>Profiliniz %${dl.yuzde} dolu.${dl.eksik.length ? ` Eksik: ${esc(dl.eksik.join(", "))}. Eksik alanlar başvuru hazırlık formlarına boş geçer.` : " Tüm bilgiler tamam."}</span></div><p class="muted">Ölçeğiniz: <strong>${esc(OLCEK[p.olcek] || "henüz belirlenmedi")}</strong>. Sektör ve ihtiyaçlarınızı değiştirmek için <a ${link("bul")}>uygunluk testini</a> tekrar yap.</p><div class="row">${alan.map(k => fieldHTML(k, p[k])).join("")}</div>
+    tab.innerHTML = `<form id="pf" class="narrow"><div class="doluluk"><div class="dol-bar"><i style="width:${dl.yuzde}%"></i></div><span>Profiliniz %${dl.yuzde} dolu.${dl.eksik.length ? ` Eksik: ${esc(dl.eksik.join(", "))}. Eksik alanlar başvuru hazırlık formlarına boş geçer.` : " Tüm bilgiler tamam."}</span></div><p class="muted">Ölçeğiniz: <strong>${esc(OLCEK[p.olcek] || "henüz belirlenmedi")}</strong>. Sektör ve ihtiyaçlarınızı değiştirmek için <a ${link("bul")}>uygunluk testini</a> tekrar yapın.</p><div class="row">${alan.map(k => fieldHTML(k, p[k])).join("")}</div>
       <h2 class="profil-ek-baslik">Başvuru formlarında sık istenenler</h2><p class="small muted">VAP, TÜBİTAK, Ticaret Bakanlığı ve kalkınma ajansı formlarında sıkça istenen bilgiler. Girerseniz başvuru formları ve eklenti bunları da doldurur. Hepsi isteğe bağlıdır.</p>
       <div class="row">${["yetkiliUnvan", "sicilNo", "kep", "bilanco", "isletmeTuru"].map(k => fieldHTML(k, p[k])).join("")}</div>
       <div class="profil-uzun">${fieldHTML("oncekiDestekler", p.oncekiDestekler)}</div>
