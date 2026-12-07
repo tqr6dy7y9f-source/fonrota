@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612070824"><\/script><script src="assets/en.js?v=202612070824"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612070826"><\/script><script src="assets/en.js?v=202612070826"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hibe Hesaplayıcı – FonRota</title>
+<title>Hibe ve Yatırım Hesaplayıcı – FonRota</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FonRota">
-<meta property="og:title" content="Hibe Hesaplayıcı – FonRota">
+<meta property="og:title" content="Hibe ve Yatırım Hesaplayıcı – FonRota">
 <meta property="og:description" content="Yatırım tutarınızı seçerek başlangıçta cebinizden çıkacak nakdi, KDV tutarını ve hibenin kaçıncı ayda geri döneceğini anlık grafikle görün.">
 <meta property="og:image" content="https://tqr6dy7y9f-source.github.io/fonrota/assets/icons/icon-512.png">
 <meta name="description" content="Yatırım tutarınızı seçerek başlangıçta cebinizden çıkacak nakdi, KDV tutarını ve hibenin kaçıncı ayda geri döneceğini anlık grafikle görün.">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612070824">
+<link rel="stylesheet" href="assets/style.css?v=202612070826">
 <style>
 .hh-hero{text-align:center;padding:40px 0 24px}
 .hh-ust{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--seal-ink);margin:0 0 8px}
@@ -60,6 +60,9 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 @media (max-width:500px){
   .hh-kartlar{grid-template-columns:1fr}
 }
+.hh-elle{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:14px;color:var(--muted)}
+.hh-elle .input{width:160px;padding:8px 10px}
+.hh-not{margin:14px 0 0;font-size:13.5px;color:var(--muted)}
 </style>
 </head>
 <body data-page="hesaplayici">
@@ -68,7 +71,7 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <div class="wrap">
   <section class="hh-hero">
     <p class="hh-ust">Nakit Akışı Simülatörü</p>
-    <h1>Hibe &amp; Yatırım Hesaplayıcı</h1>
+    <h1>Hibe ve Yatırım Hesaplayıcı</h1>
     <p>Devlet hibelerinin çoğu önce harcama yapılıp faturası sunulduktan sonra ödenir. Yatırım tutarını seçerek başlangıçta gereken nakdi, KDV tutarını ve hibenin ne zaman geri döneceğini görün.</p>
   </section>
 
@@ -84,6 +87,7 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
         </div>
         <input type="range" aria-label="Yatırım tutarı (KDV hariç)" id="rng-yatirim" min="100000" max="5000000" step="50000" value="1000000">
         <div class="hh-sinir"><span>₺100.000</span><span>₺5.000.000</span></div>
+        <label class="hh-elle">Tutarı yazın: <input class="input" id="txt-yatirim" inputmode="numeric" autocomplete="off" aria-label="Yatırım tutarını yazın (TL)" value="1.000.000"> TL</label>
       </div>
 
       <div class="hh-grup">
@@ -125,7 +129,7 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
           <b id="out-basta">₺1.200.000</b>
         </div>
         <div class="hh-kart kdv">
-          <small>KDV (hibe kapsamında değil)</small>
+          <small>KDV (hibe karşılamaz; genelde vergiden düşülür)</small>
           <b id="out-kdv">₺200.000</b>
         </div>
         <div class="hh-kart hibe">
@@ -141,33 +145,47 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
       <p class="hh-ozet-metin" id="out-ozet"></p>
 
       <div class="hh-grafik" id="out-grafik"></div>
+      <p class="hh-not">Bu hesap <b>tahminidir</b>. Her programın kendi hibe üst limiti vardır; gerçek hibe bu limitle sınırlıdır. Teminat mektubu komisyonu gibi ek giderler hesaba katılmamıştır.</p>
 
       <div class="hh-alt-cta">
         <span>Bu bütçeye uygun aktif programları görmek ister misiniz?</span>
         <a class="btn seal" href="bul.html">Uygunluk testine başla! →</a>
+        <a class="btn ghost" href="sonuclar.html" id="sonuclara" hidden>Sonuçlarıma dön</a>
       </div>
     </div>
   </section>
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612070824"></script>
-<script src="assets/prompts.js?v=202612070824"></script>
-<script src="assets/core.js?v=202612070824"></script>
-<script src="assets/pages.js?v=202612070824"></script>
+<script src="config.js?v=202612070826"></script>
+<script src="assets/prompts.js?v=202612070826"></script>
+<script src="assets/core.js?v=202612070826"></script>
+<script src="assets/pages.js?v=202612070826"></script>
 <script>
 (function(){
-  var kdvOran = 20;
+  var kdvOran = 20, kayitZ;
   var rYatirim = document.getElementById("rng-yatirim");
   var rOran = document.getElementById("rng-oran");
   var rAy = document.getElementById("rng-ay");
+  var tYatirim = document.getElementById("txt-yatirim"), yElle = 0;
+  function sayi(s){ return Number(String(s).replace(/[^\d]/g, "")) || 0; }
+  function kaydet(v){ clearTimeout(kayitZ); kayitZ = setTimeout(function(){ if (window.DB && DB.Store) DB.Store.saveProfile({ projeButce: String(v) }).catch(function(){}); }, 500); }
+  // Elle yazılan tutar kaydırıcının sınırlarını aşabilir; kaydırıcı en yakın değere gelir
+  tYatirim.addEventListener("input", function(){ var v = sayi(tYatirim.value); if (!v) return; yElle = v; rYatirim.value = Math.min(+rYatirim.max, Math.max(+rYatirim.min, v)); guncelle(); kaydet(v); });
+  tYatirim.addEventListener("blur", function(){ if (yElle) tYatirim.value = new Intl.NumberFormat("tr-TR").format(yElle); });
+  rYatirim.addEventListener("input", function(){ yElle = 0; tYatirim.value = new Intl.NumberFormat("tr-TR").format(rYatirim.value); });
+  // Adresle açılış: hesaplayici.html?oran=60&ay=6&tutar=1500000
+  (function(){ var q = new URLSearchParams(location.search), o = +q.get("oran"), a = +q.get("ay"), y = +q.get("tutar");
+    if (o >= 5 && o <= 100) { rOran.min = Math.min(+rOran.min, o); rOran.max = Math.max(+rOran.max, o); rOran.value = o; }
+    if (a >= 1 && a <= 24) { rAy.min = Math.min(+rAy.min, a); rAy.max = Math.max(+rAy.max, a); rAy.value = a; }
+    if (y > 0) { yElle = y; tYatirim.value = new Intl.NumberFormat("tr-TR").format(y); rYatirim.value = Math.min(+rYatirim.max, Math.max(+rYatirim.min, y)); } })();
 
   function tl(n){
     return "₺" + new Intl.NumberFormat("tr-TR", { maximumFractionDigits: 0 }).format(Math.round(n));
   }
 
   function guncelle(){
-    var yatirim = Number(rYatirim.value) || 1000000;
+    var yatirim = yElle || Number(rYatirim.value) || 1000000;
     var oran = Number(rOran.value) || 60;
     var ay = Number(rAy.value) || 6;
 
@@ -206,16 +224,13 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     el.addEventListener("input", guncelle);
   });
   // Planlanan yatırım tutarı profilde saklanır: destek sayfalarındaki nakit akışı hesabı da bu tutarla açılır
-  var kayitZ;
-  rYatirim.addEventListener("input", function(){
-    clearTimeout(kayitZ);
-    kayitZ = setTimeout(function(){ if (window.DB && DB.Store) DB.Store.saveProfile({ projeButce: rYatirim.value }).catch(function(){}); }, 500);
-  });
+  rYatirim.addEventListener("input", function(){ kaydet(rYatirim.value); });
   function ilkDeger(){
     if (!window.DB || !DB.Store) return setTimeout(ilkDeger, 100);
     var uygula = function(p){
+      if (p && p.olcek) document.getElementById("sonuclara").hidden = false;
       var b = p && Number(p.projeButce);
-      if (b > 0) { rYatirim.value = Math.min(+rYatirim.max, Math.max(+rYatirim.min, b)); guncelle(); return true; }
+      if (b > 0 && !new URLSearchParams(location.search).get("tutar")) { yElle = b; tYatirim.value = new Intl.NumberFormat("tr-TR").format(b); rYatirim.value = Math.min(+rYatirim.max, Math.max(+rYatirim.min, b)); guncelle(); return true; }
     };
     try { if (DB.LS && uygula(DB.LS.get("profile"))) return; } catch (e) {}
     DB.Store.profile().then(uygula).catch(function(){});
