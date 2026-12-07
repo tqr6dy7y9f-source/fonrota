@@ -1293,6 +1293,51 @@ function belgeKutusuBagla(x, degerler) {
 
 /* ---------- FonRota eklentisiyle bağlantı ---------- */
 const eklentiVar = () => !!document.documentElement.dataset.fonrotaEklenti;
+
+/* İndirme sonrası kurulum rehberi: indirilen dosyayı gösteren ok + 5 adımlık pencere */
+function kurulumRehberi() {
+  const edge = /Edg\//.test(navigator.userAgent), adres = edge ? "edge://extensions" : "chrome://extensions";
+  const A = [
+    { b: "İndirilen dosyayı açın", m: `Tarayıcının sağ üstündeki indirilenler simgesine (⬇) tıklayıp <b>fonrota-eklenti.zip</b> dosyasını açın. Windows’ta dosyaya sağ tıklayıp <b>Tümünü ayıkla</b>’yı seçin, Mac’te çift tıklayın; <b>fonrota-eklenti</b> klasörü çıkar.`,
+      g: `<div class="kr-g kr-dosya"><span>📦 fonrota-eklenti.zip</span><i>→</i><span>📁 fonrota-eklenti</span></div>` },
+    { b: "Uzantılar sayfasını açın", m: `Yeni bir sekme açın, aşağıdaki adresi adres çubuğuna yapıştırıp Enter’a basın. Tarayıcılar bu adrese bağlantıyla gitmeye izin vermediği için adresi kopyalamanız gerekiyor.`,
+      g: `<div class="kr-g kr-adres"><code>${adres}</code><button type="button" class="btn sm seal" data-kr-kopyala>Adresi kopyala</button></div>` },
+    { b: "Geliştirici modunu açın", m: edge ? `Uzantılar sayfasının sol alt kısmındaki <b>Geliştirici modu</b> düğmesini açın.` : `Uzantılar sayfasının sağ üstündeki <b>Geliştirici modu</b> düğmesini açın.`,
+      g: `<div class="kr-g kr-mod"><span>Geliştirici modu</span><i class="kr-anahtar"></i></div>` },
+    { b: "Klasörü yükleyin", m: `<b>Paketlenmemiş öğe yükle</b> düğmesine basın ve 1. adımda açtığınız <b>fonrota-eklenti</b> klasörünü seçin. FonRota eklentisi listede görünür.`,
+      g: `<div class="kr-g kr-yukle"><span class="kr-dug">Paketlenmemiş öğe yükle</span><span>📁 fonrota-eklenti</span></div>` },
+    { b: "Bitti", m: `Adres çubuğunun yanındaki yapboz simgesinden FonRota’yı sabitleyin, sonra bu sayfayı yenileyin. Eklenti kuruluysa sayfada “Eklenti bu tarayıcıda kurulu” yazar.`,
+      g: `<div class="kr-g kr-bitti"><span>🧩</span><b>FonRota</b><em>✓ kurulu</em></div>` }
+  ];
+  let i = 0;
+  // Tarayıcının indirilenler simgesini gösteren ok (sağ üst, sayfanın hemen dışı)
+  if (!window.matchMedia("(max-width: 700px)").matches && !$("#kr-ok")) {
+    const ok = Object.assign(document.createElement("div"), { id: "kr-ok", className: "kr-ok", innerHTML: `<span class="kr-ok-ok" aria-hidden="true">⬆</span><span>İndirdiğiniz dosya burada: tarayıcının sağ üstündeki <b>⬇</b> simgesine tıklayıp açın.</span><button type="button" aria-label="Kapat">×</button>` });
+    document.body.append(ok);
+    const kaldir = () => { if (ok.parentNode) ok.parentNode.removeChild(ok); };
+    $("button", ok).onclick = kaldir; setTimeout(kaldir, 30000);
+  }
+  let dl = $("#kr-dlg");
+  if (!dl) { dl = Object.assign(document.createElement("dialog"), { id: "kr-dlg" }); document.body.append(dl); dl.onclick = e => { if (e.target === dl) dl.close(); }; }
+  const ciz = () => {
+    const a = A[i];
+    dl.innerHTML = `<div class="kr-ic"><button type="button" class="g-kapat" aria-label="Kapat">×</button>
+      <p class="kr-ust">Kurulumun kalanı · Adım ${i + 1} / ${A.length}</p>
+      <div class="kr-nokta" aria-hidden="true">${A.map((_, j) => `<i class="${j <= i ? "on" : ""}"></i>`).join("")}</div>
+      <h2>${a.b}</h2>${a.g}<p>${a.m}</p>
+      <div class="actions">${i ? `<button type="button" class="btn ghost" data-kr="-1">Geri</button>` : ""}${i < A.length - 1 ? `<button type="button" class="btn seal" data-kr="1">Sonraki adım</button>` : `<button type="button" class="btn seal" data-kr-yenile>Sayfayı yenile</button><a class="btn ghost" href="deneme-formu.html" target="_blank" rel="noopener">Deneme formunu aç</a>`}</div></div>`;
+    $(".g-kapat", dl).onclick = () => dl.close();
+    $$("[data-kr]", dl).forEach(b => b.onclick = () => { i = Math.max(0, Math.min(A.length - 1, i + +b.dataset.kr)); ciz(); });
+    const y = $("[data-kr-yenile]", dl); if (y) y.onclick = () => location.reload();
+    const k = $("[data-kr-kopyala]", dl);
+    if (k) k.onclick = () => navigator.clipboard.writeText(adres).then(() => { k.textContent = "Kopyalandı ✓"; }, () => { const r = document.createRange(); r.selectNodeContents($("code", dl)); getSelection().removeAllRanges(); getSelection().addRange(r); });
+  };
+  ciz(); if (!dl.open) dl.showModal();
+}
+document.addEventListener("click", e => {
+  if (e.target.closest('a[href$="fonrota-eklenti.zip"]')) setTimeout(kurulumRehberi, 400);
+  if (e.target.closest("[data-kurulum-rehberi]")) { e.preventDefault(); kurulumRehberi(); }
+});
 // Eklenti kuruluysa kurumun sayfasını açtırır ve form kendiliğinden dolar. Profil siteden gönderilir (eklentide ayrıca giriş gerekmez).
 function eklentiyleAc(url, profil, ad) {
   return new Promise(res => {

@@ -743,3 +743,24 @@ select::-ms-expand{display:none}
 .veri-not{margin:4px 0 12px;padding:8px 12px;border-radius:10px;background:var(--ok-soft);color:var(--ink)}
 /* Tarayıcıdan yazdırınca (Ctrl+P) yalnızca içerik basılır */
 @media print{header.top,footer,.actions,.kars-bar,#kars-bar,.gb-dug,.eksik-kutu,noscript,.lang,dialog{display:none!important}body{background:#fff!important;color:#000!important}a{color:inherit;text-decoration:none}}
+
+/* İndirme sonrası kurulum rehberi */
+.kr-ok{position:fixed;top:10px;right:18px;z-index:1000;display:flex;gap:10px;align-items:flex-start;max-width:330px;padding:12px 14px;border-radius:14px;background:#12343B;color:#fff;font-size:14px;line-height:1.4;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.kr-ok b{color:#E0AE57}
+.kr-ok-ok{font-size:26px;line-height:1;color:#E0AE57;animation:krZipla 1s ease-in-out infinite}
+.kr-ok button{background:none;border:0;color:#fff;font-size:20px;cursor:pointer;margin-left:auto;padding:0 2px}
+@keyframes krZipla{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-6px)}}
+@media (prefers-reduced-motion:reduce){.kr-ok-ok{animation:none}}
+#kr-dlg{border:none;border-radius:18px;padding:0;width:min(520px,94vw);max-height:90vh;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+#kr-dlg::backdrop{background:rgba(10,20,25,.5)}
+.kr-ic{position:relative;padding:22px 22px 18px;overflow:auto;max-height:90vh}
+#kr-dlg .g-kapat{position:absolute;float:none;top:14px;right:14px;margin:0}
+.kr-ust{margin:0;font-size:13px;color:var(--muted);font-weight:600}
+.kr-nokta{display:flex;gap:6px;margin:8px 0 4px}.kr-nokta i{flex:1;height:5px;border-radius:3px;background:var(--line)}.kr-nokta i.on{background:var(--seal)}
+#kr-dlg h2{margin:12px 0 10px;font-size:22px;padding-right:40px}
+.kr-g{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);margin-bottom:12px;font-weight:600}
+.kr-g code{font-size:16px;padding:6px 10px;border-radius:8px;background:var(--soft)}
+.kr-g i{font-style:normal}
+.kr-anahtar{display:inline-block;width:40px;height:22px;border-radius:12px;background:#2F7D5B;position:relative}.kr-anahtar::after{content:"";position:absolute;right:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff}
+.kr-dug{padding:6px 12px;border-radius:8px;border:2px solid var(--seal);color:var(--seal)}
+.kr-bitti span{font-size:22px}.kr-bitti em{font-style:normal;color:var(--ok);background:var(--ok-soft);padding:3px 10px;border-radius:99px}
