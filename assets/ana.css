@@ -135,7 +135,7 @@ html,body{overflow-x:clip}
 /* Nasıl çalışır: zaman çizelgesi */
 .yol{padding:64px 0 24px;scroll-margin-top:80px}
 .yol-ust{text-align:center;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--seal-ink);margin:0 0 6px}
-.yol h2{text-align:center;font-size:clamp(28px,3.6vw,42px);margin:0 0 8px}
+.yol h2,.yol h1{text-align:center;font-size:clamp(28px,3.6vw,42px);margin:0 0 8px}
 .yol-alt{text-align:center;color:var(--muted);max-width:52ch;margin:0 auto 24px;text-wrap:balance}
 .yol-liste{list-style:none;margin:0 auto;padding:0;position:relative;--cizgi:0;max-width:1000px}
 .yol-liste::before{content:"";position:absolute;left:50%;top:30px;bottom:30px;width:3px;margin-left:-1.5px;border-radius:2px;background:var(--line)}

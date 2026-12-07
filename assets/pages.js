@@ -99,7 +99,8 @@ function ozetMetni(x) {
 function tamCumle(s, n = 260) {
   s = String(s || "").replace(/\s+/g, " ").trim();
   if (s.length <= n) return s;
-  const c = s.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/g) || [s];
+  // "16.000.000" ya da "eteydeb.tubitak.gov.tr" içindeki nokta cümle sonu sayılmaz; yalnızca ardından boşluk gelen nokta cümleyi bitirir.
+  const c = s.match(/(?:[^.!?]|[.!?](?!\s|$))+(?:[.!?]+(?=\s|$)|$)/g) || [s];
   let out = "";
   for (const k of c) { if (out && (out + k).length > n) break; out += k; }
   return out.trim();
@@ -932,7 +933,7 @@ function gerekenlerBagla(x, kutu) {
 }
 P.sonuclar = async () => {
   const p = await Store.profile(); const d = await D.data();
-  if (!p || !p.olcek) { $("#res").innerHTML = `<div class="empty"><h2>Önce işletmenizi tanıyalım.</h2><p>Birkaç kısa adımda size uygun destekleri çıkaralım.</p><a class="btn seal" ${link("bul")}>Uygunluk testine başla!</a></div>`; return; }
+  if (!p || !p.olcek) { $("#res").innerHTML = `<div class="empty"><h2>Önce işletmenizi tanıyalım.</h2><p>Birkaç kısa adımda size uygun destekleri çıkaralım.</p><a class="btn seal" ${link("bul")}>Uygunluk testine başla! →</a></div>`; return; }
   $("#notice").innerHTML = sampleNotice(d);
   const rows = d.destekler.map(x => ({ x, c: D.check(x, p) })).sort((a, b) => b.c.score - a.c.score);
   const fit = rows.filter(r => r.c.level === "ok"), mid = rows.filter(r => r.c.level === "mid" || r.c.level === "kontrol");
@@ -1047,12 +1048,35 @@ P.sonuclar = async () => {
 
 /* ---------- Destek ayrıntısı ---------- */
 /* Destekler Platformu'ndaki "Özet Bilgi": kimler, desteklenen alanlar, dönem, başvuru yeri ve başvuru sitesi */
+/* Tutar/oran yapılandırılmış veride yoksa okuru bilginin yazdığı yere yönlendirir ("Belirtilmemiş" demek yanlış olurdu) */
+function bilgiYeri(x, yok) {
+  if (x.resmi?.ozet?.alanlar) return `<a href="#ob-baslik">Özet bilgide ↓</a>`;
+  return x.resmi ? "Resmi metne bak" : yok;
+}
+/* Resmi özet metnini satırlarına göre gösterir: "•" ile başlayanlar liste, "…:" ile bitenler ara başlık olur */
+function ozetBlok(m, n = 600, tekrar = null) {
+  const satir = String(m || "").split(/\n+/).map(t => t.trim()).filter(Boolean);
+  if (tekrar && satir.length > 1 && /:$/.test(satir[0]) && tekrar.test(satir[0])) satir.shift();  // "Kimler Başvurabilir:" gibi, kutu başlığını tekrar eden ilk satır
+  let html = "", liste = [], uzunluk = 0, kesildi = false;
+  const listeyiKapat = () => { if (liste.length) { html += `<ul>${liste.join("")}</ul>`; liste = []; } };
+  for (const t of satir) {
+    if (uzunluk && uzunluk + t.length > n) { kesildi = true; break; }
+    uzunluk += t.length;
+    const madde = t.match(/^[•\-–*]\s*(.+)$/);
+    if (madde) { liste.push(`<li>${D.terim(madde[1])}</li>`); continue; }
+    listeyiKapat();
+    html += /:$/.test(t) ? `<p class="ob-ara">${D.terim(t)}</p>` : `<p>${D.terim(tamCumle(t, n))}</p>`;
+  }
+  listeyiKapat();
+  html = html.replace(/<p class="ob-ara">[^]*?<\/p>$/, "");  // kesilince altı boş kalan ara başlık gösterilmez
+  return html + (kesildi ? `<p class="ob-devam">Devamı aşağıdaki resmi metinde.</p>` : "");
+}
 function ozetBilgiHTML(x) {
   const o = x.resmi?.ozet; if (!o) return "";
-  const sat = [["👥 Kimler yararlanabilir?", o.kimler], ["🎯 Desteklenen alanlar", o.alanlar], ["📅 Başvuru dönemi", o.donem]].filter(r => r[1]);
+  const sat = [["👥 Kimler yararlanabilir?", o.kimler, /^kimler/i], ["🎯 Desteklenen alanlar", o.alanlar, /^desteklenen (alan|konu)/i], ["📅 Başvuru dönemi", o.donem, /^(başvuru dönemi|çağrı takvimi|takvim)/i]].filter(r => r[1]);
   return `<section class="ozet-bilgi" aria-labelledby="ob-baslik">
     <h2 id="ob-baslik">Özet bilgi</h2>
-    <dl>${sat.map(([b, m]) => `<div><dt>${b}</dt><dd>${D.terim(tamCumle(m, 420))}</dd></div>`).join("")}</dl>
+    <dl>${sat.map(([b, m, t]) => `<div><dt>${b}</dt><dd>${ozetBlok(m, 600, t)}</dd></div>`).join("")}</dl>
   </section>`;
 }
 
@@ -1072,15 +1096,15 @@ function basvuruKutusu(x) {
     dugmeler.push(`<a class="btn seal" href="${esc(b.online)}" target="_blank" rel="noopener">Kurumun sitesine git ↗</a>`);
   const not = b.sekil === "otomatik" ? `<p class="bk-not ok">Bu destek için ayrıca başvuru gerekmiyor: şartları sağlıyorsanız kurumun sistemi otomatik uygular.</p>`
     : b.sekil === "kurum" && !ks ? `<p class="bk-not">Başvuru çevrim içi değil; aşağıda yazan birime belgelerle yapılıyor.</p>` : "";
-  const kisa = tamCumle(yer, 260);
+  const kisa = ozetBlok(yer, 320, /^başvuru yeri/i);
   return `<section class="basvuru-kutu" aria-labelledby="bk-baslik">
     <h2 id="bk-baslik">Nereye, nasıl başvurulur?</h2>
     ${not}
     ${sis.sistem ? `<p class="bk-not">Başvuru sistemi (<b translate="no">${esc(alanAdi(sis.sistem))}</b>) doğrudan bağlantıyla açılmayabiliyor. ${esc(alanAdi(sis.url))} sitesine girip oradan başvuru sistemine giriş yaparak ulaşın.</p>` : ""}
-    ${kisa ? `<blockquote class="bk-yer"><span class="small muted">Resmi metinde “Başvuru yeri”:</span>${D.terim(kisa)}</blockquote>` : ""}
+    ${kisa ? `<blockquote class="bk-yer"><span class="small muted bk-etiket">Resmi metinde “Başvuru yeri”:</span>${kisa}</blockquote>` : ""}
     ${dugmeler.length ? `<div class="actions">${dugmeler.join("")}</div>` : `<p class="small muted">Kurumun bu program için ayrı bir başvuru sayfası bulamadık. Ayrıntılar aşağıdaki resmi özet formunda.</p>`}
     ${ks ? `<p class="small muted bk-kaynak">Bu sayfayı ${esc(x.kurum)} sitesinde programın adıyla birebir eşleştirdik; ${new Date(ks.kontrol).toLocaleDateString("tr-TR")} tarihinde açıldığını kontrol ettik.</p>` : ""}
-    ${platform ? `<p class="small bk-kaynak"><a href="${esc(platform)}" target="_blank" rel="noopener">${/^platform-/.test(x.resmi.metin_kaynagi || "") ? "Bakanlığın program sayfası" : "Bakanlığın resmi özet bilgi formu"} ↗</a></p>` : ""}
+    ${platform ? `<p class="small bk-kaynak"><a href="${esc(platform)}" target="_blank" rel="noopener">${/^platform-/.test(x.resmi.metin_kaynagi || "") ? "Destekler Platformu’ndaki sayfası" : "Destekler Platformu’ndaki resmi özet bilgi formu"} ↗</a></p>` : ""}
   </section>`;
 }
 
@@ -1097,8 +1121,8 @@ P.destek = async () => {
       <p class="muted">${esc(x.kurum)} ${LEVEL_TAG[c.level]}</p>
       <dl class="facts">
         <div><dt>Destek türü</dt><dd>${esc(turMetni(x))}</dd></div>
-        <div><dt>Üst limit</dt><dd>${limitMetni(x, true) ? esc(limitMetni(x, true)) : x.resmi ? "Resmi metne bak" : "Projeye göre"}</dd></div>
-        <div><dt>Destek oranı</dt><dd>${x.oran_metin || (x.destek_orani ? "%" + x.destek_orani : "Belirtilmemiş")}${x.geri_odemeli ? " (geri ödemeli)" : ""}</dd></div>
+        <div><dt>Üst limit</dt><dd>${limitMetni(x, true) ? esc(limitMetni(x, true)) : bilgiYeri(x, "Projeye göre")}</dd></div>
+        <div><dt>Destek oranı</dt><dd>${x.oran_metin || (x.destek_orani ? "%" + x.destek_orani : bilgiYeri(x, "Programa göre değişir"))}${x.geri_odemeli ? " (geri ödemeli)" : ""}</dd></div>
         <div><dt>Son başvuru</dt><dd>${x.son_basvuru ? new Date(x.son_basvuru).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" }) : tarihYok(x)}</dd></div>
       </dl>
       ${ozetMetni(x) ? `<p style="font-size:17px">${esc(ozetMetni(x))}</p>` : ""}
@@ -1512,7 +1536,8 @@ P.hesap = async () => {
   if (!u) {
     const kayit = sekme === "kayit"; const draft = { ...(await Store.profile() || {}), ...D.LS.get("draft", {}) };
     const kayitAlan = ["firmaUnvani", "vkn", "vergiDairesi", "sirketTuru", "kurulusYili", "naceKodu", "calisan", "ciro", "yetkili", "telefon", "il", "adres"];
-    box.innerHTML = `<div class="tabs"><a ${link("hesap", "sekme=giris")} aria-current="${!kayit}">Giriş yap</a><a ${link("hesap", "sekme=kayit")} aria-current="${kayit}">Ücretsiz hesap aç</a></div>
+    box.innerHTML = `<div class="giris-kart${kayit ? " genis" : ""}"><h1>${kayit ? "Ücretsiz hesap açın" : "Giriş yapın"}</h1><p class="muted giris-alt">${kayit ? "Sonuçlarınız kaydedilir; başvuru formları firma bilgilerinizle dolar." : "Kayıtlı sonuçlarınıza, başvuru hazırlıklarınıza ve eklentiye ulaşın."}</p>
+      <div class="tabs"><a ${link("hesap", "sekme=giris")} aria-current="${!kayit}">Giriş yap</a><a ${link("hesap", "sekme=kayit")} aria-current="${kayit}">Ücretsiz hesap aç</a></div>
       ${Store.demo ? `<p class="small muted">Demo modu: hesap bu tarayıcıda saklanır. Supabase bağlandığında gerçek hesaplara geçer.</p>` : ""}
       ${eklentiIcin ? `<div class="eklenti-bant narrow"><b>🧩 Eklenti için 1. adım: ${kayit ? "ücretsiz hesap açın" : "giriş yapın"}</b><span>Eklenti, kurumların başvuru formlarını hesabınızdaki firma bilgileriyle doldurur. ${kayit ? "Aşağıdaki firma bilgilerini ne kadar eksiksiz girerseniz formlar o kadar dolu gelir." : ""} Ardından sizi kurulum adımlarına götüreceğiz.</span></div>` : ""}
       <form id="auth" class="narrow" novalidate>
@@ -1526,7 +1551,7 @@ P.hesap = async () => {
           <div class="onay-kutu"><label class="check"><input type="checkbox" id="kvkk-onay"> <span><a ${link("gizlilik")} target="_blank" rel="noopener">KVKK aydınlatma metnini</a> okudum; bilgilerimin bu metinde belirtilen amaçlarla işlenmesine ve yurt dışında bulunan hizmet sağlayıcılara (Supabase, Resend) aktarılmasına açık rıza veriyorum.</span></label></div>` : `<a class="sifre-unut" ${link("hesap", "sekme=sifre")}>Şifremi unuttum</a>`}
         <p id="err" class="missing" role="alert"></p>
         <button class="btn seal" type="submit">${kayit ? "Hesabımı oluştur" : "Giriş yap"}</button>
-      </form>`;
+      </form></div>`;
     $("#auth").onsubmit = async e => {
       e.preventDefault(); const v = formValues(e.target); $("#err").textContent = "";
       if (!/^\S+@\S+\.\S+$/.test(v.email)) { $("#err").textContent = "Geçerli bir e-posta adresi yazın."; return; }

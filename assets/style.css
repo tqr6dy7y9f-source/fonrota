@@ -489,7 +489,8 @@ footer.site .alt-baglanti a{font-weight:600;color:var(--seal-ink)}
 .basvuru-kutu h2{font-size:20px;margin:0 0 10px}
 .basvuru-kutu .actions{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 4px}
 .bk-yer{margin:10px 0 0;padding:10px 14px;border-left:3px solid var(--seal);background:var(--surface);border-radius:0 10px 10px 0;font-size:15px;line-height:1.5}
-.bk-yer span{display:block;margin-bottom:2px}
+.bk-yer .bk-etiket{display:block;margin-bottom:2px}
+.bk-yer p{margin:0 0 4px}.bk-yer ul{margin:2px 0 4px;padding-left:20px}
 .bk-not{margin:0 0 8px;font-weight:600;font-size:15px}
 .bk-not.ok{color:var(--ok)}
 .bk-kaynak{margin:8px 0 0}
@@ -764,3 +765,24 @@ select::-ms-expand{display:none}
 .kr-anahtar{display:inline-block;width:40px;height:22px;border-radius:12px;background:#2F7D5B;position:relative}.kr-anahtar::after{content:"";position:absolute;right:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff}
 .kr-dug{padding:6px 12px;border-radius:8px;border:2px solid var(--seal);color:var(--seal)}
 .kr-bitti span{font-size:22px}.kr-bitti em{font-style:normal;color:var(--ok);background:var(--ok-soft);padding:3px 10px;border-radius:99px}
+
+/* Özet bilgi: resmi metnin satır yapısı */
+.ozet-bilgi dd{margin:0}
+.ozet-bilgi dd p{margin:0 0 6px}
+.ozet-bilgi dd ul{margin:0 0 8px;padding-left:20px;display:grid;gap:3px}
+.ozet-bilgi .ob-ara{font-weight:600;margin-top:6px}
+.ob-devam{font-size:13px;color:var(--muted)}
+/* Tüm destekler filtreleri: uzun kurum adları kutuyu taşırmasın; telefonda etiket + kutu hizalı, tam genişlik */
+.bar-filters select.input{max-width:280px;text-overflow:ellipsis}
+@media (max-width:640px){
+  .bar-filters label{width:100%;display:grid;grid-template-columns:56px minmax(0,1fr);gap:8px}
+  .bar-filters .input,.bar-filters select.input{width:100%;max-width:none;min-width:0}
+}
+/* Giriş / kayıt: ortalanmış kart */
+.giris-kart{max-width:520px;margin:32px auto 40px;padding:28px 28px 24px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(18,52,59,.06)}
+.giris-kart.genis{max-width:760px}
+.giris-kart h1{margin:0 0 4px;font-size:clamp(26px,3.4vw,32px)}
+.giris-kart .giris-alt{margin:0 0 18px}
+.giris-kart .narrow{max-width:none}
+.giris-kart .tabs{margin-bottom:18px}
+@media (max-width:640px){.giris-kart{margin:16px 0 28px;padding:20px 16px;border-radius:14px}}

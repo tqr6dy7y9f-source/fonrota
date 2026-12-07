@@ -36,5 +36,13 @@
   "son_basvuru": "2026-12-22",
   "not": "Hızlandırma Hibe Programı başvuruları 22 Aralık 2026’ya kadar.",
   "kontrol": "2026-12-07"
+ },
+ "yd-466d9578": {
+  "ek": {
+   "oran_metin": "KOBİ %80, büyük işletme %70",
+   "geri_odemeli": true
+  },
+  "not": "1832 çağrısı: KOBİ’lere %80, büyük işletmelere %70 geri ödemeli destek (resmi özet bilgi formu).",
+  "kontrol": "2026-12-08"
  }
 }

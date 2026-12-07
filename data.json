@@ -1216,8 +1216,8 @@
    "tur": "hibe",
    "ust_limit": null,
    "destek_orani": null,
-   "geri_odemeli": false,
-   "oran_metin": null,
+   "geri_odemeli": true,
+   "oran_metin": "KOBİ %80, büyük işletme %70",
    "amac": [
     "yesil"
    ],
