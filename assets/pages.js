@@ -1183,7 +1183,7 @@ P.basvuru = async () => {
     ${!u ? `<div class="notice"><a ${link("hesap", "sekme=kayit")}><strong>Ücretsiz hesap aç</strong></a>; bu bilgiler bir dahaki başvurunuzda otomatik dolsun ve size uygun yeni destekler çıktığında haber verelim.</div>` : ""}
     <div id="mode"></div>
     <form id="vals" class="two" novalidate><div>
-      <section class="sec"><h2>Firma bilgileriniz</h2><p class="small muted">Profilinizden geldi. Gerekirse burada düzeltin.</p><div class="row">${firma.map(k => fieldHTML(k, values[k])).join("")}</div></section>
+      <section class="sec"><h2>Firma bilgileriniz</h2><p class="small muted">Profilinizden geldi. Gerekirse burada düzeltin.</p><p class="small veri-not">🔒 ${u ? "Bu bilgiler yalnızca hesabınızda saklanır ve başvuru formlarınızı doldurmak için kullanılır; hiçbir kuruma gönderilmez." : "Hesap açmadığınız için bu bilgiler yalnızca bu tarayıcıda saklanır; sunucumuza ya da hiçbir kuruma gönderilmez."}</p><div class="row">${firma.map(k => fieldHTML(k, values[k])).join("")}</div></section>
       ${ozel.length ? `<section class="sec"><h2>Bu başvuruya özel</h2>${ozel.map(k => fieldHTML(k, values[k])).join("")}<button class="btn ghost sm" type="button" id="ai-ozet" hidden>Proje özetini yapay zekâ taslak olarak yazsın</button></section>` : ""}
     </div><aside class="panel sticky" id="act"></aside></form>`;
   const form = $("#vals");

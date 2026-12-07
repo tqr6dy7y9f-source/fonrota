@@ -739,3 +739,7 @@ select::-ms-expand{display:none}
 .g-kapat{padding:0;font-size:0;line-height:0}
 .g-kapat::before,.g-kapat::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;border-radius:2px;background:currentColor;transform:translate(-50%,-50%) rotate(45deg)}
 .g-kapat::after{transform:translate(-50%,-50%) rotate(-45deg)}
+
+.veri-not{margin:4px 0 12px;padding:8px 12px;border-radius:10px;background:var(--ok-soft);color:var(--ink)}
+/* Tarayıcıdan yazdırınca (Ctrl+P) yalnızca içerik basılır */
+@media print{header.top,footer,.actions,.kars-bar,#kars-bar,.gb-dug,.eksik-kutu,noscript,.lang,dialog{display:none!important}body{background:#fff!important;color:#000!important}a{color:inherit;text-decoration:none}}
