@@ -637,6 +637,13 @@ function check(x, p) {
     if (!uretici && /ihracatçı/i.test(kimMetni(x))) r.push({ hard: false, kontrol: true, ok: false, t: "Metin üretici/imalatçı işletmeleri ve ihracatçıları sayıyor; sizin faaliyetinizin kapsama girip girmediğini resmi metinden kontrol edin." });
     else r.push({ hard: true, kitle: true, ok: uretici, t: "Faaliyet: mal veya ürün üreten işletmeler (imalat, tarım, enerji, yazılım)" });
   }
+  // Kadın girişimcilere özel destekler: son adımda "Kadın girişimciyiz" işaretlenmediyse uymaz (adım tamamlanmadıysa kontrol ettirir)
+  if (x.kadin_girisimci) {
+    const t = "Kimler başvurabilir: kadın girişimciler (işletmenin sahibi ya da ortaklarının en az yarısı kadın; bazı ürünlerde kadın yönetici yeterli)";
+    if (p.isletmeTipi) r.push({ hard: true, kitle: true, ok: (p.ozelDurum || []).includes("kadin"), t });
+    else r.push({ hard: false, kontrol: true, ok: false, t });
+  }
+  if (x.kooperatif && p.isletmeTipi) r.push({ hard: true, kitle: true, ok: p.isletmeTipi === "kooperatif", t: "Kimler başvurabilir: kooperatifler" });
   if (x.firma_yasi_max && num(p.kurulusYili)) r.push({ hard: true, ok: yil - num(p.kurulusYili) <= x.firma_yasi_max, t: `İşletmenin en fazla ${x.firma_yasi_max} yıllık olması` });
   if (x.ihracat_gerekli) r.push({ hard: false, ok: !!p.ihracat, t: "İhracat yapıyor olmak" });
   // Son adımı tamamlamış ve "ihracat yapıyoruz" demeyen kullanıcı: ihracata yönelik destekler "Uygun olabilir" çıkmaz

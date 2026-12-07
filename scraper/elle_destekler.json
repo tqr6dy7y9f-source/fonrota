@@ -1,0 +1,744 @@
+{
+ "_aciklama": "Elle eklenen ve resmi sayfalarından doğrulanan destekler (kadingirisimci.gov.tr ve TBB listesinden). Her hafta data.json'a eklenir; son_basvuru geçenler ve kapanan ürünler silinmelidir. kontrol: son doğrulama tarihi.",
+ "destekler": [
+  {
+   "id": "halkbank-kadin-girisimci-kredisi",
+   "ad": "Kadın Girişimci Kredisi",
+   "kurum": "Halkbank",
+   "url": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/kadin-girisimci-kredisi.html",
+   "tur": "kredi",
+   "ust_limit": 1000000,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "finansman",
+    "kurulus"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "İlk kez iş kuracak ya da işini kurmuş kadın girişimcilere 1 milyon TL’ye kadar (yeni işletmelerde 600 bin TL), 6 ay ödemesiz 36 ay vadeli işletme kredisi.",
+   "kisa_ozet": "İlk kez iş kuracak ya da işini kurmuş kadın girişimcilere 1 milyon TL’ye kadar (yeni işletmelerde 600 bin TL), 6 ay ödemesiz 36 ay vadeli işletme kredisi.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Halkbank",
+    "url": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/kadin-girisimci-kredisi.html",
+    "kontrol": "2026-12-07",
+    "metin": "İlk defa iş kuracak ya da işini kurmuş Kadın Girişimcilerimizin finansmana erişimlerinin kolaylaştırılması, cesaretlendirilmesi ve teşvik edilmesi amacıyla “Kadın Girişimci Kredi” paketini hayata geçirdik. Kredi Özellikleri Azami kredi limiti, işini kurmuş kadın girişimciler için 1.000.000 TL, yeni iş kuran ve faaliyet süresi 6 ayı geçmeyen kadın girişimciler için 600.000 TL’dir. Kredi vadesi, azami 6 ay anapara ödemesiz dönem olmak üzere azami 36 aydır. Kredi, taksitli işletme kredisi olarak kullandırılacaktır. Ödemesiz dönem faizleri aylık ve 3 ayda bir tahsil edilecektir. Kredi vadesi boyunca Halkbank Mobil ve İnternet Şubemizden yapacakları Havale ve EFT işlemlerinden ücret alınmayacaktır. Kimler Faydalanabilir? Gerçek kişi şahıs işletmesi veya hisseleri toplamının en az %50’si başvuru tarihi itibarıyla kadınlara ait olan işletmeler. İş planında gösterilen projeyi gerçekleştirebilecek yürütme ve organizasyon yeteneğine sahip kadınlar. Sahibi/ortağı olduğu işletmenin yönetimine ve faaliyetine aktif olarak katılan kadınlar."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/kadin-girisimci-kredisi.html",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kadin_girisimci": true,
+   "sade": {
+    "amac": "İlk kez iş kuracak ya da işini kurmuş kadın girişimcilere 1 milyon TL’ye kadar (yeni işletmelerde 600 bin TL), 6 ay ödemesiz 36 ay vadeli işletme kredisi.",
+    "kim": [
+     "Şahıs işletmesi sahibi kadınlar ya da hisselerinin en az %50’si kadınlara ait işletmeler",
+     "İşletmenin yönetimine ve faaliyetine aktif olarak katılan kadınlar"
+    ],
+    "tutar": [
+     "Hibe değil, kredi.",
+     "İşini kurmuş kadın girişimciler için en fazla 1.000.000 TL; faaliyet süresi 6 ayı geçmeyen yeni işletmeler için en fazla 600.000 TL.",
+     "En fazla 6 ay anapara ödemesiz dönemli, toplam en fazla 36 ay vade; kredi süresince Halkbank mobil ve internetten havale/EFT ücretsiz."
+    ],
+    "nerede": "Halkbank şubeleri ya da internet sitesindeki başvuru ekranı."
+   }
+  },
+  {
+   "id": "halkbank-aile-nufus-kadin-kredisi",
+   "ad": "Aile ve Nüfus 10 Yılına Özel Kadın Girişimci Kredisi",
+   "kurum": "Halkbank",
+   "url": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/ailem-nufus-10-yili",
+   "tur": "kredi",
+   "ust_limit": 100000,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "finansman"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Mikro işletme sahibi, evde ya da küçük atölyede üretim yapan kadınlara ve kadın kooperatiflerine KGF kefaletiyle 100 bin TL’ye kadar, 6 ay ödemesiz kredi.",
+   "kisa_ozet": "Mikro işletme sahibi, evde ya da küçük atölyede üretim yapan kadınlara ve kadın kooperatiflerine KGF kefaletiyle 100 bin TL’ye kadar, 6 ay ödemesiz kredi.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Halkbank",
+    "url": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/ailem-nufus-10-yili",
+    "kontrol": "2026-12-07",
+    "metin": "Üreten Kadınlara Destek, Ailelere Güç Katan Kredi Aile ve Nüfus 10 Yılına Özel Kadın Girişimci Kredisi ile kadın girişimcileri ve kadın kooperatiflerini destekliyoruz. Üretiminizi sürdürmeniz ve işinizi büyütmeniz için ihtiyaç duyduğunuz finansmanı, Kredi Garanti Fonu (KGF) kefaletiyle sunuyoruz. Kredi Özellikleri 100.000 TL’ye kadar kredi imkânı 6 ay anapara ödemesiz dönem Anapara ödemesiz dönem dâhil en az 12, en fazla 36 ay vade Aylık eşit taksitlerle geri ödeme Kimler Faydalanabilir? Krediden gerçek kişi kadın girişimciler ile başvuru tarihi itibarıyla hisselerinin en az %50'si kadın girişimcilere ait olan tüzel kişi işletmeler yararlanabilir. Bu kapsamda; Mikro ölçekli işletme sahibi kadınlar başta olmak üzere kadın girişimciler, Vergi Muafiyet Belgesi sahibi kadın girişimciler, Evde veya küçük atölyelerde üretim yapan kadınlar, Kadın kooperatifleri, Düşük tutarlı finansman ihtiyacı bulunan kadın esnaf ve sanatkârlar başvurabilir."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/ailem-nufus-10-yili",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kadin_girisimci": true,
+   "sade": {
+    "amac": "Mikro işletme sahibi, evde ya da küçük atölyede üretim yapan kadınlara ve kadın kooperatiflerine KGF kefaletiyle 100 bin TL’ye kadar, 6 ay ödemesiz kredi.",
+    "kim": [
+     "Gerçek kişi kadın girişimciler ve hisselerinin en az %50’si kadınlara ait işletmeler",
+     "Mikro işletme sahibi kadınlar, vergi muafiyet belgeli kadınlar, evde ya da küçük atölyede üretim yapan kadınlar, kadın kooperatifleri, kadın esnaf ve sanatkârlar"
+    ],
+    "tutar": [
+     "Hibe değil, kredi; Kredi Garanti Fonu kefaleti sağlanır.",
+     "En fazla 100.000 TL.",
+     "6 ay anapara ödemesiz dönem dahil 12–36 ay vade, aylık eşit taksit."
+    ],
+    "nerede": "Halkbank şubeleri."
+   }
+  },
+  {
+   "id": "halkbank-buyuyen-kadin-ihracatci",
+   "ad": "Büyüyen Kadın İhracatçı Kredisi",
+   "kurum": "Halkbank",
+   "url": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/buyuyen-kadin-ihracatcikredisi",
+   "tur": "kredi",
+   "ust_limit": 25000000,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "ihracat",
+    "finansman"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "İhracat yapan ya da ihracata mal üreten kadın girişimcilere ihracat öncesi finansman için 25 milyon TL ya da 500 bin avroya kadar 12–24 ay vadeli kredi.",
+   "kisa_ozet": "İhracat yapan ya da ihracata mal üreten kadın girişimcilere ihracat öncesi finansman için 25 milyon TL ya da 500 bin avroya kadar 12–24 ay vadeli kredi.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": true,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Halkbank",
+    "url": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/buyuyen-kadin-ihracatcikredisi",
+    "kontrol": "2026-12-07",
+    "metin": "Kadın girişimcilerimizin ihracat öncesi işletme finansman ihtiyaçlarının karşılanması, ihracat hacimlerinin artırılması ve ihracatta kadın girişimcilerimizin desteklenmesi amacıyla Büyüyen Kadın İhracatçı Kredisi oluşturulmuştur. Kadın girişimcilerimizin ihracat öncesi işletme finansman ihtiyaçlarının karşılanması, ihracat hacimlerinin artırılması ve ihracatta kadın girişimcilerimizin desteklenmesi amacıyla Büyüyen Kadın İhracatçı Kredisi oluşturulmuştur. Kredi Özellikleri Azami kredi limiti 500.000 EUR veya 25.000.000 TL'dir. Kredi aylık eşit taksitli işletme kredisi olarak kullandırılacaktır. Kredi ödemesiz dönem olmaksızın yalnızca 12 ay veya 24 ay vadeli kullandırılabilecektir. Kimler faydalanabilir? Gerçek kişi şahıs işletmesi veya hisseleri toplamının en az %50’si başvuru tarihi itibarıyla kadınlara ait olan; İhracatçı/İmalatçı ihracatçı firmalar, İhracata yönelik nihai mal üreten imalatçı firmalar, Döviz kazandırıcı hizmet ve faaliyetlerde bulunan firmalar, Büyüyen Kadın İhracatçı Kredisi’nden yararlanabilecektir."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/buyuyen-kadin-ihracatcikredisi",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kadin_girisimci": true,
+   "sade": {
+    "amac": "İhracat yapan ya da ihracata mal üreten kadın girişimcilere ihracat öncesi finansman için 25 milyon TL ya da 500 bin avroya kadar 12–24 ay vadeli kredi.",
+    "kim": [
+     "Şahıs işletmesi sahibi kadınlar ya da hisselerinin en az %50’si kadınlara ait işletmeler",
+     "İhracatçı, imalatçı-ihracatçı, ihracata mal üreten ya da döviz kazandırıcı hizmet veren firmalar"
+    ],
+    "tutar": [
+     "Hibe değil, kredi.",
+     "En fazla 25.000.000 TL ya da 500.000 avro.",
+     "Ödemesiz dönem yok; 12 ya da 24 ay vadeli, aylık eşit taksit."
+    ],
+    "nerede": "Halkbank şubeleri."
+   }
+  },
+  {
+   "id": "halkbank-ige-kadin-ihracat",
+   "ad": "İGE Teminatlı İhracatta Kadını Destekleme Kredisi",
+   "kurum": "Halkbank",
+   "url": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/ige-teminatli-ihracatta-kadini-destekleme-kredisi",
+   "tur": "kredi",
+   "ust_limit": 50000000,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "ihracat",
+    "finansman"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Teminatı yetersiz olduğu için krediye erişemeyen ihracatçı kadın girişimcilere İhracatı Geliştirme A.Ş. teminatıyla 50 milyon TL’ye kadar, 24 ay vadeli kredi.",
+   "kisa_ozet": "Teminatı yetersiz olduğu için krediye erişemeyen ihracatçı kadın girişimcilere İhracatı Geliştirme A.Ş. teminatıyla 50 milyon TL’ye kadar, 24 ay vadeli kredi.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Halkbank",
+    "url": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/ige-teminatli-ihracatta-kadini-destekleme-kredisi",
+    "kontrol": "2026-12-07",
+    "metin": "İhracatçı kadın girişimcilere özel İhracatı Geliştirme A.Ş. teminatıyla İGE İhracatta Kadını Destekleme Kredisi oluşturulmuştur. Kredi Özellikleri: Azami kredi limiti 50.000.000 TL'dir. Kredi aylık eşit taksitli işletme kredisi olarak kullandırılacaktır. Kredi azami 6 ay ödemesiz dönem olmak üzere azami 24 ay vadeli kullandırılabilecektir.\nKimler Faydalanabilir? İhracatçı, ihracat potansiyeli olan ya da ihracata yönelik mal üreten ve ihracatçı aracılığı ile malını ihraç eden imalatçı firmalar ile döviz kazandırıcı hizmet ve faaliyet gösteren KOBİ vasfına haiz,\n• Sahibi kadın olan gerçek kişi işletmeler veya\n• Asgari %50 hissesi başvuru tarihi itibariyle kadın(lar)a ait olan tüzel kişi işletmeler veya\n• İşletmenin kadın girişimci olduğunu gösterir TSE onaylı TSE K-645 belgesine sahip firmalar."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/ige-teminatli-ihracatta-kadini-destekleme-kredisi",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kadin_girisimci": true,
+   "sade": {
+    "amac": "Teminatı yetersiz olduğu için krediye erişemeyen ihracatçı kadın girişimcilere İhracatı Geliştirme A.Ş. teminatıyla 50 milyon TL’ye kadar, 24 ay vadeli kredi.",
+    "kim": [
+     "KOBİ niteliğinde; sahibi kadın olan şahıs işletmeleri, hisselerinin en az %50’si kadınlara ait şirketler ya da TSE K-645 kadın girişimci belgesi olan firmalar",
+     "İhracatçı, ihracat potansiyeli olan, ihracata mal üreten ya da döviz kazandırıcı hizmet veren firmalar"
+    ],
+    "tutar": [
+     "Hibe değil, kredi; teminatı İhracatı Geliştirme A.Ş. (İGE) sağlar.",
+     "En fazla 50.000.000 TL.",
+     "En fazla 6 ay ödemesiz dönem dahil 24 ay vade."
+    ],
+    "nerede": "Halkbank şubeleri."
+   }
+  },
+  {
+   "id": "halkbank-kadin-kooperatifleri",
+   "ad": "Kadın Kooperatifleri Destek Paketi",
+   "kurum": "Halkbank",
+   "url": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/kadin-kooperatifleri-destek-paketi",
+   "tur": "kredi",
+   "ust_limit": 1500000,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "finansman",
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Ortaklarının en az yarısı kadın olan kooperatiflere makine (500 bin TL), ticari araç (1,5 milyon TL) ve işletme (500 bin TL) kredisi ile uygun komisyonlu teminat mektubu.",
+   "kisa_ozet": "Ortaklarının en az yarısı kadın olan kooperatiflere makine (500 bin TL), ticari araç (1,5 milyon TL) ve işletme (500 bin TL) kredisi ile uygun komisyonlu teminat mektubu.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Halkbank",
+    "url": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/kadin-kooperatifleri-destek-paketi",
+    "kontrol": "2026-12-07",
+    "metin": "Kadın Kooperatiflerinin desteklenmesi, sayısının arttırılması, finansmana erişimlerinin kolaylaştırılması, cesaretlendirilmesi ve teşvik edilmesi, faaliyetlerinde etkinliğin ve verimliliğin sağlanması amacıyla Türkiye’de ilk defa “Kadın Kooperatifleri Destek Paketi” Bankamız tarafından oluşturulmuştur. Kredi Özellikleri Makine-Ekipman Alım Kredisi Kadın Kooperatifleri’nin 1. el makine alım ihtiyaçlarını karşılamak için oluşturulmuştur. Yeni makine alımlarında KDV dahil proforma fatura/kesin fatura/e-fatura vb. bedelinin azami %100’üne kadar kredi desteği sunulmaktadır. Azami 500.000 TL olarak uygulanacaktır. Kredi vadesi, azami 6 ay anapara ödemesiz dönem olmak üzere azami 60 aydır. Kredi, taksitli işletme kredisi olarak kullandırılacaktır. Ödemesiz dönem faizleri aylık veya 3 ayda bir tahsil edilecektir. Ticari Araç Alım Kredisi Kadın Kooperatiflerinin kamyon, kamyonet, panelvan, minibüs vb. ticari araç nitelikli motorlu taşıt alımları bu kredi kapsamında değerlendirilebilecektir. Yeni (sıfır km) ticari araç alımlarında, aracın fatura bedelinin (ÖTV, KDV dahil, plaka, bandrol, tescil vs. masraflar hariç) azami % 80’ini kapsamaktadır. İkinci el ticari araç alımlarında ise Türkiye Sigorta, Reasürans ve Emeklilik Şirketleri Birliği’nce yayımlanan son Kasko Araç Değer Listesi’nde belirtilen tutarın azami % 50’si krediye konu edilebilecektir. Azami kredi limiti 1.500.000 TL’dir. Kredi vadesi, azami 6 ay anapara ödemesiz dönem olmak üzere azami 60 aydır. Kredi, taksitli işletme kredisi olarak kullandırılacaktır. Ödemesiz dönem faizleri aylık veya 3 ayda bir tahsil edilecektir. İşletme Kredisi Kooperatiflerin sergi, fuar katılım harcamaları, marka, patent ve tescil harcamaları, faturaya bağlı; hammadde, yardımcı madde, ticari mal alımları ile operasyonel sair harcamalarına yönelik işletme sermayesi ihtiyaçları için oluşturulmuştur. Azami kredi limiti 500.000 TL’dir. Kredi, taksitli işletme kredisi olarak kullandırılacaktır. KDV dahil kesin fatura tutarının tamamı konu edilebilecektir. Kredi vadesi, azami 6 ay anapara ödemesiz dönem olmak üzere azami 36 aydır. Kredi, taksitli işletme kredisi olarak kullandırılacaktır. Ödemesiz dönem faizleri aylık veya 3 ayda bir tahsil edilecektir. Gayri Nakdi Kredi Ürünleri Kadın Kooperatifleri faaliyetlerinin devamı için ihtiyaç duydukları gayri nakit kredi ürünleri; Kesin ve/veya avans teminat mektupları azami yıllık %1 Geçici teminat mektupları ise azami peşin %0,5 komisyon oranı ile kullandırılabilecektir. Azami gayri nakit kredi limiti 200.000 TL’dir. Kimler Faydalanabilir ? Asgari 7 gerçek kişi ve/veya kamu veya özel hukuk tüzel kişi ortak ile kurulan, Ticaret Sicil’e tescil edilerek tüzel kişilik kazanan, Ortaklarının en az % 50’si kadın olan ve/veya hisseleri toplamının en az %50’si kadın ortaklara ait olan, Kuruluş, işleyiş ve denetim işlemlerine ait hizmetleri T.C. Ticaret Bakanlığı veya T.C. Tarım ve Orman Bakanlığı’nca gerçekleştirilen Kooperatifler ile Kuzey Kıbrıs Türk Cumhuriyeti’nde faaliyetlerini sürdüren Kadın Kooperatifleri Destek Paketi’nin hedef kitlesini oluşturmaktadır."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.halkbank.com.tr/tr/ureten-kadinlar/kadin-girisimci-kredileri/kadin-kooperatifleri-destek-paketi",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kadin_girisimci": true,
+   "sade": {
+    "amac": "Ortaklarının en az yarısı kadın olan kooperatiflere makine (500 bin TL), ticari araç (1,5 milyon TL) ve işletme (500 bin TL) kredisi ile uygun komisyonlu teminat mektubu.",
+    "kim": [
+     "En az 7 ortakla kurulmuş, ticaret siciline tescilli kooperatifler",
+     "Ortaklarının ya da hisselerinin en az %50’si kadınlara ait kooperatifler"
+    ],
+    "tutar": [
+     "Hibe değil, kredi.",
+     "Makine-ekipman alımı en fazla 500.000 TL (60 ay), ticari araç alımı en fazla 1.500.000 TL (60 ay), işletme kredisi en fazla 500.000 TL (36 ay).",
+     "Teminat mektupları için en fazla 200.000 TL gayrinakdi limit."
+    ],
+    "nerede": "Halkbank şubeleri."
+   },
+   "kooperatif": true
+  },
+  {
+   "id": "ziraat-kadin-ciftci-kredisi",
+   "ad": "Kadın Çiftçi Kredisi",
+   "kurum": "Ziraat Bankası",
+   "url": "https://www.ziraatbank.com.tr/tr/kurumsal/tarim/kadin-ciftci-kredisi",
+   "tur": "kredi",
+   "ust_limit": 5000000,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "finansman",
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tarim"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Hayvancılık, arıcılık, seracılık ve tıbbi-aromatik bitki yetiştiren kadın çiftçilere hayvan, sera, makine ve işletme giderleri için 5 milyon TL’ye kadar kredi.",
+   "kisa_ozet": "Hayvancılık, arıcılık, seracılık ve tıbbi-aromatik bitki yetiştiren kadın çiftçilere hayvan, sera, makine ve işletme giderleri için 5 milyon TL’ye kadar kredi.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Ziraat Bankası",
+    "url": "https://www.ziraatbank.com.tr/tr/kurumsal/tarim/kadin-ciftci-kredisi",
+    "kontrol": "2026-12-07",
+    "metin": "Tarım alanındaki kadın girişimci sayısının artırılması, kadınların tarımsal üretime yönelik yatırımlarının ve faaliyetlerinin desteklenmesi amacıyla kadın çiftçilerimize 5.000.000 TL​’ye kadar sunulan kredimizdir. ÖZELLİKLER Süt hayvancılığı, besicilik, arıcılık, et tavukçuluğu, serada sebze ve meyve üretimi, tıbbi ve aromatik bitki yetiştiriciliği kapsamında; Canlı hayvan alınmasına​ Basit sera yapımına yönelik inşaat harcalamalarına Faaliyet konunuzla ilgili makine ekipman alınmasına (traktör hariç) Faaliyet konunuzla ilgili işletme giderlerine yönelik ilgili kredi ürünümüzden faydalanabilirsiniz. Koşullarınız ile üretim yaptığınız konu uygunsa ve ilgili yılda yayınlanan Cumhurbaşkanı Kararı’nda yer alan kriterleri sağlıyorsanız, sübvansiyonlu kredi uygulamaları kapsamında, düşük faizli kredi imkânından yararlanabilirsiniz."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.ziraatbank.com.tr/tr/kurumsal/tarim/kadin-ciftci-kredisi",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kadin_girisimci": true,
+   "sade": {
+    "amac": "Hayvancılık, arıcılık, seracılık ve tıbbi-aromatik bitki yetiştiren kadın çiftçilere hayvan, sera, makine ve işletme giderleri için 5 milyon TL’ye kadar kredi.",
+    "kim": [
+     "Tarımsal üretim yapan kadın çiftçiler"
+    ],
+    "tutar": [
+     "Hibe değil, kredi.",
+     "En fazla 5.000.000 TL.",
+     "Süt hayvancılığı, besicilik, arıcılık, et tavukçuluğu, sera, tıbbi ve aromatik bitki konularında canlı hayvan, basit sera inşaatı, makine-ekipman (traktör hariç) ve işletme giderleri.",
+     "Şartları sağlayanlar Cumhurbaşkanı Kararındaki sübvansiyonlu düşük faizden yararlanabilir."
+    ],
+    "nerede": "Ziraat Bankası şubeleri."
+   }
+  },
+  {
+   "id": "kgf-turwib",
+   "ad": "TURWIB Programı Destek Paketi (KGF kefaletli kadın işletme kredisi)",
+   "kurum": "Kredi Garanti Fonu (KGF)",
+   "url": "https://kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/aktif-destek-paketleri-2025/turwib-programi-destek-paketi",
+   "tur": "kredi",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "finansman",
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Yöneticisi kadın olan KOBİ’lere, EBRD kaynağıyla ve KGF kefaletiyle Akbank, Denizbank, QNB, TEB ve Yapı Kredi üzerinden işletme (60 ay) ve yatırım (120 ay) kredisi.",
+   "kisa_ozet": "Yöneticisi kadın olan KOBİ’lere, EBRD kaynağıyla ve KGF kefaletiyle Akbank, Denizbank, QNB, TEB ve Yapı Kredi üzerinden işletme (60 ay) ve yatırım (120 ay) kredisi.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Kredi Garanti Fonu (KGF)",
+    "url": "https://kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/aktif-destek-paketleri-2025/turwib-programi-destek-paketi",
+    "kontrol": "2026-12-07",
+    "metin": "TURWIB PROGRAMI DESTEK PAKETİ Ürün Açıklaması Avrupa İmar ve Kalkınma Bankasından (EBRD) sağlanan kaynağa istinaden TURWIB Programı kapsamında kadın yönetici bulunan işletmelere destek sağlanarak kadınların iş hayatına daha fazla katılımı amaçlanmaktadır. Kefalet İçin Kullanılan Kaynak Hazine Fonu İlgili Finans Kuruluşları / Kurum Akbank, Denizbank A.Ş., QNB Finansbank, TEB, Yapı ve Kredi Bankası A.Ş. Ürün Vadesi İşletme kredilerinde azami 12 ay ödemesiz dönem dahil azami 60 ay, Yatırım kredilerinde azami 36 ay ödemesiz dönem dahil azami 120 ay Kefalet Limiti ve Kefalet Oranları Kullandırılabilecek Kredi Ürünleri Nakit kredi / Gayrinakit kredi Ücret ve Komisyon KGF, verdiği kefaletler karşılığında yararlanıcılardan her bir kefalet kullandırımı için bir defaya mahsus ve peşin olarak kefalet tutarının %1’i oranında banka aracılığıyla komisyon tahsil eder. Yapılandırma durumunda yararlanıcılardan, kefalet bakiyesi üzerinden %1 oranında banka aracılığıyla peşin olarak komisyon tahsil edilir. Özel Şartlar TURWIB programı uygulamasının koşulları gereği, %49 ve üzerinde Türkiye Cumhuriyeti Devleti’ne ait olan kurumların ortaklığına sahip firmalara kredi kullandırılamayacaktır. TURWIB programı kapsamında sadece KOBİ ölçekli firmalara kredi kullandırımı yapılabilecektir."
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://kgf.com.tr/index.php/tr/urunlerimiz/hazine-destekli-kefaletler/aktif-destek-paketleri-2025/turwib-programi-destek-paketi",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kadin_girisimci": true,
+   "sade": {
+    "amac": "Yöneticisi kadın olan KOBİ’lere, EBRD kaynağıyla ve KGF kefaletiyle Akbank, Denizbank, QNB, TEB ve Yapı Kredi üzerinden işletme (60 ay) ve yatırım (120 ay) kredisi.",
+    "kim": [
+     "Kadın yönetici bulunan KOBİ ölçekli işletmeler",
+     "%49 ve üzeri kamu ortaklığı olan firmalar yararlanamaz"
+    ],
+    "tutar": [
+     "Hibe değil, kredi; teminat için Kredi Garanti Fonu kefil olur (kefalet tutarının %1’i komisyon).",
+     "İşletme kredilerinde 12 ay ödemesiz dahil en fazla 60 ay, yatırım kredilerinde 36 ay ödemesiz dahil en fazla 120 ay vade."
+    ],
+    "nerede": "Akbank, Denizbank, QNB, TEB ya da Yapı Kredi şubeleri."
+   }
+  },
+  {
+   "id": "isbank-girisimci-kadin-paketi",
+   "ad": "Girişimci Kadın Destek Paketi",
+   "kurum": "İş Bankası",
+   "url": "https://www.isbank.com.tr/kampanyalar/girisimci-kadinlara-kredi-kampanyasi",
+   "tur": "kredi",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "finansman"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": "2026-12-31",
+   "ozet": "Kadın girişimcilere avantajlı faizli kredi, indirimli teminat mektubu, POS ve havale/EFT avantajları sunan paket; 31 Aralık 2026’ya kadar geçerli.",
+   "kisa_ozet": "Kadın girişimcilere avantajlı faizli kredi, indirimli teminat mektubu, POS ve havale/EFT avantajları sunan paket; 31 Aralık 2026’ya kadar geçerli.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "İş Bankası",
+    "url": "https://www.isbank.com.tr/kampanyalar/girisimci-kadinlara-kredi-kampanyasi",
+    "kontrol": "2026-12-07",
+    "metin": ""
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.isbank.com.tr/kampanyalar/girisimci-kadinlara-kredi-kampanyasi",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kadin_girisimci": true,
+   "sade": {
+    "amac": "Kadın girişimcilere avantajlı faizli kredi, indirimli teminat mektubu, POS ve havale/EFT avantajları sunan paket; 31 Aralık 2026’ya kadar geçerli.",
+    "kim": [
+     "Ticari faaliyeti olan gerçek kişi kadın tacirler ve kadın ortaklı şirketler (koşullar şubeden teyit edilmeli)"
+    ],
+    "tutar": [
+     "Hibe değil, kredi ve bankacılık avantajları.",
+     "Faiz ve limit bankanın değerlendirmesine göre belirlenir."
+    ],
+    "nerede": "İş Bankası şubeleri."
+   }
+  },
+  {
+   "id": "akbank-kadin-kobi-paketi",
+   "ad": "Kadın KOBİ Paketi",
+   "kurum": "Akbank",
+   "url": "https://www.akbank.com/kurumsal/kobi/kobi-paketleri/kadin-kobi-paketi",
+   "tur": "kredi",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "finansman"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "TSE K-645 kadın girişimci belgesi olan KOBİ’lere KGF’nin %80 kefaletiyle teminat sorunu yaşamadan kredi sunan paket.",
+   "kisa_ozet": "TSE K-645 kadın girişimci belgesi olan KOBİ’lere KGF’nin %80 kefaletiyle teminat sorunu yaşamadan kredi sunan paket.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Akbank",
+    "url": "https://www.akbank.com/kurumsal/kobi/kobi-paketleri/kadin-kobi-paketi",
+    "kontrol": "2026-12-07",
+    "metin": ""
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.akbank.com/kurumsal/kobi/kobi-paketleri/kadin-kobi-paketi",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kadin_girisimci": true,
+   "sade": {
+    "amac": "TSE K-645 kadın girişimci belgesi olan KOBİ’lere KGF’nin %80 kefaletiyle teminat sorunu yaşamadan kredi sunan paket.",
+    "kim": [
+     "İşletmenin kadın girişimci olduğunu gösteren TSE onaylı TSE K-645 belgesine sahip firmalar"
+    ],
+    "tutar": [
+     "Hibe değil, kredi; %80 Kredi Garanti Fonu kefaleti.",
+     "Bankanın sayfasında üst limit 30,5 milyon TL ve en fazla 24 ay vade yazıyor; güncel koşulları şubeden teyit edin."
+    ],
+    "nerede": "Akbank şubeleri."
+   }
+  },
+  {
+   "id": "garanti-kadin-girisimci-paketi",
+   "ad": "Kadın Girişimci Kredi Destek Paketi",
+   "kurum": "Garanti BBVA",
+   "url": "https://www.garantibbva.com.tr/tr/kobi/kobilere_ozel/kadin-girisimci-bankaciligi/kadin-girisimci-kredi-destek-paketi.page",
+   "tur": "kredi",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "finansman"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Kadın girişimcilere özel kredi ve bankacılık avantajları; Garanti BBVA ayrıca Kadın Girişimci Akademisi eğitimleri ve İGE teminatlı kadın ihracatçı kredisi sunar.",
+   "kisa_ozet": "Kadın girişimcilere özel kredi ve bankacılık avantajları; Garanti BBVA ayrıca Kadın Girişimci Akademisi eğitimleri ve İGE teminatlı kadın ihracatçı kredisi sunar.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "sayfa": {
+    "kaynak": "Garanti BBVA",
+    "url": "https://www.garantibbva.com.tr/tr/kobi/kobilere_ozel/kadin-girisimci-bankaciligi/kadin-girisimci-kredi-destek-paketi.page",
+    "kontrol": "2026-12-07",
+    "metin": ""
+   },
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.garantibbva.com.tr/tr/kobi/kobilere_ozel/kadin-girisimci-bankaciligi/kadin-girisimci-kredi-destek-paketi.page",
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kadin_girisimci": true,
+   "sade": {
+    "amac": "Kadın girişimcilere özel kredi ve bankacılık avantajları; Garanti BBVA ayrıca Kadın Girişimci Akademisi eğitimleri ve İGE teminatlı kadın ihracatçı kredisi sunar.",
+    "kim": [
+     "Kadın girişimciler (koşullar şubeden teyit edilmeli)"
+    ],
+    "tutar": [
+     "Hibe değil, kredi.",
+     "Limit, faiz ve vade bankanın değerlendirmesine göre belirlenir."
+    ],
+    "nerede": "Garanti BBVA şubeleri."
+   }
+  }
+ ]
+}
