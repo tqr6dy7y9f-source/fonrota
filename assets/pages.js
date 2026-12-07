@@ -1039,7 +1039,7 @@ P.sonuclar = async () => {
         if (!r) throw 0;
         $("#ai-out").innerHTML = `<p>${esc(r.giris)}</p><ol class="how">${(r.oneriler || []).map(o => { const x = d.destekler.find(z => z.id === o.id); return x ? `<li><a ${link("destek", "id=" + x.id)}><strong>${esc(x.ad)}</strong></a>: ${esc(o.neden)}</li>` : ""; }).join("")}</ol>`;
         b.hidden = true;
-      } catch { toast("Yapay zekâ şu an yanıt vermedi. Biraz sonra tekrar deneyin."); b.disabled = false; b.textContent = "Yapay zekâ yorumlasın"; }
+      } catch { toast("Yapay zekâ şu an yanıt vermedi. Biraz sonra tekrar deneyin."); b.disabled = false; b.textContent = "Yapay zekâ ile yorumla"; }
     };
   }
   $("#rapor-btn").onclick = () => { if (!secim) D.LS.set("secim", fit.filter(r => hedefeUy(r) && sartDurum(r.x) !== "hayir").slice(0, 8).map(r => r.x.id)); go("rapor"); };
@@ -1091,7 +1091,7 @@ P.destek = async () => {
   const c = D.check(x, p); const secim = D.LS.get("secim", []);
   const yontem = { pdf: "Kurumun resmi formu bilgilerinle doldurulur", online: "Bilgilerinizle doldurulmuş başvuru hazırlık formu ve online başvuru rehberi", bilgi: "Bilgilerinizle doldurulmuş başvuru hazırlık formu" }[x.basvuru.yontem];
   $("#detay").innerHTML = `
-    <p class="crumb"><a ${link("destekler")}>Tüm destekler</a> / ${esc(x.kurum)}</p>
+    <p class="crumb">${/sonuclar\.html/.test(document.referrer) ? `<a ${link("sonuclar")}>Size uygun destekler</a>` : `<a ${link("destekler")}>Tüm destekler</a>`} / ${esc(x.kurum)}</p>
     <div class="two"><div>
       <div class="baslik-gb"><h1 style="font-size:clamp(26px,4vw,38px)">${esc(x.ad)}</h1>${gbDugme(x)}</div>
       <p class="muted">${esc(x.kurum)} ${LEVEL_TAG[c.level]}</p>
