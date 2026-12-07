@@ -26,5 +26,15 @@
   },
   "not": "TİM WINGS yalnızca TSE K-645 kadın girişimci belgeli ihracatçılara açık.",
   "kontrol": "2026-12-07"
+ },
+ "istka-e780ee75": {
+  "son_basvuru": "2026-12-04",
+  "not": "Taahhütname son başvurudan 5 iş günü sonra (11 Aralık 2026) isteniyor; son başvuru 4 Aralık 2026.",
+  "kontrol": "2026-12-07"
+ },
+ "mevka-f9168aae": {
+  "son_basvuru": "2026-12-22",
+  "not": "Hızlandırma Hibe Programı başvuruları 22 Aralık 2026’ya kadar.",
+  "kontrol": "2026-12-07"
  }
 }

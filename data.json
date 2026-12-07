@@ -156,7 +156,8 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Adana ve Mersin’deki (TR62) işletmelere dijital dönüşüm yol haritası ve kurumsal sürdürülebilirlik raporu için ücretsiz danışmanlık verilir; destek başına 300.000 TL ya da 700.000 TL’lik hizmet sağlanır."
   },
   {
    "id": "oran-d54a4f64",
@@ -1291,7 +1292,8 @@
      "yer": "Başvurular elektronik ortamda http://eteydeb.tubitak.gov.tr adresindeki çevrimiçi (online) PRODİS uygulaması üzerinden yapılır.\n• Başvuru yapabilmek için öncelikle kuruluş bazlı ön kayıt yapılması veya mevcut bilgilerin güncellenmesi gerekmektedir.\n• Kuruluş bazlı ön kayıt onayının alınmasından sonra proje önerileri PRODİS üzerinden gönderilebilir.",
      "site": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1832-sanayide-yesil-donusum-cagrisi"
     }
-   }
+   },
+   "kisa_ozet": "Sanayide yeşil dönüşüm projelerine KOBİ’lerde %80’e kadar geri ödemeli destek verilir; desteğin %60’ı hibeye dönüşür. En az 2 yıllık özel sektör şirketleri başvurabilir."
   },
   {
    "id": "yd-62c07a76",
@@ -1849,7 +1851,8 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "TÜRKPATENT üzerinden WIPO’ya yapılan uluslararası (PCT) patent başvurularının masrafları desteklenir. Ulusal patent başvurularına verilen destek şu an kapalıdır."
   },
   {
    "id": "tubitak-be36a690",
@@ -2314,7 +2317,8 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Yurt dışında marka ya da mağaza satın almak ve Türk markasını yurt dışında tanıtmak isteyen ihracatçılara kredi verilir; kredi 24 ay içinde yapılan ihracatla kapatılır."
   },
   {
    "id": "eximbank-b08cd2a7",
@@ -2779,72 +2783,6 @@
    "kisa_ozet": "İhracatçılara ve döviz kazandıran hizmet firmalarına faizsiz bankacılık ilkelerine uygun ihracat finansmanı sağlar."
   },
   {
-   "id": "istka-e780ee75",
-   "ad": "2026 YILI YARATICI EKONOMİNİN GÜÇLENDİRİLMESİ MALİ DESTEK PROGRAMI",
-   "kurum": "İstanbul Kalkınma Ajansı",
-   "url": "https://www.istka.org.tr/duyuru/2026-yili-yaratici-ekonominin-guclendirilmesi-mali-destek-programi-1zsq",
-   "tur": "hibe",
-   "ust_limit": null,
-   "destek_orani": null,
-   "oran_metin": null,
-   "amac": [
-    "bolgesel",
-    "bolgesel"
-   ],
-   "olcek": [
-    "mikro",
-    "kucuk",
-    "orta",
-    "buyuk"
-   ],
-   "sektor": [
-    "tumu"
-   ],
-   "il": [
-    "İstanbul"
-   ],
-   "son_basvuru": null,
-   "ozet": "İstanbul Kalkınma Ajansı tarafından 2026 Yılı Yaratıcı Ekonominin Güçlendirilmesi Mali Destek Programı ilan edilmiştir. Program için tahsis edilen kaynak ve son başvuru tarihi aşağıda yer almaktadır. Söz konusu programın Başvuru Rehberi ve başvuru yardım dokümanlarına aşağıdaki bağlantılardan ulaşıl",
-   "firma_yasi_max": null,
-   "ihracat_gerekli": false,
-   "kosullar": [],
-   "belgeler": [],
-   "sayfa": {
-    "kaynak": "İstanbul Kalkınma Ajansı",
-    "url": "https://www.istka.org.tr/duyuru/2026-yili-yaratici-ekonominin-guclendirilmesi-mali-destek-programi-1zsq",
-    "kontrol": "2026-12-07",
-    "metin": "2026 YILI YARATICI EKONOMİNİN GÜÇLENDİRİLMESİ\nİstanbul Kalkınma Ajansı tarafından 2026 Yılı Yaratıcı Ekonominin Güçlendirilmesi Mali Destek Programı ilan edilmiştir. Program için tahsis edilen kaynak ve son başvuru tarihi aşağıda yer almaktadır. Söz konusu programın Başvuru Rehberi ve başvuru yardım dokümanlarına aşağıdaki bağlantılardan ulaşılabilir.\nProje Başına Asgari-Azami Destek Tutarları\nYaratıcı Ekonominin Güçlendirilmesi Mali Destek Programı\n* Son başvuru tarihinden itibaren en geç 5 iş günü içerisinde (11 Aralık 2026 - Saat 17:00) KAYS tarafından üretilen taahhütnamenin e-imza ile imzalanması veya ıslak imzalı çıktısının elden veya posta yolu ile Ajansa ulaştırılması gerekmektedir.\nYaratıcı Ekonominin Güçlendirilmesi Mali Destek Programı Rehberi: İSTKA/2026/YEG\nEK B : Bütçe (Excel Formatında B1- B2-B3)\nEK D : Projede Yer Alan Kilit Personelin Özgeçmişleri\nProje Başvurusu Yardım Dokümanı:\nKAYS (Kalkınma Ajansları Yönetim Sistemi) üzerinden yapılacak proje başvuru süreçlerine ilişkin adımları içeren yardım dokümanına buradan ulaşabilirsiniz.\nYaratıcı Ekonominin Güçlendirilmesi Bilgilendirme Sunumu\nÇevrim İçi – Katılım Formu için tıklayınız.\nSorularınızı, başvuruların alınması için belirlenen son tarihten 20 gün öncesine kadar, aşağıda belirtilen e-posta adreslerine gönderebilirsiniz.\nSoruların yanıtları, Ajansa ulaşma tarihinden sonra en geç 10 gün içerisinde sıkça sorulan sorular bölümünde yayımlanacaktır.\nYaratıcı Ekonominin Güçlendirilmesi MDP – SSS\nSorularınız için E-posta Adresi:\nYaratıcı Ekonominin Güçlendirilmesi Mali Destek Programı: yes@istka.org.tr"
-   },
-   "alanlar": [
-    "firmaUnvani",
-    "vkn",
-    "vergiDairesi",
-    "yetkili",
-    "telefon",
-    "eposta",
-    "adres",
-    "il",
-    "kurulusYili",
-    "sirketTuru",
-    "naceKodu",
-    "calisan",
-    "ciro",
-    "projeAdi",
-    "projeOzeti",
-    "projeSuresi",
-    "projeButcesi",
-    "talepTutari"
-   ],
-   "basvuru": {
-    "yontem": "pdf",
-    "form": "forms/istka-e780ee75.pdf",
-    "online": "https://www.istka.org.tr/",
-    "adimlar": []
-   },
-   "kredi": null,
-   "kaynak": "kurum-sitesi"
-  },
-  {
    "id": "geka-24404f27",
    "ad": "Alternatif Hibe Desteği",
    "kurum": "Güney Ege Kalkınma Ajansı",
@@ -2912,7 +2850,8 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Aydın, Denizli ve Muğla’daki sanayi işletmelerinin yeşil ve dijital dönüşüm için etüt, analiz ve yol haritası çalışmalarına %80’e kadar, en fazla 400.000 TL destek verilir."
   },
   {
    "id": "mevka-f9168aae",
@@ -2940,7 +2879,7 @@
     "Konya",
     "Karaman"
    ],
-   "son_basvuru": null,
+   "son_basvuru": "2026-12-22",
    "ozet": "Hızlandırma Hibe Programının genel hedefi, Türkiye'nin yüksek mülteci nüfusuna sahip illerinde Geçici Koruma Altındaki Suriyeliler (GKAS), Uluslararası Koruma Altındaki Kişiler (UKAK) ve Türk Vatandaşları için iyileştirilmiş istihdam ve geçim fırsatlarını artırmaktır.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
@@ -2979,7 +2918,8 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Konya ve Karaman’daki işletmelerin istihdam ve büyüme projelerine hibe verilir; mikro ve orta ölçekli işletmelere ayrı çağrılar var. Başvurular 22 Aralık 2026’ya kadar."
   },
   {
    "id": "kudaka-c4a42787",
@@ -3047,7 +2987,8 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Erzurum, Erzincan ve Bayburt gibi göç veren bölgelerde üretim, ihracat ve istihdamı artıracak projelere destek verilir; ortak hizmet merkezleri ve sanayi altyapısı da kapsamdadır."
   },
   {
    "id": "fka-1cfb7d19",
@@ -3116,7 +3057,8 @@
     "adimlar": []
    },
    "kredi": null,
-   "kaynak": "kurum-sitesi"
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Elazığ ve Malatya’daki işletmelere istihdam ve büyüme projeleri için hibe verilir: mikro işletmelere 40–60 bin avro, orta ölçekli işletmelere 70–100 bin avro, maliyetin %75–90’ı."
   },
   {
    "id": "yd-036f0e8c",
