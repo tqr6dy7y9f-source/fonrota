@@ -1044,7 +1044,6 @@ function ozetBilgiHTML(x) {
   return `<section class="ozet-bilgi" aria-labelledby="ob-baslik">
     <h2 id="ob-baslik">Özet bilgi</h2>
     <dl>${sat.map(([b, m]) => `<div><dt>${b}</dt><dd>${D.terim(tamCumle(m, 420))}</dd></div>`).join("")}</dl>
-    <p class="small muted">Kaynak: <a href="${esc(x.resmi.sayfa)}" target="_blank" rel="noopener">${esc(x.resmi.kaynak)}</a>, programın özet bilgisi.${x.son_basvuru && !tarihli(x) ? " Son başvuru tarihi de platformda yazdığı gibidir." : ""}</p>
   </section>`;
 }
 
