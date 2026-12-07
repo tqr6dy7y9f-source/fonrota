@@ -101,6 +101,47 @@ function tamCumle(s, n = 260) {
   return out.trim();
 }
 function due(x) { const d = D.daysLeft(x.son_basvuru); return tarihli(x) ? `<span class="due ${d <= 21 ? "soon" : ""}">Son başvuru: ${d <= 0 ? "bugün" : d + " gün kaldı"}</span>` : `<span class="due">${tarihYok(x)}</span>`; }
+/* Sesli anlatım: tarayıcının konuşma tanıması (Chrome, Edge, Safari) konuşulanı kutuya yazar; susunca analiz başlar.
+   Desteklemeyen tarayıcıda (Firefox) düğme görünmez. Ses bizim sunucumuza gelmez; tarayıcı kendi servisine gönderir. */
+function sesliAnlatim(dug, kutu, durum, bitince) {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR || !dug) return;
+  dug.hidden = false;
+  let rec = null, sessiz = null, kesin = [], taban = "", hata = false;
+  const yaz = (m, goster = true) => { durum.textContent = m; durum.hidden = !goster; };
+  const duzelt = t => { t = t.trim().replace(/\s+/g, " "); if (!t) return t; t = t[0].toLocaleUpperCase("tr") + t.slice(1); return /[.!?]$/.test(t) ? t : t + "."; };
+  const bitir = () => { if (rec) rec.stop(); };
+  dug.onclick = () => {
+    if (rec) { bitir(); return; }
+    rec = new SR(); rec.lang = "tr-TR"; rec.continuous = true; rec.interimResults = true;
+    taban = kutu.value.trim(); kesin = []; hata = false;
+    rec.onstart = () => { dug.classList.add("dinliyor"); dug.setAttribute("aria-pressed", "true"); dug.textContent = "⏹ Durdur"; yaz("Dinliyorum… İşinizi ve ne yapmak istediğinizi anlatın; susunca kendiliğinden analiz ederiz."); };
+    rec.onresult = e => {
+      let ara = "";
+      for (let i = e.resultIndex; i < e.results.length; i++) { const r = e.results[i]; if (r.isFinal) { if (i >= kesin.length) kesin[i] = r[0].transcript; } else ara += r[0].transcript; }
+      kutu.value = [taban, ...kesin.filter(Boolean).map(duzelt), ara.trim()].filter(Boolean).join(" ");
+      clearTimeout(sessiz); sessiz = setTimeout(bitir, 2500);   // 2,5 saniye sessizlikte biter
+    };
+    rec.onerror = e => {
+      hata = true;
+      if (e.error === "not-allowed" || e.error === "service-not-allowed") toast("Mikrofon izni verilmedi. Tarayıcının adres çubuğundaki mikrofon simgesinden izin verebilir ya da yazarak anlatabilirsiniz.");
+      else if (e.error === "no-speech") toast("Ses algılanmadı. Tekrar deneyin ya da yazarak anlatın.");
+      else if (e.error !== "aborted") toast("Sesli anlatım şu an çalışmıyor. Yazarak anlatabilirsiniz.");
+    };
+    rec.onend = () => {
+      clearTimeout(sessiz); rec = null;
+      dug.classList.remove("dinliyor"); dug.setAttribute("aria-pressed", "false"); dug.textContent = "🎤 Sesli anlatın";
+      // Konuşmadaki her duraklama ayrı cümle olur (analiz ve NACE önerisi ilk cümleye bakar)
+      const yeni = kesin.filter(Boolean).map(duzelt).join(" ");
+      if (yeni) kutu.value = [taban, yeni].filter(Boolean).join(" ");
+      if (yeni && kutu.value.trim().length >= 15) { yaz("Anlattıklarınızı yazıya döktük; yanlış anlaşılan bir kelime varsa kutuda düzeltebilirsiniz."); bitince(); }
+      else yaz("", false);
+      if (!yeni && !hata) toast("Ses algılanmadı. Tekrar deneyin ya da yazarak anlatın.");
+    };
+    try { rec.start(); } catch { rec = null; toast("Sesli anlatım şu an çalışmıyor. Yazarak anlatabilirsiniz."); }
+  };
+}
+
 /* Geri bildirim: bir destekte yanlış ya da eksik bilgi görülürse bildirilir */
 const gbDugme = x => `<button type="button" class="gb-dug" data-gb="${esc(x.id)}" title="Bu destekte yanlış ya da eksik bir bilgi mi var? Bize bildirin.">💬 Geri bildirim</button>`;
 const GB_KONU = ["Son başvuru tarihi yanlış", "Şartlar ya da tutar yanlış", "Başvuru bağlantısı çalışmıyor", "Program kapanmış", "Başka bir şey"];
@@ -565,8 +606,9 @@ P.bul = async () => {
     box.innerHTML = `<h1>İşinizi birkaç cümleyle anlatın</h1>
       <p class="muted">İsterseniz ne ürettiğinizi veya sattığınızı ve ne yapmak istediğinizi yazın; gözden kaçan bir ihtiyaç varsa ekleyelim, faaliyet kodunuzu (NACE) önerelim.</p>
       <label class="field" for="metin"><span>İşiniz ve hedefiniz <em class="opsiyonel">(zorunlu değil)</em></span><textarea class="input" id="metin" rows="5" aria-describedby="metin-not" placeholder="ör. Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.">${esc(draft.isTanimi)}</textarea>
-        <small id="metin-not">Yazmak zorunda değilsiniz; boş bırakıp <strong>Devam et</strong>’e basabilirsiniz. Yazarsanız sonuçları size göre daha iyi daraltırız.</small></label>
-      <div class="actions"><button class="btn seal" type="button" id="analiz">İşimi analiz et</button></div>
+        <small id="metin-not">Yazmak zorunda değilsiniz; boş bırakıp <strong>Devam et</strong>’e basabilirsiniz. Yazarsanız ya da sesli anlatırsanız sonuçları size göre daha iyi daraltırız.</small></label>
+      <div class="actions"><button class="btn ghost ses-dug" type="button" id="ses" hidden aria-pressed="false">🎤 Sesli anlatın</button><button class="btn seal" type="button" id="analiz">İşimi analiz et</button></div>
+      <p class="small ses-durum" id="ses-durum" aria-live="polite" hidden></p>
       <div id="sonuc" aria-live="polite"></div>
       <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=2")}>Geri</a><button class="btn" type="button" id="ileri">Devam et</button></div>`;
     let oneri = null;
@@ -591,6 +633,7 @@ P.bul = async () => {
       goster(r);
       b.disabled = false; b.textContent = "Tekrar analiz et";
     };
+    sesliAnlatim($("#ses"), $("#metin"), $("#ses-durum"), () => $("#analiz").click());
     $("#ileri").onclick = () => {
       const metin = $("#metin").value.trim();
       // Analiz edilmeden yazılıp geçilirse metin kurallarla okunur, öneriler yine eklenir

@@ -729,3 +729,9 @@ select::-ms-expand{display:none}
 #gb-dlg{position:fixed}
 #gb-dlg .g-kapat{position:absolute;float:none;top:14px;right:14px;margin:0}
 #gb-dlg .gb-form>h2,#gb-dlg .gb-form>h2+p{padding-right:46px}
+
+/* Sesli anlatım düğmesi */
+.ses-dug.dinliyor{background:#B3261E;border-color:#B3261E;color:#fff;animation:sesNabiz 1.4s ease-in-out infinite}
+@keyframes sesNabiz{0%,100%{box-shadow:0 0 0 0 rgba(179,38,30,.45)}50%{box-shadow:0 0 0 8px rgba(179,38,30,0)}}
+@media (prefers-reduced-motion:reduce){.ses-dug.dinliyor{animation:none}}
+.ses-durum{margin:8px 0 0;color:var(--muted)}
