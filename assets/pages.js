@@ -658,7 +658,7 @@ P.bul = async () => {
   if (adim === 4) {
     box.innerHTML = `<h1>Son birkaç bilgi</h1>
       <p class="muted">Desteklerin çoğu yalnızca belirli kuruluşlara açık (ör. ihracatçılar, çiftçiler, işbirliği kuruluşları). Bu bilgilerle size uymayanları eleriz.</p>
-      <div class="row">${fieldHTML("il", draft.il)}${fieldHTML("kurulusYili", draft.kurulusYili)}</div>
+      <div class="row">${fieldHTML("il", draft.il, { req: true })}${fieldHTML("kurulusYili", draft.kurulusYili, { req: true })}</div>
       ${fieldHTML("sirketTuru", draft.sirketTuru)}
       <label class="field" for="f-tip"><span>Başvuruyu kim yapacak?</span><select class="input" id="f-tip">${[["sirket", "Şirket veya şahıs işletmesi"], ["ciftci", "Çiftçi / tarımsal üretici (ÇKS kayıtlı)"], ["kooperatif", "Kooperatif veya üretici birliği"], ["isbirligi", "Oda, borsa, ihracatçı birliği, OSB veya sektör derneği"], ["kamu", "Kamu kurumu, üniversite, dernek veya vakıf"]].map(([v, t]) => `<option value="${v}"${(draft.isletmeTipi || "sirket") === v ? " selected" : ""}>${t}</option>`).join("")}</select><small>Birçok desteğe yalnızca belirli kuruluşlar başvurabiliyor; buna göre eleriz.</small></label>
       <label class="check"><input type="checkbox" id="ihracat" ${draft.ihracat ? "checked" : ""}> İhracat yapıyoruz veya bu yıl başlayacağız</label>
@@ -669,6 +669,10 @@ P.bul = async () => {
     $$("#ozel .chip").forEach(c => c.onclick = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"));
     $("#bitir").onclick = async () => {
       if (!$("#f-il").value) { toast("İlinizi seçin."); $("#f-il").focus(); return; }
+      // Kuruluş yılı zorunlu: firma yaşı şartı olan destekler (en fazla / en az kaç yıllık) bununla kontrol edilir
+      const ky = num($("#f-kurulusYili").value), buYil = new Date().getFullYear();
+      if (!ky) { toast("İşletmenizin kuruluş yılını yazın (ör. 2018)."); $("#f-kurulusYili").focus(); return; }
+      if (ky < 1900 || ky > buYil) { toast(`Kuruluş yılı 1900 ile ${buYil} arasında olmalı.`); $("#f-kurulusYili").focus(); return; }
       save({ il: $("#f-il").value, kurulusYili: $("#f-kurulusYili").value, sirketTuru: $("#f-sirketTuru").value, ihracat: $("#ihracat").checked, borcYok: $("#borcYok").checked,
         isletmeTipi: $("#f-tip").value, ozelDurum: $$("#ozel .chip[aria-pressed=true]").map(c => c.dataset.v) });
       await Store.saveProfile(D.LS.get("draft")); D.LS.del("draft"); go("sonuclar");

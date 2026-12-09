@@ -965,6 +965,8 @@ window.FR_EN_SOZLUK = {
 "İGE teminatlı, 24 ay vade, 6 ay ödemesiz": "İGE-backed, 24-month term, 6-month grace period",
 "Şartları sağlayana sübvansiyonlu düşük faiz": "Subsidised low interest for those who qualify",
 "Halkbank online kredi başvurusu ↗": "Halkbank online loan application ↗",
+"İşletmenizin kuruluş yılını yazın (ör. 2018).": "Enter the year your business was founded (e.g. 2018).",
+"@ör. 2018": "e.g. 2018",
 "Uygunluk testinin ilk adımında işletmenizin alanını kutucuklardan seçersiniz: imalat, tarım, bilişim, turizm, ticaret, hizmet ve diğerleri. Listede yoksa alanınızı kendiniz yazabilirsiniz.": "In the first step of the eligibility check you pick your sector from the tiles: manufacturing, agriculture, IT, tourism, trade, services and more. If yours is not listed, you can type it in.",
 "Ne iş yaptığınızı ve ne yapmak istediğinizi kendi cümlelerinizle yazın; yazdığınız metin analiz edilir, ihtiyaçlarınız ve iliniz kendiliğinden işaretlenir.": "Write what you do and what you want to achieve in your own words. We analyse the text and tick your needs and province automatically.",
 "Desteklerin çoğu işletmenin büyüklüğüne göre verilir. KOBİ yönetmeliğine göre mikro işletme 10 kişiden az çalışanı olan ve yıllık net satışı ya da mali bilançosu 10 milyon TL’yi aşmayan, küçük işletme 50 kişiden az ve 100 milyon TL’yi aşmayan, orta işletme 250 kişiden az ve 1 milyar TL’yi aşmayan işletmedir. Çalışan sayınızı ve cironuzu girin, ölçeğinizi biz hesaplayalım.": "Most programmes depend on the size of the business. Under the SME regulation, a {0|micro} enterprise has fewer than 10 employees and annual net sales or a balance sheet total of up to TRY 10 million; a {1|small} enterprise has fewer than 50 employees and up to TRY 100 million; a {2|medium} enterprise has fewer than 250 employees and up to TRY 1 billion. Enter your headcount and turnover and we work out your size.",
@@ -1077,6 +1079,7 @@ window.FR_EN_KURAL = (() => {
     }],
     [/^Kurulumun kalanı · Adım (\d+) \/ (\d+)$/, m => `Remaining setup · Step ${m[1]} / ${m[2]}`],
     [/^Kaynak: (.+) ve kurumun duyuruları\.(?: Son kontrol: (\d{2}\.\d{2}\.\d{4})\.)?$/, m => `Source: {0} and the agency’s announcements.${m[2] ? ` Last checked: ${m[2]}.` : ""}`],
+    [/^Kuruluş yılı 1900 ile (\d{4}) arasında olmalı\.$/, m => `The founding year must be between 1900 and ${m[1]}.`],
     [/^(.+) – FonRota$/, (m, bul) => (bul(m[1]) ?? m[1]) + " – FonRota"],
   ];
 })();
