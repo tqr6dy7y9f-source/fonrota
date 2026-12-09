@@ -91,9 +91,24 @@ const byId = async id => (await data()).destekler.find(x => x.id === id);
 /* ---------- Tarayıcı deposu ---------- */
 const LS = {
   get(k, d = null) { try { const v = localStorage.getItem("db." + k); return v ? JSON.parse(v) : d; } catch { return d; } },
-  set(k, v) { try { localStorage.setItem("db." + k, JSON.stringify(v)); } catch {} },
+  set(k, v) { try { localStorage.setItem("db." + k, JSON.stringify(v)); localStorage.setItem("db._sonIslem", Date.now()); } catch {} },
   del(k) { try { localStorage.removeItem("db." + k); } catch {} }
 };
+/* Yarım kalan uygunluk testi ve hesapsız (misafir) test bilgileri: sitede 10 dakika işlem yapılmazsa silinir,
+   sonraki ziyarette günler önce yazılan cevaplar çıkmaz. 10 dakika içinde geri dönen kişinin bilgileri durur.
+   Hesabı olanların profili sunucuda tutulduğu için etkilenmez. */
+const MISAFIR_SURE = 10 * 60 * 1000;
+(function eskiTestBilgisiniSil() {
+  try {
+    const son = +localStorage.getItem("db._sonIslem") || 0;
+    if (son && Date.now() - son > MISAFIR_SURE) {
+      localStorage.removeItem("db.draft");
+      if (C.SUPABASE_URL) localStorage.removeItem("db.profile");   // demo modunda (sunucusuz) profil hesabın kendisidir, silinmez
+      Object.keys(localStorage).filter(k => k.startsWith("db.sart:")).forEach(k => localStorage.removeItem(k));
+    }
+    localStorage.setItem("db._sonIslem", Date.now());
+  } catch {}
+})();
 
 /* ---------- Dil: İngilizce, Google Çeviri ile otomatik (yeni eklenen içerik de çevrilir) ---------- */
 function lang() { return /(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie) ? "en" : "tr"; }
