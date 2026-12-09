@@ -16853,10 +16853,11 @@
    "ust_limit": 1000000,
    "destek_orani": null,
    "geri_odemeli": false,
-   "oran_metin": "KGF kefaleti + KOSGEB faiz desteği, 1 yıl ödemesiz",
+   "oran_metin": "36 aya kadar vade, KGF kefaleti ve KOSGEB desteğiyle kullanılabilir",
    "amac": [
+    "finansman",
     "kurulus",
-    "finansman"
+    "arge"
    ],
    "olcek": [
     "mikro",
@@ -16864,14 +16865,15 @@
     "orta"
    ],
    "sektor": [
-    "tumu"
+    "imalat",
+    "bilisim"
    ],
    "il": [
     "tumu"
    ],
    "son_basvuru": null,
-   "ozet": "Kadın girişimcilere 1 milyon TL’ye, genç girişimcilere 500 bin TL’ye kadar KGF kefaletli ve KOSGEB faiz destekli kredi verir; ilk yıl ödemesizdir.",
-   "firma_yasi_max": null,
+   "ozet": "0–3 yaşındaki imalat, bilişim ve Ar-Ge işletmelerine; kadın girişimcilere 1 milyon TL’ye, genç girişimcilere 500 bin TL’ye kadar 36 ay vadeli işletme kredisi verir.",
+   "firma_yasi_max": 3,
    "ihracat_gerekli": false,
    "kosullar": [],
    "belgeler": [],
@@ -16899,17 +16901,19 @@
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
-   "kisa_ozet": "Kadın girişimcilere 1 milyon TL’ye, genç girişimcilere 500 bin TL’ye kadar KGF kefaletli ve KOSGEB faiz destekli kredi verir; ilk yıl ödemesizdir.",
+   "kisa_ozet": "0–3 yaşındaki imalat, bilişim ve Ar-Ge işletmelerine; kadın girişimcilere 1 milyon TL’ye, genç girişimcilere 500 bin TL’ye kadar 36 ay vadeli işletme kredisi verir.",
    "sade": {
-    "amac": "Kadın ve genç girişimcilerin işletmelerini uygun koşullarla finanse etmek.",
+    "amac": "Yeni kurulan ya da erken büyüme aşamasındaki kadın ve genç girişimcilerin işletmelerini finanse etmek.",
     "kim": [
-     "Kadın girişimciler",
-     "Genç girişimciler: 18–35 yaş şahıs işletmeleri ya da genç ortakların payı %50 ve üzeri olan şirketler"
+     "Kuruluşunun üzerinden en fazla 3 yıl geçmiş, 250’den az çalışanı olan işletmeler",
+     "İmalat, telekomünikasyon, bilgisayar programlama, bilişim hizmetleri ve Ar-Ge alanında çalışanlar",
+     "Kadın girişimciler: kadına ait işletmeler ya da kadın ortak payı en az %50 olan ve en az bir kadın ortağın yönetim yetkisi bulunan şirketler",
+     "Genç girişimciler"
     ],
     "tutar": [
-     "Kadın girişimcilere 1.000.000 TL’ye, genç girişimcilere 500.000 TL’ye kadar",
-     "Kredi Garanti Fonu kefaleti ve KOSGEB faiz desteği",
-     "1 yıl ödemesiz dönem"
+     "Kadın girişimcilere en fazla 1.000.000 TL, genç girişimcilere en fazla 500.000 TL",
+     "36 aya kadar vade; aylık ya da 3 ayda bir eşit taksitli işletme kredisi",
+     "Şartları sağlayanlar KOSGEB Girişimcilik Programı ve Kredi Garanti Fonu kefaletiyle kullanabilir"
     ],
     "ne_zaman": "Yıl boyunca.",
     "nerede": "VakıfBank şubeleri."
