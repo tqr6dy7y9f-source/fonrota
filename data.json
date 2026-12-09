@@ -16772,14 +16772,15 @@
    "ust_limit": 4000000,
    "destek_orani": null,
    "geri_odemeli": false,
-   "oran_metin": "KGF %80 kefaletli",
+   "oran_metin": "KGF %80 kefaletli, 48 aya kadar vade",
    "amac": [
     "kurulus",
     "finansman"
    ],
    "olcek": [
     "mikro",
-    "kucuk"
+    "kucuk",
+    "orta"
    ],
    "sektor": [
     "tumu"
@@ -16788,7 +16789,7 @@
     "tumu"
    ],
    "son_basvuru": null,
-   "ozet": "18–35 yaş genç girişimcilere ve kadın girişimcilere KGF’nin %80 kefaletiyle 4 milyon TL’ye kadar işletme kredisi verir.",
+   "ozet": "18–35 yaş genç girişimcilere ve kadın girişimcilere KGF’nin %80 kefaletiyle 4 milyon TL’ye kadar, 6 ayı ödemesiz 48 aya kadar vadeli kredi verir.",
    "firma_yasi_max": 3,
    "ihracat_gerekli": false,
    "kosullar": [],
@@ -16817,15 +16818,19 @@
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
-   "kisa_ozet": "18–35 yaş genç girişimcilere ve kadın girişimcilere KGF’nin %80 kefaletiyle 4 milyon TL’ye kadar işletme kredisi verir.",
+   "kisa_ozet": "18–35 yaş genç girişimcilere ve kadın girişimcilere KGF’nin %80 kefaletiyle 4 milyon TL’ye kadar, 6 ayı ödemesiz 48 aya kadar vadeli kredi verir.",
    "sade": {
-    "amac": "Kadın ve genç girişimcilerin işletme sermayesi ihtiyacını karşılamak.",
+    "amac": "Kadın ve genç girişimcilerin işletme finansmanına erişimini kolaylaştırmak.",
     "kim": [
-     "18–35 yaş arası genç girişimciler",
-     "Kadın girişimciler: kadına ait şahıs işletmeleri ya da kadın ortakların payı %50 ve üzeri olan şirketler"
+     "KOBİ tanımına uyan işletmeler",
+     "Genç girişimciler: 18–35 yaş arası kişilere ait şahıs firmaları ya da bu kişilerin ortaklık payı %50 ve üzeri olan şirketler",
+     "Kadın girişimciler: kadınlara ait şahıs firmaları ya da kadın ortakların payı %50 ve üzeri olan şirketler"
     ],
     "tutar": [
-     "Kredinin %80’ine Kredi Garanti Fonu kefil olur; teminat sorunu azalır"
+     "Kredinin %80’ine Kredi Garanti Fonu kefil olur",
+     "En fazla 6 ayı ödemesiz olmak üzere 48 aya kadar vade",
+     "Yalnızca TL kredi; döviz, altın, mücevherat finansmanı ve eski borcu kapatmak (refinansman) için kullanılamaz",
+     "Kadın girişimcilere ayrıca Ziraat’in Kadın Girişimci Destek Paketi: masrafsız havale, 6 ay masrafsız çek paketi, teminat mektuplarında özel komisyon"
     ],
     "ne_zaman": "Yıl boyunca.",
     "nerede": "Ziraat Bankası şubeleri."
