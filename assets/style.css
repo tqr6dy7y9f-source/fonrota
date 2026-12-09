@@ -786,3 +786,20 @@ select::-ms-expand{display:none}
 .giris-kart .narrow{max-width:none}
 .giris-kart .tabs{margin-bottom:18px}
 @media (max-width:640px){.giris-kart{margin:16px 0 28px;padding:20px 16px;border-radius:14px}}
+/* Kurulum rehberi: pencere ve ok kutusu yumuşak açılsın */
+#kr-dlg[open]{animation:krAcil .38s cubic-bezier(.2,.8,.2,1)}
+#kr-dlg[open]::backdrop{animation:krPerde .38s ease-out}
+#kr-dlg .kr-ic{animation:krIcerik .28s ease-out}
+.kr-ok{animation:krOkGel .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes krAcil{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes krPerde{from{opacity:0}to{opacity:1}}
+@keyframes krIcerik{from{opacity:.35}to{opacity:1}}
+@keyframes krOkGel{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#kr-dlg[open],#kr-dlg[open]::backdrop,#kr-dlg .kr-ic,.kr-ok{animation:none}}
+#kr-dlg.kr-kapan{animation:krKapan .22s ease-in forwards}
+#kr-dlg.kr-kapan::backdrop{animation:krPerdeKapan .22s ease-in forwards}
+.kr-ok.kr-git{animation:krOkGit .26s ease-in forwards}
+@keyframes krKapan{to{opacity:0;transform:translateY(10px) scale(.98)}}
+@keyframes krPerdeKapan{to{opacity:0}}
+@keyframes krOkGit{to{opacity:0;transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){#kr-dlg.kr-kapan,#kr-dlg.kr-kapan::backdrop,.kr-ok.kr-git{animation-duration:.01s}}

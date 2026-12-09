@@ -1345,11 +1345,15 @@ function kurulumRehberi() {
   if (!window.matchMedia("(max-width: 700px)").matches && !$("#kr-ok")) {
     const ok = Object.assign(document.createElement("div"), { id: "kr-ok", className: "kr-ok", innerHTML: `<span class="kr-ok-ok" aria-hidden="true">⬆</span><span>İndirdiğiniz dosya burada: tarayıcının sağ üstündeki <b>⬇</b> simgesine tıklayıp açın.</span><button type="button" aria-label="Kapat">×</button>` });
     document.body.append(ok);
-    const kaldir = () => { if (ok.parentNode) ok.parentNode.removeChild(ok); };
+    const kaldir = () => { if (!ok.parentNode) return; ok.classList.add("kr-git"); setTimeout(() => { if (ok.parentNode) ok.parentNode.removeChild(ok); }, 260); };
     $("button", ok).onclick = kaldir; setTimeout(kaldir, 30000);
   }
   let dl = $("#kr-dlg");
-  if (!dl) { dl = Object.assign(document.createElement("dialog"), { id: "kr-dlg" }); document.body.append(dl); dl.onclick = e => { if (e.target === dl) dl.close(); }; }
+  // Kapanış da yumuşak: önce soluklaşır, sonra kapanır (çarpı, Esc ve dışarı tıklama)
+  const kapat = () => { if (!dl.open || dl.classList.contains("kr-kapan")) return; dl.classList.add("kr-kapan"); setTimeout(() => { dl.classList.remove("kr-kapan"); dl.close(); }, 220); };
+  if (!dl) { dl = Object.assign(document.createElement("dialog"), { id: "kr-dlg" }); document.body.append(dl); }
+  dl.onclick = e => { if (e.target === dl) kapat(); };
+  dl.oncancel = e => { e.preventDefault(); kapat(); };
   const ciz = () => {
     const a = A[i];
     dl.innerHTML = `<div class="kr-ic"><button type="button" class="g-kapat" aria-label="Kapat">×</button>
@@ -1357,7 +1361,7 @@ function kurulumRehberi() {
       <div class="kr-nokta" aria-hidden="true">${A.map((_, j) => `<i class="${j <= i ? "on" : ""}"></i>`).join("")}</div>
       <h2>${a.b}</h2>${a.g}<p>${a.m}</p>
       <div class="actions">${i ? `<button type="button" class="btn ghost" data-kr="-1">Geri</button>` : ""}${i < A.length - 1 ? `<button type="button" class="btn seal" data-kr="1">Sonraki adım</button>` : `<button type="button" class="btn seal" data-kr-yenile>Sayfayı yenile</button><a class="btn ghost" href="deneme-formu.html" target="_blank" rel="noopener">Deneme formunu aç</a>`}</div></div>`;
-    $(".g-kapat", dl).onclick = () => dl.close();
+    $(".g-kapat", dl).onclick = kapat;
     $$("[data-kr]", dl).forEach(b => b.onclick = () => { i = Math.max(0, Math.min(A.length - 1, i + +b.dataset.kr)); ciz(); });
     const y = $("[data-kr-yenile]", dl); if (y) y.onclick = () => location.reload();
     const k = $("[data-kr-kopyala]", dl);
