@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612071937"><\/script><script src="assets/en.js?v=202612071937"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612091754"><\/script><script src="assets/en.js?v=202612091754"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nasıl çalışır? – FonRota</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FonRota">
 <meta property="og:title" content="Nasıl çalışır? – FonRota">
-<meta property="og:description" content="FonRota dört adımda size uygun devlet desteğini bulur ve başvuru formunu bilgilerinizle doldurur.">
+<meta property="og:description" content="FonRota adım adım kullanım rehberi: uygunluk testinden başvuru formunun hazırlanmasına kadar her adım.">
 <meta property="og:image" content="https://tqr6dy7y9f-source.github.io/fonrota/assets/icons/icon-512.png">
 <meta name="author" content="FonRota proje ekibi">
 <meta name="copyright" content="FonRota © 2026 FonRota proje ekibi. Tüm hakları saklıdır.">
-<meta name="description" content="FonRota dört adımda size uygun devlet desteğini bulur ve başvuru formunu bilgilerinizle doldurur.">
+<meta name="description" content="FonRota adım adım kullanım rehberi: uygunluk testinden başvuru formunun hazırlanmasına kadar her adım.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
@@ -24,121 +24,225 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612071937">
-<link rel="stylesheet" href="assets/ana.css?v=202612071937">
+<link rel="stylesheet" href="assets/style.css?v=202612091754">
+<link rel="stylesheet" href="assets/ana.css?v=202612091754">
 </head>
 <body data-page="nasil">
 <header class="top" id="top"></header>
 <main data-page="nasil">
-<div class="wrap">
-  <section class="yol" id="nasil" aria-labelledby="yol-baslik">
-    <p class="yol-ust">Adım adım</p>
-    <h1 id="yol-baslik">Nasıl çalışır?</h1>
-    <p class="yol-alt">Beş adımda, kurum kurum dolaşmadan size uygun desteğe ve başvuru formuna.</p>
-    <ol class="yol-liste">
-      <li class="yol-adim">
-                <span class="yol-no" aria-hidden="true">1</span>
+<div class="wrap rh">
+  <header class="rh-ust">
+    <p class="yol-ust">Kullanım rehberi</p>
+    <h1>FonRota’yı adım&nbsp;adım nasıl kullanırım?</h1>
+    <p class="rh-giris">Hiç kullanmamış biri için baştan sona anlattık. Uygunluk testi yaklaşık 2 dakika sürer; başvuruya hazır hale gelmek, firma bilgilerinizi ne kadar hazır tuttuğunuza bağlı olarak 10–15&nbsp;dakika.</p>
+  </header>
 
-                <div class="yol-bos" aria-hidden="true"><span class="yb-no">01</span><span class="yb-ad">Seç</span><span class="yb-alt">İhtiyacınız ve sektörünüz</span></div>
-                <div class="yol-kutu">
-                <div class="yol-kart"><h3>Hangi alanda çalıştığınızı seçin</h3><p>Uygunluk testinin ilk adımında işletmenizin alanını kutucuklardan seçersiniz: imalat, tarım, bilişim, turizm, ticaret, hizmet ve diğerleri. Listede yoksa alanınızı kendiniz yazabilirsiniz.</p></div>
-        <div class="yol-gorsel demo d-alan-demo" aria-hidden="true">
-          <div class="d-baslik">Hangi alanda çalışıyorsunuz?</div>
-          <div class="d-sektor"><i class="d-secili"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l5 3V10l5 3V6l8 4v11z"/><path d="M7 17h2M12 17h2M17 17h1"/></svg>İmalat</i><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 13c-4 0-6-3-6-6 4 0 6 2 6 6zM12 11c0-4 3-6 6-6 0 4-2 6-6 6z"/><path d="M5 21h14"/></svg>Tarım ve gıda</i><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 9l-2 2 2 2M15 9l2 2-2 2M8 20h8"/></svg>Bilişim</i><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 20V9l7-5 7 5v11"/><path d="M10 20v-5h4v5"/></svg>Turizm</i><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h16l-1.5 11h-13z"/><path d="M8 9V7a4 4 0 0 1 8 0v2"/></svg>Ticaret</i><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 21a7 7 0 0 1 14 0"/><path d="M15.5 12.5l2 1.5"/></svg>Hizmet</i></div>
-          <div class="d-alan-not">✓ 1 alan seçildi: İmalat</div>
+  <aside class="rh-hazirla" aria-labelledby="rh-hazirla-b">
+    <h2 id="rh-hazirla-b">Başlamadan önce yanınızda olsun</h2>
+    <ul>
+      <li><b>Çalışan sayınız.</b> Tam bilmiyorsanız aralık seçmeniz yeterli.</li>
+      <li><b>Yıllık satışınız (ciro).</b> Yaklaşık bir rakam yeter; bilmiyorsanız “Bilmiyorum” diyebilirsiniz.</li>
+      <li><b>İşletmenizin bulunduğu il</b> ve kuruluş yılı.</li>
+      <li><b>Vergi levhanız</b> (hesap açarken): firma unvanı, vergi kimlik numarası ve vergi dairesi buradadır. Zorunlu değildir.</li>
+    </ul>
+  </aside>
+
+  <nav class="rh-yol" aria-label="Rehberdeki adımlar">
+    <a href="#adim-1"><i>1</i>Uygunluk testi</a>
+    <a href="#adim-2"><i>2</i>Sonuçlar</a>
+    <a href="#adim-3"><i>3</i>Destek ayrıntısı</a>
+    <a href="#adim-4"><i>4</i>Ücretsiz hesap</a>
+    <a href="#adim-5"><i>5</i>Başvuruya hazırlık</a>
+    <a href="#adim-6"><i>6</i>Eklenti</a>
+    <a href="#adim-7"><i>7</i>Takip</a>
+  </nav>
+
+  <ol class="rh-liste">
+    <li class="rh-adim" id="adim-1">
+      <div class="rh-metin">
+        <p class="rh-no"><i>1</i>Yaklaşık 2 dakika · hesap gerekmez</p>
+        <h2>Uygunluk testini yapın</h2>
+        <p>Her şey bu testle başlar. Sorulara verdiğiniz cevaplarla size uyabilecek destekleri buluruz.</p>
+        <ol class="rh-alt">
+          <li>Üst menüden <b>Uygunluk testi</b>’ne ya da ana sayfadaki <b>Uygunluk testine başla! →</b> düğmesine basın.</li>
+          <li><b>Hangi alanda çalışıyorsunuz?</b> İşinize en yakın kutuya dokunun; iki alanda çalışıyorsanız ikisini de seçin. Listede yoksa <b>Listede yok / Diğer</b>’i seçip alanınızı yazın. <b>Devam et</b>’e basın.</li>
+          <li><b>İşinizi birkaç cümleyle anlatın.</b> Ne ürettiğinizi ya da sattığınızı ve ne yapmak istediğinizi yazın. Yazmak istemezseniz <b>🎤 Sesli anlatın</b>’a basıp konuşun. <b>İşimi analiz et</b>’e basınca ihtiyaçlarınızı biz işaretleriz; istemediğinize dokunup çıkarın. Bu adım isteğe bağlıdır.</li>
+          <li><b>İşletmeniz ne büyüklükte?</b> Çalışan sayınızın ve yıllık satışınızın aralığını seçin. Ölçeğinizi (mikro, küçük, orta) KOBİ yönetmeliğine göre biz hesaplarız.</li>
+          <li><b>Son birkaç bilgi.</b> İlinizi, kuruluş yılınızı ve başvuruyu kimin yapacağını (şirket, çiftçi, kooperatif…) seçin. <b>Uygun destekleri göster</b>’e basın.</li>
+        </ol>
+        <p class="rh-ipucu"><b>İpucu:</b> Bir bilgiyi nereden bulacağınızı bilmiyorsanız sorunun altındaki <b>Nereden bulurum?</b> yazısına dokunun.</p>
+        <a class="btn seal" href="bul.html">Uygunluk testine başla! →</a>
+      </div>
+      <div class="rh-gorsel" aria-hidden="true">
+        <div class="rg-kart">
+          <div class="rg-ilerle"><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          <p class="rg-kucuk">Adım 2 / 4</p>
+          <p class="rg-baslik">İşinizi birkaç cümleyle anlatın</p>
+          <div class="rg-kutu">Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak istiyoruz.</div>
+          <div class="rg-cipler"><span>Mobilya imalatı</span><span>Makine alımı</span><span>Samsun</span></div>
+          <div class="rg-dugmeler"><span class="rg-dug hayalet">🎤 Sesli anlatın</span><span class="rg-dug">İşimi analiz et</span></div>
         </div>
       </div>
-      </li>
-      <li class="yol-adim">
-                <span class="yol-no" aria-hidden="true">2</span>
+    </li>
 
-                <div class="yol-bos" aria-hidden="true"><span class="yb-no">02</span><span class="yb-ad">Anlat</span><span class="yb-alt">İşiniz ve hedefiniz</span></div>
-                <div class="yol-kutu">
-                <div class="yol-kart"><h3>İşinizi birkaç cümleyle anlatın</h3><p>Ne iş yaptığınızı ve ne yapmak istediğinizi kendi cümlelerinizle yazın; yazdığınız metin analiz edilir, ihtiyaçlarınız ve iliniz kendiliğinden işaretlenir.</p></div>
-        <div class="yol-gorsel demo d-anlat" aria-hidden="true">
-          <div class="d-baslik">İşiniz ve hedefiniz</div>
-          <div class="d-yazi"><span class="d-imlec">Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.</span></div>
-          <div class="d-baslik">Analiz edildi</div>
-          <div class="mk-cipler d-cip"><i>Mobilya imalatı</i><i>Makine alımı</i><i>İhracat</i><i>Samsun</i></div>
+    <li class="rh-adim" id="adim-2">
+      <div class="rh-metin">
+        <p class="rh-no"><i>2</i>Sonuçlar sayfası</p>
+        <h2>Size uyabilecek destekleri inceleyin</h2>
+        <p>Test bitince sonuçlar sayfası açılır. Başlıkta kaç destek bulduğumuz, hemen altında da girdiğiniz bilgiler yazar.</p>
+        <ol class="rh-alt">
+          <li>Destekler kurumlara göre sütunlar halinde dizilir. Diğer kurumları görmek için sağa kaydırın ya da <b>Liste</b> görünümüne geçin.</li>
+          <li>Kartın solundaki renk size ne kadar uyduğunu gösterir: <span class="rh-renk ok">yeşil</span> <b>Uygun olabilir</b>, <span class="rh-renk orta">turuncu</span> <b>Kısmen uygun</b> (bir şartı sizin kontrol etmeniz gerekiyor).</li>
+          <li>Listeyi daraltmak için üstteki düğmeleri kullanın: <b>Sadece şartları tam uyanlar</b>, <b>Sadece hibeler</b> gibi.</li>
+          <li>Bir bilgiyi yanlış girdiyseniz <b>Bilgileri değiştir</b>’e basıp testi düzeltin.</li>
+        </ol>
+        <p class="rh-ipucu"><b>Bilmeniz gereken:</b> Hesabınız yoksa listeden yalnızca 2 destek açık görünür. Ücretsiz hesap açınca hepsi açılır (4.&nbsp;adım).</p>
+      </div>
+      <div class="rh-gorsel" aria-hidden="true">
+        <div class="rg-kart">
+          <p class="rg-baslik">Hedefinize uyan 43 destek bulduk.</p>
+          <p class="rg-kucuk">Küçük işletme · İmalat · Samsun · <u>Bilgileri değiştir</u></p>
+          <div class="rg-cipler sec"><span class="on">Sadece hedefime uyanlar</span><span>Sadece hibeler</span></div>
+          <div class="rg-destek ok"><b>Yeşil Sanayi Destek Programı</b><small>KOSGEB · hibe</small><em>Uygun olabilir</em></div>
+          <div class="rg-destek orta"><b>Stratejik Ürün Destek Programı</b><small>KOSGEB · hibe</small><em>Kısmen uygun</em></div>
         </div>
       </div>
-      </li>
-      <li class="yol-adim">
-                <span class="yol-no" aria-hidden="true">3</span>
+    </li>
 
-                <div class="yol-bos" aria-hidden="true"><span class="yb-no">03</span><span class="yb-ad">Hesapla</span><span class="yb-alt">Mikro, küçük ya da orta</span></div>
-                <div class="yol-kutu">
-                <div class="yol-kart"><h3>İşletmenizin KOBİ ölçeğini öğrenin</h3><p>Desteklerin çoğu işletmenin büyüklüğüne göre verilir. KOBİ yönetmeliğine göre <b>mikro</b> işletme 10 kişiden az çalışanı olan ve yıllık net satışı ya da mali bilançosu 10 milyon TL’yi aşmayan, <b>küçük</b> işletme 50 kişiden az ve 100 milyon TL’yi aşmayan, <b>orta</b> işletme 250 kişiden az ve 1 milyar TL’yi aşmayan işletmedir. Çalışan sayınızı ve cironuzu girin, ölçeğinizi biz hesaplayalım.</p></div>
-        <div class="yol-gorsel olcek-demo" aria-hidden="true">
-                    <div class="od-satir"><span>Yıllık net satış</span><b>₺18.000.000</b></div>
-          <div class="d-baslik">Çalışan sayısı: 12</div><div class="d-kaydirak"><i></i><b></b></div><div class="od-cizgi"><i class="on">Mikro</i><i class="sec">Küçük</i><i>Orta</i></div>
-          <p>Sonuç: <strong>Küçük işletme</strong> <small>(10–49 çalışan)</small></p>
+    <li class="rh-adim" id="adim-3">
+      <div class="rh-metin">
+        <p class="rh-no"><i>3</i>Destek sayfası</p>
+        <h2>Bir desteğe tıklayıp ayrıntısına bakın</h2>
+        <p>İlginizi çeken desteğin kartına tıklayın. Açılan sayfada o destek hakkında bilmeniz gereken her şey sırayla yazar.</p>
+        <ol class="rh-alt">
+          <li>En üstte desteğin <b>türü</b>, <b>üst limiti</b>, <b>destek oranı</b> ve <b>son başvuru tarihi</b> var.</li>
+          <li><b>Özet bilgi</b> kutusunda kimlerin başvurabileceğini ve hangi giderlerin desteklendiğini okuyun.</li>
+          <li><b>Nereye, nasıl başvurulur?</b> kutusundaki düğme sizi başvurunun yapıldığı resmi siteye götürür.</li>
+          <li><b>Başvurmadan önce hazır olması gerekenler</b> listesinde hazır olanları işaretleyin; işaretleriniz kaydedilir.</li>
+          <li>Resmi dili zor bulursanız <b>Sade anlatım</b> sekmesini, kesin bilgi için <b>Resmi metin</b> sekmesini açın.</li>
+        </ol>
+        <p class="rh-ipucu"><b>İpucu:</b> Bir bilgi yanlış ya da eksikse sayfadaki <b>💬 Geri bildirim</b> düğmesiyle bize yazın; kontrol edip düzeltiriz.</p>
+        <a class="btn ghost" href="destekler.html">Tüm desteklere göz atın</a>
+      </div>
+      <div class="rh-gorsel" aria-hidden="true">
+        <div class="rg-kart">
+          <p class="rg-baslik">1832 Sanayide Yeşil Dönüşüm Çağrısı</p>
+          <div class="rg-bilgiler">
+            <div><small>Destek türü</small><b>Hibe</b></div>
+            <div><small>Son başvuru</small><b>4 Ocak 2027</b></div>
+          </div>
+          <div class="rg-satir">👥 Kimler yararlanabilir?</div>
+          <div class="rg-satir">📍 Nereye, nasıl başvurulur?</div>
+          <div class="rg-satir">☑ Başvurmadan önce hazır olması gerekenler</div>
+          <div class="rg-dugmeler"><span class="rg-dug">Başvuruya hazırla</span></div>
         </div>
       </div>
-      </li>
-      <li class="yol-adim">
-                <span class="yol-no" aria-hidden="true">4</span>
+    </li>
 
-                <div class="yol-bos" aria-hidden="true"><span class="yb-no">04</span><span class="yb-ad">Eşleş</span><span class="yb-alt">Size uyan destekler</span></div>
-                <div class="yol-kutu">
-                <div class="yol-kart"><h3>Size uyan destekleri görün</h3><p>Sektörünüze, ölçeğinize, ilinize ve ihtiyacınıza göre hibe, kredi ve teşvikler kurum kurum listelenir; size uymayanlar nedeniyle birlikte elenir.</p></div>
-        <div class="yol-gorsel demo d-liste" aria-hidden="true">
-          <div class="d-sayac"><b class="d-say" data-hedef="13">13</b><span>destek size uygun olabilir</span></div>
-          <div class="mk-cubuk d-ilerle"><i></i></div>
-          <div class="d-kart"><div><b>Verimlilik Artırıcı Proje (VAP)</b><small>Enerji Bakanlığı · hibe</small></div><em>Uygun olabilir</em></div>
-          <div class="d-kart"><div><b>Stratejik Ürün Destek Programı</b><small>KOSGEB · hibe</small></div><em>Uygun olabilir</em></div>
-          <div class="d-kart soluk"><div><b>Cazibe Merkezleri Yatırım Desteği</b><small>Sanayi Bak. · teşvik</small></div><em class="hayir">Samsun kapsamda değil</em></div>
+    <li class="rh-adim" id="adim-4">
+      <div class="rh-metin">
+        <p class="rh-no"><i>4</i>1–2 dakika · ücretsiz</p>
+        <h2>Ücretsiz hesap açın</h2>
+        <p>Hesap açınca tüm sonuçlar açılır, bilgileriniz kaydedilir ve başvuru formlarınız bu bilgilerle kendiliğinden dolar.</p>
+        <ol class="rh-alt">
+          <li>Sağ üstteki <b>Ücretsiz hesap aç</b> düğmesine basın.</li>
+          <li>Adınızı soyadınızı, e-posta adresinizi ve bir şifre (en az 6 karakter) yazın.</li>
+          <li><b>Firma bilgileriniz</b> bölümünü doldurun: firma unvanı, vergi kimlik numarası, vergi dairesi, adres… Hepsi isteğe bağlıdır ama ne kadar eksiksiz girerseniz formlar o kadar dolu gelir. Her alanın altındaki <b>Nereden bulurum?</b> bilginin hangi belgede yazdığını söyler.</li>
+          <li>KVKK onay kutusunu işaretleyip <b>Hesabımı oluştur</b>’a basın. E-postanıza onay bağlantısı gelirse tıklayın.</li>
+        </ol>
+        <p class="rh-ipucu"><b>Testi tekrar yapmanız gerekmez:</b> Hesap açmadan önce yaptığınız testin cevapları hesabınıza otomatik aktarılır.</p>
+        <a class="btn seal" href="hesap.html?sekme=kayit">Ücretsiz hesap aç</a>
+      </div>
+      <div class="rh-gorsel" aria-hidden="true">
+        <div class="rg-kart">
+          <p class="rg-baslik">Firma bilgileriniz</p>
+          <div class="rg-alan"><small>Firma unvanı</small><span>Örnek Mobilya Ltd. Şti.</span></div>
+          <div class="rg-alan"><small>Vergi kimlik no</small><span>1234567890</span></div>
+          <p class="rg-nereden">ⓘ Nereden bulurum?</p>
+          <p class="rg-not">Vergi levhanızın sağ üst köşesinde yazar.</p>
         </div>
       </div>
-      </li>
-      <li class="yol-adim">
-                <span class="yol-no" aria-hidden="true">5</span>
+    </li>
 
-                <div class="yol-bos" aria-hidden="true"><span class="yb-no">05</span><span class="yb-ad">Doldur</span><span class="yb-alt">Seçtiğiniz desteğin formu</span></div>
-                <div class="yol-kutu">
-                <div class="yol-kart"><h3>Seçtiğiniz desteğin başvuru formu dolsun</h3><p>Bir desteğe tıklayınca o desteğin başvurusunda istenen bilgiler (firma unvanı, vergi no, çalışan sayısı, proje adı…) sizin bilgilerinizle doldurulur. Kurumun resmi PDF ya da Word formu varsa o form, başvuru internet üzerinden yapılıyorsa eklentimiz kurumun sitesindeki formu doldurur; siz kontrol edip gönderirsiniz.</p></div>
-        <div class="yol-gorsel demo d-form" aria-hidden="true">
-          <div class="d-ust"><span class="d-baslik">VAP Desteği · başvuru formu</span><b class="d-yuzde">%100</b></div>
-          <div class="mk-cubuk d-ilerle"><i></i></div>
-          <div class="d-alan"><span>Firma unvanı</span><b>Örnek Mobilya Ltd. Şti.</b></div>
-          <div class="d-alan"><span>Vergi no</span><b>1234567890</b></div>
-          <div class="d-alan"><span>Çalışan sayısı</span><b>12</b></div>
-          <div class="d-alan"><span>İşletme ölçeği</span><b>Küçük işletme</b></div>
-          <div class="d-alan"><span>Proje adı</span><b>CNC ile verimli mobilya üretimi</b></div>
+    <li class="rh-adim" id="adim-5">
+      <div class="rh-metin">
+        <p class="rh-no"><i>5</i>Başvuru sayfası</p>
+        <h2>Başvurunuzu hazırlayın</h2>
+        <p>Başvurmak istediğiniz desteği seçtiyseniz formu sizin için doldururuz.</p>
+        <ol class="rh-alt">
+          <li>Destek sayfasında <b>Başvuruya hazırla</b>’ya basın.</li>
+          <li>Firma bilgileriniz hesabınızdan gelir; yanlış olan varsa orada düzeltin. <b>Bu başvuruya özel</b> alanları (proje adı gibi) siz doldurun.</li>
+          <li>Sağdaki kutuda kurumun resmi formu varsa <b>Formu doldur ve indir</b>’e basın; form bilgilerinizle dolu iner. Resmi form yoksa <b>Hazırlık formunu indir</b> ile bilgilerinizi tek belgede toplayan bir form alırsınız.</li>
+          <li>Formu kontrol edin ve başvuruyu kurumun kendi sitesinden yapın.</li>
+        </ol>
+        <p class="rh-ipucu"><b>Önemli:</b> FonRota sizin adınıza başvuru göndermez. Başvuruyu siz yaparsınız; biz bulmayı ve hazırlamayı kolaylaştırırız.</p>
+        <p class="rh-ipucu"><b>Birden çok destek mi düşünüyorsunuz?</b> Her birinde <b>Özet rapora ekle</b>’ye basın, sonuçlar sayfasındaki <b>Başvuru özet raporu oluştur</b> ile hepsini tek raporda görün. <b>Muhasebecime gönder</b> ile bağlantıyı muhasebecinizle paylaşabilirsiniz.</p>
+      </div>
+      <div class="rh-gorsel" aria-hidden="true">
+        <div class="rg-kart">
+          <p class="rg-baslik">Başvurunuzu hazırlayalım.</p>
+          <div class="rg-belge"><span>📄</span><div><b>Doldurulmuş resmi form</b><small>12 alanın 11’i dolu</small></div><em>⬇ PDF</em></div>
+          <div class="rg-belge"><span>📝</span><div><b>Başvuru hazırlık formu</b><small>Bilgileriniz tek belgede</small></div><em>⬇ PDF</em></div>
         </div>
       </div>
-      </li>
-    </ol>
-    <div class="yol-son"><a class="btn seal" href="bul.html">Uygunluk testine başla! →</a></div>
+    </li>
+
+    <li class="rh-adim" id="adim-6">
+      <div class="rh-metin">
+        <p class="rh-no"><i>6</i>İsteğe bağlı · bilgisayarda</p>
+        <h2>Online formlar için eklentiyi kurun</h2>
+        <p>Bazı kurumlar başvuruyu kendi sitelerindeki online formdan alır. Eklenti, o formlardaki firma bilgilerini sizin yerinize doldurur.</p>
+        <ol class="rh-alt">
+          <li>Bilgisayarınızda Chrome ya da Edge ile <b>Eklenti</b> sayfasını açın ve <b>⬇ Eklentiyi indir</b>’e basın.</li>
+          <li>Açılan adım adım rehberi izleyin: dosyayı açın, uzantılar sayfasında <b>Geliştirici modu</b>’nu açın, klasörü yükleyin.</li>
+          <li>Kurumun başvuru sayfasını açın, tarayıcının sağ üstündeki eklenti simgesine tıklayıp <b>Bu sayfayı doldur</b>’a basın (ilk seferde FonRota hesabınızla giriş yapın). Alanlar dolar; siz kontrol edip gönderirsiniz.</li>
+        </ol>
+        <p class="rh-ipucu"><b>Güvenli:</b> Eklenti şifre alanlarına ve onay kutularına hiç dokunmaz, formu sizin yerinize göndermez.</p>
+        <a class="btn ghost" href="eklenti.html">Eklenti sayfasına git</a>
+      </div>
+      <div class="rh-gorsel" aria-hidden="true">
+        <div class="rg-kart">
+          <div class="rg-tarayici"><i></i><i></i><i></i><span>🔒 kurum-basvuru-sitesi.gov.tr</span></div>
+          <div class="rg-alan dolu"><small>Firma unvanı</small><span>Örnek Mobilya Ltd. Şti.</span></div>
+          <div class="rg-alan dolu"><small>Vergi numarası</small><span>1234567890</span></div>
+          <div class="rg-alan"><small>Şifre</small><span>••••••</span></div>
+          <p class="rg-tamam">✓ Alanlar dolduruldu · şifreye dokunulmadı</p>
+        </div>
+      </div>
+    </li>
+
+    <li class="rh-adim" id="adim-7">
+      <div class="rh-metin">
+        <p class="rh-no"><i>7</i>Hesabım</p>
+        <h2>Başvurularınızı takip edin</h2>
+        <p>Hazırladığınız başvurular hesabınızda durur; hiçbir tarihi kaçırmazsınız.</p>
+        <ol class="rh-alt">
+          <li>Sağ üstten <b>Hesabım</b>’a girip <b>Başvurularım</b> sekmesini açın; her başvurunun hangi aşamada olduğunu görün.</li>
+          <li>Destek sayfasındaki <b>📅 Takvime ekle</b> ile son başvuru tarihini kendi takviminize ekleyin.</li>
+          <li>Size uygun yeni bir destek yayımlandığında ya da kaydettiğiniz bir desteğin son tarihi yaklaştığında size haber veririz. Bildirim ayarlarını <b>Bildirimler</b> sekmesinden değiştirebilirsiniz.</li>
+        </ol>
+        <p class="rh-ipucu"><b>Destek listesi her hafta güncellenir.</b> Kapanan programlar listeden çıkar, yenileri eklenir.</p>
+      </div>
+      <div class="rh-gorsel" aria-hidden="true">
+        <div class="rg-kart">
+          <div class="rg-bildirim yeni"><small>FonRota · şimdi</small><b>Size uygun yeni destek</b><span>Profilinize uyan bir program yayımlandı.</span></div>
+          <div class="rg-bildirim"><small>FonRota · 2 saat önce</small><b>Son başvuruya 7 gün</b><span>Kaydettiğiniz destek kapanmak üzere.</span></div>
+        </div>
+      </div>
+    </li>
+  </ol>
+
+  <section class="rh-son" aria-labelledby="rh-son-b">
+    <h2 id="rh-son-b">Hazırsanız ilk adımla başlayın</h2>
+    <p>Test ücretsizdir ve hesap gerektirmez. Takıldığınız bir yer olursa <a href="iletisim.html">bize ulaşın</a> ya da <a href="index.html#sss">sık sorulan sorulara</a> bakın.</p>
+    <a class="btn seal" href="bul.html">Uygunluk testine başla! →</a>
   </section>
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612071937"></script>
-<script src="assets/prompts.js?v=202612071937"></script>
-<script src="assets/core.js?v=202612071937"></script>
-<script src="assets/pages.js?v=202612071937"></script>
-<script>
-(function(){
-  var liste=document.querySelector(".yol-liste"); if(!liste) return;
-  var adimlar=[].slice.call(liste.querySelectorAll(".yol-adim"));
-  var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if(azalt||!("IntersectionObserver" in window)){adimlar.forEach(function(a){a.classList.add("gor")});liste.style.setProperty("--cizgi",1);liste.style.setProperty("--yatay",1);return;}
-  document.documentElement.classList.add("js-acilis");
-  var yaz=liste.querySelector(".d-imlec"),metin=yaz?yaz.textContent:"";if(yaz)yaz.textContent="";
-  var say=liste.querySelector(".d-say");if(say)say.textContent="0";
-  var yuz=liste.querySelector(".d-yuzde");if(yuz)yuz.textContent="%0";
-  function sayac(el,hedef,on,sure){var t0=performance.now();(function f(n){var k=Math.min(1,(n-t0)/sure);el.textContent=on+Math.round(hedef*k);if(k<1)requestAnimationFrame(f)})(t0);}
-  function oynat(a){
-    if(yaz&&a.contains(yaz)){var i=0;var z=setInterval(function(){yaz.textContent=metin.slice(0,++i);if(i>=metin.length)clearInterval(z)},22);}
-    if(say&&a.contains(say))sayac(say,+say.dataset.hedef||13,"",1500);
-    if(yuz&&a.contains(yuz))setTimeout(function(){sayac(yuz,100,"%",1900)},200);
-  }
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("gor");oynat(e.target);io.unobserve(e.target);liste.style.setProperty("--yatay",Math.max(0,liste.querySelectorAll(".yol-adim.gor").length-1)/Math.max(1,adimlar.length-1));}})},{threshold:.25,rootMargin:"0px 0px -10% 0px"});
-  adimlar.forEach(function(a){io.observe(a)});
-  var ciz=function(){var r=liste.getBoundingClientRect(),h=innerHeight*.6;var o=(h-r.top)/Math.max(1,r.height);liste.style.setProperty("--cizgi",Math.max(0,Math.min(1,o)).toFixed(3));};
-  addEventListener("scroll",ciz,{passive:true});addEventListener("resize",ciz);ciz();
-})();
-</script>
+<script src="config.js?v=202612091754"></script>
+<script src="assets/prompts.js?v=202612091754"></script>
+<script src="assets/core.js?v=202612091754"></script>
+<script src="assets/pages.js?v=202612091754"></script>
 </body>
 </html>
