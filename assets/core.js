@@ -645,6 +645,7 @@ function check(x, p) {
   }
   if (x.kooperatif && p.isletmeTipi) r.push({ hard: true, kitle: true, ok: p.isletmeTipi === "kooperatif", t: "Kimler başvurabilir: kooperatifler" });
   if (x.firma_yasi_max && num(p.kurulusYili)) r.push({ hard: true, ok: yil - num(p.kurulusYili) <= x.firma_yasi_max, t: `İşletmenin en fazla ${x.firma_yasi_max} yıllık olması` });
+  if (x.firma_yasi_min && num(p.kurulusYili)) r.push({ hard: true, ok: yil - num(p.kurulusYili) >= x.firma_yasi_min, t: `İşletmenin en az ${x.firma_yasi_min} yıllık olması` });
   if (x.ihracat_gerekli) r.push({ hard: false, ok: !!p.ihracat, t: "İhracat yapıyor olmak" });
   // Son adımı tamamlamış ve "ihracat yapıyoruz" demeyen kullanıcı: ihracata yönelik destekler "Uygun olabilir" çıkmaz
   else if (x._ihracat && p.isletmeTipi && !p.ihracat) {
