@@ -125,10 +125,25 @@ if (lang() === "en") {
   window.gtInit = () => new google.translate.TranslateElement({ pageLanguage: "tr", includedLanguages: "en", autoDisplay: false }, "gt");
   loadScript("https://translate.google.com/translate_a/element.js?cb=gtInit").catch(() => {});
   // Sayfa, kalan metinler (kurumların resmi metinleri) Google ile çevrilene kadar gizli; en çok 1,2 saniye
-  const ac = () => document.documentElement.classList.remove("en-bekle");
+  // İngilizce çeviri bitip sayfa görünür olunca içerik giriş animasyonu baştan oynasın (gizliyken oynayıp bitmesin)
+  const ac = () => { const h = document.documentElement; if (!h.classList.contains("en-bekle")) return; h.classList.remove("en-bekle");
+    const m = document.querySelector("main"); if (m) { m.style.animation = "none"; void m.offsetWidth; m.style.animation = ""; } };
   new MutationObserver((_, o) => { if (document.documentElement.classList.contains("translated-ltr")) { ac(); o.disconnect(); } }).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
   setTimeout(ac, 1200);
 }
+
+/* ---------- Sayfa geçişi: site içindeki başka bir sayfaya giden bağlantıda içerik kısa sürede solar, sonra gidilir ---------- */
+document.addEventListener("click", e => {
+  if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const a = e.target.closest("a[href]"); if (!a || a.target === "_blank" || a.hasAttribute("download")) return;
+  const u = new URL(a.href, location.href);
+  if (u.origin !== location.origin || !/(\.html|\/)$/.test(u.pathname) || (u.pathname === location.pathname && u.search === location.search)) return;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  e.preventDefault(); document.documentElement.classList.add("sayfa-cikis");
+  setTimeout(() => { location.href = u.href; }, 150);
+});
+// Geri tuşuyla önbellekten dönülünce sayfa soluk kalmasın
+addEventListener("pageshow", () => document.documentElement.classList.remove("sayfa-cikis"));
 
 /* ---------- Hesap ve kayıtlar: Supabase varsa orada, yoksa tarayıcıda (demo) ---------- */
 let sb = null;

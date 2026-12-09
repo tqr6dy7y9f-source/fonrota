@@ -803,3 +803,12 @@ select::-ms-expand{display:none}
 @keyframes krPerdeKapan{to{opacity:0}}
 @keyframes krOkGit{to{opacity:0;transform:translateY(-8px)}}
 @media (prefers-reduced-motion:reduce){#kr-dlg.kr-kapan,#kr-dlg.kr-kapan::backdrop,.kr-ok.kr-git{animation-duration:.01s}}
+/* Sayfa geçişleri: site içi bağlantıya tıklanınca sayfa kısa sürede solar (core.js), yeni sayfanın içeriği hafifçe yukarı kayarak belirir.
+   Hareketi azalt ayarı açık olanlarda kapalı. */
+main { animation: sayfaGel .34s cubic-bezier(.2,.8,.2,1); }
+@keyframes sayfaGel { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: translateY(-4px); transition: opacity .16s ease-in, transform .16s ease-in; }
+@media (prefers-reduced-motion: reduce) {
+  main { animation: none; }
+  html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 1; transform: none; transition: none; }
+}
