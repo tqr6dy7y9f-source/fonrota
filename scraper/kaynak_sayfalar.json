@@ -1,0 +1,101 @@
+{
+ "_aciklama": "Haftalık denetimde açılıp destekle ilgili satırları değişti mi diye bakılan kaynak sayfalar (elle_denetle.py). Değişen sayfa raporda listelenir; yeni ya da kapanan program varsa elle_destekler.json / elle_kontrol.json elle güncellenir.",
+ "sayfalar": [
+  {
+   "ad": "TÜBİTAK – Ulusal destek programları listesi",
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari"
+  },
+  {
+   "ad": "TÜBİTAK 1501 Sanayi Ar-Ge",
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi"
+  },
+  {
+   "ad": "TÜBİTAK 1507 KOBİ Ar-Ge Başlangıç",
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi"
+  },
+  {
+   "ad": "TÜBİTAK 1511 Teknoloji Odaklı Sanayi Hamlesi",
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi"
+  },
+  {
+   "ad": "TÜBİTAK 1812 BiGG Yatırım (1512’nin yerini aldı)",
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1812-yatirim-tabanli-girisimcilik-destek-programi-bigg-yatirim"
+  },
+  {
+   "ad": "KOSGEB – Destekler",
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
+  },
+  {
+   "ad": "TKDK – Ana sayfa ve çağrı duyuruları",
+   "url": "https://www.tkdk.gov.tr/"
+  },
+  {
+   "ad": "Yatırıma Destek – Destek arama",
+   "url": "https://www.yatirimadestek.gov.tr/destek-arama"
+  },
+  {
+   "ad": "İSTKA – Açık destek programları",
+   "url": "https://www.istka.org.tr/acik-destek-programlari"
+  },
+  {
+   "ad": "İZKA – Destekler",
+   "url": "https://izka.org.tr/destekler/"
+  },
+  {
+   "ad": "İZKA – 2026 Teknik destek programı",
+   "url": "https://izka.org.tr/2026-yili-teknik-destek-programi/"
+  },
+  {
+   "ad": "BEBKA – Ana sayfa (duyurular)",
+   "url": "https://bebka.org.tr/"
+  },
+  {
+   "ad": "MARKA – Ajans destek programları",
+   "url": "https://marka.org.tr/ajans-destek-programlari/"
+  },
+  {
+   "ad": "DOKA – Açık destekler",
+   "url": "https://www.doka.org.tr/destekler.php?tab=acik"
+  },
+  {
+   "ad": "TRAKYAKA – Açık olan destek programları",
+   "url": "https://www.trakyaka.org.tr/tr/33555/Acik-Olan-Destek-Programlari"
+  },
+  {
+   "ad": "TEB – Girişimciyim",
+   "url": "https://www.teb.com.tr/girisimciyim/"
+  },
+  {
+   "ad": "QNB – KOBİ",
+   "url": "https://www.qnb.com.tr/isim-icin/kobi"
+  },
+  {
+   "ad": "Yapı Kredi – KOBİ",
+   "url": "https://www.yapikredi.com.tr/kobi/"
+  },
+  {
+   "ad": "DenizBank – KOBİ",
+   "url": "https://www.denizbank.com/kobi"
+  },
+  {
+   "ad": "Ziraat Katılım – Ana sayfa",
+   "url": "https://www.ziraatkatilim.com.tr/"
+  },
+  {
+   "ad": "Vakıf Katılım – KOBİ",
+   "url": "https://www.vakifkatilim.com.tr/tr/isim-icin/kobi"
+  },
+  {
+   "ad": "İş Bankası – Workup",
+   "url": "https://www.workup.ist/"
+  },
+  {
+   "ad": "İTÜ Çekirdek",
+   "url": "https://itucekirdek.com/"
+  },
+  {
+   "ad": "ODTÜ Teknokent",
+   "url": "https://odtuteknokent.com.tr/tr/"
+  }
+ ]
+}

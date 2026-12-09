@@ -1224,6 +1224,7 @@ P.basvuru = async () => {
   let pdfOk = mode === "pdf";
   const modeBox = () => {
     if (pdfOk) return `<div class="mode"><div><b>Form otomatik doldurulacak</b>Kurumun başvuru formunu sizin bilgilerinizle dolduruyoruz. İndirip imzalamanız ve sisteme yüklemeniz yeterli.</div></div>`;
+    if (D.formlar(x).length) return `<div class="mode"><div><b>Kurumun başvuru formları hazır</b>Kurumun yayımladığı formları sağdaki listeden “Bilgilerimle doldur” ile indirin, kontrol edip imzalayın. Başvuruda istenen bütün bilgileri toplayan hazırlık formunu da indirebilirsiniz.</div></div>`;
     if (mode !== "bilgi") return `<div class="mode"><div><b>Başvuru hazırlık formunuz hazır</b>Bu destek için kurum indirilebilir bir form yayımlamıyor; başvuru kurumun kendi sisteminden yapılıyor. Bilgilerinizle doldurulmuş hazırlık formunu indirin, kurumun sisteminde istenenleri aşağıdaki listeden kopyalayıp yapıştırın.</div></div>`;
     return `<div class="mode"><div><b>Başvuru hazırlık formunuz hazır</b>Bu destek için doğrudan bir form yok. Başvuruda istenecek bilgileri, şartları, belgeleri ve adımları bilgilerinizle doldurulmuş tek bir PDF’te hazırlıyoruz.</div></div>`;
   };

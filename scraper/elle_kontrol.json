@@ -89,5 +89,35 @@
   "kapali": true,
   "not": "Yapı Kredi FRWRD Global 2026 başvuruları 5 Temmuz 2026’da kapandı; yeni dönem açılınca bu kayıt silinmeli.",
   "kontrol": "2026-12-09"
+ },
+ "tubitak-1501": {
+  "kapali": true,
+  "not": "1501 2026-2 çağrısı 26 Ekim 2026’da kapandı; 2027-1 çağrısı açılınca bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
+ },
+ "tubitak-1511": {
+  "kapali": true,
+  "not": "Teknoloji Odaklı Sanayi Hamlesi: 9 Aralık 2026’da açık çağrı yok; yeni çağrı açılınca bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
+ },
+ "tubitak-bigg-plus-tohum": {
+  "kapali": true,
+  "not": "BİGG+ Tohum Yatırım 2026-1 çağrısı 4 Aralık 2026’da kapandı; yeni çağrıda bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
+ },
+ "kosgeb-istihdami-koruma": {
+  "kapali": true,
+  "not": "İstihdamı Koruma 2026-2 dönemi 30 Kasım 2026’da kapandı; yeni dönem açılınca bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
+ },
+ "odtu-teknokent-yfyi": {
+  "kapali": true,
+  "not": "YFYİ 2026 başvuruları 25 Ekim 2026’da kapandı; yeni dönemde bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
+ },
+ "bebka-techup-2026": {
+  "kapali": true,
+  "not": "TechUP 2026 başvuruları 27 Kasım 2026’da kapandı; yeni dönemde bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
  }
 }

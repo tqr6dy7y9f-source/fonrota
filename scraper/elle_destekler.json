@@ -1581,7 +1581,7 @@
    "id": "tkdk-ipard-3",
    "ad": "IPARD III Kırsal Kalkınma Destek Programı",
    "kurum": "TKDK",
-   "url": "https://www.tkdk.gov.tr/ipard/ipardprogrami",
+   "url": "https://www.tkdk.gov.tr/",
    "tur": "hibe",
    "ust_limit": null,
    "destek_orani": 75,
@@ -1628,7 +1628,7 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://www.tkdk.gov.tr/ipard/ipardprogrami",
+    "online": "https://www.tkdk.gov.tr/",
     "formlar": [],
     "adimlar": []
    },
@@ -1648,7 +1648,7 @@
    },
    "sayfa": {
     "kaynak": "TKDK",
-    "url": "https://www.tkdk.gov.tr/ipard/ipardprogrami",
+    "url": "https://www.tkdk.gov.tr/",
     "kontrol": "2026-12-09"
    }
   },
@@ -2944,6 +2944,1100 @@
    "kooperatif": true,
    "kadin_girisimci": true,
    "ihracat_gerekli": false
+  },
+  {
+   "id": "tubitak-1501",
+   "ad": "1501 - TÜBİTAK Sanayi Ar-Ge Projeleri Destekleme Programı",
+   "kurum": "TÜBİTAK",
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi",
+   "tur": "hibe",
+   "ust_limit": 20000000,
+   "destek_orani": 75,
+   "oran_metin": "İlk 5 projede %75, sonrakilerde %60",
+   "amac": [
+    "arge"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "KOBİ’lerin Ar-Ge ve yenilik projelerine geri ödemesiz destek: ilk 5 projede %75, sonrakilerde %60 oranında, proje başına en fazla 20 milyon TL; başvurular çağrılarla alınır.",
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "KOBİ’lerin Ar-Ge ve yenilik projelerine geri ödemesiz destek: ilk 5 projede %75, sonrakilerde %60 oranında, proje başına en fazla 20 milyon TL; başvurular çağrılarla alınır.",
+   "sade": {
+    "amac": "KOBİ ölçeğindeki kuruluşların proje esaslı Ar-Ge ve yenilik faaliyetlerini desteklemek.",
+    "kim": [
+     "KOBİ ölçeğindeki sermaye şirketleri; tüm sektörler ve teknoloji alanları"
+    ],
+    "tutar": [
+     "Firmanın desteklenen ilk 5 projesinde %75, 6. ve sonraki projelerinde %60 hibe",
+     "Proje başına TÜBİTAK katkısı en fazla 20.000.000 TL",
+     "Proje süresi en fazla 36 ay"
+    ],
+    "ne_zaman": "2026-2 çağrısı 20 Temmuz 2026’da açıldı, 26 Ekim 2026’da kapandı.",
+    "nerede": "TÜBİTAK PRODİS (önce kuruluş bazlı ön kayıt)."
+   },
+   "sayfa": {
+    "kaynak": "TÜBİTAK",
+    "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "tubitak-1511",
+   "ad": "1511 - Teknoloji Odaklı Sanayi Hamlesi Programı (TÜBİTAK Ar-Ge Desteği)",
+   "kurum": "TÜBİTAK",
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi",
+   "tur": "hibe",
+   "ust_limit": 40000000,
+   "destek_orani": null,
+   "oran_metin": "KOBİ %75 (20 milyon TL), büyük işletme %50 (40 milyon TL)",
+   "amac": [
+    "arge",
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Orta-yüksek ve yüksek teknolojili ürünlerin Türkiye’de üretimine yönelik Ar-Ge projelerine KOBİ’lerde %75 (20 milyon TL), büyük işletmelerde %50 (40 milyon TL) destek; başvurular çağrılarla alınır.",
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Orta-yüksek ve yüksek teknolojili ürünlerin Türkiye’de üretimine yönelik Ar-Ge projelerine KOBİ’lerde %75 (20 milyon TL), büyük işletmelerde %50 (40 milyon TL) destek; başvurular çağrılarla alınır.",
+   "sade": {
+    "amac": "Orta-yüksek ve yüksek teknolojili, katma değeri yüksek ürünlerin Türkiye’de üretimini artırmak.",
+    "kim": [
+     "Çağrı konusunda Ar-Ge projesi yürütecek KOBİ’ler ve büyük işletmeler"
+    ],
+    "tutar": [
+     "KOBİ’lere Ar-Ge giderlerinin %75’i, en fazla 20.000.000 TL",
+     "Büyük işletmelere %50, en fazla 40.000.000 TL"
+    ],
+    "ne_zaman": "Çağrılı yürütülür; 9 Aralık 2026 itibarıyla açık çağrı yok.",
+    "nerede": "TÜBİTAK PRODİS; açık çağrı olduğunda."
+   },
+   "sayfa": {
+    "kaynak": "TÜBİTAK",
+    "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1511-tubitak-oncelikli-alanlar-arastirma-teknoloji-gelistirme-ve-yenilik-p-d-pteknoloji-odakli-sanayi-hamlesi-programi",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "tubitak-bigg-plus-tohum",
+   "ad": "BİGG+ Tohum Yatırım Çağrısı",
+   "kurum": "TÜBİTAK",
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1812-yatirim-tabanli-girisimcilik-destek-programi-bigg-yatirim",
+   "tur": "diger",
+   "ust_limit": 8000000,
+   "destek_orani": null,
+   "oran_metin": "En fazla %10 hisse karşılığı",
+   "amac": [
+    "kurulus",
+    "arge"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Teknoloji girişimlerine BİGG+ girişim sermayesi fonundan en fazla %10 hisse karşılığı, 8 milyon TL’ye kadar tohum yatırımı yapılır.",
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1812-yatirim-tabanli-girisimcilik-destek-programi-bigg-yatirim",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Teknoloji girişimlerine BİGG+ girişim sermayesi fonundan en fazla %10 hisse karşılığı, 8 milyon TL’ye kadar tohum yatırımı yapılır.",
+   "sade": {
+    "amac": "Teknoloji tabanlı girişimlerin ölçeklenmesi için tohum yatırımı sağlamak.",
+    "kim": [
+     "1 Ocak 2016’dan sonra kurulmuş, Türkiye’de yerleşik teknoloji sermaye şirketleri (çağrı metnindeki şartlarla)"
+    ],
+    "tutar": [
+     "En fazla 8.000.000 TL yatırım; fonun alacağı pay %10’u geçmez"
+    ],
+    "ne_zaman": "2026-1 çağrısı 5 Ekim 2026’da açıldı, 4 Aralık 2026’da kapandı.",
+    "nerede": "TÜBİTAK PRODİS."
+   },
+   "sayfa": {
+    "kaynak": "TÜBİTAK",
+    "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1812-yatirim-tabanli-girisimcilik-destek-programi-bigg-yatirim",
+    "kontrol": "2026-12-09"
+   },
+   "tur_metin": "Hisse karşılığı yatırım"
+  },
+  {
+   "id": "kosgeb-kapasite-gelistirme",
+   "ad": "Kapasite Geliştirme Destek Programı",
+   "kurum": "KOSGEB",
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9200/kapasite-gelistirme-destek-programi",
+   "tur": "kredi",
+   "ust_limit": 20000000,
+   "destek_orani": null,
+   "oran_metin": "1–20 milyon TL kredi, 36 ay vade",
+   "amac": [
+    "yatirim",
+    "dijital",
+    "finansman"
+   ],
+   "olcek": [
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "imalat",
+    "bilisim"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "İmalat, bilişim ve Ar-Ge alanındaki hızlı büyüyen küçük ve orta işletmelere ölçek büyütme ve dijital dönüşüm yatırımları için 1–20 milyon TL kredi verir.",
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://www.kosgeb.gov.tr",
+    "formlar": [
+     {
+      "ad": "Proje Başvuru Formu",
+      "dosya": "forms/kosgeb-kapasite-basvuru-formu.pdf",
+      "tur": "pdf",
+      "kaynak": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9200/kapasite-gelistirme-destek-programi"
+     },
+     {
+      "ad": "Proje Başvuru Formu II. Bölüm",
+      "dosya": "forms/kosgeb-kapasite-basvuru-formu-2-bolum.pdf",
+      "tur": "pdf",
+      "kaynak": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9200/kapasite-gelistirme-destek-programi"
+     },
+     {
+      "ad": "Taahhütname",
+      "dosya": "forms/kosgeb-kapasite-taahhutname.pdf",
+      "tur": "pdf",
+      "kaynak": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9200/kapasite-gelistirme-destek-programi"
+     },
+     {
+      "ad": "Başvuru Kontrol Formu",
+      "dosya": "forms/kosgeb-kapasite-kontrol-formu.pdf",
+      "tur": "pdf",
+      "kaynak": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9200/kapasite-gelistirme-destek-programi"
+     },
+     {
+      "ad": "Başvuru ve Değerlendirme Takvimi Formu",
+      "dosya": "forms/kosgeb-kapasite-takvim-formu.pdf",
+      "tur": "pdf",
+      "kaynak": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9200/kapasite-gelistirme-destek-programi"
+     }
+    ],
+    "adimlar": [],
+    "link": {
+     "ad": "KOSGEB e-Hizmetler",
+     "url": "https://www.kosgeb.gov.tr"
+    }
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "İmalat, bilişim ve Ar-Ge alanındaki hızlı büyüyen küçük ve orta işletmelere ölçek büyütme ve dijital dönüşüm yatırımları için 1–20 milyon TL kredi verir.",
+   "sade": {
+    "amac": "KOBİ’lerin verimliliğini, üretimini, pazarını ve kurumsal kapasitesini artıran ölçek büyütme ve dijital dönüşüm yatırımlarını desteklemek.",
+    "kim": [
+     "Küçük ya da orta büyüklükteki işletmeler (KOSGEB veri tabanında kayıtlı, işletme beyanı güncel)",
+     "NACE: C-İmalat, 61 Telekomünikasyon, 62 Bilgisayar programlama, 63 Bilişim altyapısı, 72 Bilimsel Ar-Ge",
+     "Hızlı büyüyen işletme olmak (Teknogirişim Rozeti olanlar ve tedarikçi geliştirme iş birliğindekiler bu şarttan muaf)"
+    ],
+    "tutar": [
+     "İşletme başına 1.000.000–20.000.000 TL kredi; savunma, havacılık ve uzay tedarikçilerine 30.000.000 TL’ye kadar",
+     "Makine-teçhizat, kalıp, yazılım, hizmet alımı ve işletme sermayesi giderleri; personel giderlerinde geri ödemesiz destek",
+     "Proje süresi 24 ay, kredi vadesi 36 ay"
+    ],
+    "ne_zaman": "Yıl boyunca.",
+    "nerede": "KOSGEB e-Hizmetler."
+   },
+   "sayfa": {
+    "kaynak": "KOSGEB",
+    "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9200/kapasite-gelistirme-destek-programi",
+    "kontrol": "2026-12-09"
+   },
+   "surekli": true
+  },
+  {
+   "id": "kosgeb-istihdami-koruma",
+   "ad": "İstihdamı Koruma Destek Programı",
+   "kurum": "KOSGEB",
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9224/istihdami-koruma-destek-programi",
+   "tur": "kredi",
+   "ust_limit": 50000000,
+   "destek_orani": null,
+   "oran_metin": "Sabit faiz en fazla %37, 6 ay ödemesiz, 36 ay",
+   "amac": [
+    "istihdam",
+    "finansman"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "imalat"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "İmalat sanayindeki işletmelere istihdamı korumaları için KOBİ’de 50, büyük işletmede 150 milyon TL’ye kadar, 6 ayı ödemesiz 36 ay vadeli uygun faizli kredi.",
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9224/istihdami-koruma-destek-programi",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "İmalat sanayindeki işletmelere istihdamı korumaları için KOBİ’de 50, büyük işletmede 150 milyon TL’ye kadar, 6 ayı ödemesiz 36 ay vadeli uygun faizli kredi.",
+   "sade": {
+    "amac": "İmalat sanayinde istihdamın korunması ve artırılması.",
+    "kim": [
+     "NACE Kısım C (İmalat) kodlu KOBİ’ler ve büyük işletmeler; işletme beyanı güncel"
+    ],
+    "tutar": [
+     "Kredi tutarı: sigortalıların aylık ortalama prime esas kazancı kadar; KOBİ’de en fazla 50 milyon, büyük işletmede 150 milyon TL",
+     "6 ayı ödemesiz, 36 aya kadar vade; sabit faiz en fazla %37 ya da TLREF+1; komisyon en fazla %1",
+     "Finansal ya da Ar-Ge yetkinliği olanlara kredi tutarı bir kat artırımlı"
+    ],
+    "ne_zaman": "2026-2 dönemi başvuruları 1 Eylül – 30 Kasım 2026 arasındaydı.",
+    "nerede": "KOSGEB e-Hizmetler ve anlaşmalı bankalar."
+   },
+   "sayfa": {
+    "kaynak": "KOSGEB",
+    "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9224/istihdami-koruma-destek-programi",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "ige-ihracat-kalkani",
+   "ad": "İGE İhracat Kalkanı Destek Paketi",
+   "kurum": "İhracatı Geliştirme A.Ş. (İGE)",
+   "url": "https://dunya.com/sektorler/igeden-ihracatcilara-125-milyar-liralik-kalkan-haberi-843573",
+   "tur": "kredi",
+   "ust_limit": 50000000,
+   "destek_orani": null,
+   "oran_metin": "İGE kefaletli, 24 aya kadar vade",
+   "amac": [
+    "ihracat",
+    "finansman"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": "2027-12-31",
+   "ozet": "Teminat sorunu yaşayan ihracatçılara İGE kefaletiyle KOBİ’lerde 30, KOBİ dışında 50 milyon TL’ye kadar, 24 ay vadeli kredi; başvurular 31 Aralık 2027’ye kadar bankalardan.",
+   "ihracat_gerekli": true,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://dunya.com/sektorler/igeden-ihracatcilara-125-milyar-liralik-kalkan-haberi-843573",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Teminat sorunu yaşayan ihracatçılara İGE kefaletiyle KOBİ’lerde 30, KOBİ dışında 50 milyon TL’ye kadar, 24 ay vadeli kredi; başvurular 31 Aralık 2027’ye kadar bankalardan.",
+   "sade": {
+    "amac": "Teminat yetersizliği yüzünden krediye ulaşamayan ihracatçıların finansmana erişimini kolaylaştırmak.",
+    "kim": [
+     "İhracatçı firmalar"
+    ],
+    "tutar": [
+     "Kredi üst limiti: KOBİ’lere 30.000.000 TL, KOBİ dışı firmalara 50.000.000 TL",
+     "24 aya kadar vade",
+     "Başvuru ücreti 15.000 TL; kefalet komisyonu 12 aya kadar %1,25, 13–24 ayda %2",
+     "Paketin toplam kredi hacmi 12,5 milyar TL"
+    ],
+    "ne_zaman": "31 Aralık 2027’ye kadar.",
+    "nerede": "İş Bankası, Halkbank, VakıfBank ve Garanti BBVA şubeleri."
+   },
+   "sayfa": {
+    "kaynak": "İhracatı Geliştirme A.Ş. (İGE)",
+    "url": "https://dunya.com/sektorler/igeden-ihracatcilara-125-milyar-liralik-kalkan-haberi-843573",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "izka-yesil-donusum-td-2026",
+   "ad": "2026 Sanayide Yeşil Dönüşüm Teknik Destek Programı",
+   "kurum": "İzmir Kalkınma Ajansı (İZKA)",
+   "url": "https://izka.org.tr/2026-yili-teknik-destek-programi/",
+   "tur": "hibe",
+   "ust_limit": 800000,
+   "destek_orani": 100,
+   "oran_metin": "%100 (hizmeti ajans karşılar)",
+   "amac": [
+    "yesil",
+    "bolgesel"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "imalat"
+   ],
+   "il": [
+    "İzmir"
+   ],
+   "son_basvuru": "2026-12-30",
+   "ozet": "İzmir’deki sanayi işletmelerine Yeşil Mutabakat yol haritası, enerji ve kaynak verimliliği etütleri gibi 300–800 bin TL’lik danışmanlığı ajans ücretsiz sağlar; son başvuru 30 Aralık 2026.",
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://izka.org.tr/wp-content/uploads/2026/10/Izmir-Kalkinma-Ajansi-2026-Yili-Sanayide-Yesil-Donusum-Teknik-Destek-Programi-Basvuru-Rehberi.pdf",
+    "formlar": [],
+    "adimlar": [],
+    "link": {
+     "ad": "Başvuru rehberi (PDF)",
+     "url": "https://izka.org.tr/wp-content/uploads/2026/10/Izmir-Kalkinma-Ajansi-2026-Yili-Sanayide-Yesil-Donusum-Teknik-Destek-Programi-Basvuru-Rehberi.pdf"
+    }
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "İzmir’deki sanayi işletmelerine Yeşil Mutabakat yol haritası, enerji ve kaynak verimliliği etütleri gibi 300–800 bin TL’lik danışmanlığı ajans ücretsiz sağlar; son başvuru 30 Aralık 2026.",
+   "sade": {
+    "amac": "İzmir’de sanayi işletmelerinin yeşil dönüşüm kapasitesini geliştirmek.",
+    "kim": [
+     "İzmir’de kayıtlı ya da şubesi olan işletmeler (şahıs, limited, anonim şirketler): Öncelik 1 ve 2",
+     "OSB’ler, sanayi ve ticaret odaları gibi kuruluşlar: Öncelik 3 (eğitimler)"
+    ],
+    "tutar": [
+     "Teknik destek başına 300.000–800.000 TL; maliyetin tamamını ajans karşılar, işletmeye para ödenmez",
+     "Konular: Yeşil Mutabakat uyum yol haritası, karbon/su ayak izi, enerji ve kaynak verimliliği etütleri, yeşil finansman hazırlığı",
+     "Uygulama süresi en fazla 6 ay; programın toplam bütçesi 15 milyon TL"
+    ],
+    "ne_zaman": "1 Kasım – 30 Aralık 2026 (KAYS 23:59); taahhütname 7 Ocak 2027’ye kadar.",
+    "nerede": "KAYS; Öncelik 1–2 için sia.izka.org.tr’deki ihtiyaç analizi formu da yüklenir."
+   },
+   "sayfa": {
+    "kaynak": "İzmir Kalkınma Ajansı (İZKA)",
+    "url": "https://izka.org.tr/2026-yili-teknik-destek-programi/",
+    "kontrol": "2026-12-09"
+   },
+   "tur_metin": "Teknik destek (danışmanlık hizmeti olarak verilir)"
+  },
+  {
+   "id": "marka-yenilikci-tarim-kredi-2026",
+   "ad": "2026 Yenilikçi Tarım Faizsiz Kredi Desteği Programı",
+   "kurum": "Doğu Marmara Kalkınma Ajansı (MARKA)",
+   "url": "https://marka.org.tr/2026-yili-yenilikci-tarim-faizsiz-kredi-destegi-programi/",
+   "tur": "kredi",
+   "ust_limit": 8000000,
+   "destek_orani": null,
+   "oran_metin": "Faizsiz, 24 ay vade, 6 ay ödemesiz",
+   "amac": [
+    "yatirim",
+    "yesil",
+    "ihracat"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tarim",
+    "imalat",
+    "bilisim"
+   ],
+   "il": [
+    "Kocaeli",
+    "Sakarya",
+    "Düzce",
+    "Bolu",
+    "Yalova"
+   ],
+   "son_basvuru": "2026-12-28",
+   "ozet": "Kocaeli, Sakarya, Düzce, Bolu ve Yalova’daki KOBİ’lerin yenilikçi tarım ürün ve teknolojisi yatırımlarına 1–8 milyon TL faizsiz kredi; son başvuru 28 Aralık 2026.",
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://marka.org.tr/2026-yili-yenilikci-tarim-faizsiz-kredi-destegi-programi/",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Kocaeli, Sakarya, Düzce, Bolu ve Yalova’daki KOBİ’lerin yenilikçi tarım ürün ve teknolojisi yatırımlarına 1–8 milyon TL faizsiz kredi; son başvuru 28 Aralık 2026.",
+   "sade": {
+    "amac": "TR42 bölgesindeki KOBİ’lerin yenilikçi tarım ürün ve hizmetlerini geliştirme, üretme, ticarileştirme ve ihracat yatırımlarını desteklemek.",
+    "kim": [
+     "Kocaeli, Sakarya, Düzce, Bolu ya da Yalova’da merkezi veya şubesi olan, kurulmuş ve tescilli KOBİ’ler",
+     "Akıllı tarım makinesi ve elektroniği, tarım yazılımları, izlenebilirlik, yenilikçi girdi ve fide, kontrollü ortam tarımı, hasat sonrası teknolojiler gibi konular"
+    ],
+    "tutar": [
+     "Proje başına 1.000.000–8.000.000 TL faizsiz kredi",
+     "24 ay vade: ilk 6 ay ödemesiz, sonra 3 ayda bir toplam 7 eşit taksit",
+     "Uygulama süresi en fazla 12 ay"
+    ],
+    "ne_zaman": "2 Ekim – 28 Aralık 2026 (KAYS 23:59); taahhütname 4 Ocak 2027 saat 17:00’ye kadar.",
+    "nerede": "KAYS."
+   },
+   "sayfa": {
+    "kaynak": "Doğu Marmara Kalkınma Ajansı (MARKA)",
+    "url": "https://marka.org.tr/2026-yili-yenilikci-tarim-faizsiz-kredi-destegi-programi/",
+    "kontrol": "2026-12-09"
+   },
+   "tur_metin": "Faizsiz kredi"
+  },
+  {
+   "id": "trakyaka-gida-yenilikcilik-2026",
+   "ad": "Gıda Sanayinde Yenilikçilik ve Katma Değer Artırımı Alternatif Destek Programı",
+   "kurum": "Trakya Kalkınma Ajansı (TRAKYAKA)",
+   "url": "https://www.trakyaka.org.tr/tr/120194/Gida-Sanayinde-Yenilikcilik-ve-Katma-Deger-Artirimi-Alternatif-Destek-Programi-Ilani",
+   "tur": "hibe",
+   "ust_limit": 500000,
+   "destek_orani": 50,
+   "oran_metin": "İşletmelere %50, kooperatiflere %85",
+   "amac": [
+    "arge",
+    "bolgesel"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "imalat",
+    "tarim"
+   ],
+   "il": [
+    "Tekirdağ",
+    "Edirne",
+    "Kırklareli"
+   ],
+   "son_basvuru": "2026-12-24",
+   "ozet": "Tekirdağ, Edirne ve Kırklareli’ndeki gıda ve alkolsüz içecek üreticilerine TÜBİTAK’tan alacakları Ar-Ge, analiz ve danışmanlık hizmetinin %50’si (kooperatiflere %85), en fazla 500 bin TL; son başvuru 24 Aralık 2026.",
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.trakyaka.org.tr/tr/120194/Gida-Sanayinde-Yenilikcilik-ve-Katma-Deger-Artirimi-Alternatif-Destek-Programi-Ilani",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Tekirdağ, Edirne ve Kırklareli’ndeki gıda ve alkolsüz içecek üreticilerine TÜBİTAK’tan alacakları Ar-Ge, analiz ve danışmanlık hizmetinin %50’si (kooperatiflere %85), en fazla 500 bin TL; son başvuru 24 Aralık 2026.",
+   "sade": {
+    "amac": "Gıda sanayinde ürün ve süreç yenilikçiliğini ve katma değerli üretimi artırmak.",
+    "kim": [
+     "Tekirdağ, Edirne ya da Kırklareli’nde kayıtlı veya şubesi olan gıda (NACE C-10) ve alkolsüz içecek (C-11.07) imalatçıları",
+     "Bu illerdeki kooperatif ve birlikler"
+    ],
+    "tutar": [
+     "İşletmelere en fazla 500.000 TL, maliyetin %50’si; kooperatif ve birliklere en fazla 500.000 TL, %85",
+     "Yalnızca TÜBİTAK MAM Türkiye Gıda İnovasyon Platformu’ndan (TÜGİP) alınacak etüt, analiz ve danışmanlık giderleri; makine ve inşaat kapsam dışı",
+     "Proje süresi en fazla 9 ay; program bütçesi 5 milyon TL"
+    ],
+    "ne_zaman": "13 Kasım – 24 Aralık 2026; taahhütname 31 Aralık 2026 saat 18:00’e kadar.",
+    "nerede": "KAYS."
+   },
+   "sayfa": {
+    "kaynak": "Trakya Kalkınma Ajansı (TRAKYAKA)",
+    "url": "https://www.trakyaka.org.tr/tr/120194/Gida-Sanayinde-Yenilikcilik-ve-Katma-Deger-Artirimi-Alternatif-Destek-Programi-Ilani",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "doka-yoresel-urun-td-2026",
+   "ad": "2026 Yöresel Ürünlerde Markalaşma ve Ticarileşme Teknik Destek Programı",
+   "kurum": "Doğu Karadeniz Kalkınma Ajansı (DOKA)",
+   "url": "https://www.doka.org.tr/destek-detay.php?id=57",
+   "tur": "hibe",
+   "ust_limit": 500000,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "bolgesel"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tarim",
+    "imalat",
+    "turizm"
+   ],
+   "il": [
+    "Trabzon",
+    "Ordu",
+    "Giresun",
+    "Rize",
+    "Artvin",
+    "Gümüşhane"
+   ],
+   "son_basvuru": "2026-12-31",
+   "ozet": "Trabzon, Ordu, Giresun, Rize, Artvin ve Gümüşhane’deki kooperatiflere yöresel ürünlerde tasarım, marka, pazarlama ve ticarileşme için 500 bin TL’ye kadar teknik destek; son dönem 31 Aralık 2026.",
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.doka.org.tr/destek-detay.php?id=57",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Trabzon, Ordu, Giresun, Rize, Artvin ve Gümüşhane’deki kooperatiflere yöresel ürünlerde tasarım, marka, pazarlama ve ticarileşme için 500 bin TL’ye kadar teknik destek; son dönem 31 Aralık 2026.",
+   "sade": {
+    "amac": "TR90 bölgesinde yöresel ürünlerin markalaşmasını, ticarileşmesini ve pazara erişimini güçlendirmek.",
+    "kim": [
+     "Kooperatifler (özellikle kadın kooperatifleri)",
+     "Kamu kurumları, yerel yönetimler, meslek kuruluşları, STK’lar ve üniversiteler"
+    ],
+    "tutar": [
+     "Proje başına en fazla 500.000 TL (eğitim projelerinde 250.000 TL); hizmeti ajans satın alır",
+     "Konular: kadın kooperatiflerinin kapasitesi, tasarım ve marka, deneyim ekonomisi ve turizm, değer zinciri analizi, pazarlama ve tanıtım",
+     "Uygulama süresi en fazla 6 ay"
+    ],
+    "ne_zaman": "İki ayda bir dönem; son dönem 31 Aralık 2026.",
+    "nerede": "KAYS."
+   },
+   "sayfa": {
+    "kaynak": "Doğu Karadeniz Kalkınma Ajansı (DOKA)",
+    "url": "https://www.doka.org.tr/destek-detay.php?id=57",
+    "kontrol": "2026-12-09"
+   },
+   "tur_metin": "Teknik destek (hizmet olarak verilir)",
+   "kooperatif": true
+  },
+  {
+   "id": "teb-tekno-girisim-kredi",
+   "ad": "Tekno Girişim ve Tekno KOBİ Kredileri",
+   "kurum": "TEB",
+   "url": "https://www.teb.com.tr/girisimciyim/tekno-girisim-kredileri/",
+   "tur": "kredi",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": "Teknik analize dayalı kredi",
+   "amac": [
+    "arge",
+    "finansman",
+    "kurulus"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Teknoloji girişimlerine ve KOBİ’lere TÜBİTAK/KOSGEB destek bağlantılı teminat mektubu, sermaye yatırımı köprü finansmanı ve Ar-Ge yatırım kredisi sağlar.",
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://www.teb.com.tr/girisimciyim/tekno-girisim-kredileri/",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Teknoloji girişimlerine ve KOBİ’lere TÜBİTAK/KOSGEB destek bağlantılı teminat mektubu, sermaye yatırımı köprü finansmanı ve Ar-Ge yatırım kredisi sağlar.",
+   "sade": {
+    "amac": "Teknoloji odaklı girişim ve KOBİ’lerin Ar-Ge ve yatırım finansmanını kolaylaştırmak.",
+    "kim": [
+     "Tekno girişimler ve tekno KOBİ’ler"
+    ],
+    "tutar": [
+     "TÜBİTAK ve KOSGEB desteğine bağlı teminat mektupları",
+     "Sermaye yatırımı gelene kadar köprü finansman",
+     "Fabrika kurulumu, makine alımı gibi Ar-Ge ve teknoloji yatırım kredileri",
+     "Kredi kararı mali verilerin yanında Girişim Bankacılığı ekibinin teknik analizine göre verilir",
+     "Ayrıca TÜBİTAK BİGG’e hazırlık için U4VENTURE programı"
+    ],
+    "ne_zaman": "Yıl boyunca.",
+    "nerede": "TEB şubeleri ve Girişim Bankacılığı."
+   },
+   "sayfa": {
+    "kaynak": "TEB",
+    "url": "https://www.teb.com.tr/girisimciyim/tekno-girisim-kredileri/",
+    "kontrol": "2026-12-09"
+   },
+   "surekli": true
+  },
+  {
+   "id": "itu-cekirdek-kulucka",
+   "ad": "İTÜ Çekirdek Kuluçka Merkezi",
+   "kurum": "İTÜ Çekirdek",
+   "url": "https://itucekirdek.com/kulucka-merkezi/",
+   "tur": "diger",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "kurulus",
+    "arge"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "İstanbul"
+   ],
+   "son_basvuru": null,
+   "ozet": "Teknoloji girişimlerine ücretsiz ofis, eğitim, mentorluk, kurumsal iş ortakları ve yatırımcı ağı sunar; Big Bang sahnesinde toplam 1,28 milyar TL ödül ve yatırım dağıtılır.",
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://itucekirdek.com/kulucka-merkezi/",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Teknoloji girişimlerine ücretsiz ofis, eğitim, mentorluk, kurumsal iş ortakları ve yatırımcı ağı sunar; Big Bang sahnesinde toplam 1,28 milyar TL ödül ve yatırım dağıtılır.",
+   "sade": {
+    "amac": "Teknolojik ve yenilikçi girişimlerin ölçeklenebilir, ticarileşebilir iş modelleri geliştirmesini desteklemek.",
+    "kim": [
+     "En az lise mezunu, 18 yaşını doldurmuş girişimciler; şirketleşme şartı yok (Express programı için şirketleşmiş ve fatura kesmiş olmak gerekir)",
+     "Ekipten en az birinin İstanbul’da olması beklenir"
+    ],
+    "tutar": [
+     "Ücretsiz açık ofis, eğitimler, birebir girişim koçluğu, 120’den fazla kurumsal ve 80’den fazla yatırımcı paydaşı",
+     "Big Bang: toplam 1,28 milyar TL ödül ve yatırım",
+     "Acceleration ve Express programlarında 3 yıl geçerli hisse opsiyonu alınır (para desteği değildir)"
+    ],
+    "ne_zaman": "Yıl boyunca.",
+    "nerede": "itucekirdek.com başvuru formu."
+   },
+   "sayfa": {
+    "kaynak": "İTÜ Çekirdek",
+    "url": "https://itucekirdek.com/kulucka-merkezi/",
+    "kontrol": "2026-12-09"
+   },
+   "tur_metin": "Kuluçka ve hızlandırma programı",
+   "surekli": true
+  },
+  {
+   "id": "odtu-teknokent-yfyi",
+   "ad": "Yeni Fikirler Yeni İşler (YFYİ) Girişimcilik Programı",
+   "kurum": "ODTÜ Teknokent",
+   "url": "https://odtuteknokent.com.tr/tr/",
+   "tur": "diger",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "kurulus",
+    "arge"
+   ],
+   "olcek": [
+    "mikro"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Teknoloji tabanlı iş fikirlerini ticarileşmeye kadar destekleyen ODTÜ Teknokent girişimcilik programı; 2026 dönemi başvuruları 25 Ekim’de kapandı.",
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://odtuteknokent.com.tr/tr/",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Teknoloji tabanlı iş fikirlerini ticarileşmeye kadar destekleyen ODTÜ Teknokent girişimcilik programı; 2026 dönemi başvuruları 25 Ekim’de kapandı.",
+   "sade": {
+    "amac": "Teknoloji tabanlı iş fikirlerini girişime dönüştürmek.",
+    "kim": [
+     "Teknoloji tabanlı iş fikri olan girişimciler"
+    ],
+    "tutar": [
+     "Eğitim, mentorluk ve iş fikri geliştirmeden ticarileşmeye kadar destek; bugüne kadar 230’dan fazla startup"
+    ],
+    "ne_zaman": "2026 dönemi son başvurusu 25 Ekim 2026’ydı.",
+    "nerede": "ODTÜ Teknokent."
+   },
+   "sayfa": {
+    "kaynak": "ODTÜ Teknokent",
+    "url": "https://odtuteknokent.com.tr/tr/",
+    "kontrol": "2026-12-09"
+   },
+   "tur_metin": "Hızlandırma programı (mentorluk, iş birliği, yatırımcı erişimi)"
+  },
+  {
+   "id": "bebka-techup-2026",
+   "ad": "TechUP Teknoloji Odaklı Hızlandırma Programı",
+   "kurum": "Bursa Eskişehir Bilecik Kalkınma Ajansı (BEBKA)",
+   "url": "https://bebka.org.tr/techup-2026-teknoloji-odakli-hizlandirici-programi-basvurulari-basladi/",
+   "tur": "diger",
+   "ust_limit": null,
+   "destek_orani": null,
+   "oran_metin": null,
+   "amac": [
+    "kurulus",
+    "arge"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "Bursa",
+    "Eskişehir",
+    "Bilecik"
+   ],
+   "son_basvuru": null,
+   "ozet": "Bursa, Eskişehir, Bilecik ve Marmara’daki şirketleşmiş teknoloji girişimlerine BTM iş birliğiyle mentorluk, müşteri doğrulama, PoC ve yatırım hazırlığı; 2026 başvuruları 27 Kasım’da kapandı.",
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "bilgi",
+    "form": null,
+    "online": "https://bebka.org.tr/techup-2026-teknoloji-odakli-hizlandirici-programi-basvurulari-basladi/",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Bursa, Eskişehir, Bilecik ve Marmara’daki şirketleşmiş teknoloji girişimlerine BTM iş birliğiyle mentorluk, müşteri doğrulama, PoC ve yatırım hazırlığı; 2026 başvuruları 27 Kasım’da kapandı.",
+   "sade": {
+    "amac": "Teknoloji girişimlerinin büyüme, müşteri kazanımı ve yatırım hazırlığını desteklemek.",
+    "kim": [
+     "Bursa, Eskişehir, Bilecik ve Marmara’daki, ürünü olan şirketleşmiş teknoloji girişimleri"
+    ],
+    "tutar": [
+     "Mentorluk, müşteri ve pazar doğrulama, kurumsal eşleştirme ve PoC fırsatları, yatırım hazırlığı (para desteği değildir)"
+    ],
+    "ne_zaman": "2026 dönemi son başvurusu 27 Kasım 2026’ydı.",
+    "nerede": "techup.bebka.org.tr"
+   },
+   "sayfa": {
+    "kaynak": "Bursa Eskişehir Bilecik Kalkınma Ajansı (BEBKA)",
+    "url": "https://bebka.org.tr/techup-2026-teknoloji-odakli-hizlandirici-programi-basvurulari-basladi/",
+    "kontrol": "2026-12-09"
+   },
+   "tur_metin": "Hızlandırma programı (mentorluk, iş birliği, yatırımcı erişimi)"
   }
  ]
 }
