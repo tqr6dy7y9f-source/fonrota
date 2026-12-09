@@ -33,6 +33,9 @@ jobs:
       - name: Kurumların kendi program sayfalarını bul (başvuru bağlantıları)
         run: python scraper/kurum_sayfalari.py
         continue-on-error: true
+      - name: Elle eklenen destekleri denetle (kırık bağlantı, kapanan/yeniden açılan program)
+        run: python scraper/elle_denetle.py
+        continue-on-error: true
       - name: Uygun kullanıcılara bildirim gönder
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -47,7 +50,7 @@ jobs:
         run: |
           git config user.name "destek-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data.json forms scraper/new_ids.json scraper/platform.json scraper/platform_kapali.json scraper/kurum_sayfalari.json
+          git add data.json forms scraper/new_ids.json scraper/platform.json scraper/platform_kapali.json scraper/kurum_sayfalari.json scraper/elle_rapor.json
           git diff --cached --quiet || git commit -m "Destekler güncellendi $(date +%F)"
           git pull --rebase -X theirs origin main || true
           git push

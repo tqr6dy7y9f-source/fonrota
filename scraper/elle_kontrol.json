@@ -44,5 +44,50 @@
   },
   "not": "1832 çağrısı: KOBİ’lere %80, büyük işletmelere %70 geri ödemeli destek (resmi özet bilgi formu).",
   "kontrol": "2026-12-08"
+ },
+ "tubitak-1812-bigg": {
+  "kapali": true,
+  "not": "1812 BiGG Yatırım 2026-2 çağrısında 2. aşama başvuruları 30 Eylül 2026’da kapandı; yeni çağrı açılınca bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
+ },
+ "tubitak-1507-kobi": {
+  "kapali": true,
+  "not": "1507 2026-2 çağrısı 25 Kasım 2026’da kapandı (ön kayıt 23 Kasım); 2027-1 çağrısı açılınca bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
+ },
+ "tkdk-ipard-3": {
+  "kapali": true,
+  "not": "IPARD III 2026 çağrılarının sonuncusu (12. çağrı) 7 Eylül 2026’da kapandı; yeni çağrı ilanında bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
+ },
+ "isbank-workup": {
+  "kapali": true,
+  "not": "Workup 14. dönem başvuruları 31 Mart 2026’da kapandı; yeni dönem açılınca bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
+ },
+ "garanti-bbva-partners": {
+  "kapali": true,
+  "not": "Garanti BBVA Partners 10. dönem başvuruları 10 Mayıs 2026’da kapandı; yeni dönem açılınca bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
+ },
+ "qnb-qnbeyond": {
+  "kapali": true,
+  "not": "QNBEYOND 8. dönem başvuruları Şubat 2026’da açıldı, Mayıs 2026’da 9 girişim seçildi; 9. dönem açılınca bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
+ },
+ "kuveytturk-lonca": {
+  "kapali": true,
+  "not": "Lonca 12. dönem başvuruları 10 Mayıs 2026’da kapandı; 13. dönem açılınca bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
+ },
+ "teb-girisim-evi": {
+  "kapali": true,
+  "not": "TİM-TEB Girişim Evi Start Up 2026 son başvurusu 19 Ağustos 2026’ydı; 2027 dönemi açılınca bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
+ },
+ "yapikredi-frwrd": {
+  "kapali": true,
+  "not": "Yapı Kredi FRWRD Global 2026 başvuruları 5 Temmuz 2026’da kapandı; yeni dönem açılınca bu kayıt silinmeli.",
+  "kontrol": "2026-12-09"
  }
 }

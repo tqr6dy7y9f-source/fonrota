@@ -447,17 +447,17 @@ def main():
     if not active and OUT.exists():
         print("Yeni kayıt yok, mevcut data.json korunuyor.")
         return
-    # Elle kontrol: sayfasında tarih yazmayan kurum programları (kapananlar çıkar, bilinen son tarih eklenir)
+    # Elle eklenen, resmi sayfasından kontrol edilmiş destekler (ör. kadın girişimcilere özel banka kredileri)
+    if (ROOT / "elle_destekler.json").exists():
+        var = {i["id"] for i in active}
+        active += [x for x in json.loads((ROOT / "elle_destekler.json").read_text(encoding="utf-8"))["destekler"] if x["id"] not in var]
+    # Elle kontrol (elle eklenenlere de uygulanır): kapananlar çıkar, bilinen son tarih eklenir
     elle = json.loads((ROOT / "elle_kontrol.json").read_text(encoding="utf-8")) if (ROOT / "elle_kontrol.json").exists() else {}
     active = [i for i in active if not (elle.get(i["id"]) or {}).get("kapali")]
     for i in active:
         e = elle.get(i["id"]) or {}
         if e.get("son_basvuru") and not i.get("son_basvuru"): i["son_basvuru"] = e["son_basvuru"]
         if e.get("ek"): i.update(e["ek"])
-    # Elle eklenen, resmi sayfasından doğrulanmış destekler (ör. kadın girişimcilere özel banka kredileri)
-    if (ROOT / "elle_destekler.json").exists():
-        var = {i["id"] for i in active}
-        active += [x for x in json.loads((ROOT / "elle_destekler.json").read_text(encoding="utf-8"))["destekler"] if x["id"] not in var]
     active = [i for i in active if not i.get("son_basvuru") or i["son_basvuru"] >= date.today().isoformat()]
     # Elle yazılmış 1-2 cümlelik kısa özetler (listede ve destek sayfasında gösterilir)
     kisa = json.loads((ROOT / "kisa_ozet.json").read_text(encoding="utf-8")) if (ROOT / "kisa_ozet.json").exists() else {}

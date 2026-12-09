@@ -84,7 +84,7 @@
    "tur": "kredi",
    "ust_limit": 100000,
    "destek_orani": null,
-   "oran_metin": null,
+   "oran_metin": "Yıllık %32 faiz, 6 ay ödemesiz",
    "amac": [
     "finansman"
    ],
@@ -142,9 +142,10 @@
      "Mikro işletme sahibi kadınlar, vergi muafiyet belgeli kadınlar, evde ya da küçük atölyede üretim yapan kadınlar, kadın kooperatifleri, kadın esnaf ve sanatkârlar"
     ],
     "tutar": [
-     "Hibe değil, kredi; Kredi Garanti Fonu kefaleti sağlanır.",
-     "En fazla 100.000 TL.",
-     "6 ay anapara ödemesiz dönem dahil 12–36 ay vade, aylık eşit taksit."
+     "Kredi Garanti Fonu kefaleti sağlanır",
+     "Kişi başı en fazla 100.000 TL; yıllık faiz %32",
+     "6 ay anapara ödemesiz dönem dahil 12–36 ay vade, aylık eşit taksit",
+     "Programın toplam kaynağı 10 milyar TL"
     ],
     "nerede": "Halkbank şubeleri."
    }
@@ -587,11 +588,12 @@
    "sade": {
     "amac": "Kadın girişimcilere avantajlı faizli kredi, indirimli teminat mektubu, POS ve havale/EFT avantajları sunan paket; 31 Aralık 2026’ya kadar geçerli.",
     "kim": [
-     "Ticari faaliyeti olan gerçek kişi kadın tacirler ve kadın ortaklı şirketler (koşullar şubeden teyit edilmeli)"
+     "Ticari faaliyeti olan gerçek kişi kadın tacirler",
+     "Hisselerinin %51’i kadın ortaklara ait şirketler"
     ],
     "tutar": [
      "Hibe değil, kredi ve bankacılık avantajları.",
-     "Faiz ve limit bankanın değerlendirmesine göre belirlenir."
+     "Kredi kullananlara bir yıl boyunca İşCep ve İnternet Şubesi’nden 100 havale ve 50 EFT ücretsiz"
     ],
     "nerede": "İş Bankası şubeleri."
    }
@@ -663,10 +665,11 @@
     ],
     "tutar": [
      "Hibe değil, kredi; %80 Kredi Garanti Fonu kefaleti.",
-     "Bankanın sayfasında üst limit 30,5 milyon TL ve en fazla 24 ay vade yazıyor; güncel koşulları şubeden teyit edin."
+     "Üst limit 30,5 milyon TL, en fazla 24 ay vade."
     ],
     "nerede": "Akbank şubeleri."
-   }
+   },
+   "surekli": true
   },
   {
    "id": "garanti-kadin-girisimci-paketi",
@@ -674,9 +677,9 @@
    "kurum": "Garanti BBVA",
    "url": "https://www.garantibbva.com.tr/tr/kobi/kobilere_ozel/kadin-girisimci-bankaciligi/kadin-girisimci-kredi-destek-paketi.page",
    "tur": "kredi",
-   "ust_limit": null,
+   "ust_limit": 10000000,
    "destek_orani": null,
-   "oran_metin": null,
+   "oran_metin": "KGF %80 kefaletli",
    "amac": [
     "finansman"
    ],
@@ -692,8 +695,8 @@
     "tumu"
    ],
    "son_basvuru": null,
-   "ozet": "Kadın girişimcilere özel kredi ve bankacılık avantajları; Garanti BBVA ayrıca Kadın Girişimci Akademisi eğitimleri ve İGE teminatlı kadın ihracatçı kredisi sunar.",
-   "kisa_ozet": "Kadın girişimcilere özel kredi ve bankacılık avantajları; Garanti BBVA ayrıca Kadın Girişimci Akademisi eğitimleri ve İGE teminatlı kadın ihracatçı kredisi sunar.",
+   "ozet": "Kadın girişimcilere Kredi Garanti Fonu’nun %80 kefaletiyle 10 milyon TL’ye kadar kredi verir; paketin toplam kefalet limiti 2 milyar TL.",
+   "kisa_ozet": "Kadın girişimcilere Kredi Garanti Fonu’nun %80 kefaletiyle 10 milyon TL’ye kadar kredi verir; paketin toplam kefalet limiti 2 milyar TL.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
    "kosullar": [],
@@ -729,16 +732,18 @@
    "kaynak": "kurum-sitesi",
    "kadin_girisimci": true,
    "sade": {
-    "amac": "Kadın girişimcilere özel kredi ve bankacılık avantajları; Garanti BBVA ayrıca Kadın Girişimci Akademisi eğitimleri ve İGE teminatlı kadın ihracatçı kredisi sunar.",
+    "amac": "Kadın girişimcilere Kredi Garanti Fonu’nun %80 kefaletiyle 10 milyon TL’ye kadar kredi verir; paketin toplam kefalet limiti 2 milyar TL.",
     "kim": [
-     "Kadın girişimciler (koşullar şubeden teyit edilmeli)"
+     "Kadınların payı %50 ve üzeri olan şirketler ile kadınlara ait şahıs firmaları",
+     "Kadın ortağın ticaret sicilinde şirketi temsil (imza) yetkisi olmalı"
     ],
     "tutar": [
      "Hibe değil, kredi.",
-     "Limit, faiz ve vade bankanın değerlendirmesine göre belirlenir."
+     "En fazla 10.000.000 TL; kredinin %80’ine KGF kefil olur"
     ],
     "nerede": "Garanti BBVA şubeleri."
-   }
+   },
+   "surekli": true
   },
   {
    "id": "tob-aricilik",
@@ -933,7 +938,8 @@
      "Tarımsal amaçlı bir örgüte üye ya da ortak olan, sütünü sözleşme ve satış belgesiyle işleme tesisine satan ve Süt Kayıt Sistemine (BSKS) kayıtlı üreticiler"
     ],
     "tutar": [
-     "Satılan süt miktarına göre litre başına destek; tutar Bakanlıkça belirlenir."
+     "2025 üretim yılında temel destek litre başına 20 kuruştu",
+     "2026/28 sayılı tebliğle (Resmî Gazete, 14 Ekim 2026; 1 Ocak 2026’dan geçerli) mesleki yeterlilik belgeli toplayıcı aracılığıyla satılan soğutulmuş süte 0,3 ilave katsayı uygulanır; 2026 temel tutarı henüz ilan edilmedi"
     ],
     "nerede": "Üye olunan üretici örgütü."
    }
@@ -1398,6 +1404,1184 @@
      "2026: 430 TL/baş temel destek; aile işletmesi 430 TL, kadın/genç 301 TL, örgüt üyeliği 86 TL, göçer 215 TL, ari işletme 860 TL ilave."
     ],
     "nerede": "İl/ilçe tarım ve orman müdürlüğü."
+   }
+  },
+  {
+   "id": "tubitak-1812-bigg",
+   "ad": "1812 - Yatırım Tabanlı Girişimcilik Destek Programı (BİGG)",
+   "kurum": "TÜBİTAK",
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1812-yatirim-tabanli-girisimcilik-destek-programi-bigg-yatirim",
+   "tur": "diger",
+   "ust_limit": 1350000,
+   "destek_orani": null,
+   "geri_odemeli": false,
+   "oran_metin": "Hisse karşılığı fon yatırımı",
+   "amac": [
+    "kurulus",
+    "arge"
+   ],
+   "olcek": [
+    "mikro"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Teknoloji odaklı iş fikri olan girişimcilere eğitim, mentorluk ve şirketleşince hisse karşılığı tohum öncesi yatırım sağlar; 2026 çağrılarında yatırım tutarı 1.350.000 TL’ydi.",
+   "firma_yasi_max": 1,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1812-yatirim-tabanli-girisimcilik-destek-programi-bigg-yatirim",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Teknoloji odaklı iş fikri olan girişimcilere eğitim, mentorluk ve şirketleşince hisse karşılığı tohum öncesi yatırım sağlar; 2026 çağrılarında yatırım tutarı 1.350.000 TL’ydi.",
+   "sade": {
+    "amac": "Teknoloji tabanlı iş fikirlerinin şirkete ve ürüne dönüşmesi için eğitim, mentorluk ve tohum öncesi yatırım sağlamak.",
+    "kim": [
+     "Üniversite öğrencileri, mezunlar ve teknoloji tabanlı iş fikri olan girişimciler (1. aşama uygulayıcı kuruluşlar üzerinden)"
+    ],
+    "tutar": [
+     "Mükemmellik Mührü alan iş planlarına TÜBİTAK BİGG Fonu’ndan 1.350.000 TL hisse karşılığı yatırım (2026 çağrıları)"
+    ],
+    "ne_zaman": "2026-2 çağrısında 2. aşama başvuruları 31 Ağustos – 30 Eylül 2026 arasındaydı.",
+    "nerede": "TÜBİTAK BİGG uygulayıcı kuruluşları ve PRODİS."
+   },
+   "tur_metin": "Hisse karşılığı yatırım",
+   "sayfa": {
+    "kaynak": "TÜBİTAK",
+    "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1812-yatirim-tabanli-girisimcilik-destek-programi-bigg-yatirim",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "tubitak-1507-kobi",
+   "ad": "1507 - KOBİ Ar-Ge Başlangıç Destek Programı",
+   "kurum": "TÜBİTAK",
+   "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi",
+   "tur": "hibe",
+   "ust_limit": null,
+   "destek_orani": 75,
+   "geri_odemeli": false,
+   "oran_metin": "%75 (geri ödemesiz)",
+   "amac": [
+    "arge"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "İlk kez Ar-Ge projesi yapacak KOBİ’lerin proje giderlerinin %75’ini geri ödemesiz karşılar; başvurular yılda iki kez açılan çağrılarla alınır.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "İlk kez Ar-Ge projesi yapacak KOBİ’lerin proje giderlerinin %75’ini geri ödemesiz karşılar; başvurular yılda iki kez açılan çağrılarla alınır.",
+   "sade": {
+    "amac": "KOBİ’lerin ilk Ar-Ge ve yenilik projelerini desteklemek.",
+    "kim": [
+     "Daha önce TÜBİTAK TEYDEB desteği almamış ya da az almış KOBİ’ler"
+    ],
+    "tutar": [
+     "Proje giderlerinin %75’i geri ödemesiz"
+    ],
+    "ne_zaman": "2026-2 çağrısı 20 Temmuz 2026’da açıldı, 25 Kasım 2026’da kapandı.",
+    "nerede": "TÜBİTAK PRODİS sistemi."
+   },
+   "sayfa": {
+    "kaynak": "TÜBİTAK",
+    "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "tkdk-ipard-3",
+   "ad": "IPARD III Kırsal Kalkınma Destek Programı",
+   "kurum": "TKDK",
+   "url": "https://www.tkdk.gov.tr/ipard/ipardprogrami",
+   "tur": "hibe",
+   "ust_limit": null,
+   "destek_orani": 75,
+   "geri_odemeli": false,
+   "oran_metin": "%50 - %75",
+   "amac": [
+    "yatirim",
+    "yesil"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tarim",
+    "turizm",
+    "enerji"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Kırsalda tarım, gıda işleme, kırsal turizm ve yenilenebilir enerji yatırımlarına %50–75 geri ödemesiz AB hibesi verir; 2026’da 4 tedbirde 241 milyon avro dağıtıldı.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://www.tkdk.gov.tr/ipard/ipardprogrami",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Kırsalda tarım, gıda işleme, kırsal turizm ve yenilenebilir enerji yatırımlarına %50–75 geri ödemesiz AB hibesi verir; 2026’da 4 tedbirde 241 milyon avro dağıtıldı.",
+   "sade": {
+    "amac": "Kırsalda tarımsal işletmelerin, gıda işlemenin, kırsal turizmin ve yenilenebilir enerjinin gelişmesini desteklemek.",
+    "kim": [
+     "Tarım, hayvancılık, gıda işleme, zanaatkârlık, kırsal turizm ve yenilenebilir enerji yatırımı yapacak işletmeler (12. çağrıda 81 il)"
+    ],
+    "tutar": [
+     "Uygun yatırım tutarının %50–75’i geri ödemesiz hibe"
+    ],
+    "ne_zaman": "2026’nın son çağrısı (12. çağrı, 30 milyon avro) 7 Eylül 2026’da kapandı.",
+    "nerede": "TKDK il koordinatörlükleri ve çevrim içi başvuru sistemi."
+   },
+   "sayfa": {
+    "kaynak": "TKDK",
+    "url": "https://www.tkdk.gov.tr/ipard/ipardprogrami",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "oka-bolgesel-destek",
+   "ad": "Anadoludakiler: Turizm ve Yöresel Değerler Teknik Destek ve Turizm Fizibilite Desteği (2026)",
+   "kurum": "Orta Karadeniz Kalkınma Ajansı (OKA)",
+   "url": "https://oka.gov.tr/destekler",
+   "tur": "hibe",
+   "ust_limit": null,
+   "destek_orani": null,
+   "geri_odemeli": false,
+   "oran_metin": null,
+   "amac": [
+    "bolgesel",
+    "yatirim"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "turizm"
+   ],
+   "il": [
+    "Samsun",
+    "Amasya",
+    "Çorum",
+    "Tokat"
+   ],
+   "son_basvuru": "2026-12-25",
+   "ozet": "Samsun, Amasya, Çorum ve Tokat’ta turizm alanında eğitim, danışmanlık ve fizibilite çalışmalarını destekler; hizmeti ajans satın alır. Başvurular 25 Aralık 2026’ya kadar KAYS’tan.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://oka.gov.tr/destekler",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Samsun, Amasya, Çorum ve Tokat’ta turizm alanında eğitim, danışmanlık ve fizibilite çalışmalarını destekler; hizmeti ajans satın alır. Başvurular 25 Aralık 2026’ya kadar KAYS’tan.",
+   "sade": {
+    "amac": "TR83 bölgesinde turizm ve yöresel değerler alanında eğitim, danışmanlık ve turizm yatırımları için fizibilite çalışmalarını desteklemek.",
+    "kim": [
+     "Samsun, Amasya, Çorum ve Tokat’taki kamu kurumları ve rehberde sayılan kuruluşlar",
+     "Oda, birlik gibi çatı kuruluşlar, en az 3 üye işletmeye verilecek danışmanlık için başvurabilir"
+    ],
+    "tutar": [
+     "Çatı kuruluşların en az 3 üye işletme için danışmanlık talebinde üst sınır 600.000 TL",
+     "Başvuru sahibine para ödenmez; eğitim ve danışmanlık hizmetini ajans satın alır"
+    ],
+    "ne_zaman": "Program 15 Ocak 2026’da açıldı, iki ayda bir dönem halinde başvuru alıyor; son başvuru 25.12.2026 saat 23:59, taahhütname teslimi 04.01.2027 saat 17:00.",
+    "nerede": "KAYS (kaysuygulama.sanayi.gov.tr)."
+   },
+   "tur_metin": "Teknik destek ve fizibilite desteği (hizmet olarak verilir)",
+   "sayfa": {
+    "kaynak": "Orta Karadeniz Kalkınma Ajansı (OKA)",
+    "url": "https://oka.gov.tr/destekler",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "tkyb-yesil-yatirim",
+   "ad": "Yeşil Dönüşüm, Enerji Verimliliği ve Yatırım Finansmanı",
+   "kurum": "Türkiye Kalkınma ve Yatırım Bankası (TKYB)",
+   "url": "https://kalkinma.com.tr/",
+   "tur": "kredi",
+   "ust_limit": null,
+   "destek_orani": null,
+   "geri_odemeli": false,
+   "oran_metin": "Uzun Vadeli Yatırım Kredisi",
+   "amac": [
+    "yesil",
+    "yatirim"
+   ],
+   "olcek": [
+    "orta",
+    "buyuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Yenilenebilir enerji, enerji verimliliği ve sanayide emisyon azaltan yatırımlara KfW, AFD, Dünya Bankası ve JBIC kaynaklı uzun vadeli kredi sağlar.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://kalkinma.com.tr/",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Yenilenebilir enerji, enerji verimliliği ve sanayide emisyon azaltan yatırımlara KfW, AFD, Dünya Bankası ve JBIC kaynaklı uzun vadeli kredi sağlar.",
+   "sade": {
+    "amac": "Yenilenebilir enerji, enerji depolama, enerji verimliliği ve sanayinin yeşil dönüşümü yatırımlarını finanse etmek.",
+    "kim": [
+     "Yeşil dönüşüm ve enerji yatırımı yapacak orta ve büyük ölçekli sanayi ve enerji şirketleri"
+    ],
+    "tutar": [
+     "2026’da sağlanan kaynaklar: KfW 250 milyon avro, AFD 200 milyon avro (10 yıl vadeli), Dünya Bankası yaklaşık 630 milyon dolar, JBIC 350 milyon dolar"
+    ],
+    "ne_zaman": "Yıl boyunca.",
+    "nerede": "Türkiye Kalkınma ve Yatırım Bankası’na doğrudan."
+   },
+   "sayfa": {
+    "kaynak": "Türkiye Kalkınma ve Yatırım Bankası (TKYB)",
+    "url": "https://kalkinma.com.tr/",
+    "kontrol": "2026-12-09"
+   },
+   "surekli": true
+  },
+  {
+   "id": "btm-kulucka",
+   "ad": "Girişimcilik, Ön Kuluçka ve Kuluçka Programları",
+   "kurum": "Bilgiyi Ticarileştirme Merkezi (BTM)",
+   "url": "https://btm.istanbul/programlar/",
+   "tur": "diger",
+   "ust_limit": null,
+   "destek_orani": null,
+   "geri_odemeli": false,
+   "oran_metin": null,
+   "amac": [
+    "kurulus"
+   ],
+   "olcek": [
+    "mikro"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "İstanbul"
+   ],
+   "son_basvuru": null,
+   "ozet": "İş fikrini ürüne dönüştürmüş girişimcilere 6 ay ücretsiz BTM üyeliği, eğitim, mentorluk ve yatırımcılarla tanışma imkânı sunar.",
+   "firma_yasi_max": 3,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://btm.istanbul/programlar/",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "İş fikrini ürüne dönüştürmüş girişimcilere 6 ay ücretsiz BTM üyeliği, eğitim, mentorluk ve yatırımcılarla tanışma imkânı sunar.",
+   "sade": {
+    "amac": "Erken aşama girişimcilerin müşteri ve yatırımcıya ulaşmasını hızlandırmak.",
+    "kim": [
+     "İş fikrini ürüne dönüştürmüş, müşteri ve yatırımcı arayan girişimciler"
+    ],
+    "tutar": [
+     "6 ay ücretsiz BTM üyeliği: çalışma alanı, eğitim, mentorluk, yatırımcı buluşmaları (para desteği değildir)"
+    ],
+    "nerede": "panel.btm.istanbul"
+   },
+   "tur_metin": "Ön kuluçka / kuluçka programı (ücretsiz)",
+   "sayfa": {
+    "kaynak": "Bilgiyi Ticarileştirme Merkezi (BTM)",
+    "url": "https://btm.istanbul/programlar/",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "halkbank-girisimci",
+   "ad": "Halk Girişimci Kredisi",
+   "kurum": "Halkbank",
+   "url": "https://www.halkbankkobi.com.tr/tr/Girisimci/girisimci-bankacilik/girisimci-kredileri/halk-girisimci-kredisi.html",
+   "tur": "kredi",
+   "ust_limit": 1000000,
+   "destek_orani": null,
+   "geri_odemeli": false,
+   "oran_metin": "36 ay vade, en fazla 12 ay anapara ödemesiz",
+   "amac": [
+    "kurulus",
+    "finansman"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Yeni iş kuran girişimcilere 1.000.000 TL’ye kadar, 36 ay vadeli ve 12 aya kadar anapara ödemesiz kredi verir. Kadınlara özel Halkbank kredileri listede ayrıca yer alıyor.",
+   "firma_yasi_max": 3,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://www.halkbankkobi.com.tr/tr/Girisimci/girisimci-bankacilik/girisimci-kredileri/halk-girisimci-kredisi.html",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Yeni iş kuran girişimcilere 1.000.000 TL’ye kadar, 36 ay vadeli ve 12 aya kadar anapara ödemesiz kredi verir. Kadınlara özel Halkbank kredileri listede ayrıca yer alıyor.",
+   "sade": {
+    "amac": "Yeni kurulan işletmelerin finansman ihtiyacını karşılamak.",
+    "kim": [
+     "Yeni iş kuran girişimciler"
+    ],
+    "tutar": [
+     "Toplam 36 ay vade, bunun en fazla 12 ayı anapara ödemesiz"
+    ],
+    "ne_zaman": "Yıl boyunca.",
+    "nerede": "Halkbank şubeleri."
+   },
+   "sayfa": {
+    "kaynak": "Halkbank",
+    "url": "https://www.halkbankkobi.com.tr/tr/Girisimci/girisimci-bankacilik/girisimci-kredileri/halk-girisimci-kredisi.html",
+    "kontrol": "2026-12-09"
+   },
+   "surekli": true
+  },
+  {
+   "id": "ziraat-girisimci",
+   "ad": "Kadın ve Genç Girişimci Destek Paketi",
+   "kurum": "Ziraat Bankası",
+   "url": "https://kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/ziraat-bankasi-kadin-ve-genc-girisimci-destek-paketi",
+   "tur": "kredi",
+   "ust_limit": 4000000,
+   "destek_orani": null,
+   "geri_odemeli": false,
+   "oran_metin": "KGF %80 kefaletli",
+   "amac": [
+    "kurulus",
+    "finansman"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "18–35 yaş genç girişimcilere ve kadın girişimcilere KGF’nin %80 kefaletiyle 4 milyon TL’ye kadar işletme kredisi verir.",
+   "firma_yasi_max": 3,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/ziraat-bankasi-kadin-ve-genc-girisimci-destek-paketi",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "18–35 yaş genç girişimcilere ve kadın girişimcilere KGF’nin %80 kefaletiyle 4 milyon TL’ye kadar işletme kredisi verir.",
+   "sade": {
+    "amac": "Kadın ve genç girişimcilerin işletme sermayesi ihtiyacını karşılamak.",
+    "kim": [
+     "18–35 yaş arası genç girişimciler",
+     "Kadın girişimciler: kadına ait şahıs işletmeleri ya da kadın ortakların payı %50 ve üzeri olan şirketler"
+    ],
+    "tutar": [
+     "Kredinin %80’ine Kredi Garanti Fonu kefil olur; teminat sorunu azalır"
+    ],
+    "ne_zaman": "Yıl boyunca.",
+    "nerede": "Ziraat Bankası şubeleri."
+   },
+   "sayfa": {
+    "kaynak": "Kredi Garanti Fonu (KGF)",
+    "url": "https://kgf.com.tr/index.php/tr/urunlerimiz/ozkaynak-kefaletlerimiz/banka-kredileri/kgf-tematik-destek-programlari/ziraat-bankasi-kadin-ve-genc-girisimci-destek-paketi",
+    "kontrol": "2026-12-09"
+   },
+   "surekli": true
+  },
+  {
+   "id": "vakifbank-girisimci",
+   "ad": "Kadın ve Genç Girişimci Destek Kredisi",
+   "kurum": "VakıfBank",
+   "url": "https://www.vakifbank.com.tr/tr/kalkinma-odakli-deger-bankaciligi/kadin-isletmelerine-ozel-urunler/kadin-ve-genc-girisimci-destek-kredisi",
+   "tur": "kredi",
+   "ust_limit": 1000000,
+   "destek_orani": null,
+   "geri_odemeli": false,
+   "oran_metin": "KGF kefaleti + KOSGEB faiz desteği, 1 yıl ödemesiz",
+   "amac": [
+    "kurulus",
+    "finansman"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Kadın girişimcilere 1 milyon TL’ye, genç girişimcilere 500 bin TL’ye kadar KGF kefaletli ve KOSGEB faiz destekli kredi verir; ilk yıl ödemesizdir.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://www.vakifbank.com.tr/tr/kalkinma-odakli-deger-bankaciligi/kadin-isletmelerine-ozel-urunler/kadin-ve-genc-girisimci-destek-kredisi",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Kadın girişimcilere 1 milyon TL’ye, genç girişimcilere 500 bin TL’ye kadar KGF kefaletli ve KOSGEB faiz destekli kredi verir; ilk yıl ödemesizdir.",
+   "sade": {
+    "amac": "Kadın ve genç girişimcilerin işletmelerini uygun koşullarla finanse etmek.",
+    "kim": [
+     "Kadın girişimciler",
+     "Genç girişimciler: 18–35 yaş şahıs işletmeleri ya da genç ortakların payı %50 ve üzeri olan şirketler"
+    ],
+    "tutar": [
+     "Kadın girişimcilere 1.000.000 TL’ye, genç girişimcilere 500.000 TL’ye kadar",
+     "Kredi Garanti Fonu kefaleti ve KOSGEB faiz desteği",
+     "1 yıl ödemesiz dönem"
+    ],
+    "ne_zaman": "Yıl boyunca.",
+    "nerede": "VakıfBank şubeleri."
+   },
+   "sayfa": {
+    "kaynak": "VakıfBank",
+    "url": "https://www.vakifbank.com.tr/tr/kalkinma-odakli-deger-bankaciligi/kadin-isletmelerine-ozel-urunler/kadin-ve-genc-girisimci-destek-kredisi",
+    "kontrol": "2026-12-09"
+   },
+   "surekli": true
+  },
+  {
+   "id": "isbank-workup",
+   "ad": "Workup Girişimcilik Programı",
+   "kurum": "Türkiye İş Bankası",
+   "url": "https://www.workup.ist/",
+   "tur": "diger",
+   "ust_limit": null,
+   "destek_orani": null,
+   "geri_odemeli": false,
+   "oran_metin": null,
+   "amac": [
+    "kurulus",
+    "dijital"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Erken aşama teknoloji girişimlerine 5 ay süren, hisse almayan, çevrim içi bir hızlandırma programı sunar; 14. dönem başvuruları 31 Mart 2026’da kapandı.",
+   "firma_yasi_max": 5,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://www.workup.ist/",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Erken aşama teknoloji girişimlerine 5 ay süren, hisse almayan, çevrim içi bir hızlandırma programı sunar; 14. dönem başvuruları 31 Mart 2026’da kapandı.",
+   "sade": {
+    "amac": "Erken aşama teknoloji girişimlerinin ürünlerini ölçeklendirmeleri ve kurumsal müşteri/yatırım bulmaları için hızlandırma sağlamak.",
+    "kim": [
+     "Ölçeklenebilir ürün veya hizmet geliştirmiş erken aşama teknoloji startupları"
+    ],
+    "tutar": [
+     "Hisse almadan hızlandırma, bulut/altyapı paketleri, PoC iş birlikleri ve Maxis fonlarından yatırım imkânı"
+    ],
+    "nerede": "Workup resmi internet sitesi üzerinden çevrimiçi başvuru."
+   },
+   "tur_metin": "Hızlandırma programı (mentorluk, iş birliği, yatırımcı erişimi)",
+   "sayfa": {
+    "kaynak": "Türkiye İş Bankası",
+    "url": "https://www.workup.ist/",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "garanti-bbva-partners",
+   "ad": "Garanti BBVA Partners Girişim Hızlandırma Programı",
+   "kurum": "Garanti BBVA",
+   "url": "https://www.garantibbvapartners.com/",
+   "tur": "diger",
+   "ust_limit": null,
+   "destek_orani": null,
+   "geri_odemeli": false,
+   "oran_metin": null,
+   "amac": [
+    "kurulus",
+    "dijital",
+    "yesil"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Teknoloji girişimlerine mentorluk, çalışma alanı ve Garanti BBVA ile iş birliği imkânı sunan hızlandırma programıdır; 10. dönem başvuruları 10 Mayıs 2026’da kapandı.",
+   "firma_yasi_max": 5,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://www.garantibbvapartners.com/",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Teknoloji girişimlerine mentorluk, çalışma alanı ve Garanti BBVA ile iş birliği imkânı sunan hızlandırma programıdır; 10. dönem başvuruları 10 Mayıs 2026’da kapandı.",
+   "sade": {
+    "amac": "Teknoloji girişimlerinin iş modellerini büyütmeleri ve Garanti BBVA ile ürün/hizmet ortaklığı kurmaları için destek sağlamak.",
+    "kim": [
+     "Sürdürülebilirlik, veri analitiği, siber güvenlik ve ödeme sistemleri alanında çalışan girişimler"
+    ],
+    "tutar": [
+     "Ücretsiz çalışma alanı, yönetici mentorluğu ve kurumsal iş birliği desteği"
+    ],
+    "nerede": "Garanti BBVA Partners web sitesi üzerinden başvuru."
+   },
+   "tur_metin": "Hızlandırma programı (mentorluk, iş birliği, yatırımcı erişimi)",
+   "sayfa": {
+    "kaynak": "Garanti BBVA",
+    "url": "https://www.garantibbvapartners.com/",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "qnb-qnbeyond",
+   "ad": "QNBEYOND Hızlandırma ve Girişim Sermayesi Programı",
+   "kurum": "QNB Türkiye",
+   "url": "https://www.qnbeyond.com/",
+   "tur": "diger",
+   "ust_limit": null,
+   "destek_orani": null,
+   "geri_odemeli": false,
+   "oran_metin": null,
+   "amac": [
+    "kurulus",
+    "dijital"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Teknoloji girişimlerine 6 ay hibe desteği, mentorluk ve QNB ile iş geliştirme imkânı sunar; 8. dönem başvuruları Şubat 2026’da açıldı, Mayıs’ta 9 girişim seçildi.",
+   "firma_yasi_max": 5,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://www.qnbeyond.com/",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Teknoloji girişimlerine 6 ay hibe desteği, mentorluk ve QNB ile iş geliştirme imkânı sunar; 8. dönem başvuruları Şubat 2026’da açıldı, Mayıs’ta 9 girişim seçildi.",
+   "sade": {
+    "amac": "Büyüme aşamasındaki teknoloji girişimlerine 6 aylık hızlandırma ve global ölçeklenme yatırımı sağlamak.",
+    "kim": [
+     "Ürününü pazara çıkarmış ve büyüme aşamasındaki teknoloji girişimleri"
+    ],
+    "tutar": [
+     "Mentorluk, kurumsal müşteri erişimi ve QNBEYOND Ventures üzerinden sermaye yatırımı"
+    ],
+    "nerede": "QNBEYOND web sitesi üzerinden çevrimiçi başvuru."
+   },
+   "tur_metin": "Hızlandırma programı (mentorluk, iş birliği, yatırımcı erişimi)",
+   "sayfa": {
+    "kaynak": "QNB Türkiye",
+    "url": "https://www.qnbeyond.com/",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "yapikredi-frwrd",
+   "ad": "Yapı Kredi FRWRD Global",
+   "kurum": "Yapı Kredi",
+   "url": "https://www.yapikredi.com.tr/isim-icin/sinirsiz-bankacilik/yapi-kredi-frwrd/frwrd-global",
+   "tur": "diger",
+   "ust_limit": null,
+   "destek_orani": null,
+   "geri_odemeli": true,
+   "oran_metin": null,
+   "amac": [
+    "kurulus",
+    "dijital",
+    "ihracat"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk",
+    "orta"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "İleri aşama teknoloji girişimlerini yurt dışı pazarlara (2026’da DACH bölgesi) götüren hızlandırma programıdır; 2026 başvuruları 5 Temmuz’da kapandı, 7 girişim seçildi.",
+   "firma_yasi_max": null,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://www.yapikredi.com.tr/isim-icin/sinirsiz-bankacilik/yapi-kredi-frwrd/frwrd-global",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "İleri aşama teknoloji girişimlerini yurt dışı pazarlara (2026’da DACH bölgesi) götüren hızlandırma programıdır; 2026 başvuruları 5 Temmuz’da kapandı, 7 girişim seçildi.",
+   "sade": {
+    "amac": "Teknoloji girişimlerinin yurt dışına açılmasına destek olmak.",
+    "kim": [
+     "İleri aşama teknoloji girişimleri"
+    ],
+    "tutar": [
+     "Eğitim, mentorluk, iş geliştirme ve yatırımcı görüşmeleri (para desteği değildir)"
+    ],
+    "ne_zaman": "2026 dönemi başvuruları 5 Temmuz 2026’da kapandı.",
+    "nerede": "Yapı Kredi FRWRD sayfası."
+   },
+   "tur_metin": "Hızlandırma programı (mentorluk, iş birliği, yatırımcı erişimi)",
+   "sayfa": {
+    "kaynak": "Yapı Kredi",
+    "url": "https://www.yapikredi.com.tr/isim-icin/sinirsiz-bankacilik/yapi-kredi-frwrd/frwrd-global",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "teb-girisim-evi",
+   "ad": "TEB Girişim Bankacılığı ve TİM-TEB Girişim Evi",
+   "kurum": "TEB",
+   "url": "https://www.timlegirisim.com",
+   "tur": "diger",
+   "ust_limit": null,
+   "destek_orani": null,
+   "geri_odemeli": false,
+   "oran_metin": null,
+   "amac": [
+    "kurulus",
+    "ihracat",
+    "yesil"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "TİM ve TEB’in Girişim Evleri’nde teknoloji, ihracat ve yeşil dönüşüm odaklı girişimlere eğitim ve hızlandırma programları sunar; 2026’da iki dönem (Şubat ve Ağustos) başvuru alındı.",
+   "firma_yasi_max": 5,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://www.timlegirisim.com",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "TİM ve TEB’in Girişim Evleri’nde teknoloji, ihracat ve yeşil dönüşüm odaklı girişimlere eğitim ve hızlandırma programları sunar; 2026’da iki dönem (Şubat ve Ağustos) başvuru alındı.",
+   "sade": {
+    "amac": "Yurt dışına açılmak veya yeşil dönüşüm çözümü geliştirmek isteyen girişimlere hızlandırma ve melek yatırımcı ağı erişimi sağlamak.",
+    "kim": [
+     "Teknoloji tabanlı, ihracat potansiyeli taşıyan veya yeşil dönüşüm çözümü üreten girişimler"
+    ],
+    "tutar": [
+     "Start Up to Export ve Green Up programları ile ücretsiz danışmanlık, hızlandırma ve girişim kredisi"
+    ],
+    "nerede": "TEB Girişim Bankacılığı web sitesi ve TİM-TEB Girişim Evleri."
+   },
+   "tur_metin": "Hızlandırma programı (mentorluk, iş birliği, yatırımcı erişimi)",
+   "sayfa": {
+    "kaynak": "TEB",
+    "url": "https://www.timlegirisim.com",
+    "kontrol": "2026-12-09"
+   }
+  },
+  {
+   "id": "akbank-girisim",
+   "ad": "Akbank Girişim Bankacılığı Destek Paketi",
+   "kurum": "Akbank",
+   "url": "https://akbank.com/kurumsal/kobi/kobi-ve-teknogirisimcilere-ozel-paketler/teknogirisim-ve-startup-paketi",
+   "tur": "kredi",
+   "ust_limit": null,
+   "destek_orani": null,
+   "geri_odemeli": false,
+   "oran_metin": "İş planına dayalı kredi",
+   "amac": [
+    "kurulus",
+    "finansman",
+    "dijital"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Teknoloji girişimlerine teminat yerine iş planına bakarak kredi verir; kredi kullananların havale/EFT ücretleri bir yıl alınmaz.",
+   "firma_yasi_max": 5,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://akbank.com/kurumsal/kobi/kobi-ve-teknogirisimcilere-ozel-paketler/teknogirisim-ve-startup-paketi",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Teknoloji girişimlerine teminat yerine iş planına bakarak kredi verir; kredi kullananların havale/EFT ücretleri bir yıl alınmaz.",
+   "sade": {
+    "amac": "Teknoloji girişimlerinin finansmana erişmesini kolaylaştırmak.",
+    "kim": [
+     "Akbank Girişim Bankacılığı müşterisi teknoloji girişimleri",
+     "Ortaklarından biri sektörde en az 2 yıl deneyimli olan ve en az bir teknoloji mentorunun tavsiyesini alan girişimler"
+    ],
+    "tutar": [
+     "Kredi tutarı iş planına göre belirlenir",
+     "Kredi kullananlara bir yıl ücretsiz havale/EFT"
+    ],
+    "ne_zaman": "Yıl boyunca.",
+    "nerede": "Akbank Girişim Bankacılığı."
+   },
+   "sayfa": {
+    "kaynak": "Akbank",
+    "url": "https://akbank.com/kurumsal/kobi/kobi-ve-teknogirisimcilere-ozel-paketler/teknogirisim-ve-startup-paketi",
+    "kontrol": "2026-12-09"
+   },
+   "surekli": true
+  },
+  {
+   "id": "kuveytturk-lonca",
+   "ad": "Lonca Girişimcilik Merkezi Programı",
+   "kurum": "Kuveyt Türk",
+   "url": "https://www.loncagirisim.com/",
+   "tur": "diger",
+   "ust_limit": 400000,
+   "destek_orani": null,
+   "geri_odemeli": false,
+   "oran_metin": null,
+   "amac": [
+    "kurulus",
+    "dijital"
+   ],
+   "olcek": [
+    "mikro",
+    "kucuk"
+   ],
+   "sektor": [
+    "tumu"
+   ],
+   "il": [
+    "tumu"
+   ],
+   "son_basvuru": null,
+   "ozet": "Ürünü hazır, satış yapan teknoloji girişimlerine 400 bin TL’ye kadar nakit hibe, mentorluk ve iş birliği sunar; 12. dönem başvuruları 10 Mayıs 2026’da kapandı.",
+   "firma_yasi_max": 5,
+   "ihracat_gerekli": false,
+   "kosullar": [],
+   "belgeler": [],
+   "alanlar": [
+    "firmaUnvani",
+    "vkn",
+    "vergiDairesi",
+    "yetkili",
+    "telefon",
+    "eposta",
+    "adres",
+    "il",
+    "kurulusYili",
+    "sirketTuru",
+    "naceKodu",
+    "calisan",
+    "ciro"
+   ],
+   "basvuru": {
+    "yontem": "online",
+    "form": null,
+    "online": "https://www.loncagirisim.com/",
+    "formlar": [],
+    "adimlar": []
+   },
+   "kredi": null,
+   "kaynak": "kurum-sitesi",
+   "kisa_ozet": "Ürünü hazır, satış yapan teknoloji girişimlerine 400 bin TL’ye kadar nakit hibe, mentorluk ve iş birliği sunar; 12. dönem başvuruları 10 Mayıs 2026’da kapandı.",
+   "sade": {
+    "amac": "Erken aşama teknoloji girişimlerine katılım finansı uyumlu yatırım, mentorluk ve kurum içi saha testi desteği sağlamak.",
+    "kim": [
+     "MVP'sini (ilk çalışan ürününü) geliştirmiş teknoloji ve yazılım girişimleri"
+    ],
+    "tutar": [
+     "Ücretsiz hızlandırma, Kuveyt Türk iştirakleriyle PoC iş birliği ve yatırım fonu erişimi"
+    ],
+    "nerede": "Lonca Girişimcilik Merkezi web sitesi üzerinden başvuru."
+   },
+   "tur_metin": "Hızlandırma programı (mentorluk, iş birliği, yatırımcı erişimi)",
+   "sayfa": {
+    "kaynak": "Kuveyt Türk",
+    "url": "https://www.loncagirisim.com/",
+    "kontrol": "2026-12-09"
    }
   }
  ]

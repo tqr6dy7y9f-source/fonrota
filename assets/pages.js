@@ -65,7 +65,7 @@ const tarihli = x => x.son_basvuru && x.son_basvuru < "2030-01-01";
 const sonTarih = x => tarihli(x) ? x.son_basvuru : "9999";  // sıralama için: yer tutucu (2030) tarihler "sürekli" sayılır
 // Son başvuru tarihi olmayan destekler için tek tip ifade
 const trTarih = t => new Date(t).toLocaleDateString("tr-TR");
-function tarihYok(x) { return x.son_basvuru ? "Son başvuru: " + trTarih(x.son_basvuru) : x.sayfa ? "Başvuru tarihi kurumun duyurusunda" : "Başvuru tarihi belirtilmemiş"; }
+function tarihYok(x) { return x.son_basvuru ? "Son başvuru: " + trTarih(x.son_basvuru) : x.surekli ? "Yıl boyunca başvurulabilir" : x.sayfa ? "Başvuru tarihi kurumun duyurusunda" : "Başvuru tarihi belirtilmemiş"; }
 // Destek türü: düzeltmede özel metin varsa o (ör. "Hibe ve geri ödemeli destek")
 function turMetni(x) { return x.tur_metin || TUR[x.tur] || x.tur; }
 // Özet: programın adını tekrar ediyorsa resmi açıklamadan; yarıda kesilmişse kelime sonunda "…" ile
@@ -279,7 +279,8 @@ function sadeHTML(x, p, parca) {
     ${ilMetin ? `<div class="sade-kutu"><h3>📍 Hangi illerde?</h3><p>${esc(ilMetin)}${p && p.il ? (x.il.includes(p.il) ? ` <span class="sade-ok">✓ ${`<span translate="no">${esc(p.il)}</span>`} kapsamda.</span>` : ` <span class="sade-no">✗ ${`<span translate="no">${esc(p.il)}</span>`} kapsamda değil.</span>`) : ""}</p></div>` : ""}
     ${il ? `<div class="sade-kutu"><h3>📍 Hangi illerde?</h3><p><b>${il.length} ilde</b> geçerli.${p && p.il ? (il.includes(p.il) ? ` <span class="sade-ok">✓ ${`<span translate="no">${esc(p.il)}</span>`} listede.</span>` : ` <span class="sade-no">✗ ${`<span translate="no">${esc(p.il)}</span>`} listede yok.</span>`) : ""}</p><details><summary class="small">İlleri göster</summary><p class="small">${esc(il.join(", "))}</p></details></div>` : ""}
     ${donem.length || yer.length ? `<div class="sade-kutu"><h3>📅 Ne zaman, nereye?</h3><ul>${donem.length ? `<li><b>Başvuru dönemi:</b> ${D.terim(sadeCumle(kisalt(donem[0], 160)))}</li>` : ""}${yer.length ? `<li><b>Başvuru yeri:</b> ${linkli(yer.join(" "))}</li>` : ""}</ul></div>` : ""}
-    <p class="small muted">${el ? "Bu sade anlatım kurumun sayfasındaki metne bakılarak hazırlandı; kurum metni değişirse kendiliğinden kaldırılır." : "Bu sade anlatım resmi metinden otomatik çıkarıldı; bazı ayrıntılar kısaltıldı."} Kesin bilgi için <a href="#" data-gorunum="resmi">${parca ? "Kurumun metni" : "Resmi metin"}</a> sekmesine bakın.</p>
+    <p class="small muted">${el && !x.sayfa?.metin ? `Kaynak: <a href="${esc(x.sayfa?.url || x.url)}" target="_blank" rel="noopener">${esc(x.sayfa?.kaynak || x.kurum)}</a> ve kurumun duyuruları.${x.sayfa?.kontrol ? ` Son kontrol: ${new Date(x.sayfa.kontrol).toLocaleDateString("tr-TR")}.` : ""}`
+      : `${el ? "Bu sade anlatım kurumun sayfasındaki metne bakılarak hazırlandı; kurum metni değişirse kendiliğinden kaldırılır." : "Bu sade anlatım resmi metinden otomatik çıkarıldı; bazı ayrıntılar kısaltıldı."} Kesin bilgi için <a href="#" data-gorunum="resmi">${parca ? "Kurumun metni" : "Resmi metin"}</a> sekmesine bakın.`}</p>
   </div>`;
 }
 
@@ -1130,7 +1131,8 @@ P.destek = async () => {
       ${x.resmi ? basvuruKutusu(x) : ""}
       <div id="ilk-adim"></div>
       <div id="hazir-kutu"></div>
-      ${x.sayfa ? `<section class="sec resmi" id="kurum-bolum"><h2>Kurumun sayfasından</h2>
+      ${x.sayfa && !x.sayfa.metin ? `<section class="sec resmi" id="kurum-bolum"><h2>Program hakkında</h2>${kurumSade(x, p) || `<p class="small muted">Kaynak: <a href="${esc(x.sayfa.url)}" target="_blank" rel="noopener">${esc(x.sayfa.kaynak)}</a></p>`}</section>` : ""}
+      ${x.sayfa?.metin ? `<section class="sec resmi" id="kurum-bolum"><h2>Kurumun sayfasından</h2>
         ${x.sayfa.metin && kurumSade(x, p) ? `<div class="seg gorunum" role="tablist" aria-label="Metin görünümü"><button type="button" role="tab" data-gorunum="sade">Sade anlatım</button><button type="button" role="tab" data-gorunum="resmi">Kurumun metni (değiştirilmemiş)</button></div>
         <div data-panel="sade">${kurumSade(x, p)}</div>` : ""}<div data-panel="resmi">
         <p class="small muted">Bu program Bakanlığın Destekler Platformu’nda yok; bilgiler <a href="${esc(x.sayfa.url)}" target="_blank" rel="noopener">${esc(x.sayfa.kaynak)} sayfasından</a> otomatik alındı ve <strong>değiştirilmeden</strong> gösteriliyor. Başvuru tarihleri ve şartlar için kurumun sayfasını mutlaka kontrol edin. Son kontrol: ${new Date(x.sayfa.kontrol).toLocaleDateString("tr-TR")}.</p>
@@ -1147,7 +1149,7 @@ P.destek = async () => {
       <section class="sec"><h2>${p ? "Uygunluğunuz" : "Başvuru koşulları"}</h2>
         <ul class="fit">${c.r.map(r => `<li class="${r.ok ? "y" : r.kontrol ? "q" : "n"}">${esc(r.t)}</li>`).join("")}${x.resmi || x.sayfa ? "" : (x.kosullar || []).map(k => `<li class="q">${esc(k)}</li>`).join("")}</ul>
         ${x.resmi || x.sayfa ? `<p class="small muted">Ölçek ve tür bilgisi metinden otomatik okundu. Kesin şartlar için yukarıdaki metni ve kurumun sayfasını esas alın.</p>` : ""}
-        ${!p ? `<p class="small muted">Uygunluğunuzu görmek için <a ${link("bul")}>uygunluk testini</a> yap.</p>` : ""}</section>
+        ${!p ? `<p class="small muted">Uygunluğunuzu görmek için <a ${link("bul")}>uygunluk testini</a> yapın.</p>` : ""}</section>
       ${istenenlerHTML(x)}
       ${(x.basvuru.adimlar || []).length ? `<section class="sec"><h2>Başvuru adımları</h2><ol class="how">${x.basvuru.adimlar.map(a => `<li>${esc(a)}</li>`).join("")}</ol></section>` : ""}
       ${x.destek_orani && x.tur !== "vergi" ? `<section class="sec calc" id="oz"><h2>Öz kaynak hesaplayıcı</h2>
