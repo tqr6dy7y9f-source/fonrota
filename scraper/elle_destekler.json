@@ -549,8 +549,8 @@
     "tumu"
    ],
    "son_basvuru": "2026-12-31",
-   "ozet": "Kadın girişimcilere avantajlı faizli kredi, indirimli teminat mektubu, POS ve havale/EFT avantajları sunan paket; 31 Aralık 2026’ya kadar geçerli.",
-   "kisa_ozet": "Kadın girişimcilere avantajlı faizli kredi, indirimli teminat mektubu, POS ve havale/EFT avantajları sunan paket; 31 Aralık 2026’ya kadar geçerli.",
+   "ozet": "Kadın girişimcilere avantajlı faizli kredi, indirimli teminat mektubu ve POS ücreti, ücretsiz çek karnesi ve 1 yıl 100 havale + 50 EFT ücretsiz sunar; 31 Aralık 2026’ya kadar geçerli.",
+   "kisa_ozet": "Kadın girişimcilere avantajlı faizli kredi, indirimli teminat mektubu ve POS ücreti, ücretsiz çek karnesi ve 1 yıl 100 havale + 50 EFT ücretsiz sunar; 31 Aralık 2026’ya kadar geçerli.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
    "kosullar": [],
@@ -558,8 +558,7 @@
    "sayfa": {
     "kaynak": "İş Bankası",
     "url": "https://www.isbank.com.tr/kampanyalar/girisimci-kadinlara-kredi-kampanyasi",
-    "kontrol": "2026-12-07",
-    "metin": ""
+    "kontrol": "2026-12-09"
    },
    "alanlar": [
     "firmaUnvani",
@@ -577,25 +576,32 @@
     "ciro"
    ],
    "basvuru": {
-    "yontem": "bilgi",
+    "yontem": "online",
     "form": null,
-    "online": "https://www.isbank.com.tr/kampanyalar/girisimci-kadinlara-kredi-kampanyasi",
-    "adimlar": []
+    "online": "https://anindaislem.isbank.com.tr/Home?id=CompanyCreditCardApply",
+    "adimlar": [],
+    "link": {
+     "ad": "Girişimci Kadın Kredi Başvurusu",
+     "url": "https://anindaislem.isbank.com.tr/Home?id=CompanyCreditCardApply"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
    "kadin_girisimci": true,
    "sade": {
-    "amac": "Kadın girişimcilere avantajlı faizli kredi, indirimli teminat mektubu, POS ve havale/EFT avantajları sunan paket; 31 Aralık 2026’ya kadar geçerli.",
+    "amac": "İşini büyütmek isteyen kadın girişimcilere kredi ve bankacılık avantajları sunmak.",
     "kim": [
      "Ticari faaliyeti olan gerçek kişi kadın tacirler",
-     "Hisselerinin %51’i kadın ortaklara ait şirketler"
+     "Hisselerinin %51’i kadın ortaklara ait şirketler",
+     "Üst düzey yöneticilerinden en az biri kadın olan ve en az %20 hissesi kadın ortağa ait şirketler"
     ],
     "tutar": [
-     "Hibe değil, kredi ve bankacılık avantajları.",
-     "Kredi kullananlara bir yıl boyunca İşCep ve İnternet Şubesi’nden 100 havale ve 50 EFT ücretsiz"
+     "Avantajlı faizli Girişimci Kadın Kredisi; isteğe bağlı İlk Taksit Peşin Ödemeli kredi ya da İhbarlı Borçlu Cari Hesap (BCH)",
+     "Avantajlı komisyonlu teminat mektubu, POS kullanım ücretlerinde indirim, ücretsiz çek karnesi",
+     "Kredi kullananlara 1 yıl boyunca İşCep ve İnternet Şubesi’nden 100 havale ve 50 EFT ücretsiz"
     ],
-    "nerede": "İş Bankası şubeleri."
+    "ne_zaman": "31 Aralık 2026’ya kadar.",
+    "nerede": "İş Bankası şubeleri ya da online kredi başvurusu."
    }
   },
   {
@@ -673,9 +679,9 @@
   },
   {
    "id": "garanti-kadin-girisimci-paketi",
-   "ad": "Kadın Girişimci Kredi Destek Paketi",
+   "ad": "Kadın Girişimci Destek Programı (KGF Kefaletli Kredi Paketi)",
    "kurum": "Garanti BBVA",
-   "url": "https://www.garantibbva.com.tr/tr/kobi/kobilere_ozel/kadin-girisimci-bankaciligi/kadin-girisimci-kredi-destek-paketi.page",
+   "url": "https://www.garantibbva.com.tr/kurumsal-iletisim/kadin-girisimcilerin-finansmana-erisimi-icin-yeni-destek",
    "tur": "kredi",
    "ust_limit": 10000000,
    "destek_orani": null,
@@ -695,17 +701,16 @@
     "tumu"
    ],
    "son_basvuru": null,
-   "ozet": "Kadın girişimcilere Kredi Garanti Fonu’nun %80 kefaletiyle 10 milyon TL’ye kadar kredi verir; paketin toplam kefalet limiti 2 milyar TL.",
-   "kisa_ozet": "Kadın girişimcilere Kredi Garanti Fonu’nun %80 kefaletiyle 10 milyon TL’ye kadar kredi verir; paketin toplam kefalet limiti 2 milyar TL.",
+   "ozet": "Kadın girişimcilere KGF’nin %80 kefaletiyle 10 milyon TL’ye kadar kredi verir; ayrıca ücretsiz Kadın Girişimci Akademisi ve Türkiye’nin Kadın Girişimcisi Yarışması var.",
+   "kisa_ozet": "Kadın girişimcilere KGF’nin %80 kefaletiyle 10 milyon TL’ye kadar kredi verir; ayrıca ücretsiz Kadın Girişimci Akademisi ve Türkiye’nin Kadın Girişimcisi Yarışması var.",
    "firma_yasi_max": null,
    "ihracat_gerekli": false,
    "kosullar": [],
    "belgeler": [],
    "sayfa": {
     "kaynak": "Garanti BBVA",
-    "url": "https://www.garantibbva.com.tr/tr/kobi/kobilere_ozel/kadin-girisimci-bankaciligi/kadin-girisimci-kredi-destek-paketi.page",
-    "kontrol": "2026-12-07",
-    "metin": ""
+    "url": "https://www.garantibbva.com.tr/kurumsal-iletisim/kadin-girisimcilerin-finansmana-erisimi-icin-yeni-destek",
+    "kontrol": "2026-12-09"
    },
    "alanlar": [
     "firmaUnvani",
@@ -725,22 +730,25 @@
    "basvuru": {
     "yontem": "bilgi",
     "form": null,
-    "online": "https://www.garantibbva.com.tr/tr/kobi/kobilere_ozel/kadin-girisimci-bankaciligi/kadin-girisimci-kredi-destek-paketi.page",
+    "online": "https://www.garantibbva.com.tr/kurumsal-iletisim/kadin-girisimcilerin-finansmana-erisimi-icin-yeni-destek",
     "adimlar": []
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
    "kadin_girisimci": true,
    "sade": {
-    "amac": "Kadın girişimcilere Kredi Garanti Fonu’nun %80 kefaletiyle 10 milyon TL’ye kadar kredi verir; paketin toplam kefalet limiti 2 milyar TL.",
+    "amac": "Teminata erişimde zorlanan kadın girişimcilerin krediye ulaşmasını kolaylaştırmak.",
     "kim": [
      "Kadınların payı %50 ve üzeri olan şirketler ile kadınlara ait şahıs firmaları",
-     "Kadın ortağın ticaret sicilinde şirketi temsil (imza) yetkisi olmalı"
+     "Başvuru tarihinde ticaret sicil gazetesinde kadın ortağın şirketi temsil (imza) yetkisi olmalı"
     ],
     "tutar": [
-     "Hibe değil, kredi.",
-     "En fazla 10.000.000 TL; kredinin %80’ine KGF kefil olur"
+     "En fazla 10.000.000 TL kredi; kredinin %80’ine Kredi Garanti Fonu kefil olur",
+     "Paketin toplam kefalet limiti 2 milyar TL (12 Haziran 2026’da duyuruldu)",
+     "Kredi dışı: Boğaziçi Üniversitesi BÜYEM ile ücretsiz Türkiye Kadın Girişimci Akademisi (sertifikalı)",
+     "Kredi dışı: KAGİDER ve Ekonomist ile Türkiye’nin Kadın Girişimcisi Yarışması (20. dönem başvuruları garantibbvakadingirisimci.com’da)"
     ],
+    "ne_zaman": "Yıl boyunca; 2 milyar TL kefalet limiti dolana kadar.",
     "nerede": "Garanti BBVA şubeleri."
    },
    "surekli": true
@@ -2449,9 +2457,9 @@
   },
   {
    "id": "akbank-girisim",
-   "ad": "Akbank Girişim Bankacılığı Destek Paketi",
+   "ad": "Akbank Girişim Bankacılığı (Teknogirişim Paketi)",
    "kurum": "Akbank",
-   "url": "https://akbank.com/kurumsal/kobi/kobi-ve-teknogirisimcilere-ozel-paketler/teknogirisim-ve-startup-paketi",
+   "url": "https://www.akbank.com/kurumsal/kobi/kobi-paketleri/girisim-bankaciligi",
    "tur": "kredi",
    "ust_limit": null,
    "destek_orani": null,
@@ -2473,7 +2481,7 @@
     "tumu"
    ],
    "son_basvuru": null,
-   "ozet": "Teknoloji girişimlerine teminat yerine iş planına bakarak kredi verir; kredi kullananların havale/EFT ücretleri bir yıl alınmaz.",
+   "ozet": "Teknogirişim ve start-up’lara iş planına bakarak kredi, TÜBİTAK/KOSGEB teminat mektuplarında %0,5 komisyon, teknopark kirasına 21.000 TL’ye varan chip-para ve Ak Portföy fonundan yatırım imkânı sunar.",
    "firma_yasi_max": 5,
    "ihracat_gerekli": false,
    "kosullar": [],
@@ -2496,29 +2504,38 @@
    "basvuru": {
     "yontem": "online",
     "form": null,
-    "online": "https://akbank.com/kurumsal/kobi/kobi-ve-teknogirisimcilere-ozel-paketler/teknogirisim-ve-startup-paketi",
+    "online": "https://www.akbank.com/basvuru/kobi-isbirlikleri/?cid=girisimbank",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "link": {
+     "ad": "Akbank online başvuru",
+     "url": "https://www.akbank.com/basvuru/kobi-isbirlikleri/?cid=girisimbank"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
-   "kisa_ozet": "Teknoloji girişimlerine teminat yerine iş planına bakarak kredi verir; kredi kullananların havale/EFT ücretleri bir yıl alınmaz.",
+   "kisa_ozet": "Teknogirişim ve start-up’lara iş planına bakarak kredi, TÜBİTAK/KOSGEB teminat mektuplarında %0,5 komisyon, teknopark kirasına 21.000 TL’ye varan chip-para ve Ak Portföy fonundan yatırım imkânı sunar.",
    "sade": {
-    "amac": "Teknoloji girişimlerinin finansmana erişmesini kolaylaştırmak.",
+    "amac": "Teknogirişim ve start-up’ların finansman, bankacılık ve yatırım ihtiyaçlarını karşılamak.",
     "kim": [
-     "Akbank Girişim Bankacılığı müşterisi teknoloji girişimleri",
-     "Ortaklarından biri sektörde en az 2 yıl deneyimli olan ve en az bir teknoloji mentorunun tavsiyesini alan girişimler"
+     "Akbank Girişim Bankacılığı müşterisi olan teknogirişim ve start-up’lar (şubeler: İstanbul Maslak, Batı Ataşehir, Kurtköy; Ankara Ümitköy; İzmir Konak)",
+     "Ak Portföy fonu için: en az 500 bin dolar yatırım arayan, aylık tekrarlayan geliri en az 30 bin dolar olan, ortağı sektörde en az 2 yıl deneyimli, en az 1 teknoloji mentorunun tavsiye ettiği, en az 3 müşteriye fatura kesmiş ve 3 yıl içinde ihracat hedefleyen girişimler"
     ],
     "tutar": [
-     "Kredi tutarı iş planına göre belirlenir",
-     "Kredi kullananlara bir yıl ücretsiz havale/EFT"
+     "Teknogirişim kredisi: iş planına dayalı değerlendirme; kredi kullananlara 1 yıl tüm kanallarda 200’er EFT ve havale ücretsiz",
+     "TÜBİTAK, KOSGEB ve benzeri kurumlara verilecek teminat mektuplarında %0,5 komisyon",
+     "Teknopark/teknokent kirasına 3 ay boyunca ayda 3.000–7.000 TL, toplam 21.000 TL’ye varan chip-para",
+     "5–250 çalışanlı girişimlere maaş anlaşmasında çalışan başına 2 yılda 19.000 TL’ye, 3 yılda 33.000 TL’ye varan ödeme",
+     "Seçili 4 ürün alana 10.000 TL, teminat mektubu dahil 5 ürün alana 12.000 TL chip-para; yeni ticari kredi kartına 15.000 TL’ye varan chip-para",
+     "Ak Portföy Girişim Sermayesi Fonu’ndan yatırım (2026 boyunca talepler değerlendiriliyor)",
+     "Arya Yatırım Platformu ile programlar: Girişimci Atölyeleri (yılda en az 2), 5 haftalık Girişimci Akademisi (yılda 1, 20–25 girişim), Yatırım Check-Up ve Yatırıma Hazırlık (30’ar girişim)"
     ],
     "ne_zaman": "Yıl boyunca.",
-    "nerede": "Akbank Girişim Bankacılığı."
+    "nerede": "Akbank Girişim Bankacılığı şubeleri ya da online başvuru formu."
    },
    "sayfa": {
     "kaynak": "Akbank",
-    "url": "https://akbank.com/kurumsal/kobi/kobi-ve-teknogirisimcilere-ozel-paketler/teknogirisim-ve-startup-paketi",
+    "url": "https://www.akbank.com/kurumsal/kobi/kobi-paketleri/girisim-bankaciligi",
     "kontrol": "2026-12-09"
    },
    "surekli": true

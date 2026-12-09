@@ -840,7 +840,7 @@ async function karsBar() {
     const d = await D.data(); const p = await Store.profile(); const L = k.map(id => d.destekler.find(z => z.id === id)).filter(Boolean);
     const bolum = (x, ad) => x.resmi && (x.resmi.bolumler.find(b => b.baslik.startsWith(ad)) || {}).metin;
     const satir = [["Kurum", x => esc(x.kurum)], ["Tür", x => esc(turMetni(x))], ["Destek oranı", x => esc(x.oran_metin || (x.destek_orani ? "%" + x.destek_orani : "Resmi metne bak")) + (x.geri_odemeli ? " (geri ödemeli)" : "")],
-      ["Son başvuru", x => x.son_basvuru ? trTarih(x.son_basvuru) : x.resmi ? "Sürekli açık" : "Kurumun sayfasına bak"],
+      ["Son başvuru", x => x.son_basvuru ? trTarih(x.son_basvuru) : x.resmi || x.surekli ? "Sürekli açık" : "Kurumun duyurusunda"],
       ["Kimler başvurabilir", x => esc(D.kitleMetni(x) || "Genel (şirketler / tüm işletmeler)")],
       ["Ön koşullar", x => D.onKosullar(x).map(id => esc(D.ON_KOSUL[id].ad)).join("<br>") || "—"],
       ["Uygunluğunuz", x => p ? (D.LEVEL_TAG[D.check(x, p).level] || "—") + (sartDurum(x) === "tam" ? "<br><small>Uyduğunuzu belirttiniz</small>" : sartDurum(x) === "hayir" ? "<br><small>Uymadığınızı belirttiniz</small>" : "") : "Uygunluk testini yap"],
@@ -1170,6 +1170,7 @@ P.destek = async () => {
       <div class="actions" style="flex-direction:column;margin:16px 0 8px">
         <a class="btn seal" ${link("basvuru", "id=" + x.id)}>Başvuruya hazırla</a>
         <button class="btn ghost" type="button" id="sec">${secim.includes(x.id) ? "Rapordan çıkar" : "Özet rapora ekle"}</button>
+        ${x.basvuru?.link ? `<a class="btn ghost" href="${esc(x.basvuru.link.url)}" target="_blank" rel="noopener">${esc(x.basvuru.link.ad)} ↗</a>` : ""}
         <a class="btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener">Kurumun sayfası ↗</a>
       </div><div id="eylem-kutu">${eylemHTML(x)}</div></aside></div>`;
   { const hk = $("#hazir-kutu"); const ciz = pr => { hk.innerHTML = hazirlikHTML(x, pr); hazirlikBagla(hk, x, ciz); $("#ilk-adim").innerHTML = ilkAdimHTML(x, pr); }; ciz(p); }
