@@ -16699,7 +16699,7 @@
    "ust_limit": 1000000,
    "destek_orani": null,
    "geri_odemeli": false,
-   "oran_metin": "36 ay vade, en fazla 12 ay anapara ödemesiz",
+   "oran_metin": "36 aya kadar vade, 12 ay anapara ödemesiz",
    "amac": [
     "kurulus",
     "finansman"
@@ -16715,7 +16715,7 @@
     "tumu"
    ],
    "son_basvuru": null,
-   "ozet": "Yeni iş kuran girişimcilere 1.000.000 TL’ye kadar, 36 ay vadeli ve 12 aya kadar anapara ödemesiz kredi verir. Kadınlara özel Halkbank kredileri listede ayrıca yer alıyor.",
+   "ozet": "Yeni iş kuran ya da işini büyütmek isteyen 45 yaşa kadar girişimcilere 1.000.000 TL’ye kadar, 12 ayı anapara ödemesiz 36 ay vadeli taksitli kredi verir.",
    "firma_yasi_max": 3,
    "ihracat_gerekli": false,
    "kosullar": [],
@@ -16744,14 +16744,16 @@
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
-   "kisa_ozet": "Yeni iş kuran girişimcilere 1.000.000 TL’ye kadar, 36 ay vadeli ve 12 aya kadar anapara ödemesiz kredi verir. Kadınlara özel Halkbank kredileri listede ayrıca yer alıyor.",
+   "kisa_ozet": "Yeni iş kuran ya da işini büyütmek isteyen 45 yaşa kadar girişimcilere 1.000.000 TL’ye kadar, 12 ayı anapara ödemesiz 36 ay vadeli taksitli kredi verir.",
    "sade": {
-    "amac": "Yeni kurulan işletmelerin finansman ihtiyacını karşılamak.",
+    "amac": "Yeni iş kuran ya da mevcut işini büyütmek isteyen girişimcileri finanse etmek.",
     "kim": [
-     "Yeni iş kuran girişimciler"
+     "Yeni iş kuran ya da mevcut işini büyütmek isteyen, işini yürütecek bilgi ve deneyime sahip girişimciler",
+     "En fazla 45 yaş; 1. derece şehit/gazi yakını ya da engelli girişimcilerde 55 yaş"
     ],
     "tutar": [
-     "Toplam 36 ay vade, bunun en fazla 12 ayı anapara ödemesiz"
+     "Taksitli işletme kredisi",
+     "En fazla 12 ayı anapara ödemesiz olmak üzere toplam 36 aya kadar vade"
     ],
     "ne_zaman": "Yıl boyunca.",
     "nerede": "Halkbank şubeleri."
