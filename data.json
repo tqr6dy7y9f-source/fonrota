@@ -16461,6 +16461,557 @@
     ],
     "nerede": "İl/ilçe tarım ve orman müdürlüğü."
    }
-  }
+  },
+  {
+  "id": "tubitak-1812-bigg",
+  "kurum": "TÜBİTAK",
+  "baslik": "1812 - Yatırım Tabanlı Girişimcilik Destek Programı (BİGG)",
+  "tur": "hibe",
+  "geri_odemeli": false,
+  "ust_limit": 900000,
+  "destek_orani": 100,
+  "olcek": ["mikro"],
+  "sektor": ["bilisim", "teknoloji", "imalat"],
+  "kisa_ozet": "Teknoloji ve yenilik odaklı iş fikri olan girişimcilere şirketleşme ve tohum öncesi yatırım desteği sağlar.",
+  "sade": {
+    "amac": "Teknoloji tabanlı iş fikirlerinin ticarileşmesi için eğitim, mentorluk ve tohum öncesi yatırım desteği sağlamak.",
+    "kim": [
+      "Örgün öğrenim veren üniversitelerin ön lisans, lisans, yüksek lisans veya doktora öğrencileri ile mezunları"
+    ],
+    "tutar": [
+      "TÜBİTAK BİGG Fonu aracılığıyla 900.000 TL'ye kadar yatırım desteği"
+    ],
+    "nerede": "TÜBİTAK BİGG uygulayıcı kuruluşları üzerinden çevrimiçi başvuru."
+  },
+  "resmi": {
+    "ozet": "TÜBİTAK 1812 BİGG Yatırım Programı kapsamında teknoloji tabanlı iş fikirlerinin ticarileşmesi için eğitim, mentorluk ve fon yatırımı sağlanır.",
+    "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1812-yatirim-tabanli-girisimcilik-destek-programi-bigg-yatirim",
+    "link": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1812-yatirim-tabanli-girisimcilik-destek-programi-bigg-yatirim"
+  },
+  "alanlar": ["girisimci_adi", "egitim_durumu", "is_fikri_ozeti", "sektor", "talep_tutari"],
+  "ornek": false
+},
+{
+  "id": "tubitak-1507-kobi",
+  "kurum": "TÜBİTAK",
+  "baslik": "1507 - KOBİ Ar-Ge Başlangıç Destek Programı",
+  "tur": "hibe",
+  "geri_odemeli": false,
+  "ust_limit": 3500000,
+  "destek_orani": 75,
+  "olcek": ["mikro", "kucuk", "orta"],
+  "sektor": ["imalat", "bilisim", "teknoloji"],
+  "kisa_ozet": "İlk kez Ar-Ge ve yenilik projesi yürütecek KOBİ'lerin proje giderlerini %75 oranında hibe ile destekler.",
+  "sade": {
+    "amac": "KOBİ'lerin yeni ürün geliştirme veya mevcut üretim süreçlerini iyileştirme amaçlı ilk Ar-Ge projelerini desteklemek.",
+    "kim": [
+      "Daha önce TÜBİTAK TEYDEB projesi yürütmemiş veya başlangıç aşamasındaki KOBİ'ler"
+    ],
+    "tutar": [
+      "Proje başına 3.500.000 TL bütçe üst limiti ile %75 geri ödemesiz hibe"
+    ],
+    "nerede": "TÜBİTAK PRODİS sistemi üzerinden çevrimiçi başvuru."
+  },
+  "resmi": {
+    "ozet": "1507 KOBİ Ar-Ge Başlangıç Destek Programı; personel, alet-teçhizat, yazılım, malzeme ve danışmanlık giderlerini hibe olarak karşılar.",
+    "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi",
+    "link": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi"
+  },
+  "alanlar": ["firma_adi", "vergi_no", "olcek", "sektor", "proje_konusu", "talep_tutari"],
+  "ornek": false
+},
+{
+  "id": "tkdk-ipard-3",
+  "kurum": "TKDK",
+  "baslik": "IPARD III Kırsal Kalkınma Destek Programı",
+  "tur": "hibe",
+  "geri_odemeli": false,
+  "ust_limit": null,
+  "destek_orani": 75,
+  "olcek": ["mikro", "kucuk", "orta"],
+  "sektor": ["tarim", "gida", "turizm", "enerji"],
+  "kisa_ozet": "Tarım, gıda işleme, kırsal turizm ve yenilenebilir enerji yatırımlarına %50 ile %75 arasında hibe verir.",
+  "sade": {
+    "amac": "Kırsal alanlarda tarımsal işletmelerin modernizasyonu, gıda işleme, kırsal turizm ve yenilenebilir enerji yatırımlarını desteklemek.",
+    "kim": [
+      "81 ilde tarım, hayvancılık, gıda işleme, zanaatkarlık, kırsal turizm ve yenilenebilir enerji alanında yatırım yapacak işletmeler"
+    ],
+    "tutar": [
+      "Makine-ekipman ve yapım işleri için %50 ile %75 arasında geri ödemesiz hibe"
+    ],
+    "nerede": "TKDK İl Koordinatörlükleri ve çevrimiçi başvuru sistemi."
+  },
+  "resmi": {
+    "ozet": "Tarım ve Kırsal Kalkınmayı Destekleme Kurumu (TKDK) IPARD III Programı kapsamındaki çağrılarla kırsal ekonomik faaliyetleri destekler.",
+    "url": "https://www.tkdk.gov.tr/ipard/ipardprogrami",
+    "link": "https://www.tkdk.gov.tr/ipard/ipardprogrami"
+  },
+  "alanlar": ["firma_adi", "il", "olcek", "sektor", "yatirim_tutari"],
+  "ornek": false
+},
+{
+  "id": "sanayi-yatirim-tesvik",
+  "kurum": "Sanayi ve Teknoloji Bakanlığı",
+  "baslik": "Yatırım Teşvik Sistemi (E-TUYS)",
+  "tur": "vergi_istisnasi",
+  "geri_odemeli": false,
+  "ust_limit": null,
+  "destek_orani": null,
+  "olcek": ["mikro", "kucuk", "orta", "buyuk"],
+  "sektor": ["tumu"],
+  "kisa_ozet": "Yatırım yapacak işletmelere KDV istisnası, gümrük vergisi muafiyeti, vergi indirimi ve SGK prim desteği sunar.",
+  "sade": {
+    "amac": "Üretim, turizm, enerji ve Ar-Ge yatırımlarının vergi ve sigorta maliyetlerini düşürerek yatırımları teşvik etmek.",
+    "kim": [
+      "Bölgesel veya genel teşvik şartlarını sağlayan asgari yatırım tutarı üzerindeki tüm işletmeler"
+    ],
+    "tutar": [
+      "KDV istisnası, gümrük vergisi muafiyeti, kurumlar vergisi indirimi ve SGK işveren hissesi desteği"
+    ],
+    "nerede": "Sanayi ve Teknoloji Bakanlığı E-TUYS portalı."
+  },
+  "resmi": {
+    "ozet": "Yatırım Teşvik Belgesi ile bölge ve sektöre göre değişen oranlarda vergi indirimi, faiz/kâr payı desteği ve sigorta primi teşviki uygulanır.",
+    "url": "https://yatirimadestek.gov.tr/",
+    "link": "https://yatirimadestek.gov.tr/"
+  },
+  "alanlar": ["firma_adi", "vergi_no", "yatirim_ili", "sektor", "yatirim_tutari"],
+  "ornek": false
+},
+{
+  "id": "kgf-kredi-kefalet",
+  "kurum": "Kredi Garanti Fonu (KGF)",
+  "baslik": "Hazine Destekli KOBİ ve Girişimci Kredi Kefaleti",
+  "tur": "kefalet",
+  "geri_odemeli": true,
+  "ust_limit": null,
+  "destek_orani": 80,
+  "olcek": ["mikro", "kucuk", "orta"],
+  "sektor": ["tumu"],
+  "kisa_ozet": "Teminat yetersizliği nedeniyle banka kredisi alamayan KOBİ ve girişimcilere Hazine destekli kefalet sağlar.",
+  "sade": {
+    "amac": "Yeterli teminatı bulunmayan KOBİ ve girişimcilerin banka kredilerine erişimini kolaylaştırmak.",
+    "kim": [
+      "Banka kredisi için yeterli ipotek veya teminatı bulunmayan KOBİ'ler, kadın ve genç girişimciler"
+    ],
+    "tutar": [
+      "Anlaşmalı bankalardan kullanılacak kredilerde %80'e varan Hazine destekli kefalet"
+    ],
+    "nerede": "KGF ile anlaşmalı banka şubeleri."
+  },
+  "resmi": {
+    "ozet": "KGF, Hazine ve Maliye Bakanlığı desteğiyle KOBİ'lerin finansmana erişimini kolaylaştırmak amacıyla kredi kefaleti sunar.",
+    "url": "https://www.kgf.com.tr/",
+    "link": "https://www.kgf.com.tr/"
+  },
+  "alanlar": ["firma_adi", "vergi_no", "olcek", "sektor", "talep_tutari"],
+  "ornek": false
+},
+{
+  "id": "oka-bolgesel-destek",
+  "kurum": "Orta Karadeniz Kalkınma Ajansı (OKA)",
+  "baslik": "Bölgesel Kalkınma, İkiz Dönüşüm ve Teknik Destek Programları",
+  "tur": "hibe",
+  "geri_odemeli": false,
+  "ust_limit": null,
+  "destek_orani": 75,
+  "olcek": ["mikro", "kucuk", "orta"],
+  "sektor": ["imalat", "turizm", "teknoloji"],
+  "kisa_ozet": "Samsun, Amasya, Çorum ve Tokat illerindeki işletmelere yeşil/dijital dönüşüm ve danışmanlık hibeleri sunar.",
+  "sade": {
+    "amac": "TR83 bölgesindeki işletmelerin verimlilik, dijitalleşme, yeşil dönüşüm ve danışmanlık projelerini desteklemek.",
+    "kim": [
+      "Samsun, Amasya, Çorum ve Tokat illerinde faaliyet gösteren KOBİ'ler ve girişimciler"
+    ],
+    "tutar": [
+      "Açılan çağrı dönemlerine göre değişen tutarlarda %75'e varan geri ödemesiz hibe"
+    ],
+    "nerede": "Kalkınma Ajansları Yönetim Sistemi (KAYS) üzerinden başvuru."
+  },
+  "resmi": {
+    "ozet": "OKA; mali destek, fizibilite desteği ve teknik destek programlarıyla bölge işletmelerinin rekabet gücünü artırmayı hedefler.",
+    "url": "https://oka.gov.tr/destekler",
+    "link": "https://oka.gov.tr/destekler"
+  },
+  "alanlar": ["firma_adi", "il", "olcek", "sektor", "proje_konusu"],
+  "ornek": false
+},
+{
+  "id": "tkyb-yesil-yatirim",
+  "kurum": "Türkiye Kalkınma ve Yatırım Bankası (TKYB)",
+  "baslik": "Yeşil Dönüşüm, Enerji Verimliliği ve Yatırım Finansmanı",
+  "tur": "kredi",
+  "geri_odemeli": true,
+  "ust_limit": null,
+  "destek_orani": null,
+  "olcek": ["orta", "buyuk"],
+  "sektor": ["imalat", "enerji", "teknoloji"],
+  "kisa_ozet": "Büyüme aşamasındaki sanayi işletmelerine uzun vadeli yeşil dönüşüm ve yatırım kredileri sağlar.",
+  "sade": {
+    "amac": "Güneş enerjisi, enerji verimliliği ve kapasite artışı yatırımlarına uzun vadeli finansman sağlamak.",
+    "kim": [
+      "Orta ve büyük ölçekli sanayi işletmeleri ile ölçeklenme aşamasındaki teknoloji şirketleri"
+    ],
+    "tutar": [
+      "Uluslararası fon kaynaklı uzun vadeli ve ödemesiz dönemli yatırım kredisi"
+    ],
+    "nerede": "Türkiye Kalkınma ve Yatırım Bankası doğrudan başvuru."
+  },
+  "resmi": {
+    "ozet": "TKYB; Dünya Bankası, EBRD ve benzeri uluslararası kuruluşlardan sağlanan fonlarla sürdürülebilir sanayi yatırımlarını finanse eder.",
+    "url": "https://kalkinma.com.tr/",
+    "link": "https://kalkinma.com.tr/"
+  },
+  "alanlar": ["firma_adi", "vergi_no", "olcek", "sektor", "yatirim_tutari"],
+  "ornek": false
+},
+{
+  "id": "btm-kulucka",
+  "kurum": "Bilgiyi Ticarileştirme Merkezi (BTM)",
+  "baslik": "Girişimcilik, Ön Kuluçka ve Kuluçka Programları",
+  "tur": "hizlandirma_yatirim",
+  "geri_odemeli": false,
+  "ust_limit": null,
+  "destek_orani": 100,
+  "olcek": ["mikro"],
+  "sektor": ["bilisim", "teknoloji", "tumu"],
+  "kisa_ozet": "İş fikri veya erken aşama girişimi olanlara ücretsiz ofis, mentorluk ve yatırımcı eşleştirme desteği verir.",
+  "sade": {
+    "amac": "Girişimcilerin iş fikirlerini ticarileştirmeleri için çalışma alanı, eğitim, mentorluk ve yatırımcı erişimi sağlamak.",
+    "kim": [
+      "Yenilikçi iş fikri olan girişimci adayları ve şirketini yeni kurmuş erken aşama startuplar"
+    ],
+    "tutar": [
+      "Ücretsiz 7/24 ofis, mentorluk, eğitim ve yatırımcı buluşmaları (hisse almadan)"
+    ],
+    "nerede": "BTM resmi web sitesi üzerinden çevrimiçi başvuru."
+  },
+  "resmi": {
+    "ozet": "İTO iştiraki BTM, girişimcilerin iş fikirlerini ticarileştirmeleri için ön kuluçka, kuluçka ve hızlandırma hizmetlerini ücretsiz sunar.",
+    "url": "https://btm.istanbul/programlar/",
+    "link": "https://btm.istanbul/programlar/"
+  },
+  "alanlar": ["girisimci_adi", "proje_adi", "sektor", "asama"],
+  "ornek": false
+},
+{
+  "id": "halkbank-girisimci",
+  "kurum": "Halkbank",
+  "baslik": "Halk Girişimci ve Kadın Girişimci Kredisi",
+  "tur": "kredi",
+  "geri_odemeli": true,
+  "ust_limit": 1000000,
+  "destek_orani": null,
+  "olcek": ["mikro", "kucuk"],
+  "sektor": ["tumu"],
+  "kisa_ozet": "Genç ve kadın girişimcilere 1.000.000 TL'ye kadar 12 ay anapara ödemesiz işletme kredisi sunar.",
+  "sade": {
+    "amac": "İşini yeni kuran veya büyüten genç ve kadın girişimcilerin işletme sermayesi ve ekipman ihtiyaçlarını finanse etmek.",
+    "kim": [
+      "45 yaş altı girişimciler, usta/teknik girişimciler ve işletme sahibi kadın girişimciler"
+    ],
+    "tutar": [
+      "1.000.000 TL'ye kadar, 12 ay anapara ödemesiz toplam 36 ay vadeli kredi"
+    ],
+    "nerede": "Halkbank şubeleri ve Halkbank KOBİ internet sitesi."
+  },
+  "resmi": {
+    "ozet": "Halkbank Girişimci Kredileri kapsamında işletme sermayesi ve makine-ekipman ihtiyaçları için uygun vadeli kredi paketleri sunulur.",
+    "url": "https://www.halkbankkobi.com.tr/tr/Girisimci/girisimci-bankacilik/girisimci-kredileri/halk-girisimci-kredisi.html",
+    "link": "https://www.halkbankkobi.com.tr/tr/Girisimci/girisimci-bankacilik/girisimci-kredileri/halk-girisimci-kredisi.html"
+  },
+  "alanlar": ["firma_adi", "vergi_no", "girisimci_profili", "talep_tutari"],
+  "ornek": false
+},
+{
+  "id": "ziraat-girisimci",
+  "kurum": "Ziraat Bankası",
+  "baslik": "Genç ve Kadın Girişimci Destek Paketleri",
+  "tur": "kredi",
+  "geri_odemeli": true,
+  "ust_limit": null,
+  "destek_orani": null,
+  "olcek": ["mikro", "kucuk"],
+  "sektor": ["tumu"],
+  "kisa_ozet": "Yeni işletme kuran genç ve kadın girişimcilere işletme/yatırım kredisi ve masrafsız bankacılık paketi verir.",
+  "sade": {
+    "amac": "Kuruluş aşamasındaki genç ve kadın girişimcilerin nakit, ekipman ve bankacılık işlem maliyetlerini azaltmak.",
+    "kim": [
+      "18-29 yaş arası genç girişimciler ile işletmesinde hakim ortak olan kadın girişimciler"
+    ],
+    "tutar": [
+      "Girişimci işletme/yatırım kredisi ve ilk yıl havale/EFT ile çek karnesi masraf muafiyeti"
+    ],
+    "nerede": "Ziraat Bankası şubeleri."
+  },
+  "resmi": {
+    "ozet": "Ziraat Bankası Genç ve Kadın Girişimci Destek Paketleri, işletme sermayesi finansmanı ve avantajlı bankacılık ürünleri içerir.",
+    "url": "https://www.ziraatbank.com.tr/tr/ticari/krediler/nakdi-krediler/genc-girisimci-destek-paketi",
+    "link": "https://www.ziraatbank.com.tr/tr/ticari/krediler/nakdi-krediler/genc-girisimci-destek-paketi"
+  },
+  "alanlar": ["firma_adi", "vergi_no", "girisimci_profili", "talep_tutari"],
+  "ornek": false
+},
+{
+  "id": "vakifbank-girisimci",
+  "kurum": "VakıfBank",
+  "baslik": "Kadın ve Genç Girişimci Destek Kredisi",
+  "tur": "kredi",
+  "geri_odemeli": true,
+  "ust_limit": 1000000,
+  "destek_orani": null,
+  "olcek": ["mikro", "kucuk", "orta"],
+  "sektor": ["tumu"],
+  "kisa_ozet": "Kadın girişimcilere 1.000.000 TL, genç girişimcilere 500.000 TL'ye kadar 36 ay vadeli destek kredisi sağlar.",
+  "sade": {
+    "amac": "Kadın ve genç girişimcilerin işletme sermayesi ve yatırım finansmanı ihtiyaçlarını karşılamak.",
+    "kim": [
+      "250'den az çalışanı bulunan kadın ve genç girişimci işletmeleri"
+    ],
+    "tutar": [
+      "Kadın girişimcilere 1.000.000 TL, genç girişimcilere 500.000 TL'ye kadar 36 ay vadeli kredi"
+    ],
+    "nerede": "VakıfBank şubeleri."
+  },
+  "resmi": {
+    "ozet": "VakıfBank Kadın ve Genç Girişimci Destek Kredisi ile ticari faaliyetlerin finansmanı için 36 aya kadar vadeli kredi kullandırılır.",
+    "url": "https://www.vakifbank.com.tr/tr/kalkinma-odakli-deger-bankaciligi/kadin-isletmelerine-ozel-urunler/kadin-ve-genc-girisimci-destek-kredisi",
+    "link": "https://www.vakifbank.com.tr/tr/kalkinma-odakli-deger-bankaciligi/kadin-isletmelerine-ozel-urunler/kadin-ve-genc-girisimci-destek-kredisi"
+  },
+  "alanlar": ["firma_adi", "vergi_no", "olcek", "talep_tutari"],
+  "ornek": false
+},
+{
+  "id": "isbank-workup",
+  "kurum": "Türkiye İş Bankası",
+  "baslik": "Workup Girişimcilik Programı",
+  "tur": "hizlandirma_yatirim",
+  "geri_odemeli": false,
+  "ust_limit": null,
+  "destek_orani": null,
+  "olcek": ["mikro", "kucuk"],
+  "sektor": ["bilisim", "teknoloji"],
+  "kisa_ozet": "Teknoloji girişimlerine ofis, bulut altyapı destekleri, İş Bankası iştirakleriyle iş birliği ve fon yatırımı sunar.",
+  "sade": {
+    "amac": "Erken aşama teknoloji girişimlerinin ürünlerini ölçeklendirmeleri ve kurumsal müşteri/yatırım bulmaları için hızlandırma sağlamak.",
+    "kim": [
+      "Ölçeklenebilir ürün veya hizmet geliştirmiş erken aşama teknoloji startupları"
+    ],
+    "tutar": [
+      "Hisse almadan hızlandırma, bulut/altyapı paketleri, PoC iş birlikleri ve Maxis fonlarından yatırım imkânı"
+    ],
+    "nerede": "Workup resmi internet sitesi üzerinden çevrimiçi başvuru."
+  },
+  "resmi": {
+    "ozet": "Workup Girişimcilik Programı; mentorluk, altyapı paketleri, kurum içi PoC iş birlikleri ve yatırım erişimi sağlar.",
+    "url": "https://www.workup.ist/",
+    "link": "https://www.workup.ist/"
+  },
+  "alanlar": ["girisim_adi", "web_sitesi", "sektor", "ekip_sayisi"],
+  "ornek": false
+},
+{
+  "id": "garanti-bbva-partners",
+  "kurum": "Garanti BBVA",
+  "baslik": "Garanti BBVA Partners Girişim Hızlandırma Programı",
+  "tur": "hizlandirma_yatirim",
+  "geri_odemeli": false,
+  "ust_limit": null,
+  "destek_orani": null,
+  "olcek": ["mikro", "kucuk"],
+  "sektor": ["bilisim", "teknoloji"],
+  "kisa_ozet": "Teknoloji ve sürdürülebilirlik odaklı girişimlere çalışma alanı, mentorluk ve banka ile iş birliği desteği verir.",
+  "sade": {
+    "amac": "Teknoloji girişimlerinin iş modellerini büyütmeleri ve Garanti BBVA ile ürün/hizmet ortaklığı kurmaları için destek sağlamak.",
+    "kim": [
+      "Sürdürülebilirlik, veri analitiği, siber güvenlik ve ödeme sistemleri alanında çalışan girişimler"
+    ],
+    "tutar": [
+      "Ücretsiz çalışma alanı, yönetici mentorluğu ve kurumsal iş birliği desteği"
+    ],
+    "nerede": "Garanti BBVA Partners web sitesi üzerinden başvuru."
+  },
+  "resmi": {
+    "ozet": "Garanti BBVA Partners, girişimlerin iş modellerini ölçeklendirmeleri için hızlandırma ve kurumsal iş birliği desteği sağlar.",
+    "url": "https://www.garantibbvapartners.com/",
+    "link": "https://www.garantibbvapartners.com/"
+  },
+  "alanlar": ["girisim_adi", "sektor", "proje_ozeti"],
+  "ornek": false
+},
+{
+  "id": "qnb-qnbeyond",
+  "kurum": "QNB Türkiye",
+  "baslik": "QNBEYOND Hızlandırma ve Girişim Sermayesi Programı",
+  "tur": "hizlandirma_yatirim",
+  "geri_odemeli": false,
+  "ust_limit": null,
+  "destek_orani": null,
+  "olcek": ["mikro", "kucuk"],
+  "sektor": ["bilisim", "teknoloji"],
+  "kisa_ozet": "Teknoloji startuplarına hızlandırma desteği ve QNBEYOND Ventures üzerinden doğrudan sermaye yatırımı sunar.",
+  "sade": {
+    "amac": "Büyüme aşamasındaki teknoloji girişimlerine 6 aylık hızlandırma ve global ölçeklenme yatırımı sağlamak.",
+    "kim": [
+      "Ürününü pazara çıkarmış ve büyüme aşamasındaki teknoloji girişimleri"
+    ],
+    "tutar": [
+      "Mentorluk, kurumsal müşteri erişimi ve QNBEYOND Ventures üzerinden sermaye yatırımı"
+    ],
+    "nerede": "QNBEYOND web sitesi üzerinden çevrimiçi başvuru."
+  },
+  "resmi": {
+    "ozet": "QNBEYOND; girişimlere eğitim, mentorluk, PoC fırsatları ve QNBEYOND Ventures aracılığıyla yatırım desteği sağlar.",
+    "url": "https://www.qnbeyond.com/",
+    "link": "https://www.qnbeyond.com/"
+  },
+  "alanlar": ["girisim_adi", "sektor", "ciro_durumu"],
+  "ornek": false
+},
+{
+  "id": "yapikredi-frwrd-ige",
+  "kurum": "Yapı Kredi",
+  "baslik": "FRWRD Girişimcilik ve İGE İhracatçı Kadın Paketi",
+  "tur": "kredi",
+  "geri_odemeli": true,
+  "ust_limit": 3000000,
+  "destek_orani": null,
+  "olcek": ["mikro", "kucuk", "orta"],
+  "sektor": ["bilisim", "teknoloji", "imalat"],
+  "kisa_ozet": "Teknogirişimlere FRWRD ile PoC/yatırım desteği, ihracatçı kadın KOBİ'lere İGE kefaletiyle 3.000.000 TL kredi verir.",
+  "sade": {
+    "amac": "Teknoloji girişimlerine global açılım ve PoC desteği, ihracatçı kadın KOBİ'lere teminatlı finansman sağlamak.",
+    "kim": [
+      "Teknoloji girişimleri ve ihracat yapan veya ihracat potansiyeli olan kadın KOBİ'ler"
+    ],
+    "tutar": [
+      "İhracatçı kadın işletmelerine İGE kefaletiyle 3.000.000 TL'ye kadar kredi; startuplara FRWRD hızlandırma desteği"
+    ],
+    "nerede": "Yapı Kredi şubeleri ve Yapı Kredi FRWRD web sitesi."
+  },
+  "resmi": {
+    "ozet": "Yapı Kredi FRWRD girişim hızlandırma programı ve İhracatı Geliştirme (İGE) iş birliğiyle finansman ve iş geliştirme desteği sunar.",
+    "url": "https://yapikredifrwrd.com/",
+    "link": "https://yapikredifrwrd.com/"
+  },
+  "alanlar": ["firma_adi", "sektor", "ihracat_durumu", "talep_tutari"],
+  "ornek": false
+},
+{
+  "id": "teb-girisim-evi",
+  "kurum": "TEB",
+  "baslik": "TEB Girişim Bankacılığı ve TİM-TEB Girişim Evi",
+  "tur": "hizlandirma_yatirim",
+  "geri_odemeli": false,
+  "ust_limit": null,
+  "destek_orani": null,
+  "olcek": ["mikro", "kucuk"],
+  "sektor": ["bilisim", "teknoloji", "imalat"],
+  "kisa_ozet": "İhracat ve yeşil dönüşüm odaklı teknoloji girişimlerine hızlandırma, mentorluk ve finansman çözümleri sunar.",
+  "sade": {
+    "amac": "Yurt dışına açılmak veya yeşil dönüşüm çözümü geliştirmek isteyen girişimlere hızlandırma ve melek yatırımcı ağı erişimi sağlamak.",
+    "kim": [
+      "Teknoloji tabanlı, ihracat potansiyeli taşıyan veya yeşil dönüşüm çözümü üreten girişimler"
+    ],
+    "tutar": [
+      "Start Up to Export ve Green Up programları ile ücretsiz danışmanlık, hızlandırma ve girişim kredisi"
+    ],
+    "nerede": "TEB Girişim Bankacılığı web sitesi ve TİM-TEB Girişim Evleri."
+  },
+  "resmi": {
+    "ozet": "TEB Girişim Bankacılığı, TİM-TEB Girişim Evleri iş birliğiyle girişimcilere hızlandırma programları ve özel finansman ürünleri sunar.",
+    "url": "https://www.teblegirisim.com/",
+    "link": "https://www.teblegirisim.com/"
+  },
+  "alanlar": ["girisim_adi", "sektor", "hedef_pazar"],
+  "ornek": false
+},
+{
+  "id": "akbank-girisim",
+  "kurum": "Akbank",
+  "baslik": "Akbank Girişim Bankacılığı Destek Paketi",
+  "tur": "kredi",
+  "geri_odemeli": true,
+  "ust_limit": null,
+  "destek_orani": null,
+  "olcek": ["mikro", "kucuk"],
+  "sektor": ["bilisim", "teknoloji"],
+  "kisa_ozet": "Teknogirişimlere iş planına dayalı kredi değerlendirmesi, indirimli altyapı hizmetleri ve fon erişimi sağlar.",
+  "sade": {
+    "amac": "Klasik bilanço şartları yerine iş modeli ve büyüme potansiyeline göre startuplara finansman sağlamak.",
+    "kim": [
+      "Teknopark veya kuluçka merkezlerinde yer alan ölçeklenebilir teknoloji girişimleri"
+    ],
+    "tutar": [
+      "İş planına dayalı özel kredi limitleri ve indirimli yazılım/bulut hizmet paketleri"
+    ],
+    "nerede": "Akbank şubeleri ve Akbank Girişim Bankacılığı sayfası."
+  },
+  "resmi": {
+    "ozet": "Akbank Girişim Bankacılığı; startuplara özel kredi limitleri, üye iş yeri avantajları ve girişim sermayesi erişimi sağlar.",
+    "url": "https://www.akbank.com/kurumsal/kobi/kobi-paketleri/girisim-bankaciligi",
+    "link": "https://www.akbank.com/kurumsal/kobi/kobi-paketleri/girisim-bankaciligi"
+  },
+  "alanlar": ["firma_adi", "vergi_no", "sektor", "talep_tutari"],
+  "ornek": false
+},
+{
+  "id": "denizbank-proje-kosgeb",
+  "kurum": "DenizBank",
+  "baslik": "KOBİ Proje ve KOSGEB Destek Paketi",
+  "tur": "kredi",
+  "geri_odemeli": true,
+  "ust_limit": null,
+  "destek_orani": null,
+  "olcek": ["mikro", "kucuk", "orta"],
+  "sektor": ["tumu"],
+  "kisa_ozet": "KOSGEB hibesi onaylanan KOBİ'lere hibe ödemesi gelene kadar onaylı tutar kadar köprü kredi sağlar.",
+  "sade": {
+    "amac": "KOSGEB'den hibe onayı almış ancak ödemeyi proje sonunda alacak işletmelerin nakit akışı açığını kapatmak.",
+    "kim": [
+      "KOSGEB destek kararı onaylanmış veya yatırım projesi yürüten KOBİ'ler"
+    ],
+    "tutar": [
+      "Onaylanan KOSGEB hibe tutarı kadar köprü kredi ve 36 aya kadar 6 ay ödemesiz ticari kredi"
+    ],
+    "nerede": "DenizBank şubeleri."
+  },
+  "resmi": {
+    "ozet": "DenizBank KOBİ Proje Destek Paketi, onaylı hibe projeleri için köprü finansman ve 36 aya kadar vadeli yatırım kredisi sunar.",
+    "url": "https://www.denizbank.com/krediler/kobi-bankaciligi/proje-destek",
+    "link": "https://www.denizbank.com/krediler/kobi-bankaciligi/proje-destek"
+  },
+  "alanlar": ["firma_adi", "vergi_no", "kosgeb_onay_tutari", "talep_tutari"],
+  "ornek": false
+},
+{
+  "id": "kuveytturk-lonca",
+  "kurum": "Kuveyt Türk",
+  "baslik": "Lonca Girişimcilik Merkezi Programı",
+  "tur": "hizlandirma_yatirim",
+  "geri_odemeli": false,
+  "ust_limit": null,
+  "destek_orani": null,
+  "olcek": ["mikro", "kucuk"],
+  "sektor": ["bilisim", "teknoloji"],
+  "kisa_ozet": "Erken aşama teknoloji girişimlerine faizsiz finansman uyumlu yatırım erişimi, mentorluk ve PoC desteği verir.",
+  "sade": {
+    "amac": "Erken aşama teknoloji girişimlerine katılım finansı uyumlu yatırım, mentorluk ve kurum içi saha testi desteği sağlamak.",
+    "kim": [
+      "MVP'sini (ilk çalışan ürününü) geliştirmiş teknoloji ve yazılım girişimleri"
+    ],
+    "tutar": [
+      "Ücretsiz hızlandırma, Kuveyt Türk iştirakleriyle PoC iş birliği ve yatırım fonu erişimi"
+    ],
+    "nerede": "Lonca Girişimcilik Merkezi web sitesi üzerinden başvuru."
+  },
+  "resmi": {
+    "ozet": "Kuveyt Türk Lonca Girişimcilik Merkezi; girişim hızlandırma, kurum içi iş birliği ve girişim sermayesi erişimi sağlar.",
+    "url": "https://www.loncagirisim.com/",
+    "link": "https://www.loncagirisim.com/"
+  },
+  "alanlar": ["girisim_adi", "sektor", "urun_asamasi"],
+  "ornek": false
+}
  ]
 }
