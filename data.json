@@ -1323,7 +1323,38 @@
      "url": "https://www.ziraatbank.com.tr/tr/girisimci/tarim",
      "ad": "Başvuru sistemi"
     },
-    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Ziraat Bankası Gerekli Belgeler sayfası – Tarımsal Kredi",
+      "url": "https://www.ziraatbank.com.tr/tr/gerekli-belgeler"
+     },
+     "belgeler": [
+      "Nüfus cüzdanı",
+      "Çiftçi Belgesi / ÇKS Belgesi",
+      "Tarımsal işletmeyi gösteren belgeler (tapu kaydı, kira kontratı vb.)",
+      "Krediye karşılık gösterilecek teminatlara ilişkin belgeler",
+      "Bilanço esasına göre çalışıyorsanız son üç yılın bilanço ve gelir tablosu"
+     ],
+     "ek_grup": {
+      "baslik": "Şirket, kooperatif ya da birlik olarak başvuruyorsanız (tüzel kişiler)",
+      "kaynak": {
+       "ad": "Ziraat Bankası Gerekli Belgeler sayfası – Tarımsal Kredi",
+       "url": "https://www.ziraatbank.com.tr/tr/gerekli-belgeler"
+      },
+      "belgeler": [
+       "Çiftçi Belgesi / ÇKS Belgesi",
+       "Ana sözleşmenin (ve değişikliklerin) yayımlandığı Ticaret Sicili Gazetesi",
+       "Oda kayıt belgesi",
+       "Vergi levhası",
+       "Temsile yetkili kişilerin yetki kararları ve noter onaylı imza sirküleri",
+       "Bilanço ve gelir tablosu (yeni kurulanlarda kuruluş/son yıl, diğerlerinde en az son üç yıl)",
+       "Tarımsal işletmeyi gösteren belgeler (tapu, kira kontratı vb.) ve teminat belgeleri"
+      ]
+     },
+     "not": "Bu düşük faizli krediler Ziraat Bankası ve Tarım Kredi Kooperatifleri aracılığıyla kullandırılır; liste Ziraat Bankası’nın tarımsal kredi belge listesidir.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -16415,7 +16446,20 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.iskur.gov.tr/isveren/",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "İŞKUR Üretim Sürecine Katılım Programı (ÜSKAP) sayfası",
+      "url": "https://www.iskur.gov.tr/is-arayan/aktif-isgucu-programlari/uretim-surecine-katilim-programi/"
+     },
+     "belgeler": [
+      "İŞKUR e-Şube işveren kaydı (başvuru e-Şube, il müdürlüğü ya da hizmet merkezinden)",
+      "Programa alacağınız kişilerin işe giriş tarihinde İŞKUR’a kayıtlı işsiz, T.C. vatandaşı ve 18–35 yaş arasında olması",
+      "Bu kişilerin son bir ayda uzun vadeli sigorta kolları kapsamında çalışmamış olması"
+     ],
+     "not": "Program 2026’da yalnızca Hatay’da uygulanıyor; süre en fazla 3 ay, katılımcı başına aylık en fazla 32.500 TL ücret, vergi ve prim desteği.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -18858,7 +18902,38 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.ziraatbank.com.tr/tr/kurumsal/tarim/kadin-ciftci-kredisi",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Ziraat Bankası Gerekli Belgeler sayfası – Tarımsal Kredi",
+      "url": "https://www.ziraatbank.com.tr/tr/gerekli-belgeler"
+     },
+     "belgeler": [
+      "Nüfus cüzdanı",
+      "Çiftçi Belgesi / ÇKS Belgesi",
+      "Tarımsal işletmeyi gösteren belgeler (tapu kaydı, kira kontratı vb.)",
+      "Krediye karşılık gösterilecek teminatlara ilişkin belgeler",
+      "Bilanço esasına göre çalışıyorsanız son üç yılın bilanço ve gelir tablosu"
+     ],
+     "ek_grup": {
+      "baslik": "Şirket, kooperatif ya da birlik olarak başvuruyorsanız (tüzel kişiler)",
+      "kaynak": {
+       "ad": "Ziraat Bankası Gerekli Belgeler sayfası – Tarımsal Kredi",
+       "url": "https://www.ziraatbank.com.tr/tr/gerekli-belgeler"
+      },
+      "belgeler": [
+       "Çiftçi Belgesi / ÇKS Belgesi",
+       "Ana sözleşmenin (ve değişikliklerin) yayımlandığı Ticaret Sicili Gazetesi",
+       "Oda kayıt belgesi",
+       "Vergi levhası",
+       "Temsile yetkili kişilerin yetki kararları ve noter onaylı imza sirküleri",
+       "Bilanço ve gelir tablosu (yeni kurulanlarda kuruluş/son yıl, diğerlerinde en az son üç yıl)",
+       "Tarımsal işletmeyi gösteren belgeler (tapu, kira kontratı vb.) ve teminat belgeleri"
+      ]
+     },
+     "not": "Başvuru Ziraat Bankası şubelerinden ya da Ziraat Mobil’deki Ziraat Çiftçi Platformu üzerinden yapılır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
