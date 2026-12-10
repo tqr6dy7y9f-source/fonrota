@@ -1184,6 +1184,432 @@
     "Son sermaye yapısını gösteren Türkiye Ticaret Sicili Gazetesi / hazirun cetveli (DYS üzerinden kontrol edilir)"
    ],
    "not": "Pazara girişte avantaj sağlayan test/analiz raporlarında sözleşme, belge, akreditasyon, fatura, ödeme belgesi ve tercüme yerine EK-2 İcmal Tablosu yeterlidir. DYS’de kayıtlı ve geçerli belgeler yeniden istenmez."
+  },
+  "yd-e59440bb": {
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Birim Kira Desteği EK-1 – DYS üzerinden ibraz edilmesi gereken bilgi ve belgeler",
+    "url": "https://ticaret.gov.tr/data/633420e513b8769ec0647ee9/Birim%20Kira%20Deste%C4%9Fine%20%C4%B0li%C5%9Fkin%20Genelge%20Ek1.docx"
+   },
+   "ek_kaynak": [
+    {
+     "ad": "Program sayfası ve formlar",
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/birim-kira-destegi"
+    }
+   ],
+   "belgeler": [
+    "Yurt dışı şirketin ortaklık yapısını gösteren belge ve yeminli tercümesi",
+    "Yurt dışı şirketin tesciline ilişkin belge ve yeminli tercümesi",
+    "Kira sözleşmesi (paylaşımlı ofislerde kira/hizmet/abonelik/üyelik sözleşmesi) ve yeminli tercümesi",
+    "Yurt dışı birimin fotoğrafları/videoları (ana giriş, iç mekân vb.)"
+   ],
+   "ek_grup": {
+    "baslik": "Destek ödemesi istenirken (kira dönemi ödendikten sonra)",
+    "kaynak": {
+     "ad": "Birim Kira Desteği EK-1B",
+     "url": "https://ticaret.gov.tr/data/633420e513b8769ec0647ee9/Birim%20Kira%20Deste%C4%9Fine%20%C4%B0li%C5%9Fkin%20Genelge%20Ek1.docx"
+    },
+    "belgeler": [
+     "Kira, aidat ya da reyon/raf/kiosk/stant komisyon ödemelerine ait banka dekontu, kredi kartı ekstresi, hesap dökümü",
+     "Komisyon bedellerinin ayrıntılı görüldüğü faturalar ve yeminli tercümesi",
+     "Depo kirası ve depolama hizmeti için ilgili döneme ait, palet miktarını gösteren ayrıntılı fatura"
+    ]
+   },
+   "not": "Başvuru Ticaret Bakanlığı Destek Yönetim Sistemi (DYS) üzerinden, üyesi olduğunuz ihracatçı birliğine (incelemeci kuruluş) yapılır. DYS’de kayıtlı ve geçerli belgeler yeniden istenmez; İngilizce belgelerin tercümesi gerekmez. E-ticaret deposu başvuruları KEP ile, sayfadaki e-ticaret deposu formlarıyla yapılır."
+  },
+  "yd-b6fb2892": {
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Yurt Dışı Pazar Araştırması Desteği EK-A – Başvuru Belgeleri (15.04.2024)",
+    "url": "https://ticaret.gov.tr/data/63403f5e13b87692b0e3b9fe/YDPA%20Genelge%20Ek-A-De%C4%9Fi%C5%9Fiklikler%20Derc%20edilmi%C5%9F%2015-04-2024.docx"
+   },
+   "ek_kaynak": [
+    {
+     "ad": "Program sayfası ve formlar",
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/yurt-disi-pazar-arastirmasi-destegi"
+    }
+   ],
+   "belgeler": [
+    "Araştırmaya gidenler çalışansa o aya ait SGK bildirgesi; şirket sahibi/ortağıysa güncel sermaye payını gösteren ticaret sicili gazetesi",
+    "Uçakla ulaşımda: elektronik bilet; biniş kartı ya da giriş-çıkışı gösteren pasaport sayfaları (veya resmi yazı / havayolu yazısı); acenteden alındıysa ayrıntılı fatura; banka onaylı ödeme belgesi (yalnızca ekonomi sınıfı desteklenir)",
+    "Tren, gemi ya da otobüsle ulaşımda bilet",
+    "Konaklama için oda-kahvaltı tutarını gösteren ayrıntılı fatura (acente/internetten alındıysa ayrıntılı harcama belgesi) ve banka onaylı ödeme belgesi",
+    "Çalışanın kartıyla ödendiyse şirketin bu tutarı çalışana bankadan ödediğini gösteren belge",
+    "Beyanname (EK A-2)",
+    "Türk vatandaşları için nüfus aile kayıt örneği (e-Devlet’ten, vukuatsız)",
+    "Pazara Giriş Projesi Hazırlama Desteği kapsamında onaylanmış ihracat planı",
+    "TSE K 645 Kadın Girişimci Belgesi (Genelge 8. madde 11-12. fıkra kapsamındaki başvurularda)",
+    "Yurt Dışı Pazar Araştırması Faaliyetine İlişkin Değerlendirme Raporu (EK A-1) ve Pazar Araştırması Formu (EK A-3)"
+   ],
+   "formlar": [
+    {
+     "ad": "EK A-1 Değerlendirme Raporu",
+     "url": "https://ticaret.gov.tr/data/63403f5e13b87692b0e3b9fe/YYurt%20D%C4%B1%C5%9F%C4%B1%20Pazar%20Ara%C5%9Ft%C4%B1rmas%C4%B1%20Deste%C4%9Fine%20%C4%B0li%C5%9Fkin%20Genelge%20Ek-A1.docx"
+    },
+    {
+     "ad": "EK A-2 Beyanname",
+     "url": "https://ticaret.gov.tr/data/63403f5e13b87692b0e3b9fe/Beyanname.doc%20(1).doc"
+    },
+    {
+     "ad": "EK A-3 Pazar Araştırması Formu",
+     "url": "https://ticaret.gov.tr/data/63403f5e13b87692b0e3b9fe/Pazar%20Ara%C5%9Ft%C4%B1mas%C4%B1%20Formu%20EK%20A3-26.11.2025.docx"
+    }
+   ],
+   "not": "Başvuru Ticaret Bakanlığı Destek Yönetim Sistemi (DYS) üzerinden, üyesi olduğunuz ihracatçı birliğine (incelemeci kuruluş) yapılır. DYS’de kayıtlı ve geçerli belgeler yeniden istenmez; İngilizce belgelerin tercümesi gerekmez. İngilizce dışındaki yabancı dildeki harcama/ödeme belgeleri yeminli tercümanca çevrilir."
+  },
+  "yd-daa0590a": {
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Tanıtım Desteği EK-2 – İbraz edilmesi gereken bilgi ve belgeler",
+    "url": "https://ticaret.gov.tr/data/6334210013b8769ec0647eec/5973M_Tanitim_Destegi_EK2.docx"
+   },
+   "ek_kaynak": [
+    {
+     "ad": "EK-1 Destek kapsamındaki reklam, tanıtım ve pazarlama faaliyetleri",
+     "url": "https://ticaret.gov.tr/data/6334210013b8769ec0647eec/5973M_Tanitim_Destegi_EK1.docx"
+    }
+   ],
+   "belgeler": [
+    "Tanıtım, sponsorluk ya da halkla ilişkiler (PR) sözleşmesi ve yeminli tercümesi",
+    "Fatura (ya da faturalandırma özeti niteliğindeki ekstre) ve yeminli tercümesi",
+    "Ödemelere ait banka dekontu, kredi kartı ekstresi, hesap dökümü ve yeminli tercümesi",
+    "Tanıtım malzemeleri ya da etkinlik görselleri (yayın, fotoğraf, reklam verilen gazete/dergi örneği vb.)",
+    "PR ajansıyla yapılan faaliyetlerde faaliyet raporu ve mecra görselleri",
+    "İnternet tanıtımlarında yayın ekran görüntüleri; sosyal medya reklamlarında dönem ve hedef ülkeleri gösteren rapor",
+    "Arama motoru ve sosyal medya reklamlarında fatura dönemine ait tıklanma sayısı ve ülkelerini gösteren işlem raporu",
+    "TV ve radyo reklamlarında yayıncı kuruluşun onayladığı medya gerçekleşme raporu",
+    "Tanıtım yapılan ülkede yurt dışı biriminiz yoksa: yurt içi marka tescil belgesi ile yurt dışı marka tescil belgesi ya da başvuru belgesi"
+   ],
+   "not": "Başvuru Ticaret Bakanlığı Destek Yönetim Sistemi (DYS) üzerinden, üyesi olduğunuz ihracatçı birliğine (incelemeci kuruluş) yapılır. DYS’de kayıtlı ve geçerli belgeler yeniden istenmez; İngilizce belgelerin tercümesi gerekmez. Tanıtım malzemeleri bedelsiz ihracat ya da iz bedeliyle yurt dışına gönderilmiş olmalıdır."
+  },
+  "yd-7e37a246": {
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Yurt Dışı Marka Tescil Desteği EK-1 – İbraz edilmesi gereken bilgi ve belgeler",
+    "url": "https://ticaret.gov.tr/data/63341fab13b8769ec0647ed5/Y5973M_Yurt_Disi_Marka_Tescil_EK1.doc"
+   },
+   "ek_kaynak": [
+    {
+     "ad": "Genelge (29.10.2026)",
+     "url": "https://ticaret.gov.tr/data/63341fab13b8769ec0647ed5/Yurtd%C4%B1%C5%9F%C4%B1%20Marka%20Tescil%20Deste%C4%9Fine%20%C4%B0li%C5%9Fkin%20Genelge%2029.10.2026.pdf"
+    }
+   ],
+   "belgeler": [
+    "Yurt içi marka tescil belgesi",
+    "Yurt dışı marka tescil belgesi ya da başvuru belgesi ve yeminli tercümesi",
+    "Fatura ve yeminli tercümesi (WIPO ödeme makbuzu ve ödeme onay belgesi fatura sayılır)",
+    "Tescil ödemelerine ait banka dekontu, kredi kartı ekstresi, hesap dökümü ve yeminli tercümesi",
+    "Avukatlık/hukuki danışmanlık faturası ya da makbuzu ve ödeme belgeleri (varsa)",
+    "Hukuki sürece ilişkin dokümanlar (ihtar yazısı, dava dilekçesi vb., varsa)"
+   ],
+   "not": "Başvuru Ticaret Bakanlığı Destek Yönetim Sistemi (DYS) üzerinden, üyesi olduğunuz ihracatçı birliğine (incelemeci kuruluş) yapılır. DYS’de kayıtlı ve geçerli belgeler yeniden istenmez; İngilizce belgelerin tercümesi gerekmez."
+  },
+  "yd-1b4952f6": {
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Çok Kanallı Zincir Mağaza Desteği EK-3 – Başvuru Belgeleri",
+    "url": "https://ticaret.gov.tr/data/6373814713b8765e08761cfe/EK-3%20Ba%C5%9Fvuru%20Belgeleri.docx"
+   },
+   "ek_kaynak": [
+    {
+     "ad": "Program sayfası, genelge ve formlar",
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/cok-kanalli-zincir-magaza-destegi"
+    }
+   ],
+   "belgeler": [
+    "Şirketin son sermaye yapısını gösteren Türkiye Ticaret Sicili Gazetesi / hazirun cetveli ya da pay sahipleri listesi",
+    "Yurt içindeki mağazalarınızı gösteren belge",
+    "Yurt içi marka tescil belgesi",
+    "WIPO Madrid Protokolü’ne taraf en az bir ülkede alınmış yurt dışı marka tescil belgesi",
+    "Taahhütname (EK-3A)",
+    "Beyanname (EK-3B)"
+   ],
+   "formlar": [
+    {
+     "ad": "EK-3A Taahhütname",
+     "url": "https://ticaret.gov.tr/data/6373814713b8765e08761cfe/EK-3A%20Taah%C3%BCtname.docx"
+    },
+    {
+     "ad": "EK-3B Beyanname",
+     "url": "https://ticaret.gov.tr/data/6373814713b8765e08761cfe/EK-3B%20Beyanname.docx"
+    }
+   ],
+   "not": "Başvuru Ticaret Bakanlığı Destek Yönetim Sistemi (DYS) üzerinden yapılır. DYS’de kayıtlı ve geçerli belgeler yeniden istenmez; İngilizce belgelerin tercümesi gerekmez. Resmî sitelerde yayımlanan belgeler için ekran görüntüsü yeterlidir."
+  },
+  "yd-551b993a": {
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Yeşil Mutabakata Uyum Projesi Desteği (Responsible®) EK-1 – Başvuru İçin Gerekli Belgeler",
+    "url": "https://ticaret.gov.tr/data/66a2407413b87634b8ce2b30/Ek1-Basvuru%20%C4%B0cin%20Gerekli%20Belgeler.docx"
+   },
+   "ek_kaynak": [
+    {
+     "ad": "Program sayfası, genelge ve formlar",
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/yesil-mutabakata-uyum-projesi-destegi-responsible-programi"
+    }
+   ],
+   "belgeler": [
+    "Başvuru Formu (Responsible® Portalı’nda)",
+    "Responsible® Ön Değerlendirme Karnesi (Responsible® Portalı’nda)",
+    "Kapasite raporu",
+    "Hazine ve Maliye Bakanlığını muhatap Taahhütname (Ek-1a)",
+    "Beyanname (Ek-1b)",
+    "Kullanıcı Taahhütnamesi (Ek-1c); yetkilendirilecek kişinin kimlik fotokopisi, sicil tasdiknamesi ve şirkette çalıştığını gösteren SGK bildirimiyle",
+    "Son 3 takvim yılının ihracat performansını gösteren Performans ve Güvenilirlik Formu (ihracatçı birliğinden alınır)",
+    "Son güncel sürdürülebilirlik raporu (varsa)"
+   ],
+   "formlar": [
+    {
+     "ad": "Ek-1a Taahhütname",
+     "url": "https://ticaret.gov.tr/data/66a2407413b87634b8ce2b30/Ek1a-Taahh%C3%BCtname.docx"
+    },
+    {
+     "ad": "Ek-1b Beyanname",
+     "url": "https://ticaret.gov.tr/data/66a2407413b87634b8ce2b30/24.09.2025%20Ek1b-Beyanname.docx"
+    },
+    {
+     "ad": "Ek-1c Kullanıcı Taahhütnamesi",
+     "url": "https://ticaret.gov.tr/data/66a2407413b87634b8ce2b30/Ek1c-Kullan%C4%B1c%C4%B1%20Taahhutnamesi.docx"
+    }
+   ]
+  },
+  "yd-8b9044e5": {
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Tasarımcı Şirket ve Tasarım Ofisi Desteği EK-1 – İncelemeci kuruluşa iletilmesi gereken bilgi ve belgeler",
+    "url": "https://ticaret.gov.tr/data/63341fc613b8769ec0647ed8/5973M_Tasarimci_Sirket_Ofis_EK1.docx"
+   },
+   "ek_kaynak": [
+    {
+     "ad": "Program sayfası, genelge ve formlar",
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/tasarimci-sirket-ve-tasarim-ofisi-destegi"
+    }
+   ],
+   "belgeler": [
+    "Her harcama için fatura (fatura düzenleyemeyen kuruluşlarda makbuz) ve ödeme belgesi",
+    "Yurt dışı tescil / marka tescil yenileme başvuru belgesi (tescil harcamaları için)",
+    "Tanıtım harcamaları için sözleşme, tanıtım örnekleri (gazete/dergi örneği, video, ekran görüntüsü) ve TV-radyo reklamlarında ülke bazlı gerçekleşme raporu",
+    "Yurt dışı fuar katılımı için fuar katılım sözleşmesi ve standı, logoyu, ürünleri gösteren fotoğraflar",
+    "Yurt dışına gönderilen tanıtım/fuar malzemeleri için bedelsiz ya da iz bedelli gümrük beyannamesi",
+    "Marka korunması için avukatlık/hukuki danışmanlık faturası, ödeme belgesi ve varsa ihtar yazısı, dava dilekçesi"
+   ],
+   "not": "Başvuru Ticaret Bakanlığı Destek Yönetim Sistemi (DYS) üzerinden yapılır. DYS’de kayıtlı ve geçerli belgeler yeniden istenmez; İngilizce belgelerin tercümesi gerekmez. Destek, harcama yapıldıktan sonra bu belgelerle istenir."
+  },
+  "yd-d929c738": {
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Gemi ve Yat Sektörü Tasarım Desteği EK-1 – İncelemeci kuruluşa iletilmesi gereken bilgi ve belgeler",
+    "url": "https://ticaret.gov.tr/data/6334204213b8769ec0647ee1/5973M_Gemi_Yat_EK1.docx"
+   },
+   "ek_kaynak": [
+    {
+     "ad": "Program sayfası, genelge ve formlar",
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/gemi-ve-yat-sektorunde-faaliyet-gosteren-sirketlere-tasarim-destegi"
+    }
+   ],
+   "belgeler": [
+    "İş içeriğini ve şartlarını tarif eden tasarım danışmanlığı sözleşmesi / lisans sözleşmesi",
+    "Fatura",
+    "Ödeme belgesi",
+    "İş çıktısına ilişkin rapor, yayın ve dokümanlar"
+   ],
+   "not": "Başvuru Ticaret Bakanlığı Destek Yönetim Sistemi (DYS) üzerinden yapılır. DYS’de kayıtlı ve geçerli belgeler yeniden istenmez; İngilizce belgelerin tercümesi gerekmez."
+  },
+  "yd-04123fcb": {
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Pazara Giriş Projesi Hazırlama Desteği EK-1 – Başvuru ve ödeme için ibraz edilmesi gereken belgeler (13.01.2026)",
+    "url": "https://ticaret.gov.tr/data/6374e01113b876464009b0a3/Ek-1%20Pazara%20Giri%C5%9F%20Projesi%20Haz%C4%B1rlama%20Deste%C4%9Fi%20Ba%C5%9Fvurusu%20ve%20Destek%20%C3%96demesi%20%C4%B0%C3%A7in%20%C4%B0braz%20Edilmesi%20Gereken%20Belgeler%2013.01.2026.docx"
+   },
+   "ek_kaynak": [
+    {
+     "ad": "Program sayfası, genelge ve formlar",
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/pazara-giris-projesi-hazirlama-destegi"
+    }
+   ],
+   "belgeler": [
+    "Pazara Giriş Projesi Başvuru Formu (EK A-1)",
+    "Türkiye Ticaret Sicili Gazetesi",
+    "Beyanname",
+    "Danışmanlık şirketinden hizmet alıyorsanız: şirketin daha önce hazırladığı ihracat planı örneği ve teklifi (fiyat, ziyaret sayısı ve süresi, adam/saat detayı)",
+    "Planı kendiniz hazırlıyorsanız: ihracat planı"
+   ],
+   "ek_grup": {
+    "baslik": "Destek ödemesi istenirken",
+    "kaynak": {
+     "ad": "EK-1 C bölümü",
+     "url": "https://ticaret.gov.tr/data/6374e01113b876464009b0a3/Ek-1%20Pazara%20Giri%C5%9F%20Projesi%20Haz%C4%B1rlama%20Deste%C4%9Fi%20Ba%C5%9Fvurusu%20ve%20Destek%20%C3%96demesi%20%C4%B0%C3%A7in%20%C4%B0braz%20Edilmesi%20Gereken%20Belgeler%2013.01.2026.docx"
+    },
+    "belgeler": [
+     "Ödeme Talep Formu (EK A-2)",
+     "İhracat planı",
+     "Fatura ya da harcama belgesi",
+     "Banka onaylı ödeme belgesi",
+     "Taahhütname (EK A-3)"
+    ]
+   },
+   "formlar": [
+    {
+     "ad": "EK A-1 Başvuru Formu",
+     "url": "https://ticaret.gov.tr/data/6374e01113b876464009b0a3/EK%20A-1.docx"
+    },
+    {
+     "ad": "EK A-2 Ödeme Talep Formu",
+     "url": "https://ticaret.gov.tr/data/6374e01113b876464009b0a3/EK%20A-2.xls"
+    },
+    {
+     "ad": "Beyanname",
+     "url": "https://ticaret.gov.tr/data/6374e01113b876464009b0a3/Beyanname.docx"
+    },
+    {
+     "ad": "Taahhütname",
+     "url": "https://ticaret.gov.tr/data/6374e01113b876464009b0a3/Taahh%C3%BCtname.doc"
+    }
+   ],
+   "not": "Başvuru Ticaret Bakanlığı Destek Yönetim Sistemi (DYS) üzerinden yapılır. DYS’de kayıtlı ve geçerli belgeler yeniden istenmez; İngilizce belgelerin tercümesi gerekmez. Danışmanlık şirketinden hizmet alınacaksa başvuru, harcamadan önce ön onay için yapılır."
+  },
+  "yd-610b6222": {
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Sektörel Ticaret Heyeti ve Alım Heyeti Desteği EK-A – Başvuru bilgi ve belgeleri (31.07.2024)",
+    "url": "https://ticaret.gov.tr/data/63403a7b13b87692b0e3b9cb/EK-AA%2030-072024-web%20versiyonu.doc"
+   },
+   "ek_kaynak": [
+    {
+     "ad": "Program sayfası, genelge ve formlar",
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/sektorel-ticaret-heyeti-ve-alim-heyeti-destekleri"
+    }
+   ],
+   "belgeler": [
+    "Katılımcı şirket talep yazıları (EK A-1; kaşeli ve yetkili imzalı)",
+    "Gün ve saat bazında taslak heyet programı (ikili iş görüşmeleri dahil)",
+    "Hedef ülkenin seçilme nedeni ve sektöre ilişkin pazar bilgisi: ülkenin son 5 yıllık ithalatı, Türkiye’nin ve katılımcı şirketlerin son 5 yıllık ihracat istatistikleri, gümrük vergileri ve teknik engeller",
+    "Tahmini bütçe ve teklifler: ulaşım (ekonomi sınıfı fiyat ekran görüntüsüyle), transfer, konaklama, B2B hizmeti, salon kiralama, tercümanlık, tanıtım/nakliye"
+   ],
+   "ek_grup": {
+    "baslik": "Heyet tamamlandıktan sonra (destek ödemesi için)",
+    "kaynak": {
+     "ad": "EK-A B bölümü",
+     "url": "https://ticaret.gov.tr/data/63403a7b13b87692b0e3b9cb/EK-AA%2030-072024-web%20versiyonu.doc"
+    },
+    "belgeler": [
+     "Katılımcı şirket değerlendirme formu (EK A-2) ve program sonuç raporu (EK A-3)",
+     "Katılanın şirket ortağı/çalışanı olduğunu gösteren ticaret sicili gazetesi ya da SGK bildirgesi",
+     "Uçak bileti, biniş kartı ya da giriş-çıkışı gösteren pasaport sayfaları ve banka onaylı ödeme belgeleri",
+     "Konaklama ve diğer hizmetlerin ayrıntılı faturaları ve ödeme belgeleri"
+    ]
+   },
+   "formlar": [
+    {
+     "ad": "EK A-1 Katılımcı Şirket Talep Yazısı",
+     "url": "https://ticaret.gov.tr/data/63403a7b13b87692b0e3b9cb/EK%20A-1%20(Sekt%C3%B6rel%20Ticaret%20Heyeti%20Kat%C4%B1l%C4%B1mc%C4%B1%20%C5%9Eirket%20Talep%20Yaz%C4%B1s%C4%B1).doc"
+    },
+    {
+     "ad": "EK A-7 Başvuru Özet Tablosu",
+     "url": "https://ticaret.gov.tr/data/63403a7b13b87692b0e3b9cb/Sekt%C3%B6rel%20Ticaret%20Heyeti%20Ba%C5%9Fvuru%20%C3%96zet%20Tablosu%20EK%20A-7.xlsx"
+    }
+   ],
+   "not": "Başvuruyu işbirliği kuruluşu (ihracatçı birliği, oda vb.) heyet başlamadan önce DYS üzerinden yapar; şirketler katılım talep yazısı verir."
+  },
+  "yd-f774d310": {
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Sanal Ticaret Heyeti Desteği EK-A – Başvuru bilgi ve belgeleri",
+    "url": "https://ticaret.gov.tr/data/634035ab13b87692b0e3b994/EK%20A-%20Sanal%20Ticaret%20Heyetleri%20Ba%C5%9Fvuru%20Belgeleri%20Listesi.docx"
+   },
+   "ek_kaynak": [
+    {
+     "ad": "Program sayfası, genelge ve formlar",
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/sanal-ticaret-heyeti-destegi"
+    }
+   ],
+   "belgeler": [
+    "Onay Başvuru Formu (EK A-1)",
+    "Katılımcı Şirket Bilgi Formu (EK A-2)",
+    "Katılımcı Şirket Talep Yazısı (EK A-3; kaşeli)",
+    "Yabancı Katılımcı Bilgi Formu (EK A-4)",
+    "Beyanname (EK-2)",
+    "Gün ve saat bazında taslak program",
+    "Tahmini bütçe ve hizmet alımı teklifleri (B2B ve tanıtım)",
+    "İlgili ülkedeki Ticaret Müşavirliği/Ataşeliği değerlendirmesinin alındığını gösteren belge (e-posta vb.)"
+   ],
+   "formlar": [
+    {
+     "ad": "EK A-1 Onay Başvuru Formu",
+     "url": "https://ticaret.gov.tr/data/634035ab13b87692b0e3b994/EK%20A-1%20Onay%20Ba%C5%9Fvuru%20Formu.doc"
+    },
+    {
+     "ad": "EK A-2 Katılımcı Şirket Bilgi Formu",
+     "url": "https://ticaret.gov.tr/data/634035ab13b87692b0e3b994/EK%20A-2%20Kat%C4%B1l%C4%B1mc%C4%B1%20%C5%9Eirket%20Bilgi%20Formu.xlsx"
+    },
+    {
+     "ad": "EK A-3 Katılımcı Şirket Talep Yazısı",
+     "url": "https://ticaret.gov.tr/data/634035ab13b87692b0e3b994/EK%20A-3%20Kat%C4%B1l%C4%B1mc%C4%B1%20%C5%9Eirket%20Talep%20Yaz%C4%B1s%C4%B1.doc"
+    },
+    {
+     "ad": "EK A-4 Yabancı Katılımcı Şirket Bilgi Formu",
+     "url": "https://ticaret.gov.tr/data/634035ab13b87692b0e3b994/EK%20A-4%20Yabanc%C4%B1%20Kat%C4%B1l%C4%B1mc%C4%B1%20%C5%9Eirket%20Bilgi%20Formu.xlsx"
+    }
+   ],
+   "not": "Başvuruyu işbirliği kuruluşu DYS üzerinden yapar."
+  },
+  "yd-da11b78f": {
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Şirket ve Marka Alım Desteği EK-1 – Destek kapsamına alınma başvurusunda ibraz edilmesi gereken bilgi ve belgeler",
+    "url": "https://ticaret.gov.tr/data/6340408513b87692b0e3ba38/Ek-1%20Destek%20Kapsam%C4%B1na%20Al%C4%B1nma%20Ba%C5%9Fvurusu%20Belgeler.docx"
+   },
+   "ek_kaynak": [
+    {
+     "ad": "Program sayfası, genelge ve formlar",
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/sirket-ve-marka-alim-destegi"
+    }
+   ],
+   "belgeler": [
+    "Başvuru formu",
+    "Marka alımında: markanın satın alındığını gösteren belgeler ve markaya ait tescil/başvuru belgeleri",
+    "Alımın ihracata, yurt dışı pazar payına ve uluslararasılaşmaya katkısını anlatan açıklama",
+    "Başvurudaki ihracat tutarı ve marka tescilleri için siz ve organik bağlı şirketlerinizin vergi kimlik numaraları ile bağı gösteren ticaret sicili gazetesi/hazirun cetveli",
+    "İleri teknolojili şirket alımında: danışmanlık hizmetinin içeriği, çalışma planı ve maliyeti; danışman kuruluşun önceki rapor örneği ve deneyim belgeleri",
+    "Kredi faiz desteğinde: anapara, faiz ve masrafları içeren ödeme planı; değerleme raporunu hazırlayacak firmanın ISO 10668 belgesi",
+    "Sizin ve satın alınan şirketin son sermaye yapısını gösteren belgeler",
+    "Bakanlık isterse Marka Değerleme Raporu ve Özeti (Ek-2B)"
+   ],
+   "formlar": [
+    {
+     "ad": "Başvuru Formu",
+     "url": "https://ticaret.gov.tr/data/6340408513b87692b0e3ba38/Ba%C5%9Fvuru%20Formu.docx"
+    }
+   ],
+   "not": "Başvuru Ticaret Bakanlığı Destek Yönetim Sistemi (DYS) üzerinden yapılır. DYS’de kayıtlı ve geçerli belgeler yeniden istenmez; İngilizce belgelerin tercümesi gerekmez."
+  },
+  "yd-90928b40": {
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Marka ve TURQUALITY® Desteği EK-4 – Başvuru Belgeleri",
+    "url": "https://ticaret.gov.tr/data/63403c7213b87692b0e3b9d6/5973M_Marka_TQ_EK4.docx"
+   },
+   "ek_kaynak": [
+    {
+     "ad": "Program sayfası, genelge ve formlar",
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/marka-ve-turquality-destegi"
+    }
+   ],
+   "belgeler": [
+    "Şirketin son sermaye yapısını gösteren Türkiye Ticaret Sicili Gazetesi / hazirun cetveli ya da pay sahipleri listesi",
+    "Sicil tasdiknamesi",
+    "Yurt içi marka tescil belgesi",
+    "WIPO Madrid Protokolü’ne taraf en az bir ülkede alınmış yurt dışı marka tescil belgesi",
+    "Beyan edilen ihracat için siz ve organik bağlı şirketlerinizin vergi kimlik numaraları ile bağı gösteren ticaret sicili gazetesi/hazirun cetveli",
+    "Taahhütname (EK-4A)",
+    "Beyanname (EK-4B)"
+   ],
+   "formlar": [
+    {
+     "ad": "EK-4A Taahhütname",
+     "url": "https://ticaret.gov.tr/data/63403c7213b87692b0e3b9d6/5973M_Marka_TQ_EK4A.docx"
+    },
+    {
+     "ad": "EK-4B Beyanname",
+     "url": "https://ticaret.gov.tr/data/63403c7213b87692b0e3b9d6/5973M_Marka_TQ_EK4B.docx"
+    },
+    {
+     "ad": "EK-5 E-İmza Taahhütnamesi",
+     "url": "https://ticaret.gov.tr/data/63403c7213b87692b0e3b9d6/5973M_Marka_TQ_EK5.docx"
+    },
+    {
+     "ad": "EK-6 Hedef Pazar Başvuru Formu",
+     "url": "https://ticaret.gov.tr/data/63403c7213b87692b0e3b9d6/5973M_Marka_TQ_EK6.docx"
+    }
+   ],
+   "not": "Başvuru Ticaret Bakanlığı Destek Yönetim Sistemi (DYS) üzerinden yapılır. DYS’de kayıtlı ve geçerli belgeler yeniden istenmez; İngilizce belgelerin tercümesi gerekmez. Resmî sitelerde yayımlanan belgeler için ekran görüntüsü yeterlidir."
   }
  }
 }
