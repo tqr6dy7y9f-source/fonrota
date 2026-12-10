@@ -1265,13 +1265,50 @@ P.destek = async () => {
   if (x.kredi) { const upd = () => { const P2 = +$("#amt").value, pl = D.plan(P2, x.kredi); $("#amtv").textContent = tl(P2); $("#taksit").textContent = tl(Math.round(pl.taksit)); $("#calcnote").textContent = `İlk ${x.kredi.geri_odemesiz_ay} ay ödeme yok, sonra ${x.kredi.vade_ay - x.kredi.geri_odemesiz_ay} taksit. Toplam geri ödeme ${tl(Math.round(pl.toplam))}` + (x.kredi.faiz_yillik ? ` (örnek yıllık %${x.kredi.faiz_yillik} faizle).` : " (faizsiz)."); $("#chart").innerHTML = D.chartSVG(pl, P2); }; $("#amt").oninput = upd; upd(); }
 };
 
+/* ---------- Proje anlatımı: formlardaki uzun bölümler için kurallı taslak (bilinmeyenler [köşeli parantez]) ---------- */
+const ANLATIM = Object.keys(ALANLAR).filter(k => ALANLAR[k].anlatim);
+const ANLATIM_AMAC = { yatirim: "üretim kapasitesini ve verimliliği artırmak için makine ve teçhizat yatırımı yapmak", arge: "yeni ürün ve süreç geliştirmek için Ar-Ge çalışması yürütmek", dijital: "iş süreçlerini dijitalleştirmek", ihracat: "yurt dışı pazarlara açılmak ve ihracatı artırmak", istihdam: "nitelikli istihdam sağlamak", yesil: "enerji verimliliğini artırmak ve çevresel etkiyi azaltmak", kurulus: "işletmeyi büyütmek", bolgesel: "bölgenin kalkınmasına katkı sağlamak" };
+function projeAlanlari(x) {
+  if (x.tur !== "hibe" && !x.alanlar.includes("projeOzeti") && !D.formlar(x).some(f => /proje|plan/i.test(f.ad))) return [];
+  return ["projeAdi", "projeOzeti", ...ANLATIM].filter(k => !x.alanlar.includes(k));
+}
+function anlatimTaslak(x, v) {
+  const cumleler = String(v.isTanimi || "").split(/(?<=[.!?])\s+/).map(c => c.trim()).filter(Boolean);
+  const hedefC = cumleler.filter(c => /istiyoruz|planlıyoruz|hedefliyoruz|amacımız|almak|kurmak|başlamak|geliştirmek/i.test(c));
+  const durumC = cumleler.filter(c => !hedefC.includes(c));
+  const amac = Object.keys(ANLATIM_AMAC).filter(a => (x.amac || []).includes(a)).map(a => ANLATIM_AMAC[a]).slice(0, 2);
+  const fiil = hedefC.join(" ").replace(/\s+(istiyoruz|planlıyoruz|hedefliyoruz)\.?$/i, "").replace(/\.$/, "");
+  const kucuk = t => /^.\p{Ll}/u.test(t) ? t.charAt(0).toLocaleLowerCase("tr") + t.slice(1) : t;
+  const mastar = /m[ae]k$/.test(fiil) && !/[.!?]/.test(fiil) ? fiil : "";
+  const de = t => { const v = [...t.toLocaleLowerCase("tr")].reverse().find(ch => UNLU.includes(ch)) || "a"; return t + "’" + (/[çfhkpsşt]$/i.test(t) ? "t" : "d") + ("aıou".includes(v) ? "a" : "e"); };
+  const amacMetni = amac.length ? amac.join(" ve ") : "[projenin amacını yazın]";
+  const unvan = v.firmaUnvani || "İşletmemiz", il = v.il, yil = v.kurulusYili, cal = v.calisan;
+  const sektor = (v.sektorler || []).map(k => D.SEKTOR?.[k]).filter(Boolean).map(s => s.toLocaleLowerCase("tr")).join(" ve ");
+  const sure = v.projeSuresi ? `${v.projeSuresi} ay` : "[süre] ay";
+  const buyuk = t => t.charAt(0).toLocaleUpperCase("tr") + t.slice(1);
+  const konu = mastar ? `Projenin konusu ${kucuk(mastar)}${/mak$/.test(mastar) ? "tır" : "tir"}. [Alınacak makine, yazılım ya da yapılacak yatırımı ayrıntılı yazın.]` : hedefC.length ? hedefC.join(" ") : "[Projede yapılacak yatırımı ya da üretilecek ürünü yazın.]";
+  const kisiVar = durumC.some(c => /kişi/i.test(c));
+  const t = {
+    isletmeTarihcesi: `${unvan}${yil || il ? `${yil ? ` ${yil} yılında` : ""}${il && !durumC.some(c => c.includes(il)) ? ` ${de(il)}` : ""} kuruldu.` : " [Kuruluş yılı ve yeri]."}${durumC.length ? " " + durumC.join(" ") : sektor ? ` Faaliyet alanımız ${sektor}.` : " [Faaliyet alanınızı yazın.]"}${cal && !kisiVar ? ` Bugün ${cal} kişi çalışıyor.` : ""} [Ortakların ve yöneticilerin deneyimini, daha önce yürüttüğünüz projeleri ve aldığınız destekleri ekleyin.]`,
+    projeKonusu: `${konu} Proje, ${x.ad} kapsamında ${sure} içinde tamamlanacak.`,
+    projeAmaci: `Projenin amacı ${amacMetni}. [Bugün yaşadığınız sorunu ya da değerlendirmek istediğiniz fırsatı ve bu yatırıma neden ihtiyaç duyduğunuzu yazın.]${x.sade?.amac ? ` Bu hedef, programın amacıyla örtüşüyor: ${x.sade.amac.replace(/\.$/, "")}.` : ""}`,
+    mevcutDurum: `${durumC.length ? durumC.join(" ") : `${il ? de(il) + " " : ""}${cal ? `${cal} kişiyle ` : ""}${sektor ? `${sektor} alanında ` : ""}faaliyet gösteriyoruz.`}${v.ciro ? ` Son yıl cirosu ${v.ciro} TL.` : ""} Mevcut kapasite: [aylık üretim ya da hizmet adedi]. Mevcut makine ve donanım: [liste]. Satışların [%…] yurt içi, [%…] yurt dışı.`,
+    projeHedefleri: `${amac.length ? amac.map((a, i) => `${i + 1}. ${buyuk(a)} ([ölçülebilir hedef, ör. kapasitede %… artış]).`).join("\n") : "1. [Ölçülebilir hedef]"}\nFaaliyetler: 1) [Teklif alınması ve satın alma], 2) [Kurulum ve devreye alma], 3) [Personel eğitimi], 4) [Üretime ve satışa geçiş].`,
+    projeEtkisi: `Proje ile [üretim kapasitesi / verimlilik] %[…] artacak, [… kişi] yeni istihdam sağlanacak.${(x.amac || []).includes("ihracat") || v.ihracat ? " İhracat [… ülke] pazarına genişleyecek ve ihracat payı %[…] olacak." : ""} [Rakiplerinize göre kazanacağınız üstünlüğü yazın.]`,
+    riskler: `Tedarik gecikmesi: [önlem, ör. birden fazla tedarikçiden teklif alınması]. Fiyat ve kur artışı: [önlem]. Nitelikli personel bulunamaması: [önlem, ör. eğitim planı].`,
+    surdurulebilirlik: `Destek süresi bittikten sonra yatırım, artan satış gelirleriyle sürdürülecek. Makine bakımı [kim, hangi sıklıkla] yapılacak. Proje kapsamında eğitilen personel işletmede çalışmaya devam edecek. [Pazar ve müşteri planınızı ekleyin.]`,
+    projeOzeti: `${unvan}, ${x.ad} kapsamında ${mastar ? kucuk(mastar) : "[yapılacak yatırım]"} amacıyla ${sure} sürecek bir proje yürütecek. Projenin amacı ${amacMetni}. Proje sonunda [kapasite, verimlilik, istihdam ve satıştaki beklenen artış] bekleniyor.`
+  };
+  return t;
+}
+
 /* ---------- Başvuru hazırlama: form doldur → online rehber → bilgi raporu ---------- */
 P.basvuru = async () => {
   const x = await D.byId(params().get("id")); if (!x) { go("destekler"); return; }
   const u = await Store.user(); const p = await Store.profile() || {};
   const apps = await Store.list("apps"); const app = apps.find(a => a.id === x.id) || {};
   const values = { ...p, eposta: p.eposta || u?.email, ...(app.values || {}) };
-  const firma = x.alanlar.filter(k => ALANLAR[k]?.k), ozel = x.alanlar.filter(k => !ALANLAR[k]?.k);
+  const firma = x.alanlar.filter(k => ALANLAR[k]?.k), ozel = x.alanlar.filter(k => !ALANLAR[k]?.k), proje = projeAlanlari(x);
   const eksik = () => x.alanlar.filter(k => !values[k]);
   $("#bas").innerHTML = `
     <p class="crumb"><a ${link("destek", "id=" + x.id)}>${esc(x.ad)}</a> / Başvuru</p>
@@ -1281,10 +1318,13 @@ P.basvuru = async () => {
     <form id="vals" class="two" novalidate><div>
       <section class="sec"><h2>Firma bilgileriniz</h2><p class="small muted">Profilinizden geldi. Gerekirse burada düzeltin.</p><p class="small veri-not">🔒 ${u ? "Bu bilgiler yalnızca hesabınızda saklanır ve başvuru formlarınızı doldurmak için kullanılır; hiçbir kuruma gönderilmez." : "Hesap açmadığınız için bu bilgiler yalnızca bu tarayıcıda saklanır; sunucumuza ya da hiçbir kuruma gönderilmez."}</p><div class="row">${firma.map(k => fieldHTML(k, values[k])).join("")}</div></section>
       ${ozel.length ? `<section class="sec"><h2>Bu başvuruya özel</h2>${ozel.map(k => fieldHTML(k, values[k])).join("")}<button class="btn ghost sm" type="button" id="ai-ozet" hidden>Proje özetini yapay zekâ taslak olarak yazsın</button></section>` : ""}
+      ${proje.length ? `<section class="sec" id="anlatim"><h2>Proje anlatımı</h2><p class="small muted">Başvuru formlarındaki uzun bölümler: projenin konusu, amacı, mevcut durum, hedefler, riskler. Burada yazdıklarınız indirdiğiniz PDF ve Word formlarında ilgili başlığın altına yazılır; PDF’te kutuya sığmayan kısım forma ek sayfa olarak eklenir.</p>
+        <button class="btn ghost sm" type="button" id="taslak">Bilgilerimden taslak oluştur</button><p class="small muted" id="taslak-not" hidden>Boş alanlara taslak yazıldı. [Köşeli parantez] içindeki yerleri kendi bilgilerinizle değiştirin.</p>
+        ${proje.map(k => fieldHTML(k, values[k])).join("")}</section>` : ""}
     </div><aside class="panel sticky" id="act"></aside></form>`;
   const form = $("#vals");
-  const persist = async (durum) => { Object.assign(values, formValues(form)); await Store.saveApp({ id: x.id, durum: durum || app.durum || "Hazırlanıyor", values: Object.fromEntries(ozel.map(k => [k, values[k]])) }); await Store.saveProfile(Object.fromEntries(firma.map(k => [k, values[k]]))); };
-  form.oninput = () => { Object.assign(values, formValues(form)); renderAct(); };
+  const persist = async (durum) => { Object.assign(values, formValues(form)); await Store.saveApp({ id: x.id, durum: durum || app.durum || "Hazırlanıyor", values: Object.fromEntries([...ozel, ...proje].map(k => [k, values[k]])) }); await Store.saveProfile(Object.fromEntries([...firma, ...(proje.includes("isletmeTarihcesi") ? ["isletmeTarihcesi"] : [])].map(k => [k, values[k]]))); };
+  let kayitZ; form.oninput = () => { Object.assign(values, formValues(form)); renderAct(); clearTimeout(kayitZ); kayitZ = setTimeout(() => persist().catch(() => {}), 1200); };
   const mode = x.basvuru.yontem;
   let pdfOk = mode === "pdf";
   const modeBox = () => {
@@ -1340,6 +1380,11 @@ P.basvuru = async () => {
     $("#dl-info").onclick = async () => { const b = $("#dl-info"); b.disabled = true; try { await persist(); const bytes = await D.infoPdf(x, values, p); await D.saveFile(`${x.id}-basvuru-hazirlik-formu.pdf`, bytes); } catch { toast("Hazırlık formu oluşturulamadı. Tekrar deneyin."); } b.disabled = false; };
   };
   renderAct();
+  if ($("#taslak")) $("#taslak").onclick = () => {
+    Object.assign(values, formValues(form)); const t = anlatimTaslak(x, { ...p, ...values }); let n = 0;
+    for (const k of proje) { const el = $("#f-" + k); if (el && !el.value.trim() && t[k]) { el.value = t[k]; n++; } }
+    form.oninput(); $("#taslak-not").hidden = !n; toast(n ? `${n} alana taslak yazıldı.` : "Bütün alanlar zaten dolu.");
+  };
   if ($("#ai-ozet") && await D.aiAvailable()) {
     $("#ai-ozet").hidden = false;
     $("#ai-ozet").onclick = async () => {

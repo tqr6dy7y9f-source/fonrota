@@ -8,6 +8,21 @@
 
   // Profil alanı -> etiket kalıpları (sade yazımla). Sıra önemli: özel olan önce.
   const ALAN = [
+    // Proje anlatımı (başvuru formlarının proje bilgi dokümanı bölümleri). Genel kalıplardan önce bakılır.
+    ["konuAmac", [/proje[a-z]* konusu[a-z ,]* amac/]],             // "Projenin konusu, amacı, gerekçesi…" tek kutu
+    ["hedefEtki", [/hedefleri,? pazara/]],                         // "Projenin hedefleri, pazara ve rekabet durumuna etkisi"
+    ["projeEtkisi", [/proje[a-z]* [a-z ,]*etkisi/, /pazara ve rekabet/]],
+    ["projeHedefleri", [/proje[a-z]* hedef/, /hedef(ler)?(i)? ve faaliyet/]],
+    ["projeAmaci", [/proje[a-z]* amac/]],
+    ["projeKonusu", [/^proje(nin)? konusu$/]],
+    ["mevcutDurum", [/mevcut durum/]],
+    ["riskler", [/^riskler\b/, /\brisk(ler)? (ve )?onlem/]],
+    ["surdurulebilirlik", [/^surdurulebilirlik$/]],
+    ["isletmeTarihcesi", [/tarihce/]],
+    ["urunTanitimi", [/urun[a-z]* tanitim/, /^proje konusu urunun$/]],
+    ["projeOzeti", [/proje[a-z]* kisa tanitim/, /proje[a-z]* ozet/]],
+    ["projeAdi", [/^proje(nin)? (adi|ismi)$/]],
+    ["projeSuresi", [/proje[a-z]* sure/]],
     ["vergiBirlikte", [/vergi daire(si)? ?(ve|\/)? ?(no|numara)/]],  // "Vergi dairesi/numarası" tek alanda
     ["sicilNo", [/ticaret sicil/, /sicil (no|numara)/]],
     ["kep", [/\bkep\b/, /kayitli elektronik posta/]],
@@ -26,13 +41,13 @@
     ["eposta", [/e ?posta/, /\be ?mail/, /\bmail\b/]],
     ["telefon", [/telefon/, /\bgsm\b/, /cep tel/, /\btel\b/, /iletisim no/]],
     ["adres", [/adres/]],
-    ["il", [/^(il|sehir|bulundugu il|isletmenin bulundugu il|firma ili|il adi|il giriniz|faaliyette bulunulan il( ler)?)$/, /^il secin/, /\bil \/ ?ilce\b/]],
+    ["il", [/yatirimin yapilacagi il/, /^(il|sehir|bulundugu il|isletmenin bulundugu il|firma ili|il adi|il giriniz|faaliyette bulunulan il( ler)?)$/, /^il secin/, /\bil \/ ?ilce\b/]],
     ["soyad", [/^soy ?ad(i|iniz)?$/, /^soy ?isim/, /^last ?name$/, /^surname$/, /\blastname\b/]],
     ["ad", [/^ad(i|iniz)?$/, /^isim(iniz)?$/, /^first ?name$/, /\bfirstname\b/, /^given ?name$/]],
     ["yetkili", [/yetkili (ad|kisi|isim)/, /yetkili[a-z]* (ad|isim)/, /imza sahibi[a-z]* (ad|isim)/, /\badi (ve )?soyadi\b/, /(firma|isletme) sahibi/, /basvuru sahibi(nin)? (ad|isim)/, /temsilci/, /^ad ?soyad/, /^adi ?soyadi/, /^isim ?soyisim/, /iletisim kurulacak kisi/]],
     ["firmaUnvani", [/unvan/, /(firma|sirket|isletme|kurum|kurulus) (adi|ismi)/, /^firma$/, /^sirket$/]],
   ];
-  const EK_AD = { ad: "Ad", soyad: "Soyadı", vergiBirlikte: "Vergi dairesi / no" };
+  const EK_AD = { ad: "Ad", soyad: "Soyadı", vergiBirlikte: "Vergi dairesi / no", konuAmac: "Projenin konusu ve amacı", hedefEtki: "Projenin hedefleri ve etkisi" };
   const adi = (adlar, k) => adlar[k] || EK_AD[k] || k;
   const ATLA = /(sifre|parola|password|captcha|guvenlik kod|dogrulama kod|\bt ?c kimlik|^kimlik no)/;  // T.C. kimlik no profilde yok; vergi kimlik no değil
 
@@ -84,6 +99,8 @@
     if (k === "vergiBirlikte") return [p.vergiDairesi, p.vkn].filter(Boolean).join(" / ");
     if (k === "ihracat") return p.ihracat === true ? "Evet" : p.ihracat === false ? "Hayır" : "";
     if (k === "yetkili") return p.yetkili || p.ad || "";
+    if (k === "konuAmac") return [p.projeKonusu, p.projeAmaci].filter(Boolean).join("\n");
+    if (k === "hedefEtki") return [p.projeHedefleri, p.projeEtkisi].filter(Boolean).join("\n");
     if (k === "ad" || k === "soyad") {  // "Berra Nur Kasaplı" -> ad: "Berra Nur", soyad: "Kasaplı"
       const s = String(p.yetkili || "").trim().split(/\s+/).filter(Boolean); if (s.length < 2) return "";
       return k === "soyad" ? s[s.length - 1] : s.slice(0, -1).join(" ");
@@ -190,7 +207,7 @@
     etiketten(metin) {
       const t = sade(String(metin || "").replace(/^[\s•·\-–*\d.)]+/, "").replace(/[:：]\s*$/, ""));
       if (!t || t.length > 90 || /tebligat|\bkep\b|\buets\b|web|internet sitesi/.test(t)) return null;
-      if (/imza|kase|tarih|paraf/.test(t) && !/\b(ad|adi|soyad|soyadi|isim)\b/.test(t)) return null;   // "İmza", "Tarih" boş kalır; "imza sahibinin adı soyadı" doldurulur
+      if (/imza|kase|\btarih(i)?\b|paraf/.test(t) && !/\b(ad|adi|soyad|soyadi|isim)\b/.test(t)) return null;   // "İmza", "Tarih" boş kalır; "imza sahibinin adı soyadı" doldurulur
       if (/vergi (no|numara|kimlik)/.test(t)) return /daire/.test(t) ? "vergiBirlikte" : "vkn";  // "Vergi No / T.C. Kimlik No" gibi birleşik etiketler
       if (ATLA.test(t)) return null;
       for (const [k, kal] of ALAN) if (kal.some(r => r.test(t))) return k;

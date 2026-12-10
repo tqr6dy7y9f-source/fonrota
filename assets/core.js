@@ -45,6 +45,16 @@ const ALANLAR = {
   oncekiDestekler: { e: "Daha önce alınan destekler", uzun: true, ph: "ör. KOSGEB Girişimci Destek Programı, 2023, 150.000 TL", nerede: "Son yıllarda aldığınız hibe, kredi ve teşvikleri programın adı, yılı ve tutarıyla yazın. Birçok formda istenir; aynı harcamaya iki kez destek verilmez." },
   projeAdi: { e: "Proje adı" },
   projeOzeti: { e: "Proje özeti", uzun: true },
+  // Proje anlatımı: başvuru formlarının "proje bilgi dokümanı" bölümleri (ör. KOSGEB 2.11–2.20). Başvuruya özel saklanır.
+  projeKonusu: { e: "Projenin konusu", uzun: true, anlatim: true, ph: "Projede ne yapılacağını tek paragrafta yazın.", nerede: "Projede üretilecek ürün ya da yapılacak yatırımı ve bunun hangi faaliyetlerle gerçekleşeceğini anlatın." },
+  projeAmaci: { e: "Projenin amacı ve gerekçesi", uzun: true, anlatim: true, nerede: "Hangi sorunu çözmek ya da hangi fırsatı değerlendirmek istediğinizi, bunun için neden bu yatırıma ihtiyaç duyduğunuzu yazın." },
+  mevcutDurum: { e: "Proje konusuyla ilgili mevcut durum", uzun: true, anlatim: true, nerede: "Bugün üretim, kapasite, makine ve satış tarafında durumunuz nedir? Rakamlarla (adet, ay, %) anlatmak puanı artırır." },
+  projeHedefleri: { e: "Projenin hedefleri ve faaliyetleri", uzun: true, anlatim: true, nerede: "Proje sonunda ulaşmak istediğiniz ölçülebilir hedefleri (ör. kapasite %40 artış, 3 yeni ürün) ve bunlar için yapılacak işleri sırayla yazın." },
+  projeEtkisi: { e: "Projenin pazara ve rekabete etkisi", uzun: true, anlatim: true, nerede: "Proje bittiğinde satış, ihracat, istihdam ve rekabet gücünüzde ne değişecek?" },
+  riskler: { e: "Riskler ve önlemler", uzun: true, anlatim: true, nerede: "Projeyi geciktirebilecek ya da engelleyebilecek durumları (tedarik, fiyat, personel) ve bunlara karşı alacağınız önlemleri yazın." },
+  surdurulebilirlik: { e: "Sürdürülebilirlik", uzun: true, anlatim: true, nerede: "Destek bittikten sonra yatırımı nasıl sürdüreceğinizi (gelir, bakım, personel, pazar) yazın." },
+  isletmeTarihcesi: { e: "İşletmenin tarihçesi ve deneyimleri", uzun: true, anlatim: true, nerede: "Kuruluşunuzdan bugüne ne ürettiğinizi, ortakların deneyimini ve daha önce yürüttüğünüz projeleri anlatın." },
+  urunTanitimi: { e: "Proje konusu ürünün tanıtımı", uzun: true, anlatim: true, nerede: "Proje sonunda üretilecek ürünün ne olduğunu, kullanım alanını ve öne çıkan özelliklerini yazın." },
   projeSuresi: { e: "Proje süresi (ay)", t: "number" },
   projeButcesi: { e: "Proje bütçesi (TL)", t: "number" },
   talepTutari: { e: "Talep edilen destek (TL)", t: "number" }
@@ -792,7 +802,7 @@ async function fonts(doc) {
   doc.registerFontkit(window.fontkit);
   return { r: await doc.embedFont(await asset("assets/fonts/DejaVuSans.ttf")), b: await doc.embedFont(await asset("assets/fonts/DejaVuSans-Bold.ttf")) };
 }
-const GUESS = [["unvan", "firmaUnvani"], ["vergi_no", "vkn"], ["vkn", "vkn"], ["vergi_daire", "vergiDairesi"], ["yetkili", "yetkili"], ["telefon", "telefon"], ["tel", "telefon"], ["posta", "eposta"], ["mail", "eposta"], ["adres", "adres"], ["il", "il"], ["kurulus", "kurulusYili"], ["nace", "naceKodu"], ["calisan", "calisan"], ["personel", "calisan"], ["ciro", "ciro"], ["satis", "ciro"], ["olcek", "olcekAdi"], ["proje_adi", "projeAdi"], ["ozet", "projeOzeti"], ["sure", "projeSuresi"], ["butce", "projeButcesi"], ["talep", "talepTutari"], ["tarih", "bugun"], ["turu", "sirketTuru"]];
+const GUESS = [["unvan", "firmaUnvani"], ["vergi_no", "vkn"], ["vkn", "vkn"], ["vergi_daire", "vergiDairesi"], ["yetkili", "yetkili"], ["telefon", "telefon"], ["tel", "telefon"], ["posta", "eposta"], ["mail", "eposta"], ["adres", "adres"], ["il", "il"], ["kurulus", "kurulusYili"], ["nace", "naceKodu"], ["calisan", "calisan"], ["personel", "calisan"], ["ciro", "ciro"], ["satis", "ciro"], ["olcek", "olcekAdi"], ["proje_adi", "projeAdi"], ["amac", "projeAmaci"], ["gerekce", "projeAmaci"], ["mevcut_durum", "mevcutDurum"], ["hedef", "projeHedefleri"], ["risk", "riskler"], ["surdurul", "surdurulebilirlik"], ["tarihce", "isletmeTarihcesi"], ["ozet", "projeOzeti"], ["sure", "projeSuresi"], ["butce", "projeButcesi"], ["talep", "talepTutari"], ["tarih", "bugun"], ["turu", "sirketTuru"]];
 const ascii = s => low(s).replace(/ı/g, "i").replace(/ş/g, "s").replace(/ğ/g, "g").replace(/ü/g, "u").replace(/ö/g, "o").replace(/ç/g, "c");
 
 /* Akan metinle çok sayfalı PDF yazar. blocks: {h1|h2|p|small|kv|ul} */
@@ -888,6 +898,7 @@ async function infoPdf(x, values, p) {
     { small: "Bu belge kurumun resmi başvuru formu değildir. Başvuruyu hazırlamanız ve kurumun sisteminde istenen bilgileri hızlıca doldurmanız için bilgilerinizle hazırlandı." },
     { h2: "1. Başvuru sahibi ve firma bilgileri" }, { kv: x.alanlar.map(k => [ALANLAR[k]?.e || k, ["ciro", "projeButcesi", "talepTutari"].includes(k) && num(values[k]) != null ? tl(num(values[k])) : values[k]]) },
     ...(eksik.length ? [{ small: "Boş alanlar: " + eksik.map(k => ALANLAR[k]?.e || k).join(", ") }] : []),
+    ...(() => { const an = ["projeAdi", "projeOzeti", ...Object.keys(ALANLAR).filter(k => ALANLAR[k].anlatim)].filter(k => !x.alanlar.includes(k) && values[k]); return an.length ? [{ h2: "Proje anlatımı" }, ...an.flatMap(k => [{ small: ALANLAR[k].e }, { p: String(values[k]) }])] : []; })(),
     ...(sartlar.length ? [{ h2: "2. Kimler yararlanabilir? (resmi metin) ve cevaplarınız" }, { ul: sartlar }, { small: "Maddeler Sanayi ve Teknoloji Bakanlığı Destekler Platformu’ndaki özet bilgi formundan değiştirilmeden alındı. Bu maddeler çoğunlukla alternatif başvuru sahibi türleridir; birine uymak yeterlidir, açıkça zorunluluk bildiren maddeler ise mutlaka karşılanmalıdır. Cevaplar sizin işaretlemelerinizdir." }]
       : x.kosullar?.length ? [{ h2: "2. Koşullar" }, { ul: x.kosullar }] : []),
     ...(onKosullar(x).length ? [{ h2: "Başvurmadan önce hazır olması gerekenler" }, { ul: onKosullar(x).map(id => `${(values.hazirlik || p?.hazirlik || {})[id] ? "[Hazır]" : "[Eksik]"}  ${ON_KOSUL[id].ad}: ${ON_KOSUL[id].nasil}`) }] : []),

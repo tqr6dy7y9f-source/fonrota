@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612100703"><\/script><script src="assets/en.js?v=202612100703"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612101204"><\/script><script src="assets/en.js?v=202612101204"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,8 +24,8 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612100703">
-<link rel="stylesheet" href="assets/ana.css?v=202612100703">
+<link rel="stylesheet" href="assets/style.css?v=202612101204">
+<link rel="stylesheet" href="assets/ana.css?v=202612101204">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -180,15 +180,37 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 
                 <div class="yol-bos" aria-hidden="true"><span class="yb-no">05</span><span class="yb-ad">Doldur</span><span class="yb-alt">Seçtiğiniz desteğin formu</span></div>
                 <div class="yol-kutu">
-                <div class="yol-kart"><h3>Seçtiğiniz desteğin başvuru formu dolsun</h3><p>Bir desteğe tıklayınca o desteğin başvurusunda istenen bilgiler (firma unvanı, vergi no, çalışan sayısı, proje adı…) sizin bilgilerinizle doldurulur. Kurumun resmi PDF ya da Word formu varsa o form, başvuru internet üzerinden yapılıyorsa eklentimiz kurumun sitesindeki formu doldurur; siz kontrol edip gönderirsiniz.</p></div>
-        <div class="yol-gorsel demo d-form" aria-hidden="true">
-          <div class="d-ust"><span class="d-baslik">VAP Desteği · başvuru formu</span><b class="d-yuzde">%100</b></div>
+                <div class="yol-kart"><h3>Seçtiğiniz desteğin başvuru formu dolsun</h3><p>Bir desteğe tıklayınca o desteğin başvurusunda istenen firma bilgileri (unvan, vergi no, çalışan sayısı…) ve proje bölümleri (proje adı, amacı, mevcut durum, hedefler, riskler…) sizin bilgilerinizle doldurulur. Kurumun resmi PDF ya da Word formu varsa o form, başvuru internet üzerinden yapılıyorsa eklentimiz kurumun sitesindeki formu doldurur; siz kontrol edip gönderirsiniz.</p></div>
+        <div class="yol-gorsel demo d-form" role="group" aria-roledescription="slayt gösterisi" aria-label="Örnek: doldurulmuş KOSGEB Kapasite Geliştirme proje başvuru formu">
+          <div class="d-ust"><span class="d-baslik">KOSGEB · Kapasite Geliştirme · Proje Başvuru Formu</span><b class="d-yuzde">%100</b></div>
           <div class="mk-cubuk d-ilerle"><i></i></div>
-          <div class="d-alan"><span>Firma unvanı</span><b>Örnek Mobilya Ltd. Şti.</b></div>
-          <div class="d-alan"><span>Vergi no</span><b>1234567890</b></div>
-          <div class="d-alan"><span>Çalışan sayısı</span><b>12</b></div>
-          <div class="d-alan"><span>İşletme ölçeği</span><b>Küçük işletme</b></div>
-          <div class="d-alan"><span>Proje adı</span><b>CNC ile verimli mobilya üretimi</b></div>
+          <div class="df-pencere"><div class="df-serit">
+            <section class="df-slayt" aria-label="1 / 5">
+              <p class="df-bolum">I. Bölüm · Başvuru bilgileri</p>
+              <div class="d-alan"><span>İşletme unvanı</span><b>Örnek Mobilya Ltd. Şti.</b></div>
+              <div class="d-alan"><span>Vergi no</span><b>1234567890</b></div>
+              <div class="d-alan"><span>Projenin kapsamı</span><b>Ölçek büyütme yatırımı</b></div>
+              <div class="d-alan"><span>Projenin adı</span><b>CNC ile verimli mobilya üretimi</b></div>
+              <div class="d-alan"><span>Yatırımın yapılacağı il</span><b>Samsun</b></div>
+            </section>
+            <section class="df-slayt" aria-label="2 / 5">
+              <p class="df-bolum">2.12 · Proje konusu ile ilgili mevcut durum</p>
+              <p class="df-kutu" data-v="✓ dolduruldu">Kesim ve delme işlemleri bugün el aletleriyle yapılıyor; bir mutfak takımı ortalama 6 iş gününde bitiyor. Fire oranımız %14, aylık kapasitemiz 18 takım.</p>
+            </section>
+            <section class="df-slayt" aria-label="3 / 5">
+              <p class="df-bolum">2.13 · Projenin amacı ve gerekçesi</p>
+              <p class="df-kutu" data-v="✓ dolduruldu">CNC işleme merkezi alarak üretim süresini kısaltmak, fireyi düşürmek ve ihracata uygun standart kalitede üretim yapmak. El işçiliğine dayalı süreç artan siparişleri karşılayamıyor.</p>
+            </section>
+            <section class="df-slayt" aria-label="4 / 5">
+              <p class="df-bolum">2.15 · Projenin hedef ve faaliyetleri</p>
+              <ul class="df-kutu" data-v="✓ dolduruldu"><li>Aylık kapasite 18 takımdan 30 takıma çıkacak.</li><li>Fire oranı %14’ten %6’ya inecek.</li><li>Proje bitiminden sonraki 12 ayda ilk ihracat siparişi alınacak.</li></ul>
+            </section>
+            <section class="df-slayt" aria-label="5 / 5">
+              <p class="df-bolum">2.17 · Riskler, önlemler ve varsayımlar</p>
+              <p class="df-kutu" data-v="✓ dolduruldu">Makine teslimatında gecikme riskine karşı sözleşmeye teslim tarihi ve gecikme cezası maddesi eklenecek. Operatör eksikliğine karşı iki personel üreticinin eğitimine gönderilecek.</p>
+            </section>
+          </div></div>
+          <div class="df-alt"><button class="df-ok" type="button" data-yon="-1" aria-label="Önceki bölüm">‹</button><span class="df-noktalar"><button type="button" aria-label="I. Bölüm" aria-current="true"></button><button type="button" aria-label="2.12 Mevcut durum"></button><button type="button" aria-label="2.13 Amaç ve gerekçe"></button><button type="button" aria-label="2.15 Hedef ve faaliyetler"></button><button type="button" aria-label="2.17 Riskler"></button></span><button class="df-ok" type="button" data-yon="1" aria-label="Sonraki bölüm">›</button></div>
         </div>
       </div>
       </li>
@@ -256,10 +278,10 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612100703"></script>
-<script src="assets/prompts.js?v=202612100703"></script>
-<script src="assets/core.js?v=202612100703"></script>
-<script src="assets/pages.js?v=202612100703"></script>
+<script src="config.js?v=202612101204"></script>
+<script src="assets/prompts.js?v=202612101204"></script>
+<script src="assets/core.js?v=202612101204"></script>
+<script src="assets/pages.js?v=202612101204"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -369,6 +391,25 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
   adimlar.forEach(function(a){io.observe(a)});
   var ciz=function(){var r=liste.getBoundingClientRect(),h=innerHeight*.6;var o=(h-r.top)/Math.max(1,r.height);liste.style.setProperty("--cizgi",Math.max(0,Math.min(1,o)).toFixed(3));};
   addEventListener("scroll",ciz,{passive:true});addEventListener("resize",ciz);ciz();
+})();
+</script>
+<script>
+(function(){
+  var k=document.querySelector(".d-form"); if(!k) return;
+  var serit=k.querySelector(".df-serit"),sl=k.querySelectorAll(".df-slayt"),nk=k.querySelectorAll(".df-noktalar button"),n=sl.length,i=0,z=null,elle=false;
+  var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function git(j){i=(j+n)%n;serit.style.transform="translateX("+(-100*i)+"%)";for(var a=0;a<n;a++){sl[a].classList.toggle("on",a===i);sl[a].setAttribute("aria-hidden",a===i?"false":"true");sl[a].inert=a!==i;if(a===i)nk[a].setAttribute("aria-current","true");else nk[a].removeAttribute("aria-current");}}
+  function dur(){clearInterval(z);z=null}
+  function basla(){if(azalt||elle||z)return;z=setInterval(function(){git(i+1)},4800)}
+  [].forEach.call(nk,function(b,a){b.onclick=function(){elle=true;dur();git(a)}});
+  [].forEach.call(k.querySelectorAll(".df-ok"),function(b){b.onclick=function(){elle=true;dur();git(i+(+b.dataset.yon))}});
+  k.addEventListener("mouseenter",dur);k.addEventListener("mouseleave",basla);k.addEventListener("focusin",dur);
+  var x0=null;k.addEventListener("touchstart",function(e){x0=e.touches[0].clientX},{passive:true});
+  k.addEventListener("touchend",function(e){if(x0==null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>40){elle=true;dur();git(i+(d<0?1:-1))}},{passive:true});
+  git(0);
+  var adim=k.closest(".yol-adim");
+  if(!("IntersectionObserver" in window)||!adim){basla();return;}
+  new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setTimeout(basla,2600);else dur()})},{threshold:.3}).observe(adim);
 })();
 </script>
 </body>

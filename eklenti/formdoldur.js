@@ -86,6 +86,57 @@
     return sonuc;
   }
 
+  // Uzun anlatım alanları: formlarda başlığın altındaki boş kutuya yazılır (ör. "2.13. Projenin amacı ve gerekçesi")
+  const UZUN = new Set(["konuAmac", "hedefEtki", "projeKonusu", "projeAmaci", "mevcutDurum", "projeHedefleri", "projeEtkisi", "riskler", "surdurulebilirlik", "isletmeTarihcesi", "urunTanitimi", "projeOzeti"]);
+  // Başlığın hemen altındaki kutuyu bulur (üst kenarı aynı hizadaki dikey çizgilerin en solu ve en sağı).
+  // Kutunun başında formun kendi açıklaması "( ... )" varsa yazı açıklamanın altından başlar; kutuda başka yazı varsa (tablo, kart) kutu kullanılmaz.
+  function kutuBul(o, cizgi, ob) {
+    const aday = cizgi.filter(c => c.y1 < o.y - 1 && c.y1 > o.y - 150 && c.y1 - c.y0 > 18);
+    if (!aday.length) return null;
+    const ust = Math.max(...aday.map(c => c.y1)), grup = aday.filter(c => Math.abs(c.y1 - ust) < 3);
+    const sol = Math.min(...grup.map(c => c.x)), sag = Math.max(...grup.map(c => c.x)), alt = Math.max(...grup.map(c => c.y0));
+    if (sag - sol < 150 || ust - alt < 14) return null;
+    const ic = ob.filter(b => !b.dolgu && b !== o && b.y < ust - 1 && b.y > alt + 1 && b.x1 > sol + 2 && b.x0 < sag - 2).sort((a, b) => b.y - a.y);
+    if (!ic.length) return { sol, sag, ust, alt };
+    if (!/^\(/.test(ic[0].s.trim())) return null;
+    const kapanis = ic.findIndex(b => /\)\s*$/.test(b.s.trim()));
+    if (kapanis < 0) return null;
+    const ustSatir = ic[kapanis], sonraki = ic.slice(kapanis + 1).filter(b => b.y < ustSatir.y - 1);
+    if (sonraki.length) return null;
+    return { sol, sag, ust: ustSatir.y - ustSatir.h * 0.45, alt };
+  }
+  // Kutuya sığdığı kadarını yazar; sığmayan kısım için false döner (metnin tamamı ek sayfaya da konur)
+  function kutuyaYaz(sayfa, font, kutu, v, renk) {
+    const gen = kutu.sag - kutu.sol - 12, yuk = kutu.ust - kutu.alt - 6;
+    const satirla = b => { const out = []; for (const par of String(v).split(/\n+/)) { let l = ""; for (const w of par.split(/\s+/).filter(Boolean)) { const t = l ? l + " " + w : w; if (font.widthOfTextAtSize(t, b) <= gen || !l) l = t; else { out.push(l); l = w; } } if (l) out.push(l); } return out; };
+    let b = 9.5, sat = satirla(b);
+    while (sat.length * b * 1.3 > yuk && b > 7) { b -= 0.5; sat = satirla(b); }
+    const sigan = Math.floor(yuk / (b * 1.3));
+    if (sigan < 1) return false;
+    const tamam = sat.length <= sigan;
+    if (!tamam) {
+      sat = sat.slice(0, sigan); let son = sat[sigan - 1];
+      do { son = son.replace(/\s*\S*$/, ""); } while (son && font.widthOfTextAtSize(son + " … (devamı ekte)", b) > gen);
+      sat[sigan - 1] = son + " … (devamı ekte)";
+    }
+    sat.forEach((t, i) => sayfa.drawText(t, { x: kutu.sol + 6, y: kutu.ust - 3 - b - i * b * 1.3, size: b, font, color: renk }));
+    return tamam;
+  }
+  // Kutuya sığmayan anlatımlar formun sonuna "ek sayfa" olarak eklenir (başlıklarıyla)
+  function ekSayfalar(doc, font, ekler, renk) {
+    const W = 595.28, H = 841.89, M = 50, gen = W - 2 * M; let sayfa = null, y = 0;
+    const yeni = () => { sayfa = doc.addPage([W, H]); y = H - M; sayfa.drawText("Ek: Proje bilgi dokümanının kutulara sığmayan bölümleri", { x: M, y, size: 12, font }); y -= 26; };
+    const satirla = (v, b) => { const out = []; for (const par of String(v).split(/\n+/)) { let l = ""; for (const w of par.split(/\s+/).filter(Boolean)) { const t = l ? l + " " + w : w; if (font.widthOfTextAtSize(t, b) <= gen || !l) l = t; else { out.push(l); l = w; } } if (l) out.push(l); out.push(""); } return out; };
+    yeni();
+    for (const { baslik, v } of ekler) {
+      if (y < M + 60) yeni();
+      for (const t of satirla(baslik, 10.5)) { if (!t) continue; sayfa.drawText(t, { x: M, y, size: 10.5, font }); y -= 14; }
+      y -= 2;
+      for (const t of satirla(v, 10)) { if (y < M) yeni(); if (t) sayfa.drawText(t, { x: M, y, size: 10, font, color: renk }); y -= t ? 13 : 6; }
+      y -= 10;
+    }
+  }
+
   async function pdfDoldur(bytes, profil, adlar, esleme) {
     const { PDFDocument, PDFTextField, rgb } = window.PDFLib;
     const doc = await PDFDocument.load(bytes, { ignoreEncryption: true });
@@ -122,15 +173,28 @@
     }
     if (!alanlar.length && !konumlar.length) {
       const pd = await window.pdfjsLib.getDocument({ data: new Uint8Array(bytes.slice(0)), isEvalSupported: false, disableFontFace: true }).promise;
-      const sayfalar = doc.getPages(), mavi = rgb(0.05, 0.16, 0.48), yazilan = new Set();
+      const sayfalar = doc.getPages(), mavi = rgb(0.05, 0.16, 0.48), yazilan = new Set(), ekler = [];
       for (let n = 1; n <= Math.min(pd.numPages, 40); n++) {
         const sp = await pd.getPage(n), sayfa = sayfalar[n - 1]; if (!sayfa) break;
         const genis = sp.view[2], ob = await obekler(sp), cizgi = await dikeyCizgiler(sp);
         for (const o of ob) {
-          const uzun = o.satir.length === 1 && o.s.length > 60;   // paragraf satırı, etiket değil
+          const baslik = /^\s*\d+(\.\d+)+\.?\s/.test(o.s);   // "2.11. ..." gibi numaralı bölüm başlığı
+          const uzun = o.satir.length === 1 && o.s.length > 60 && !baslik;   // paragraf satırı, etiket değil
           if (uzun) continue;
+          if (/^\s*\(|\)\s*$|(yazılacak|açıklanacak|belirtilecek|doldurulacak)(tır)?\b/i.test(o.s) && !baslik) continue;   // formun kendi açıklama satırları
           const k = F().etiketten(o.s); if (!k || yazilan.has(k + ":" + n + ":" + Math.round(o.y))) continue;
           const v = deger(profil, k); if (!v) { bos.add(ad(adlar, k)); continue; }
+          if (UZUN.has(k)) {
+            if (yazilan.has(k)) continue;
+            const kutu = kutuBul(o, cizgi, ob);
+            // Başlık satırı (ör. "2.13. ...") ya da kutusu bulunan etiket: kutuya yazılır, sığmayan ek sayfaya
+            if (kutu || /^\s*\d+(\.\d+)*\.?\s/.test(o.s)) {
+              const tamam = kutu ? kutuyaYaz(sayfa, font, kutu, v, mavi) : false;
+              if (!tamam) ekler.push({ baslik: o.s.trim(), v });
+              yazilan.add(k); dolan.push({ alan: ad(adlar, k), etiket: o.s.trim(), deger: v, sayfa: n, ek: !tamam });
+              continue;
+            }
+          }
           const orta = o.y + o.h * 0.35;
           // Etiketin sağındaki ilk dikey çizgi = değer hücresinin başı; ondan sonraki = hücrenin sonu
           const sag = cizgi.filter(c => c.x >= o.x1 - 1 && c.x <= o.x1 + 320 && c.y0 - 2 <= orta && c.y1 + 2 >= orta).sort((a, b) => a.x - b.x);
@@ -139,7 +203,15 @@
           let x, son, ust = null, alt = null;
           const hucre = sag.map((c, i) => [c, sag.slice(i + 1).find(d => d.x > c.x + 2)]).find(([c, d]) => (d ? d.x : genis - 36) - c.x >= 40);
           if (hucre) { const [c, d] = hucre; x = c.x + 4; son = (d ? d.x : genis - 36) - 4; ust = Math.min(c.y1, d ? d.y1 : c.y1); alt = Math.max(c.y0, d ? d.y0 : c.y0); }
+          else if (UZUN.has(k)) continue;   // uzun anlatım etiketin yanına tek satır sıkıştırılmaz
           else { x = (o.dolguBas || o.x1) + (o.dolguBas ? 2 : 8); son = genis - 36; }
+          if (UZUN.has(k) && ust != null) {   // tablo hücresindeki uzun anlatım: hücreye sığdığı kadar, devamı ek sayfaya
+            if (ob.some(b => b !== o && !b.dolgu && b.y < ust - 1 && b.y > alt + 1 && b.x1 > x && b.x0 < son)) continue;
+            const tamam = kutuyaYaz(sayfa, font, { sol: x - 6, sag: son + 6, ust, alt }, v, mavi);
+            if (!tamam) ekler.push({ baslik: o.s.trim(), v });
+            yazilan.add(k); dolan.push({ alan: ad(adlar, k), etiket: o.s.trim(), deger: v, sayfa: n, ek: !tamam });
+            continue;
+          }
           // Hedef alanda zaten yazı varsa (dolu hücre ya da etiketin devamı) dokunma; yalnızca nokta/çizgi dolgusu boş sayılır
           const ayni = b => b !== o && Math.abs(b.y - o.y) < o.h * 0.6 && b.x1 > x && b.x0 < son;
           if (ob.some(b => ayni(b) && !b.dolgu)) continue;
@@ -162,10 +234,11 @@
             while (!sigar(yaz, boy) && yaz.length > 4) yaz = yaz.slice(0, -2) + "…";
           }
           sayfa.drawText(yaz, { x, y: o.y, size: boy, font, color: mavi });
-          yazilan.add(k + ":" + n + ":" + Math.round(o.y)); dolan.push({ alan: ad(adlar, k), etiket: o.s.trim(), deger: yaz, sayfa: n });
+          yazilan.add(k + ":" + n + ":" + Math.round(o.y)); if (UZUN.has(k)) yazilan.add(k); dolan.push({ alan: ad(adlar, k), etiket: o.s.trim(), deger: yaz, sayfa: n });
         }
       }
       try { await pd.destroy(); } catch { }
+      if (ekler.length) ekSayfalar(doc, font, ekler, mavi);
     }
     try { doc.setProducer("FonRota form doldurucu"); } catch { }
     const cikti = await doc.save();
@@ -231,6 +304,33 @@
       rs.forEach((r, i) => { if (i === 0 && r.parentNode) r.parentNode.insertBefore(yeniKosu, r); r.remove(); });
       if (!rs.length) p.appendChild(yeniKosu);
     }
+    // 3) Uzun anlatım: başlık (paragraf ya da tek hücreli satır) + altındaki boş kutu (tek hücreli tablo ya da satır)
+    const tekHucre = tbl => { const satir = [...tbl.childNodes].filter(n => n.localName === "tr"); const h = satir[0] && [...satir[0].childNodes].filter(n => n.localName === "tc"); return satir.length === 1 && h && h.length === 1 ? h[0] : null; };
+    const bosMu = t => t.length < 1500;   // kutuda yalnızca formun açıklaması olur; değer açıklamanın altına eklenir
+    const yazUzun = (hucre, v, ornek) => { for (const satir of String(v).split(/\n+/)) { const p = xml.createElementNS(W, "w:p"); p.appendChild(kosu(xml, ornek, satir)); hucre.appendChild(p); } };
+    const uzunYazilan = new Set();
+    const uzunHedef = (k, et, hucre, ornek) => {
+      if (!k || !UZUN.has(k) || uzunYazilan.has(k) || !hucre || !bosMu(metin(hucre))) return false;
+      const v = deger(profil, k); if (!v) { bos.add(ad(adlar, k)); return false; }
+      if (!metin(hucre).trim()) [...hucre.getElementsByTagNameNS(W, "p")].forEach(p => p.remove());
+      yazUzun(hucre, v, ornek); uzunYazilan.add(k); dolan.push({ alan: ad(adlar, k), etiket: et.trim(), deger: v }); return true;
+    };
+    for (const p of [...xml.getElementsByTagNameNS(W, "p")]) {
+      if (p.parentNode && p.parentNode.localName === "tc") continue;
+      const t = metin(p); const k = t.length < 120 && F().etiketten(t); if (!k || !UZUN.has(k)) continue;
+      let n = p.nextSibling, adim = 0;
+      while (n && adim < 4 && n.localName !== "tbl") { if (n.localName === "p" && metin(n).trim() && !/^\s*\(/.test(metin(n))) break; n = n.nextSibling; adim++; }
+      if (n && n.localName === "tbl") uzunHedef(k, t, tekHucre(n), p.getElementsByTagNameNS(W, "r")[0]);
+    }
+    for (const tbl of [...xml.getElementsByTagNameNS(W, "tbl")]) {
+      const satir = [...tbl.childNodes].filter(n => n.localName === "tr");
+      for (let i = 0; i < satir.length - 1; i++) {
+        const h1 = [...satir[i].childNodes].filter(n => n.localName === "tc"), h2 = [...satir[i + 1].childNodes].filter(n => n.localName === "tc");
+        if (h1.length !== 1 || h2.length !== 1) continue;
+        const et = metin(h1[0]); const k = et.length < 120 && F().etiketten(et);
+        if (uzunHedef(k, et, h2[0], h1[0].getElementsByTagNameNS(W, "r")[0])) i++;
+      }
+    }
     zip.file(yol, new XMLSerializer().serializeToString(xml));
     const blob = await zip.generateAsync({ type: "blob", mimeType: "application/vnd.openxmlformats-officedocument.wordprocessingml.document" });
     return { blob, uzanti: "docx", dolan, bos: [...bos] };
@@ -239,6 +339,7 @@
   window.FormDoldur = {
     kok: "",   // lib/ klasörünün bulunduğu adres (eklentide chrome.runtime.getURL(""), sitede "eklenti/")
     tur,
+    _ic: { obekler, dikeyCizgiler, kutuBul },   // hata ayıklama ve testler için
     async doldur(bytes, dosyaAdi, profil, adlar, esleme = {}) {
       const t = tur(bytes, dosyaAdi);
       if (t === "pdf") { window.pdfjsLib.GlobalWorkerOptions.workerSrc = FormDoldur.kok + "lib/pdf.worker.min.js"; return { tur: t, ...(await pdfDoldur(bytes, profil, adlar, esleme)) }; }

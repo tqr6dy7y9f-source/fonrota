@@ -538,3 +538,24 @@ html[lang=en] .pdf-alan i,html[lang=en] .w-satir i{font-size:12.5px}
   .rh-yol{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;margin-left:-16px;margin-right:-16px;padding:0 16px 4px;scrollbar-width:none}
   .rh-yol a{flex:0 0 auto}
 }
+
+/* 5. adım: doldurulmuş KOSGEB proje başvuru formu, bölüm bölüm kayan slayt */
+.d-form{gap:10px}
+.df-pencere{overflow:hidden}
+.d-form .d-ust{gap:12px}.d-form .d-ust .d-baslik{min-width:0}.d-form .d-yuzde{white-space:nowrap}
+.df-serit{display:flex;transition:transform .55s cubic-bezier(.4,0,.2,1)}
+.df-slayt{flex:0 0 100%;min-width:0;display:flex;flex-direction:column;gap:2px;padding-bottom:12px;transition:opacity .4s}
+.df-slayt:not(.on){opacity:0}
+.df-bolum{margin:2px 0 6px;font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--seal-ink)}
+.df-kutu{margin:0;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--bg);font-size:14.5px;line-height:1.55;position:relative}
+ul.df-kutu{padding-left:30px}ul.df-kutu li+li{margin-top:4px}
+.df-kutu::after{content:attr(data-v);position:absolute;right:10px;bottom:-10px;font-size:11.5px;font-weight:700;color:var(--ok);background:var(--bg);padding:0 6px}
+.df-alt{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:6px}
+.df-ok{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0 0 2px}
+.df-ok:hover{border-color:var(--seal);color:var(--seal-ink)}
+.df-noktalar{display:flex;gap:8px}
+.df-noktalar button{width:9px;height:9px;padding:0;border-radius:99px;border:0;background:var(--line);cursor:pointer;transition:width .3s,background .3s}
+.df-noktalar button[aria-current]{width:24px;background:var(--seal)}
+.df-ok:focus-visible,.df-noktalar button:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+.df-slayt .d-alan:nth-of-type(1) b{transition-delay:.3s}.df-slayt .d-alan:nth-of-type(2) b{transition-delay:.7s}.df-slayt .d-alan:nth-of-type(3) b{transition-delay:1.1s}.df-slayt .d-alan:nth-of-type(4) b{transition-delay:1.5s}.df-slayt .d-alan:nth-of-type(5) b{transition-delay:1.9s}
+@media (prefers-reduced-motion:reduce){.df-serit,.df-slayt{transition:none}}
