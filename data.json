@@ -222,7 +222,32 @@
     "yontem": "pdf",
     "form": "forms/cka-8b5643aa.pdf",
     "online": "https://www.cka.org.tr/",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Çukurova Kalkınma Ajansı 2026 Yönetim Danışmanlığı Teknik Destek Programı Rehberi",
+      "url": "https://www.cka.org.tr/uploads/current_supports_categories_v/2026-yili-yonetim-danismanligi-teknik-destek-programi.pdf"
+     },
+     "adimlar": [
+      "KAYS’a (kaysuygulama.sanayi.gov.tr) e-Devlet ile giriş yapın; kurumunuz kayıtlı değilse tüzel paydaş kaydını yapın.",
+      "Başvuru formunu KAYS’ta doldurun, aşağıdaki belgeleri imzalı/kaşeli taratıp “Destekleyici Belgeler” bölümüne yükleyin ve başvuruyu onaylayın.",
+      "KAYS’ın ürettiği taahhütnameyi e-imzayla imzalayın; e-imza yoksa ıslak imzalı taahhütnameyi en geç 5 iş günü içinde ajansa teslim edin."
+     ],
+     "belgeler": [
+      "Teknik Destek Talep Formu (KAYS)",
+      "Başvuru sahibinin ve varsa ortaklarının oda faaliyet belgesi",
+      "Kuruluşu ve güncel durumu gösteren Ticaret Sicil Gazetesi ya da Esnaf ve Sanatkârlar Sicil Gazetesi",
+      "Noter tasdikli imza sirküleri ve yetkinin kaynağını gösteren belge (ana sözleşme ya da yetkilendirme kararı)",
+      "Eğitim/Danışmanlık Bilgi Formu (Ek-A)"
+     ],
+     "formlar": [
+      {
+       "ad": "Ek-A Eğitim/Danışmanlık Bilgi Formu",
+       "url": "https://www.cka.org.tr/uploads/current_supports_categories_v/ek-a-egitim-danismanlik-bilgi-formu_1.docx"
+      }
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -291,7 +316,34 @@
     "yontem": "pdf",
     "form": "forms/oran-d54a4f64.pdf",
     "online": "https://www.oran.org.tr/",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "ORAN 2026 Anadoludakiler Kırsal Kalkınma Teknik Destek Programı Başvuru Rehberi",
+      "url": "https://www.oran.org.tr/dokuman/2026-td-basvuru-rehberi-kktb.pdf"
+     },
+     "ek_kaynak": [
+      {
+       "ad": "Destekleyici belge şablonları (EK C, E1–E5)",
+       "url": "https://www.oran.org.tr/dokuman/destekleyici-belgeler-td-anadoludakiler-1.zip"
+      }
+     ],
+     "adimlar": [
+      "KAYS’a (kaysuygulama.sanayi.gov.tr) e-Devlet ile giriş yapın; kurumunuz kayıtlı değilse tüzel paydaş kaydını yapın.",
+      "Başvuru formunu KAYS’ta doldurun, aşağıdaki belgeleri imzalı/kaşeli taratıp “Destekleyici Belgeler” bölümüne yükleyin ve başvuruyu onaylayın.",
+      "KAYS’ın ürettiği taahhütnameyi e-imzayla imzalayın; e-imza yoksa ıslak imzalı taahhütnameyi en geç 5 iş günü içinde ajansa teslim edin."
+     ],
+     "belgeler": [
+      "TR72 bölgesinde (Kayseri, Sivas, Yozgat) kurulu ve faaliyette olduğunuzu gösteren resmî kayıt belgesi",
+      "Başvuru Sahibi Yetkili Yönetim Organı Kararı (EK E1; “temsil ve ilzam” ifadeleriyle)",
+      "Varsa proje ortağının yetkili yönetim organı kararı (EK E2)",
+      "Noter tasdikli imza sirküleri ya da imza beyanı (EK E3)",
+      "Teknik şartname ve eğitim müfredatı / danışmanlık planı (EK E5; teklif verenlerce kaşeli ve imzalı)",
+      "En az iki ayrı istekliden alınmış birim fiyat teklif formu (EK E4)",
+      "Her teklif için en az bir eğitmen/danışman özgeçmişi (EK C)"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -368,7 +420,44 @@
     "form": null,
     "online": "https://www.trakyaka.org.tr/tr/120194/Gida-Sanayinde-Yenilikcilik-ve-Katma-Deger-Artirimi-Alternatif-Destek-Programi-Ilani",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "TRAKYAKA Gıda Sanayinde Yenilikçilik ve Katma Değer Artırımı Alternatif Destek Programı Başvuru Rehberi",
+      "url": "https://www.trakyaka.org.tr/upload/Node/120194/files/TR21-27-ALT_GYK-Basvuru-Rehberi.pdf"
+     },
+     "ek_kaynak": [
+      {
+       "ad": "Başvuru ekleri (formlar)",
+       "url": "https://www.trakyaka.org.tr/upload/Node/120194/files/Basvuru-Ekleri.zip"
+      },
+      {
+       "ad": "KAYS başvuru sahibi kayıt rehberi",
+       "url": "https://www.trakyaka.org.tr/upload/Node/120194/files/KAYS-PRJ-BSKayitIslemleri.pdf"
+      }
+     ],
+     "adimlar": [
+      "KAYS’a (kaysuygulama.sanayi.gov.tr) e-Devlet ile giriş yapın; kurumunuz kayıtlı değilse tüzel paydaş kaydını yapın.",
+      "Başvuru formunu KAYS’ta doldurun, aşağıdaki belgeleri imzalı/kaşeli taratıp “Destekleyici Belgeler” bölümüne yükleyin ve başvuruyu onaylayın.",
+      "KAYS’ın ürettiği taahhütnameyi e-imzayla imzalayın; e-imza yoksa ıslak imzalı taahhütnameyi en geç 5 iş günü içinde ajansa teslim edin."
+     ],
+     "belgeler": [
+      "EK-A Başvuru Formu (KAYS’tan çıktı alınıp imzalanır, kaşelenir ve yüklenir)",
+      "Tekirdağ, Edirne ya da Kırklareli’nde kayıtlı olduğunuzu gösteren, son 30 gün içinde alınmış oda faaliyet belgesi ya da oda sicil kayıt sureti (kooperatif/birliklerde sicil tasdiknamesi)",
+      "Noter onaylı imza sirküleri (yetkinin kaynağı belirtilmiş)",
+      "EK-B Teknik şartname (rehberdeki şablona göre, çözüm ortağıyla istişare edilerek)",
+      "Çözüm ortağının fiyat teklifi",
+      "Başvuru sahibinin imzalı ve kaşeli beyannamesi",
+      "Kooperatif ve birliklerde güncel ana sözleşme / tüzük"
+     ],
+     "formlar": [
+      {
+       "ad": "Taahhütname",
+       "url": "https://www.trakyaka.org.tr/upload/Node/120194/files/Taahhutname.docx"
+      }
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -567,7 +656,47 @@
     "form": null,
     "online": "https://marka.org.tr/2026-yili-yenilikci-tarim-faizsiz-kredi-destegi-programi/",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "MARKA 2026 Yenilikçi Tarım Faizsiz Kredi Desteği Programı Başvuru Rehberi – Destekleyici Belgeler",
+      "url": "https://marka.org.tr/wp-content/uploads/2026/12/Yenilikci-Tarim-FKD-TG_c.pdf"
+     },
+     "adimlar": [
+      "KAYS’a (kaysuygulama.sanayi.gov.tr) e-Devlet ile giriş yapın; kurumunuz kayıtlı değilse tüzel paydaş kaydını yapın.",
+      "Başvuru formunu KAYS’ta doldurun, aşağıdaki belgeleri imzalı/kaşeli taratıp “Destekleyici Belgeler” bölümüne yükleyin ve başvuruyu onaylayın.",
+      "KAYS’ın ürettiği taahhütnameyi e-imzayla imzalayın; e-imza yoksa ıslak imzalı taahhütnameyi en geç 5 iş günü içinde ajansa teslim edin."
+     ],
+     "belgeler": [
+      "Aracı kuruluştan (Vakıf Katılım) program ilanından sonra alınmış Finansman Uygunluk Belgesi (kredibilite, bütçe ve proformalara eşit ya da büyük olmalı)",
+      "Proje Bilgi Formu (EK-1)",
+      "Noter tasdikli imza sirküleri (gerekiyorsa yetkilendirme kararı)",
+      "Güncel sermaye ve ortaklık yapısını gösteren Ticaret Sicili Gazetesi",
+      "Program ilanından sonra alınmış oda faaliyet belgesi",
+      "e-Devlet KOSGEB’den alınmış KOBİ Bilgi Beyannamesi",
+      "Başvuru Sahibi Beyannamesi (EK-2)",
+      "Vergi dairesi onaylı 2023 ve 2024 beyannameleri ve mali tabloları; 2025 gelir tablosu ve mizan (YMM/SMMM onaylı olabilir)",
+      "Son 3 aylık personel sayısını gösteren SGK belgesi",
+      "Makine-ekipman ve hizmet alımları için imzalı teknik şartnameler",
+      "100.000 TL ve üzeri maliyet kalemleri için imzalı, kaşeli güncel proforma faturalar",
+      "İnşaat işi varsa Bakanlık birim fiyatlarına göre keşif/metraj özeti"
+     ],
+     "formlar": [
+      {
+       "ad": "EK-1 Proje Bilgi Formu",
+       "url": "https://marka.org.tr/wp-content/uploads/2026/10/EK1-Proje-Bilgi_Formu.docx"
+      },
+      {
+       "ad": "EK-2 Başvuru Sahibi Beyanı",
+       "url": "https://marka.org.tr/wp-content/uploads/2026/10/EK2-Basvuru_Sahibi-Beyani.docx"
+      },
+      {
+       "ad": "KAYS Başvuru Kılavuzu",
+       "url": "https://marka.org.tr/wp-content/uploads/2026/10/YTA-FKD-KAYS_Basvuru-Kilavuzu.pdf"
+      }
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -647,6 +776,27 @@
     "link": {
      "ad": "Başvuru rehberi (PDF)",
      "url": "https://izka.org.tr/wp-content/uploads/2026/10/Izmir-Kalkinma-Ajansi-2026-Yili-Sanayide-Yesil-Donusum-Teknik-Destek-Programi-Basvuru-Rehberi.pdf"
+    },
+    "hazirlik": {
+     "kaynak": {
+      "ad": "İZKA 2026 Sanayide Yeşil Dönüşüm Teknik Destek Programı Başvuru Rehberi (2.2.2)",
+      "url": "https://izka.org.tr/wp-content/uploads/2026/10/Izmir-Kalkinma-Ajansi-2026-Yili-Sanayide-Yesil-Donusum-Teknik-Destek-Programi-Basvuru-Rehberi.pdf"
+     },
+     "adimlar": [
+      "KAYS’a (kaysuygulama.sanayi.gov.tr) e-Devlet ile giriş yapın; kurumunuz kayıtlı değilse tüzel paydaş kaydını yapın.",
+      "Başvuru formunu KAYS’ta doldurun, aşağıdaki belgeleri imzalı/kaşeli taratıp “Destekleyici Belgeler” bölümüne yükleyin ve başvuruyu onaylayın.",
+      "KAYS’ın ürettiği taahhütnameyi e-imzayla imzalayın; e-imza yoksa ıslak imzalı taahhütnameyi en geç 5 iş günü içinde ajansa teslim edin."
+     ],
+     "belgeler": [
+      "Başvuru sahibinin beyannamesi (Ek-A; yetkili imzalı ve kaşeli)",
+      "Talep edilen hizmetin teknik şartnamesi",
+      "En az 2 adet proforma fatura",
+      "Noter onaylı imza sirküleri",
+      "Öncelik 1 ve 2 başvurularında işyeri açma ve çalışma ruhsatı",
+      "Öncelik 1 ve 2 başvurularında sia.izka.org.tr’den alınan Sürdürülebilirlik İhtiyaç Analizi Formu"
+     ],
+     "not": "Destek almaya hak kazananlardan sözleşmeden önce belgelerin asılları istenir.",
+     "kontrol": "2026-12-10"
     }
    },
    "kredi": null,
@@ -1354,7 +1504,21 @@
     "formlar": [],
     "adimlar": [],
     "sekil": null,
-    "kurum_site": "https://www.sanayi.gov.tr"
+    "kurum_site": "https://www.sanayi.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Sanayi ve Teknoloji Bakanlığı Rekabet Öncesi İşbirliği Projeleri Uygulama Usul ve Esasları (md. 14-17)",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/usul_ve_esaslar-rekabet_oncesi_isbirligi_projeleri_destegi.pdf"
+     },
+     "belgeler": [
+      "Proje başvuru formu (resmi yazıyla başvuruda her sayfası proje yürütücüsü temsilcisince kaşeli ve imzalı; e-imzalı başvuruda çıktı gerekmez)",
+      "Proje ortakları arasında imzalanmış işbirliği anlaşması (zorunlu)",
+      "Proje ortaklarının bankada açtığı ortak özel hesap bilgisi",
+      "Çağrı duyurusunda istenen diğer belgeler"
+     ],
+     "not": "Başvurular yalnızca Bakanlığın ilan ettiği çağrı döneminde, çağrıda belirtilen portal ya da resmi yazıyla yapılır; belge listesinin ayrıntısı her çağrıda ilan edilir.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1782,7 +1946,39 @@
     "form": null,
     "online": "https://www.doka.org.tr/destek-detay.php?id=57",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "DOKA Yöresel Ürünlerde Markalaşma ve Ticarileşme Teknik Destek Programı Rehberi",
+      "url": "https://www.doka.org.tr/assets/dosyalar/page_57/attachment/1782282790_8922.pdf"
+     },
+     "adimlar": [
+      "KAYS’a (kaysuygulama.sanayi.gov.tr) e-Devlet ile giriş yapın; kurumunuz kayıtlı değilse tüzel paydaş kaydını yapın.",
+      "Başvuru formunu KAYS’ta doldurun, aşağıdaki belgeleri imzalı/kaşeli taratıp “Destekleyici Belgeler” bölümüne yükleyin ve başvuruyu onaylayın.",
+      "KAYS’ın ürettiği taahhütnameyi e-imzayla imzalayın; e-imza yoksa ıslak imzalı taahhütnameyi en geç 5 iş günü içinde ajansa teslim edin."
+     ],
+     "belgeler": [
+      "Başvuru sahibinin temsil ve ilzam yetki belgesi (EK-1; merkezi bölge dışındaysa genel merkezden)",
+      "Teknik şartname (EK-2; hizmetin amacı, kapsamı ve beklenen çıktıları somut olarak)",
+      "Varsa ortağın temsil ve ilzam yetki belgesi (EK-3)",
+      "Gerekiyorsa yetkili karar organı kararı (yönetim kurulu, meclis, encümen vb.)"
+     ],
+     "formlar": [
+      {
+       "ad": "EK-1 Başvuru Sahibi Yetki Belgesi",
+       "url": "https://www.doka.org.tr/assets/dosyalar/page_57/attachment/1782282815_3620.docx"
+      },
+      {
+       "ad": "EK-2 Teknik Şartname",
+       "url": "https://www.doka.org.tr/assets/dosyalar/page_57/attachment/1782282829_8400.docx"
+      },
+      {
+       "ad": "EK-3 Ortak Yetki Belgesi",
+       "url": "https://www.doka.org.tr/assets/dosyalar/page_57/attachment/1782282850_7122.docx"
+      }
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -2050,7 +2246,21 @@
      "2008/85 sayılı Genelgede belirtilen belgelerin işyerinin bağlı olduğu Sosyal Güvenlik İl Müdürlüğüne/Sosyal Güvenlik Merkezine verilmesi gerekmektedir."
     ],
     "sekil": "kurum",
-    "kurum_site": "https://www.sgk.gov.tr"
+    "kurum_site": "https://www.sgk.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "SGK 2008/85 sayılı Genelge – 5746 sayılı Kanun kapsamında başvurunun şekli ve yeri",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/sgk_genelgesi_2008_85.pdf"
+     },
+     "belgeler": [
+      "İşyerinin bağlı olduğu sosyal güvenlik il müdürlüğüne/merkezine yazılı başvuru dilekçesi",
+      "Hak kazandığınızı gösteren belge: Ar-Ge/tasarım merkezi belgesi; TÜBİTAK, kamu kurumu ya da uluslararası fon destekli projelerde desteği verenden alınan yazı; TEKMER’de TEKMER müdürlüğünden, TGB’de yönetici şirketten alınan belge",
+      "Aylık prim ve hizmet belgesinin / muhtasar ve prim hizmet beyannamesinin yasal süresinde verilmesi ve primlerin süresinde ödenmesi",
+      "Vadesi geçmiş prim, idari para cezası ve gecikme zammı borcu olmaması (ya da borcun yapılandırılmış/taksitlendirilmiş olması)"
+     ],
+     "not": "Her Ar-Ge merkezi ya da işyeri için ayrı başvuru yapılır. Başvuru, bildirgenin yasal verilme süresinden sonra yapılırsa destek, süresi geçmemiş ilk bildirgeden başlar. Teşvik, Ar-Ge/tasarım personeli ile sayısı bunların %10’unu aşmayan destek personeline uygulanır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4113,7 +4323,20 @@
      "url": "http://www.sgk.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.sgk.gov.tr"
+    "kurum_site": "https://www.sgk.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "SGK İstihdam Teşvikleri Broşürü – “Başvuru şartı” bölümleri",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/sgk_istihdam_tesvikleri_brosurleri.pdf"
+     },
+     "belgeler": [
+      "e-SGK > İşveren İşlemleri > “Sosyal Yardım Teşvik Yönetimi” ekranından yapılan başvuru",
+      "İşe alınan kişinin, işe girişten önceki bir yıl içinde nakdi düzenli sosyal yardım alan bir hanede bulunması",
+      "Aylık prim ve hizmet belgesinin / muhtasar ve prim hizmet beyannamesinin yasal süresinde verilmesi ve primlerin süresinde ödenmesi",
+      "Vadesi geçmiş prim, idari para cezası ve gecikme zammı borcu olmaması (ya da borcun yapılandırılmış/taksitlendirilmiş olması)"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5732,7 +5955,21 @@
      "Teşvik kapsamına giren sigortalıların e-Bildirge giriş ekranlarında yer alan “Engelli ve İşsizlik Teşvik Yönetimi” ekranından sisteme kodlanması gerekmektedir."
     ],
     "sekil": "sistem",
-    "kurum_site": "https://www.sgk.gov.tr"
+    "kurum_site": "https://www.sgk.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "SGK İstihdam Teşvikleri Broşürü – “Başvuru şartı” bölümleri",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/sgk_istihdam_tesvikleri_brosurleri.pdf"
+     },
+     "belgeler": [
+      "e-SGK > İşveren Sistemi > Teşvikler ve Tanımlar > “Teşvikten Faydalanılacak Sigortalı Tanımlama” ekranında 15921 teşviki için sigortalı tanımlaması",
+      "İşe aldığınız kişinin işe giriş tarihinde işsizlik ödeneği almaya hak kazanmış olması",
+      "Kişinin işsizlik ödeneğine hak kazanmadan önce son çalıştığı işyerinden farklı bir işyerinde işe alınması",
+      "Aylık prim ve hizmet belgesinin / muhtasar ve prim hizmet beyannamesinin yasal süresinde verilmesi ve primlerin süresinde ödenmesi",
+      "Vadesi geçmiş prim, idari para cezası ve gecikme zammı borcu olmaması (ya da borcun yapılandırılmış/taksitlendirilmiş olması)"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5838,7 +6075,19 @@
      "Uygun firmalarda başvuru şartı aranmayacaktır."
     ],
     "sekil": "otomatik",
-    "kurum_site": "https://www.sgk.gov.tr"
+    "kurum_site": "https://www.sgk.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "SGK 2020/10 sayılı Genelge – Asgari ücret desteği",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/sgk_genelgesi_2020_10.pdf"
+     },
+     "belgeler": [
+      "Aylık prim ve hizmet belgesinin / muhtasar ve prim hizmet beyannamesinin yasal süresinde verilmesi ve primlerin süresinde ödenmesi",
+      "Vadesi geçmiş prim, idari para cezası ve gecikme zammı borcu olmaması (ya da borcun yapılandırılmış/taksitlendirilmiş olması)"
+     ],
+     "not": "Destek için başvuru gerekmez; SGK, şartları sağlayan işverenlere bildirgeler üzerinden kendiliğinden uygular.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6964,7 +7213,20 @@
      "Başvuru şartı bulunmamaktadır."
     ],
     "sekil": "otomatik",
-    "kurum_site": "https://www.sgk.gov.tr"
+    "kurum_site": "https://www.sgk.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "SGK İstihdam Teşvikleri Broşürü – “Başvuru şartı” bölümleri",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/sgk_istihdam_tesvikleri_brosurleri.pdf"
+     },
+     "belgeler": [
+      "Aylık prim ve hizmet belgesinin / muhtasar ve prim hizmet beyannamesinin yasal süresinde verilmesi ve primlerin süresinde ödenmesi",
+      "Vadesi geçmiş prim, idari para cezası ve gecikme zammı borcu olmaması (ya da borcun yapılandırılmış/taksitlendirilmiş olması)",
+      "Kayıt dışı ya da sahte sigortalı bildirimi tespiti olmaması"
+     ],
+     "not": "SGK’ya ayrıca başvuru gerekmez; yurt dışındaki işyerine götürülen/gönderilen sigortalılar için genel sağlık sigortası işveren hissesinin 5 puanı aylık bildirgede indirimle uygulanır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8567,7 +8829,19 @@
      "Başvuru şartı bulunmamaktadır."
     ],
     "sekil": "otomatik",
-    "kurum_site": "https://www.sgk.gov.tr"
+    "kurum_site": "https://www.sgk.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "SGK İstihdam Teşvikleri Broşürü – “Başvuru şartı” bölümleri",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/sgk_istihdam_tesvikleri_brosurleri.pdf"
+     },
+     "belgeler": [
+      "e-SGK > İşveren Sistemi > Teşvikler ve Tanımlar > “Teşvikten Faydalanılacak Sigortalı Tanımlama” ekranında 14857 teşviki için sigortalı tanımlaması",
+      "Aylık prim ve hizmet belgesinin / muhtasar ve prim hizmet beyannamesinin yasal süresinde verilmesi ve primlerin süresinde ödenmesi",
+      "Vadesi geçmiş prim, idari para cezası ve gecikme zammı borcu olmaması (ya da borcun yapılandırılmış/taksitlendirilmiş olması)"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11852,7 +12126,20 @@
      "url": "http://www.sgk.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.sgk.gov.tr"
+    "kurum_site": "https://www.sgk.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "SGK İstihdam Teşvikleri Broşürü – “Başvuru şartı” bölümleri",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/sgk_istihdam_tesvikleri_brosurleri.pdf"
+     },
+     "belgeler": [
+      "e-SGK > İşveren Sistemi > Teşvikler ve Tanımlar > “Teşvikten Faydalanılacak Sigortalı Tanımlama” ekranında sigortalı tanımlaması",
+      "Aylık prim ve hizmet belgesinin / muhtasar ve prim hizmet beyannamesinin yasal süresinde verilmesi ve primlerin süresinde ödenmesi",
+      "Vadesi geçmiş prim, idari para cezası ve gecikme zammı borcu olmaması (ya da borcun yapılandırılmış/taksitlendirilmiş olması)",
+      "Kayıt dışı ya da sahte sigortalı bildirimi tespiti olmaması"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12483,7 +12770,21 @@
      "“Kültür Yatırım” veya “Kültür Girişim” belgelerinin işyerinin bağlı olduğu Sosyal Güvenlik İl Müdürlüğüne/Sosyal Güvenlik Merkezine verilmesi gerekmektedir."
     ],
     "sekil": "kurum",
-    "kurum_site": "https://www.sgk.gov.tr"
+    "kurum_site": "https://www.sgk.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "SGK 2010/109 sayılı Genelge – Kültür yatırım ve girişimlerine sigorta prim teşviki",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/sgk_genelgesi_2010_109.pdf"
+     },
+     "belgeler": [
+      "İşyerinin bağlı olduğu sosyal güvenlik il müdürlüğüne/merkezine başvuru dilekçesi",
+      "Kültür ve Turizm Bakanlığı’ndan alınmış Kültür Yatırım Belgesi ya da Kültür Girişim Belgesi",
+      "Kurumlar vergisi mükellefi olduğunuzu gösteren vergi dairesi belgesi",
+      "Aylık prim ve hizmet belgesinin / muhtasar ve prim hizmet beyannamesinin yasal süresinde verilmesi ve primlerin süresinde ödenmesi",
+      "Vadesi geçmiş prim, idari para cezası ve gecikme zammı borcu olmaması (ya da borcun yapılandırılmış/taksitlendirilmiş olması)"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -15164,7 +15465,30 @@
     "site": "https://evdes.enerji.gov.tr/",
     "site_acilmiyor": true,
     "site_ana": "https://www.enerji.gov.tr",
-    "kurum_site": "https://enerji.gov.tr"
+    "kurum_site": "https://enerji.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Enerji ve Tabii Kaynaklar Bakanlığı VAP Başvuru Dosyası ve Ekleri",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/2-vap_basvuru_dosyasi_ve_ekleri.docx"
+     },
+     "ek_kaynak": [
+      {
+       "ad": "VAP Destek Programı Uygulama Usul ve Esasları",
+       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/1-vap_destek_programi_hakkinda_uygulama_usul_ve_esaslari.pdf"
+      }
+     ],
+     "belgeler": [
+      "Başvuru yazısı (Bakanlık Enerji Verimliliği ve Çevre Dairesi Başkanlığına, yetkili imza ve kaşeli)",
+      "VAP Başvuru Dosyası ve ekleri (amaç-kapsam, uygulama öncesi ölçümler, tasarruf hesapları; her proje tek uygulama konusu)",
+      "Enerji yöneticisi sertifikasının sureti ve kişinin işletmede çalıştığını gösteren belgeler",
+      "TS EN ISO 50001 Enerji Yönetim Sistemi belgesinin sureti",
+      "Ticaret ve/veya sanayi odasına kayıt belgeleri",
+      "Vergi levhasının sureti",
+      "İmza sirküleri"
+     ],
+     "not": "Proje bir Enerji Verimliliği Danışmanlık (EVD) şirketince hazırlanır; dosyada EVD şirketi ve proje sorumlusu bilgileri yer alır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -17130,7 +17454,38 @@
     "yontem": "pdf",
     "form": "forms/geka-24404f27.pdf",
     "online": "https://www.geka.gov.tr/",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "GEKA 2026 Alternatif Hibe Desteği Başvuru Rehberi – KAYS’a yüklenmesi gereken belgeler",
+      "url": "https://www.geka.gov.tr/uploads/supports_v/geka_2026_rsi_basvuru-rehberi_rev3.pdf"
+     },
+     "adimlar": [
+      "KAYS’a (kaysuygulama.sanayi.gov.tr) e-Devlet ile giriş yapın; kurumunuz kayıtlı değilse tüzel paydaş kaydını yapın.",
+      "Başvuru formunu KAYS’ta doldurun, aşağıdaki belgeleri imzalı/kaşeli taratıp “Destekleyici Belgeler” bölümüne yükleyin ve başvuruyu onaylayın.",
+      "Başvuru, belgelerin KAYS’a yüklenmesi ve taahhütnamenin ıslak imzalı olarak GEKA’ya teslim edilmesiyle tamamlanır."
+     ],
+     "belgeler": [
+      "Başvuru formu (rehber ekindeki tek sayfalık form)",
+      "Danışmanlık hizmeti şartnamesi (rehberdeki şablona göre)",
+      "Rehberde belirtilen çözüm ortaklarından alınmış fiyat teklifi",
+      "Aydın, Denizli ya da Muğla’daki odadan alınmış, NACE imalat kodunu içeren oda faaliyet belgesi",
+      "Noter onaylı imza sirküleri / imza beyannamesi",
+      "e-Devlet’ten alınmış İşletme Sınıfı ve KOBİ Vasfı Belgesi (ya da büyük işletme belgesi)"
+     ],
+     "formlar": [
+      {
+       "ad": "Başvuru Formu",
+       "url": "https://www.geka.gov.tr/uploads/supports_v/basvuru_formu.docx"
+      },
+      {
+       "ad": "Danışmanlık Hizmeti Şartnamesi",
+       "url": "https://www.geka.gov.tr/uploads/supports_v/danismanlik_hizmeti_sartnamesi.docx"
+      }
+     ],
+     "not": "Başarılı ilan edilirseniz 15 iş günü içinde tüzel kimlik formu, mali kimlik formu (yeni proje hesabı) ve mali kontrol taahhütnamesi istenir.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
