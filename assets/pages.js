@@ -946,7 +946,7 @@ function gerekenlerHTML(x) {
   const bolum = ad => x.resmi && (x.resmi.bolumler.find(b => b.baslik.startsWith(ad)) || {}).metin;
   const sorular = satir.map((r, i) => r.baslik ? `<p class="s-baslik">${esc(r.metin)}</p>` :
     `<fieldset class="soru${r.alt ? " alt" : ""}${r.zorunlu ? " zorunlu" : ""}" aria-labelledby="sq${i}"><div class="s-metin${okunurMu(r.metin) ? " uzun" : ""}" id="sq${i}">${r.zorunlu ? `<span class="s-zor">Zorunlu şart</span> ` : ""}${okunur(r.metin)}</div>${[["e", "Evet"], ["h", "Hayır"], ["b", "Emin değilim"]].map(([v, t]) => `<label><input type="radio" name="s${i}" value="${v}"${cev[i] === v ? " checked" : ""}> ${t}</label>`).join("")}</fieldset>`).join("");
-  return `<p class="crumb">${esc(x.kurum)}</p><div class="baslik-gb"><h2 id="g-baslik">${esc(x.ad)}</h2>${gbDugme(x)}</div><div id="g-ilk"></div>
+  return `<div class="g-ust"><p class="crumb">${esc(x.kurum)}</p><div class="baslik-gb"><h2 id="g-baslik">${esc(x.ad)}</h2>${gbDugme(x)}</div></div><div class="g-govde"><div id="g-ilk"></div>
     <p class="small muted">${x.resmi ? `Sorular Bakanlığın özet bilgi formundaki “Kimler yararlanabilir?” maddelerinden <strong>aynen</strong> alındı.` : `Bu program için Bakanlığın özet formu yok; şartları kurumun sayfasından kontrol edin.`}</p>
     ${satir.length ? `<h3>Hangileri size uyuyor?</h3><p class="small muted">Bu listedeki maddeler çoğunlukla alternatif başvuru sahibi türleridir: <strong>birine uymanız yeterli</strong>. “Zorunlu şart” diye işaretli maddeleri ise mutlaka karşılamanız gerekir.</p><form id="g-form">${sorular}</form><div id="g-sonuc" aria-live="polite"></div>` : ""}
     <div id="g-hazir"></div>
@@ -955,7 +955,7 @@ function gerekenlerHTML(x) {
     ${bolum("Başvuru yeri") ? `<h3>Nereye başvurulur?</h3><div class="resmi-metin">${D.terim(bolum("Başvuru yeri"))}</div>` : ""}
     ${x.resmi && x.resmi.belgeler.length ? `<h3>Resmi belgeler</h3><ul class="docs">${x.resmi.belgeler.map(d => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.ad)}</a></li>`).join("")}</ul>` : ""}
     ${eylemHTML(x)}
-    <div class="actions"><a class="btn seal" ${link("destek", "id=" + x.id)}>Tüm ayrıntılar</a><a class="btn ghost" href="${esc(D.basvuruSistemi(x).url)}" target="_blank" rel="noopener">Başvuru yeri ↗</a></div>`;
+    <div class="actions"><a class="btn seal" ${link("destek", "id=" + x.id)}>Tüm ayrıntılar</a><a class="btn ghost" href="${esc(D.basvuruSistemi(x).url)}" target="_blank" rel="noopener">Başvuru yeri ↗</a></div></div>`;
 }
 // Kullanıcının resmi şartlara verdiği cevaplara göre durum: "tam" (hepsine evet), "hayir" (en az bir hayır) veya null
 /* "Kimler yararlanabilir?" cevapları: hesapsızken tarayıcıda; Supabase hesabıyla girilmişse yalnızca hesapta
@@ -1079,7 +1079,7 @@ P.sonuclar = async () => {
       $$("#mm .k-daha").forEach(b => b.onclick = () => { const k = b.dataset.k; const i = acik.indexOf(k); i < 0 ? acik.push(k) : acik.splice(i, 1); draw(); });
       $$("#mm .kart[data-id]").forEach(b => b.onclick = () => gerekenlerAc(d.destekler.find(z => z.id === b.dataset.id)));
     };
-    const gerekenlerAc = x => { $("#g-icerik").innerHTML = gerekenlerHTML(x); gerekenlerBagla(x, $("#g-icerik")); dlg.showModal(); $("#g-icerik").scrollTop = 0; dlg.onclose = () => { dlg.onclose = null; if (!misafir) draw(); }; };
+    const gerekenlerAc = x => { $("#g-icerik").innerHTML = gerekenlerHTML(x); gerekenlerBagla(x, $("#g-icerik")); dlg.showModal(); $("#g-icerik").scrollTop = 0; const gv = $("#g-icerik .g-govde"); if (gv) gv.scrollTop = 0; dlg.onclose = () => { dlg.onclose = null; if (!misafir) draw(); }; };
     const fb = $("#mm-filtre"); fb.hidden = false;
     const sync = () => $$("button", fb).forEach(b => b.setAttribute("aria-pressed", !!F[b.dataset.f]));
     $$("button", fb).forEach(b => b.onclick = () => { const k = b.dataset.f; F[k] = !F[k]; if (k === "hibe" && F.hibe) F.kredisiz = false; if (k === "kredisiz" && F.kredisiz) F.hibe = false; D.LS.set("mmFiltre", F); sync(); draw(); });

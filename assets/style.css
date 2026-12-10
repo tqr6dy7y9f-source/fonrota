@@ -855,3 +855,17 @@ html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: tra
 .hazir.ozel .belge-liste.ozel input { margin-top: 3px; flex: none; }
 .hazir.ozel .hz-not { margin: 12px 0 0; padding: 8px 12px; border-left: 3px solid var(--seal); background: var(--seal-soft); border-radius: 0 8px 8px 0; }
 .hz-kaynak { margin: 10px 0 0; overflow-wrap: anywhere; }
+/* Destek penceresi: başlık (kurum, program adı, geri bildirim, ×) üstte sabit; yalnızca altındaki içerik kayar */
+#g-icerik:has(.g-govde) { margin-top: 0; max-height: 88vh; padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+#g-icerik .g-ust { flex: none; padding: 18px 70px 12px 24px; border-bottom: 1px solid var(--line); background: var(--bg); }
+#g-icerik .g-ust .crumb { margin: 0 0 2px; }
+#g-icerik .g-ust .baslik-gb { margin: 0; align-items: center; }
+#g-icerik .g-ust h2 { margin: 0; }
+#g-icerik .g-govde { flex: 1; min-height: 0; overflow: auto; padding: 14px 30px 22px 24px; scrollbar-width: thin; scrollbar-color: transparent transparent; }
+#g-icerik .g-govde:hover { scrollbar-color: color-mix(in srgb, var(--ink) 30%, transparent) transparent; }
+#g-icerik .g-govde::-webkit-scrollbar { width: 8px; }
+#g-icerik .g-govde::-webkit-scrollbar-thumb { background: transparent; border-radius: 8px; }
+#g-icerik .g-govde:hover::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--ink) 30%, transparent); }
+#g-icerik .g-govde::-webkit-scrollbar-track { margin-block: 6px 16px; }
+#gerekenler:has(.g-govde) .g-kapat { top: 16px; right: 16px; z-index: 3; }
+@media (max-width:600px) { #g-icerik:has(.g-govde) { max-height: 100dvh; height: 100dvh; } #g-icerik .g-ust { padding: 14px 62px 10px 18px; } #g-icerik .g-govde { padding: 12px 20px 20px 18px; } }
