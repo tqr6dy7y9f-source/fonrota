@@ -101,8 +101,9 @@ const MISAFIR_SURE = 10 * 60 * 1000;
 (function eskiTestBilgisiniSil() {
   try {
     const son = +localStorage.getItem("db._sonIslem") || 0;
-    if (son && Date.now() - son > MISAFIR_SURE) {
-      localStorage.removeItem("db.draft");
+    // Zaman bilgisi hiç yoksa bilgiler bu kontrol gelmeden önce kaydedilmiştir: eski sayılır ve silinir
+    if (!son || Date.now() - son > MISAFIR_SURE) {
+      ["draft", "secim", "kars", "mmFiltre"].forEach(k => localStorage.removeItem("db." + k));  // test, rapor seçimi, karşılaştırma, sonuç filtresi
       if (C.SUPABASE_URL) localStorage.removeItem("db.profile");   // demo modunda (sunucusuz) profil hesabın kendisidir, silinmez
       Object.keys(localStorage).filter(k => k.startsWith("db.sart:")).forEach(k => localStorage.removeItem(k));
     }

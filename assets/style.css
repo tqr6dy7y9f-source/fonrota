@@ -806,9 +806,13 @@ select::-ms-expand{display:none}
 /* Sayfa geçişleri: site içi bağlantıya tıklanınca sayfa kısa sürede solar (core.js), yeni sayfanın içeriği hafifçe yukarı kayarak belirir.
    Hareketi azalt ayarı açık olanlarda kapalı. */
 main { animation: sayfaGel .34s cubic-bezier(.2,.8,.2,1); }
+/* İçerik JavaScript ile sonradan çizildiği için sayfa açılırken içerik alanı boş kalıyordu ve alt bilgi ekranın ortasına çıkıyordu.
+   İçerik alanı baştan ekran boyu yer kaplar; alt bilgi de içerikten biraz sonra belirir. */
+main { min-height: calc(100vh - 64px); min-height: calc(100dvh - 64px); }
+footer.site { animation: sayfaGel .34s cubic-bezier(.2,.8,.2,1) .18s both; }
 @keyframes sayfaGel { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: translateY(-4px); transition: opacity .16s ease-in, transform .16s ease-in; }
 @media (prefers-reduced-motion: reduce) {
-  main { animation: none; }
+  main, footer.site { animation: none; }
   html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 1; transform: none; transition: none; }
 }
