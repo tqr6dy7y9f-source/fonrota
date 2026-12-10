@@ -2491,6 +2491,59 @@
     "Bu kişilerin son bir ayda uzun vadeli sigorta kolları kapsamında çalışmamış olması"
    ],
    "not": "Program 2026’da yalnızca Hatay’da uygulanıyor; süre en fazla 3 ay, katılımcı başına aylık en fazla 32.500 TL ücret, vergi ve prim desteği."
+  },
+  "yd-7deff41e": {
+   "kaynak": {
+    "ad": "Kültür Yatırım ve Girişim Belgelerinin Belgelendirilmesi Yönetmeliği (md. 5-7)",
+    "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/kultur_yatirim_ve_girisim_belgelerinin_belgelendirilmesi_yonetmeligi_1.pdf"
+   },
+   "belgeler": [
+    "Başvuru dilekçesi",
+    "Yatırımın yeri, türü, kapasitesi, ada-pafta-parsel ve iletişim bilgilerini içeren yatırımcı raporu ve mimari fikir projesi",
+    "Tahsisli taşınmazlarda ilgili kurumun tahsis yazısı",
+    "Tescilli yapı ya da taşınmazdaki yatırımlarda ilgili kurumun açıklayıcı yazısı",
+    "Şirket tescilini gösteren Türkiye Ticaret Sicil Gazetesi ve imza sirküleri (vakıf/dernekte vakıf senedi ya da tüzük ve imza sirküleri)"
+   ],
+   "ek_grup": {
+    "baslik": "Yatırım tamamlanınca Kültür Girişimi Belgesi için",
+    "kaynak": {
+     "ad": "Yönetmelik md. 6",
+     "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/kultur_yatirim_ve_girisim_belgelerinin_belgelendirilmesi_yonetmeligi_1.pdf"
+    },
+    "belgeler": [
+     "Başvuru dilekçesi",
+     "İşyeri açma ve çalışma ruhsatı ya da kurum açma izni"
+    ]
+   },
+   "not": "Belgelerin aslı ya da onaylı örnekleri Kültür ve Turizm Bakanlığına verilir. Yatırım belgesi olmadan doğrudan girişim belgesi isteniyorsa iki listedeki belgeler birlikte sunulur."
+  },
+  "yd-9108afc3": {
+   "kaynak": {
+    "ad": "Atıksu Arıtma Tesisi Enerji Teşviki Yönetmeliği (md. 5)",
+    "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/atiksu-aritma-tesisi-enerji-tesviki-yonetmeligi.pdf"
+   },
+   "belgeler": [
+    "2872 sayılı Kanuna göre atıksu izin belgesi ya da muafiyet belgesi",
+    "Arıtma tesisindeki elektriği ölçen ayrı sayaç olduğunu gösteren abonelik sözleşmesi ya da resmî belge",
+    "Arıtılmış suyu yeniden kullananlar için debi ölçüm cihazlarının gösterildiği tesis genel yerleşim planı",
+    "İl müdürlüğü koordinasyonunda teknik heyetçe düzenlenen yerinde inceleme raporu",
+    "Geri ödeme belgesi ücretinin ödendiğini gösteren makbuz",
+    "Atıksu beyan formu (EK-2)",
+    "Bakanlık Atıksu Bilgi Sistemi’nde eksiksiz doldurulmuş bilgiler"
+   ],
+   "not": "Belgeler sisteme yüklendikten sonra il müdürlüğüne yazılı başvuru yapılır; geri ödeme belgesi 5 yıl geçerlidir."
+  },
+  "yd-1ab67b2c": {
+   "kaynak": {
+    "ad": "Ar-Ge ve Tasarım Faaliyetlerinin Desteklenmesi Hakkında Yönetmelik (md. 9)",
+    "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/yonetmelik-arge_merkezleri_destegi.pdf"
+   },
+   "belgeler": [
+    "Ar-Ge Merkezi Belgesi ya da Tasarım Merkezi Belgesi (proje esaslı indirimde teknik kuruluşun Ar-Ge/Tasarım Projesi Değerlendirme Raporu ya da proje sözleşmesi)",
+    "Projelerin hangi aşamada olduğunu ve uygulama durumunu gösteren belgeler",
+    "Bu belgelerin yıllık gelir/kurumlar vergisi beyannamesi ekinde vergi dairesine verilmesi"
+   ],
+   "not": "İlk yararlanmada verilen belgeler, aynı kapsamda indirime devam edildikçe sonraki dönemlerde yeniden istenmez."
   }
  }
 }
