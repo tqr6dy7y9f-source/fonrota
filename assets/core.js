@@ -699,13 +699,49 @@ const LEVEL_TAG = { ok: `<span class="tag t-ok">Uygun olabilir</span>`, kontrol:
 function daysLeft(s) { return s ? Math.ceil((new Date(s + "T23:59") - new Date()) / 864e5) : null; }
 
 /* ---------- Kural tabanlı iş fikri analizi (yapay zekâ yoksa) ---------- */
-const KURAL_SEKTOR = { imalat: ["üret", "imalat", "fabrika", "atölye", "makine", "mobilya", "tekstil", "döküm", "metal", "plastik", "cnc"], tarim: ["tarım", "gıda", "süt ", "sera", "hayvan", "zeytin", "fındık", "çiftlik", "un fabrika", "arıcılık"], bilisim: ["yazılım", "uygulama", "web", "e-ticaret", "dijital", "saas", "oyun", "yapay zek"], turizm: ["otel", "pansiyon", "turizm", "tur ", "konaklama"], enerji: ["güneş", " ges", "enerji", "rüzgar", "şarj"], saglik: ["sağlık", "klinik", "medikal", "tıbbi", "eczane"], ticaret: ["mağaza", "toptan", "perakende", "satış"], hizmet: ["danışmanlık", "hizmet", "ajans", "eğitim"], insaat: ["inşaat", "yapı", "müteahhit"], lojistik: ["lojistik", "nakliye", "kargo", "depo"] };
+const KURAL_SEKTOR = { imalat: ["üret", "imalat", "fabrika", "atölye", "makine", "mobilya", "tekstil", "döküm", "metal", "plastik", "cnc"], tarim: ["tarım", "gıda", "süt ", "sera", "hayvan", "zeytin", "fındık", "çiftlik", "un fabrika", "arıcılık"], bilisim: ["yazılım", "uygulama", "web", "e-ticaret", "dijital", "saas", "oyun", "yapay zek"], turizm: ["otel", "pansiyon", "turizm", "tur ", "konaklama"], enerji: ["güneş", " ges", "enerji", "rüzgar", "şarj"], saglik: ["sağlık", "klinik", "medikal", "tıbbi", "eczane"], ticaret: ["mağaza", "toptan", "perakende", "satış"], hizmet: ["danışmanlık", "hizmet", "ajans", "eğitim"], insaat: ["inşaat", "yapı market", "yapı malzeme", "yapı sektör", "müteahhit", "konut"], lojistik: ["lojistik", "nakliye", "kargo", "depo"] };
 const KURAL_AMAC = { yatirim: ["makine", "tesis", "kapasite", "yatırım", "cnc", "hat ", "ekipman"], arge: ["ar-ge", "arge", "yeni ürün", "patent", "inovasyon", "geliştir", "prototip"], dijital: ["dijital", "yazılım", "e-ticaret", "otomasyon", "erp", "web"], ihracat: ["ihracat", "yurt dışı", "yurtdışı", "export", "avrupa", "fuar"], istihdam: ["personel", "eleman", "istihdam", "çalışan al", "işe al", "eğitim"], finansman: ["kredi", "finansman", "nakit", "sermaye", "borç"], yesil: ["enerji", "güneş", "ges", "verimlilik", "atık", "yeşil", "karbon"], kurulus: ["yeni kurdu", "yeni kurulan", "kuruluş", "büyü"] };
 function ruleAnalyze(t) {
   const s = low(t);
   const sek = Object.entries(KURAL_SEKTOR).filter(([, w]) => w.some(x => s.includes(x))).map(([k]) => k).slice(0, 2);
   const am = Object.entries(KURAL_AMAC).filter(([, w]) => w.some(x => s.includes(x))).map(([k]) => k);
   return { ozet: "", sektorler: sek, amaclar: am.length ? am : ["yatirim", "finansman"], nace_onerisi: "", ipucu: "", kaynak: "kural" };
+}
+
+/* İşini anlatan metinden testin sonraki adımlarını otomatik dolduracak bilgiler:
+   çalışan sayısı, kuruluş yılı (ya da "5 yıldır"), il, ciro, ihracat, kadın girişimci, şirket türü, başvuran tipi.
+   Yalnızca metinde açıkça geçenler döner; bulunamayan alan boş kalır. */
+function metinBilgi(t) {
+  const s = low(t || "").replace(/[’'`´]/g, "'"), buYil = new Date().getFullYear(), r = {};
+  const SAYI = { bir: 1, iki: 2, üç: 3, dört: 4, beş: 5, altı: 6, yedi: 7, sekiz: 8, dokuz: 9, on: 10, onbir: 11, oniki: 12, onbeş: 15, yirmi: 20, otuz: 30, kırk: 40, elli: 50, yüz: 100 };
+  const n = w => /^\d+$/.test(w) ? +w : SAYI[w.replace(/\s+/g, "")] ?? null;
+  const SW = "(\\d{1,4}|bir|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on ?bir|on ?iki|on ?beş|on|yirmi|otuz|kırk|elli|yüz)";
+  // Çalışan sayısı
+  if (/(tek kişi|tek başıma|tek başına|yalnızca ben|sadece ben|bir tek ben|kendi başıma|çalışan(ım|ımız)? yok|personel(im|imiz)? yok|işçi(m|miz)? yok|tek çalışan benim|bireysel olarak)/.test(s)) r.calisan = 0;
+  else { const m = s.match(new RegExp(SW + "\\s*(kişi(yle|lik|lık)?|kişilik|çalışan(ımız|ım|la|ımızla)?|personel(imiz|im|le)?|işçi(miz|m|yle)?|eleman(ımız|ım|la)?)\\b")); if (m && n(m[1]) != null && n(m[1]) < 100000) r.calisan = n(m[1]); }
+  // Kuruluş yılı: "2018'de kurduk", "2018 yılında kurulan", "5 yıldır", "geçen yıl kurduk", "yeni kurduk"
+  const yil = s.match(/\b(19[5-9]\d|20[0-4]\d)\s*('?\s*(de|da|te|ta|den|dan|ten|tan)\b|yılında|senesinde|yılından beri|senesinden beri|tarihinde|kuruluş|kurul|beri)/);
+  const kurYil = s.match(/kuruluş(umuz)?( yılı(mız)?)?[:\s]+(19[5-9]\d|20[0-4]\d)/);
+  const sure = s.match(new RegExp(SW + "\\s*(yıl|sene)(dır|dir|dur|dür|dan beri|den beri|lık bir|lik bir)"));
+  if (kurYil) r.kurulusYili = +kurYil[4];
+  else if (yil && +yil[1] <= buYil) r.kurulusYili = +yil[1];
+  else if (sure && n(sure[1]) != null && n(sure[1]) < 120) r.kurulusYili = buYil - n(sure[1]);
+  else if (/geçen (yıl|sene)[^.]{0,40}?(kur|açt|başla)/.test(s)) r.kurulusYili = buYil - 1;
+  else if (/(bu (yıl|sene)|yeni)[^.]{0,40}?(kurdu|kurul|açt|başladı)|yeni kurulan|yeni kurulmuş|yeni açtı/.test(s)) r.kurulusYili = buYil;
+  // İl
+  const il = ILLER.find(i => new RegExp("(^|[^a-zçğıöşü])" + low(i) + "(?=$|[^a-zçğıöşü]|')").test(s));
+  if (il) r.il = il;
+  // Ciro: "yıllık cirom 3 milyon", "ciromuz 25 milyon TL", "2,5 milyon lira satış"
+  const ciro = s.match(/(ciro|satış|hasılat)[^.\d]{0,30}?(\d+(?:[.,]\d+)?)\s*(milyar|milyon|bin)/) || s.match(/(\d+(?:[.,]\d+)?)\s*(milyar|milyon|bin)\s*(tl|lira)?[^.]{0,20}(ciro|satış|hasılat)/);
+  if (ciro) { const [sayi, birim] = ciro[1] && /ciro|satış|hasılat/.test(ciro[1]) ? [ciro[2], ciro[3]] : [ciro[1], ciro[2]]; r.ciro = Math.round(parseFloat(sayi.replace(",", ".")) * { milyar: 1e9, milyon: 1e6, bin: 1e3 }[birim]); }
+  if (/ihracat (yapıyor|yapmaktayız|ediyoruz)|ihraç ediyoruz|yurt ?dışına (satıyor|satış yapıyor|ihracat)|ihracata (başla|açıl)|ihracat yapmak/.test(s)) r.ihracat = true;
+  if (/kadın girişimci|kadın olarak|kadın ortak|sahibi kadın|ben bir kadın|kadınlar olarak/.test(s)) r.kadin = true;
+  if (/şahıs (şirket|işletme|firma)/.test(s)) r.sirketTuru = "Şahıs şirketi";
+  else if (/limited|ltd\.? ?şti/.test(s)) r.sirketTuru = "Limited şirket";
+  else if (/anonim|a\.ş\./.test(s)) r.sirketTuru = "Anonim şirket";
+  if (/kooperatif/.test(s)) { r.isletmeTipi = "kooperatif"; r.sirketTuru = r.sirketTuru || "Kooperatif"; }
+  else if (/çiftçi|çks|tarla|sera(mız|m)? |hayvancılık yapıyor|arıcılık yapıyor/.test(s)) r.isletmeTipi = "ciftci";
+  return r;
 }
 
 /* ---------- Yapay zekâ: önizlemede Claude, sitede api/ai.js ---------- */
@@ -1023,7 +1059,7 @@ async function naceAra(q, n = 8) {
   return r.filter(o => o.p >= en * .55).slice(0, n).map(o => o.x);
 }
 
-window.DB = { supa, belgeDoldur, formlar, C, BUNDLE, $, $$, esc, low, tl, short, num, sfx, toast, today, ILLER, OLCEK, SEKTOR, AMAC, TUR, SIRKET, ALANLAR, params, href, link, go, data, byId, LS, Store, classify, check, LEVEL_TAG, daysLeft, ruleAnalyze, aiAvailable, ai, saveFile, fillForm, infoPdf, writePdf, pdfLibs, fonts, plan, chartSVG, ozChart, checkNew, enablePush, asset, lang, setLang, kitleUyar, kitleMetni, ON_KOSUL, onKosullar, TEMEL_BELGE, istenenBelgeler, yonetici, basvuruSistemi, naceAra, naceVeri, SOZLUK, terim, icsDosya, indir, siteUrl, profilDoluluk };
+window.DB = { metinBilgi, supa, belgeDoldur, formlar, C, BUNDLE, $, $$, esc, low, tl, short, num, sfx, toast, today, ILLER, OLCEK, SEKTOR, AMAC, TUR, SIRKET, ALANLAR, params, href, link, go, data, byId, LS, Store, classify, check, LEVEL_TAG, daysLeft, ruleAnalyze, aiAvailable, ai, saveFile, fillForm, infoPdf, writePdf, pdfLibs, fonts, plan, chartSVG, ozChart, checkNew, enablePush, asset, lang, setLang, kitleUyar, kitleMetni, ON_KOSUL, onKosullar, TEMEL_BELGE, istenenBelgeler, yonetici, basvuruSistemi, naceAra, naceVeri, SOZLUK, terim, icsDosya, indir, siteUrl, profilDoluluk };
 })();
 
 /* Açılır pencereler (geri bildirim, karşılaştırma, gerekenler) yumuşak kapanır: kapanma animasyonu bittikten sonra gerçekten kapatılır.

@@ -829,3 +829,29 @@ html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: tra
 :is(#gb-dlg,#kars-dlg,#gerekenler).dlg-kapan{animation:krKapan .2s ease-in forwards}
 :is(#gb-dlg,#kars-dlg,#gerekenler).dlg-kapan::backdrop{animation:krPerdeKapan .2s ease-in forwards}
 @media (prefers-reduced-motion:reduce){:is(#gb-dlg,#kars-dlg,#gerekenler)[open],:is(#gb-dlg,#kars-dlg,#gerekenler)[open]::backdrop{animation:none}}
+/* Sonuçlar sayfası: test bitince gelen içerik birden belirmesin */
+#res > :is(#mm-ozet, #mm-filtre, #mm, #mm-legend, #liste, #onayli, #notice, #elenen), #mm-ozet > *, #liste > *, #notice > *, #elenen > *, #profil { animation: icerikGel .36s cubic-bezier(.2,.8,.2,1) both; }
+@media (prefers-reduced-motion: reduce) { #res > *, #mm-ozet > *, #liste > *, #notice > *, #elenen > *, #profil { animation: none; } }
+/* Destek penceresi (sonuçlar): × sağ üst köşede, kaydırma çubuğu pencerenin kenarında ve ×'in altından başlar */
+#gerekenler { overflow: hidden; }
+#gerekenler .g-kapat { position: absolute; float: none; top: 14px; right: 16px; margin: 0; }
+#g-icerik { margin-top: 62px; max-height: calc(88vh - 62px); padding: 0 30px 22px 24px; }
+#g-icerik::-webkit-scrollbar-track { margin-bottom: 16px; }
+@media (max-width:600px) { #g-icerik { max-height: calc(100dvh - 62px); padding: 0 20px 20px 18px; } }
+/* Uygunluk testi: yazılan metinden seçilenler ve kuruluş yılından hesaplanan süre */
+.metin-bilgi { margin: 6px 0 0; padding-left: 20px; display: grid; gap: 2px; font-size: 14px; }
+.yil-not { color: var(--ok); font-weight: 600; min-height: 1.2em; }
+.metin-not { margin: -4px 0 14px; color: var(--ok); font-weight: 600; }
+/* Uzun şart metinleri: cümle cümle ve madde madde (metin aynen korunur) */
+.s-metin.uzun .s-zor { margin-bottom: 6px; }
+.s-metin.uzun .s-cumle { display: block; margin: 0 0 6px; }
+.s-metin .s-madde { margin: 2px 0 8px; padding-left: 20px; display: grid; gap: 3px; }
+.s-metin .s-madde li::marker { color: var(--seal); }
+/* Programa özel hazırlık listesi (resmi rehber / evrak listesinden) */
+.hazir.ozel .hz-alt { font-size: 15px; margin: 16px 0 8px; }
+.hazir.ozel .hz-adim { margin: 0 0 6px; padding-left: 22px; display: grid; gap: 6px; font-size: 14.5px; line-height: 1.5; }
+.hazir.ozel .belge-liste.ozel { display: grid; gap: 8px; }
+.hazir.ozel .belge-liste.ozel label { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; line-height: 1.45; }
+.hazir.ozel .belge-liste.ozel input { margin-top: 3px; flex: none; }
+.hazir.ozel .hz-not { margin: 12px 0 0; padding: 8px 12px; border-left: 3px solid var(--seal); background: var(--seal-soft); border-radius: 0 8px 8px 0; }
+.hz-kaynak { margin: 10px 0 0; overflow-wrap: anywhere; }

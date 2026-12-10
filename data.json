@@ -447,7 +447,46 @@
     "form": null,
     "online": "https://oka.gov.tr/destekler",
     "formlar": [],
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "OKA 2026 Anadoludakiler: Turizm ve Yöresel Değerler Teknik Destek Programı Başvuru Rehberi",
+      "url": "https://oka.gov.tr/assets/upload/dosyalar/tr83-26-td-tur_-basvuru-rehberi.pdf"
+     },
+     "ek_kaynak": [
+      {
+       "ad": "Rehber ekleri (formlar)",
+       "url": "https://oka.gov.tr/assets/upload/dosyalar/basvuru-rehberi-ekleri-26-td-tur.zip"
+      },
+      {
+       "ad": "KAYS başvuru kılavuzları",
+       "url": "https://oka.gov.tr/assets/upload/dosyalar/kays-basvuru-kilavuzlari.zip"
+      },
+      {
+       "ad": "Turizm Fizibilite Desteği Başvuru Rehberi",
+       "url": "https://oka.gov.tr/assets/upload/dosyalar/2026-fzd-tur-basvuru-rehberi.pdf"
+      }
+     ],
+     "adimlar": [
+      "KAYS’a (kaysuygulama.sanayi.gov.tr) T.C. kimlik numaranız ve e-Devlet şifrenizle giriş yapın.",
+      "Kurumunuz KAYS’ta kayıtlı değilse Kullanıcı İşlemleri menüsündeki Tüzel Paydaş İşlemleri’nden kaydedin.",
+      "Başvuru formunu doldurun; aşağıdaki belgeleri ıslak imzalı/kaşeli olarak taratıp KAYS’a yükleyin ve başvuruyu sistem üzerinden onaylayın.",
+      "Taahhütnameyi onaydan hemen sonra e-imzayla imzalayın (en geç başvurduğunuz iki aylık dönemin bitişini izleyen 5 iş günü içinde). E-imza yoksa ıslak imzalı taahhütnameyi aynı süre içinde OKA Genel Sekreterliği’ne (Samsun) ya da Amasya, Çorum, Tokat Yatırım Destek Ofislerine elden veya postayla ulaştırın."
+     ],
+     "belgeler": [
+      "İş Tanımı / Teknik Şartname (Ek-A); eğitim içeren taleplerde günlük ve saatlik eğitim programı, danışmanlık içeren taleplerde aylık iş planı ekiyle",
+      "Aynı veya benzer hizmeti sunan en az iki firmadan alınmış fiyat teklifleri (proforma faturalar, Ek-B); eğitmen/danışman özgeçmişleriyle",
+      "Yaklaşık Maliyet Formu (Ek-C)",
+      "Noter tasdikli imza sirküleri / imza beyannamesi (kamu kurumları için Yetkilendirme ve Tatbiki İmza Belgesi, Ek-D)",
+      "İşletme Temel Bilgi Formu (Ek-G) – kâr amacı güden başvuru sahipleri için",
+      "Güncel oda kayıt / faaliyet belgesi – kâr amacı güden başvuru sahipleri için",
+      "Şirket ana sözleşmesi, dernek tüzüğü vb. kuruluş belgesi – kooperatif ve dernekler için",
+      "En az üç İşletme Gönüllü Katılım Beyanı (Ek-H) – üye işletmelere danışmanlık isteyen çatı kuruluşlar için",
+      "Taahhütname (e-imzalı ya da ıslak imzalı)"
+     ],
+     "not": "Rehber: başvuru ve sözleşme aşamasında taahhütname dışında basılı evrak istenmez; idari kriterlerdeki belgelerden biri eksikse başvuru ön incelemeyi geçemez.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -3074,7 +3113,21 @@
      "url": "https://ticaret.gov.tr/hizmet-ticareti/yurtdisi-muteahhitlik-teknik-musavirlik",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.ticaret.gov.tr/destekler"
+    "kurum_site": "https://www.ticaret.gov.tr/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Teknik Müşavirlik Hizmetlerine Sağlanacak Devlet Yardımları – İhale Öncesi Başvuru Dosyasında İstenen Belgeler",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/teknik-musavirlik-hizmetlerine-saglanacak-devlet-yardimlari-hakkinda-2014_10-sayili-kararin-uue-genelgesi.pdf"
+     },
+     "belgeler": [
+      "Proje Desteği Başvuru Formu (Ek-1)",
+      "Sözleşme taslağı (varsa)",
+      "Teknik şartname, yaklaşım raporu, yapı programı, kavramsal proje/rapor, metodoloji, ihale ilanı, davet mektubu, kısa liste (varsa)",
+      "Ticari sır niteliğinde olmayan başvuru özeti",
+      "Bakanlıkça istenebilecek diğer bilgi ve belgeler"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7247,7 +7300,22 @@
      "url": "https://www.tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/icerik-1704-sayem-sanayi-yenilik-ag-mekanizmasi",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "TÜBİTAK 1704 SAYEM Yeşil Dönüşüm Çağrısı – Başvuru için gerekli belgeler (madde 22)",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/1704_sanayi_yenilik_ag_mekanizmasi_sayem_yesil_donusum_cagrisi.pdf"
+     },
+     "belgeler": [
+      "Ürünleştirme Programı Önerisi (PRODİS üzerinden)",
+      "Ekonomik Fizibilite Raporu",
+      "İşbirliği Sözleşmesi (TÜBİTAK formatında, tüm ortaklar imzalar)",
+      "Fikri Sınai Mülkiyet Hakları (FSMH) Sözleşmesi (tüm ortaklar imzalar)",
+      "Ürünleştirme Projesi Detay Dokümanı",
+      "Ürünleştirme Yol Haritası Yönetimi Projesi Formu"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9642,7 +9710,20 @@
      "url": "https://eteydeb.tubitak.gov.tr",
      "ad": "Başvuru sistemi"
     },
-    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "TÜBİTAK 1702 Patent Tabanlı Teknoloji Transferi Çağrısı – Başvuru için gerekli belgeler (madde 22)",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/1702_patentlisans_221005.pdf"
+     },
+     "belgeler": [
+      "PRODİS’ten alınan ön kayıt formu çıktısında belirtilen basılı evraklar (ön kayıt için)",
+      "Proje Önerisi (PRODİS üzerinden)",
+      "Proje Önerisi Ekleri (PRODİS üzerinden)",
+      "Teknoloji transferi sözleşmesi"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10888,7 +10969,22 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Sevk Öncesi İhracat Kredisi Başvuru Evrak Listesi",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/basvuru_evrak_listesi_soik.pdf"
+     },
+     "belgeler": [
+      "Kredi Talep Formu (Ek 1/A-B)",
+      "Firma Bilgi Formu (Ek-2)",
+      "Firma Taahhütnamesi (Ek-3)",
+      "Muvafakatname (Ek 4/A-B)",
+      "YÖB Beyan Formu (Ek-5) – SÖİK YÖB TL kredisi için",
+      "Vergi Resim ve Harç İstisnası Belgesi"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12751,7 +12847,26 @@
      "Tarım ve Orman Bakanlığı, Tarım ve Orman İl/İlçe Müdürlükleri"
     ],
     "sekil": null,
-    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Su Ürünleri Desteklemelerine İlişkin Tebliğ – Müracaat için gerekli belgeler",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/teblig-islenmis_su_urunlerinin_desteklenmesi.pdf"
+     },
+     "belgeler": [
+      "Su Ürünleri Yetiştiriciliği Destekleme Müracaat Dilekçesi (Ek-3)",
+      "Yetiştirdiği ürünün satın alındığını gösteren satış belgesi ve/veya Su Ürünleri Yavru Balık Tespit Tutanağı (Ek-1)",
+      "Hasat edilen ürünün satıldığını gösteren satış belgesi ve/veya Su Ürünleri Hasat Tespit Tutanağı (Ek-2)",
+      "Yavru balığın alındığı işletmenin yetiştiricilik belgesinin sureti (üniversite/araştırma kuruluşundan alındıysa satışı gösteren belge)",
+      "Yetiştiricilik belgesi fotokopisi",
+      "1380 sayılı Su Ürünleri Kanunu kapsamında ceza borcu ve su/su alanı kira borcu olmadığını gösteren belgeler",
+      "İlk defa yetiştiriciliğe başlayan işletmeler için işletmeye konulan yavru balıklara ilişkin tespit tutanağı",
+      "Su ürünleri nakil belgesi",
+      "Ürünlerin zincir marketlere satıldığını gösteren satış belgesi (varsa)",
+      "Fason üretim yapan işletmeler için sözleşme"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13566,7 +13681,21 @@
     "site": "https://yatirimkredisi.sanayi.gov.tr/",
     "site_acilmiyor": true,
     "site_ana": "https://www.sanayi.gov.tr",
-    "kurum_site": "https://www.sanayi.gov.tr"
+    "kurum_site": "https://www.sanayi.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Yatırım Taahhütlü Avans Kredisi Finansmanı Uygulama Talimatı",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/2-yatirim-taahhutlu-avans-kredisi-finansmani-uygulama-talimati.pdf"
+     },
+     "belgeler": [
+      "YTB’siz başvurularda Talimat’ın 9. maddesinde belirtilen Bakanlık yazısı",
+      "TSP belgesi",
+      "Başvuru formu (Ek-2)",
+      "Firmanın Talimat’taki koşulları sağladığına ilişkin aracı bankanın yazılı beyanı (Ek-3)",
+      "Firmanın finansal beyanı formu (Ek-4)"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -14691,7 +14820,18 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.iskur.gov.tr/isveren/",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "İŞKUR Ücret Garanti Fonu sayfası – Başvuru İçin Gerekli Belgeler",
+      "url": "https://www.iskur.gov.tr/is-arayan/issizlik-sigortasi/ucret-garanti-fonu/"
+     },
+     "belgeler": [
+      "Ücret Garanti Fonu Talep Dilekçesi",
+      "İşverenin ödeme güçlüğüne düştüğünü gösteren belge"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -14769,7 +14909,24 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.eximbank.gov.tr/",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Marka Kredisi sayfası – Gerekli Belgeler",
+      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/marka-kredisi"
+     },
+     "belgeler": [
+      "Kredi Talep Formu (Ek-1)",
+      "Vergi Resim Harç İstisnası Belgesi fotokopisi (varsa)",
+      "Proje Bilgi Formu (Eximbank verir)",
+      "YMM/SMMM onaylı Harcama Belgeleri Listesi ve belge fotokopileri (Ek-2)",
+      "Yapılan/yapılacak satın almalara (mağaza, tesis, marka, şirket vb.) ilişkin sözleşme örnekleri",
+      "Muvafakatname (ihracatçı ile imalatçı farklıysa)",
+      "İmalatçılar için oda tasdikli kapasite raporu",
+      "Serbest bölge firmaları için Ticaret Bakanlığı Serbest Bölgeler, Yurtdışı Yatırım ve Hizmetler Genel Müdürlüğü’nce verilen geçerli “Üretim” veya “Alım-Satım” ruhsatının tasdikli örneği"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -14832,7 +14989,18 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.eximbank.gov.tr/",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank IBRD Yeşil İhracat Destek Kredisi sayfası – Başvuru Evrakları",
+      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/ibrd-yesil-ihracat-destek-kredisi"
+     },
+     "belgeler": [
+      "Kredi Talep Formu",
+      "Harcama Belgeleri"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -14910,7 +15078,21 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.eximbank.gov.tr/",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Avrupa Yatırım Bankası Kredisi sayfası – Gerekli Belgeler",
+      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/avrupa-yatirim-bankasi-ayb-kredisi"
+     },
+     "belgeler": [
+      "Kredi Talep Formu",
+      "Harcama Belgesi",
+      "Kesin Teminat Mektubu",
+      "Muvafakatname (ihracatçı ile imalatçı farklıysa)",
+      "Çevresel ve sosyal standartlara uyum kapsamında istenecek dokümanlar"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",

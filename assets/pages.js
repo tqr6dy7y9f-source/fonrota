@@ -290,10 +290,11 @@ const durumSira = d => Math.max(0, DURUMLAR.indexOf(d || "Hazırlanıyor"));
 // Adımlar: ön koşullar (hazırlık listesiyle ortak), temel belgeler, form, kurumun resmi adımları, başvuru, sonuç
 function takipAdimlari(x, a, p) {
   const h = (p && p.hazirlik) || {}, b = (p && p.belgeler) || {}, el = ((p && p.adimlar) || {})[x.id] || {}, ds = durumSira(a.durum);
-  const belgeHazir = D.TEMEL_BELGE.filter(t => b[t]).length;
+  const liste = x.basvuru?.hazirlik?.belgeler || D.TEMEL_BELGE, ozel = !!x.basvuru?.hazirlik;
+  const belgeHazir = liste.filter(t => b[t]).length;
   return [
     ...D.onKosullar(x).map(id => ({ k: "hz:" + id, t: D.ON_KOSUL[id].ad, ok: !!h[id] })),
-    { k: "belge", t: `Temel belgeler hazır (${belgeHazir}/${D.TEMEL_BELGE.length})`, ok: belgeHazir === D.TEMEL_BELGE.length || !!el.belge },
+    { k: "belge", t: `${ozel ? "Programın istediği belgeler" : "Temel belgeler"} hazır (${belgeHazir}/${liste.length})`, ok: belgeHazir === liste.length || !!el.belge },
     { k: "form", t: x.basvuru.form ? "Kurumun resmi formu dolduruldu" : "Başvuru hazırlık formu indirildi", ok: ds >= 1 || !!el.form },
     ...(x.basvuru.adimlar || []).map((t, i) => ({ k: "r" + i, t, ok: !!el["r" + i], resmi: true })),
     { k: "basvur", t: `${x.kurum} sistemine başvuru yapıldı`, ok: ds >= 2 },
@@ -632,6 +633,7 @@ P.bul = async () => {
         ${yS.length || yA.length ? `<p class="small" style="margin-top:10px">Yazdıklarınıza göre bunları da <strong>ekledik</strong>. İstemediğinize dokunup çıkarabilirsiniz:</p>
           <div class="chips" id="oneriler">${yS.map(k => cip(k, SEKTOR[k], "s")).join("")}${yA.map(k => cip(k, AMAC[k], "a")).join("")}</div>`
           : `<p class="small" style="margin:10px 0 0">Seçtikleriniz yazdıklarınızla uyumlu; eklenecek yeni bir şey bulamadık.</p>`}
+        ${bilgiOzet($("#metin").value)}
         ${r.nace_onerisi ? `<p class="small" style="margin-top:12px">Olası faaliyet kodu: <strong>${esc(r.nace_onerisi)}</strong> <span class="muted">(öneri; kesin kodunuz vergi levhanızda yazar)</span></p>` : ""}</div>`;
       $$("#oneriler .chip").forEach(c => c.onclick = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"));
     };
@@ -651,7 +653,7 @@ P.bul = async () => {
       if (metin.length >= 15 && !oneri) goster(D.ruleAnalyze(metin));
       const ek = t => $$(`#oneriler .chip[data-tur=${t}][aria-pressed=true]`).map(c => c.dataset.v);
       save({ isTanimi: metin, sektorler: birles(secS, ek("s")), amaclar: birles(secA, ek("a")),
-        ...(oneri ? { isOzet: oneri.ozet, naceOneri: oneri.nace_onerisi } : {}) });
+        ...(oneri ? { isOzet: oneri.ozet, naceOneri: oneri.nace_onerisi } : {}), ...metindenTaslak(metin, draft) });
       go("bul", "adim=3");
     };
   }
@@ -667,6 +669,10 @@ P.bul = async () => {
       <label class="check"><input type="checkbox" id="borcYok" ${draft.borcYok !== false ? "checked" : ""}> Vergi ve SGK borcumuz yok (veya yapılandırılmış)</label>
       <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=3")}>Geri</a><button class="btn seal" type="button" id="bitir">Uygun destekleri göster</button></div>`;
     $$("#ozel .chip").forEach(c => c.onclick = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"));
+    { const ky = $("#f-kurulusYili"), not = Object.assign(document.createElement("small"), { className: "yil-not", id: "yil-not" });
+      ky.closest("label").append(not); ky.setAttribute("aria-describedby", "yil-not");
+      const yaz = () => { not.textContent = yilMetni(ky.value); }; ky.addEventListener("input", yaz); yaz(); }
+    if ((draft.metindenAlinan || []).length) $("#wizard h1").insertAdjacentHTML("afterend", `<p class="small metin-not">✓ Anlattıklarınızdan bildiklerimizi seçtik; kontrol edip eksikleri tamamlayın.</p>`);
     $("#bitir").onclick = async () => {
       if (!$("#f-il").value) { toast("İlinizi seçin."); $("#f-il").focus(); return; }
       // Kuruluş yılı zorunlu: firma yaşı şartı olan destekler (en fazla / en az kaç yıllık) bununla kontrol edilir
@@ -679,6 +685,33 @@ P.bul = async () => {
     };
   }
 };
+
+/* Uygunluk testi: 2. adımda yazılan metinden sonraki adımların seçimleri (çalışan, ciro, il, kuruluş yılı...) */
+const yilMetni = ky => { const y = new Date().getFullYear() - num(ky); return !num(ky) || y < 0 ? "" : y === 0 ? "Bu yıl kurulmuş" : `${y} yıldır faaliyette`; };
+function metindenTaslak(metin, draft) {
+  const b = D.metinBilgi(metin), t = {};
+  if (b.calisan === 0) Object.assign(t, { calisan: "", calisanAralik: "0" });
+  else if (b.calisan != null) Object.assign(t, { calisan: String(b.calisan), calisanAralik: "" });
+  if (b.ciro != null) Object.assign(t, { ciro: String(b.ciro), ciroAralik: "" });
+  for (const k of ["il", "sirketTuru", "isletmeTipi"]) if (b[k]) t[k] = b[k];
+  if (b.kurulusYili) t.kurulusYili = String(b.kurulusYili);
+  if (b.ihracat) t.ihracat = true;
+  if (b.kadin) t.ozelDurum = [...new Set([...(draft.ozelDurum || []), "kadin"])];
+  if (Object.keys(t).length) t.metindenAlinan = Object.keys(t).filter(k => !/Aralik$/.test(k) || t[k]);
+  return t;
+}
+function bilgiOzet(metin) {
+  const b = D.metinBilgi(metin), p = [];
+  if (b.calisan === 0) p.push("Çalışan: yalnızca siz"); else if (b.calisan != null) p.push(`Çalışan: ${b.calisan} kişi`);
+  if (b.kurulusYili) p.push(`Kuruluş: ${b.kurulusYili} (${yilMetni(b.kurulusYili).toLocaleLowerCase("tr")})`);
+  if (b.il) p.push(`İl: ${b.il}`);
+  if (b.ciro != null) p.push(`Yıllık ciro: ${D.tl(b.ciro)}`);
+  if (b.sirketTuru) p.push(`Şirket türü: ${b.sirketTuru}`);
+  if (b.isletmeTipi === "kooperatif") p.push("Başvuran: kooperatif"); else if (b.isletmeTipi === "ciftci") p.push("Başvuran: çiftçi");
+  if (b.ihracat) p.push("İhracat: var / başlayacak");
+  if (b.kadin) p.push("Kadın girişimci");
+  return p.length ? `<p class="small" style="margin-top:12px">Yazdıklarınızdan sonraki adımlar için <strong>şunları seçtik</strong>; ilerleyince değiştirebilirsiniz:</p><ul class="metin-bilgi">${p.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
+}
 
 /* ---------- Sonuçlar: kurumlara göre sütunlar ---------- */
 function amount(x, butce) {
@@ -761,14 +794,15 @@ function kolonKaydirma(kok, onceki = 0) {
 
 /* Başvuruda istenebilecek bilgi ve belgeler: formda girilecek bilgiler + programın metninde adı geçen belgeler */
 function istenenlerHTML(x) {
-  const belge = D.istenenBelgeler(x);
+  const belge = D.istenenBelgeler(x), oz = x.basvuru?.hazirlik;
   const bilgi = (x.alanlar || []).map(k => ALANLAR[k]?.e).filter(Boolean);
   return `<section class="sec istenen"><h2>📋 Başvuruda istenebilecek bilgi ve belgeler</h2>
     <div class="istenen-izgara">
       <div class="istenen-kutu"><h3>Gireceğiniz bilgiler</h3><ul class="istenen-liste iki-sutun">${bilgi.map(b => `<li>${esc(b)}</li>`).join("")}</ul>
         <p class="small muted">Bu bilgilerle başvuru hazırlık formunuz otomatik dolar.</p></div>
-      <div class="istenen-kutu"><h3>Hazırlamanız gerekebilecek belgeler</h3>
-        ${belge.length ? `<ul class="istenen-liste">${belge.map(b => `<li><details><summary>${esc(b.ad)} <span class="istenen-kaynak">metinde nasıl geçiyor?</span></summary><p class="small muted">“${esc(b.cumle)}”</p></details></li>`).join("")}</ul>
+      <div class="istenen-kutu"><h3>${oz ? "Bu programın istediği belgeler" : "Hazırlamanız gerekebilecek belgeler"}</h3>
+        ${oz ? `<p>${esc(oz.kaynak.ad)} bu program için <strong>${oz.belgeler.length} belge</strong> istiyor${oz.adimlar?.length ? " ve başvurunun nasıl yapılacağını adım adım anlatıyor" : ""}.</p><p><a href="#hazir-kutu">Hazırlık listesine gidin ve hazır olanları işaretleyin</a></p>${kaynakSatiri(oz)}`
+        : belge.length ? `<ul class="istenen-liste">${belge.map(b => `<li><details><summary>${esc(b.ad)} <span class="istenen-kaynak">metinde nasıl geçiyor?</span></summary><p class="small muted">“${esc(b.cumle)}”</p></details></li>`).join("")}</ul>
           <p class="small muted">Programın ${x.resmi ? "resmi metninde" : "kurum sayfasında"} adı geçen belgeler. Kesin evrak listesi için kurumun duyurusuna bakın.</p>`
         : `<ul class="istenen-liste">${D.TEMEL_BELGE.map(b => `<li>${esc(b)}</li>`).join("")}</ul>
           <p class="small muted">Bu programın metninde belge listesi yok; yukarıdakiler çoğu başvuruda istenen temel belgelerdir.</p>`}</div>
@@ -776,7 +810,10 @@ function istenenlerHTML(x) {
 }
 
 /* Başvurmadan önce hazır olması gerekenler (KOBİ beyannamesi, DYS, PRODİS, KAYS, ÇKS...): işaretlenince profile kaydedilir */
+const kaynakSatiri = oz => `<p class="small muted hz-kaynak">Kaynak: <a href="${esc(oz.kaynak.url)}" target="_blank" rel="noopener">${esc(oz.kaynak.ad)} ↗</a>${(oz.ek_kaynak || []).map(k => ` · <a href="${esc(k.url)}" target="_blank" rel="noopener">${esc(k.ad)} ↗</a>`).join("")}</p>`;
 function hazirlikHTML(x, p) {
+  const oz = x.basvuru?.hazirlik;
+  if (oz) return ozelHazirlikHTML(x, p, oz);
   const ids = D.onKosullar(x); const h = (p && p.hazirlik) || {};
   const n = ids.filter(id => h[id]).length;
   return `<section class="sec hazir" data-hazir="${esc(x.id)}"><h3>Başvurmadan önce hazır olması gerekenler ${ids.length ? `<small>${n}/${ids.length} hazır</small>` : ""}</h3>
@@ -784,6 +821,18 @@ function hazirlikHTML(x, p) {
     <details class="hz belge"><summary>Temel belgeler <small>${D.TEMEL_BELGE.filter(b => ((p && p.belgeler) || {})[b]).length}/${D.TEMEL_BELGE.length} hazır</small></summary>
       <div class="belge-liste">${D.TEMEL_BELGE.map(b => `<label><input type="checkbox" data-belge="${esc(b)}"${((p && p.belgeler) || {})[b] ? " checked" : ""}> ${esc(b)}</label>`).join("")}</div>
       <p>Çoğu başvuruda istenir. Kesin liste her desteğin resmi belgelerinde (evrak listesi, genelge) yazar.</p></details></section>`;
+}
+/* Programın kendi resmi belgesinden doğrulanmış liste: ne yapılacağı (adımlar) + hazırlanacak belgeler (işaretlenince kaydedilir) */
+function ozelHazirlikHTML(x, p, oz) {
+  const ids = D.onKosullar(x), h = (p && p.hazirlik) || {}, bel = (p && p.belgeler) || {};
+  const hazir = ids.filter(id => h[id]).length + oz.belgeler.filter(b => bel[b]).length, top = ids.length + oz.belgeler.length;
+  return `<section class="sec hazir ozel" data-hazir="${esc(x.id)}"><h3>Başvurmadan önce hazır olması gerekenler <small>${hazir}/${top} hazır</small></h3>
+    ${ids.map(id => { const k = D.ON_KOSUL[id]; return `<details class="hz${h[id] ? " ok" : ""}"><summary><label><input type="checkbox" data-hz="${id}"${h[id] ? " checked" : ""}> ${esc(k.ad)}</label></summary><p>${D.terim(k.nasil)}${k.link ? ` <a href="${esc(k.link)}" target="_blank" rel="noopener">Resmi sayfa ↗</a>` : ""}</p></details>`; }).join("")}
+    ${oz.adimlar?.length ? `<h4 class="hz-alt">Başvuru nasıl yapılır?</h4><ol class="hz-adim">${oz.adimlar.map(a => `<li>${D.terim(a)}</li>`).join("")}</ol>` : ""}
+    <h4 class="hz-alt">Hazırlayacağınız belgeler</h4>
+    <div class="belge-liste ozel">${oz.belgeler.map(b => `<label><input type="checkbox" data-belge="${esc(b)}"${bel[b] ? " checked" : ""}> <span>${D.terim(b)}</span></label>`).join("")}</div>
+    ${oz.not ? `<p class="small hz-not">${D.terim(oz.not)}</p>` : ""}
+    ${kaynakSatiri(oz)}</section>`;
 }
 function hazirlikBagla(kutu, x, yenile) {
   $$("[data-belge]", kutu).forEach(i => i.onchange = async () => { const pr = await Store.profile() || {}; const b = { ...(pr.belgeler || {}), [i.dataset.belge]: i.checked }; await Store.saveProfile({ belgeler: b }); if (yenile) { yenile({ ...pr, belgeler: b }); const d = $(".hz.belge", kutu); if (d) d.open = true; } });
@@ -878,14 +927,28 @@ function sartSonuc(satir, cev) {
   if (!kimE && kim.some(i => cev[i] === "b") && kim.every(i => cev[i])) return { durum: "mid", neden: "kim" };
   return { durum: null, neden: kimE ? "zor-eksik" : "kim-eksik" };
 }
+/* Uzun şart metinleri: kelimeler değiştirilmeden cümlelere ve "şunlardır: A, B, C" listelerine bölünür */
+const okunurMu = t => (t || "").length >= 200;
+function okunur(t) {
+  if (!okunurMu(t)) return D.terim(t);
+  const cumleler = t.split(/(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ0-9])/);
+  return cumleler.map(c => {
+    const m = c.match(/^(.{8,220}?[:;])\s+(.+)$/s);
+    if (m) {
+      const parca = m[2].split(/,\s+(?=[A-ZÇĞİÖŞÜ])|;\s+/).map(x => x.trim()).filter(Boolean);
+      if (parca.length >= 2) return `<span class="s-cumle">${D.terim(m[1])}</span><ul class="s-madde">${parca.map(x => `<li>${D.terim(x)}</li>`).join("")}</ul>`;
+    }
+    return `<span class="s-cumle">${D.terim(c)}</span>`;
+  }).join("");
+}
 function gerekenlerHTML(x) {
   const satir = sartSatirlari(x); const cev = sartAl(x.id);
   const bolum = ad => x.resmi && (x.resmi.bolumler.find(b => b.baslik.startsWith(ad)) || {}).metin;
   const sorular = satir.map((r, i) => r.baslik ? `<p class="s-baslik">${esc(r.metin)}</p>` :
-    `<fieldset class="soru${r.alt ? " alt" : ""}${r.zorunlu ? " zorunlu" : ""}" aria-labelledby="sq${i}"><p class="s-metin" id="sq${i}">${r.zorunlu ? `<span class="s-zor">Zorunlu şart</span> ` : ""}${D.terim(r.metin)}</p>${[["e", "Evet"], ["h", "Hayır"], ["b", "Emin değilim"]].map(([v, t]) => `<label><input type="radio" name="s${i}" value="${v}"${cev[i] === v ? " checked" : ""}> ${t}</label>`).join("")}</fieldset>`).join("");
+    `<fieldset class="soru${r.alt ? " alt" : ""}${r.zorunlu ? " zorunlu" : ""}" aria-labelledby="sq${i}"><div class="s-metin${okunurMu(r.metin) ? " uzun" : ""}" id="sq${i}">${r.zorunlu ? `<span class="s-zor">Zorunlu şart</span> ` : ""}${okunur(r.metin)}</div>${[["e", "Evet"], ["h", "Hayır"], ["b", "Emin değilim"]].map(([v, t]) => `<label><input type="radio" name="s${i}" value="${v}"${cev[i] === v ? " checked" : ""}> ${t}</label>`).join("")}</fieldset>`).join("");
   return `<p class="crumb">${esc(x.kurum)}</p><div class="baslik-gb"><h2 id="g-baslik">${esc(x.ad)}</h2>${gbDugme(x)}</div><div id="g-ilk"></div>
     <p class="small muted">${x.resmi ? `Sorular Bakanlığın özet bilgi formundaki “Kimler yararlanabilir?” maddelerinden <strong>aynen</strong> alındı.` : `Bu program için Bakanlığın özet formu yok; şartları kurumun sayfasından kontrol edin.`}</p>
-    ${satir.length ? `<h3>Hangileri size uyuyor?</h3><p class="small muted">Bu listedeki maddeler çoğunlukla alternatif başvuru sahibi türleridir: <strong>birine uyman yeterli</strong>. “Zorunlu şart” diye işaretli maddeleri ise mutlaka karşılaman gerekir.</p><form id="g-form">${sorular}</form><div id="g-sonuc" aria-live="polite"></div>` : ""}
+    ${satir.length ? `<h3>Hangileri size uyuyor?</h3><p class="small muted">Bu listedeki maddeler çoğunlukla alternatif başvuru sahibi türleridir: <strong>birine uymanız yeterli</strong>. “Zorunlu şart” diye işaretli maddeleri ise mutlaka karşılamanız gerekir.</p><form id="g-form">${sorular}</form><div id="g-sonuc" aria-live="polite"></div>` : ""}
     <div id="g-hazir"></div>
     ${!satir.length && x.sayfa && x.sayfa.metin ? `<h3>Kurumun sayfasından</h3><div class="resmi-metin">${D.terim(x.sayfa.metin)}</div>` : ""}
     ${bolum("Başvuru dönemi") ? `<h3>Başvuru dönemi</h3><div class="resmi-metin">${D.terim(bolum("Başvuru dönemi"))}</div>` : ""}

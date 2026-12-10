@@ -1,0 +1,122 @@
+{
+ "_aciklama": "Otomatik bulunan, henüz doğrulanmamış belge listeleri. Doğru olanlar basvuru_belgeleri_elle.json'a taşınır.",
+ "tarih": "2026-12-10",
+ "adaylar": {
+  "yd-10ccb0b2": {
+   "ad": "Yurt Dışı ve Yurt İçi Fuar Destekleri",
+   "kaynak": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/fuar-desteklerine-iliskin-genelge.pdf",
+   "baslik": "Kişilere ait ulaşım bileti veya destekleyici belgeler (biniş kartları/pasaportun söz konusu",
+   "belgeler": [
+    "Temsilcinin organizatörle ilişkisini gösterir belge (Türkiye Ticaret Sicili Gazetesi, Sosyal Güvenlik Kurumu, ilgili ülkenin yetkili kurumundan alınan belge, vb)",
+    "Yurt dışı fuar ziyareti talebinde bulunulması halinde",
+    "Fuara ve ziyarete ilişkin “Yurt Dışı Fuar Ziyareti Bilgi Formu” (EK-6)"
+   ]
+  },
+  "yd-7deff41e": {
+   "ad": "Kültür Yatırımları ve Girişimlerini Teşvik",
+   "kaynak": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/kultur_yatirim_ve_girisim_belgelerinin_belgelendirilmesi_yonetmeligi_1.pdf",
+   "baslik": "(2) Belge devri taleplerinde veya tespitleri durumunda aşağıda belirtilen belgelerin aslı veya aslını vermeye yetkili merci ya da Bakanlık",
+   "belgeler": [
+    "İşyeri açma ve çalışma ruhsatı",
+    "Şirket tesciline ilişkin Türkiye Ticaret Sicil Gazetesi ile şirkete ait imza sirküleri, isim tescili yapılmış ise tesciline ilişkin belge, vakıf veya dernek adına yapılmış ise vakıf senedi veya dernek tüzüğü ile imza sirküleri",
+    "Tahsisli taşınmazlarda ilgili kurumun uygun görüş yazısı, (3) Tahsisli yatırım ve girişimlerin tahsis koşulları saklı kalmak kaydıyla; belge devri talebinde ve tespitinde, tesise ilişkin Bakanlıkça yürütülen idari işlemler, bu talebin değerlendirilmesini engellemez. (4) Belge sahibinin değişmesi tesisin cezai sicilini ortadan kaldırmaz"
+   ]
+  },
+  "yd-91c37357": {
+   "ad": "İŞKUR Destekleri",
+   "kaynak": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/genelge-iskur_destekleri.pdf",
+   "baslik": "Sağlayıcılardan eğitim hizmetleri protokolü imzalanmadan önce aşağıdaki belgelerden",
+   "belgeler": [
+    "Talep dilekçesi",
+    "Hizmet sağlayıcı türüne göre; ticaret sicil gazetesi, vakıf senedi, dernek tüzüğü, MEB onaylı özel öğretim kurumu kurum açma izni ile işyeri açma ve çalışma ruhsatı, birlik veya oda kaydı belgesi, üniversiteler için Yüksek Öğretim Kurulu yetki belgesi veya kuruluş kanunu, dernek ve vakıflar için merkezleri dışında teklif verilen ilde şube kuruluşuna ait belgelerin aslı veya onaylı örneği",
+    "Talep sahibinin imzaya yetkili temsilcisinin imzasını gösterir belge",
+    "5580 sayılı Kanun kapsamındakiler için kurum açma izni ile işyeri açma ve çalışma ruhsatının aslı veya onaylı örneği",
+    "Ticaret odasından alınacak faaliyet belgesi",
+    "Üniversiteden alınacak eğitim kapasite raporu",
+    "Eğitim programı veya planı",
+    "Eğiticilere ait özgeçmiş ve bununla ilgili belgeler",
+    "İşverene ait son bir yıllık sigortalı hizmet listesi"
+   ]
+  },
+  "yd-b1b3882e": {
+   "ad": "Hizmet İhracatının Tanımlanması, Sınıflandırılması ve Desteklenmesi",
+   "kaynak": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/diger-sektorlere-yonelik-uygulama-usul-ve-esaslarina-iliskin-genelge.pdf",
+   "baslik": "Başvuru Belgeleri (EK-6)” ile yapılır",
+   "belgeler": [
+    "Müracaat ve doküman inceleme giderleri",
+    "Belgelendirme tetkik giderleri",
+    "Belge kullanım ücretleri",
+    "Zorunlu kayıt ücretleri",
+    "Gözetim giderleri",
+    "Yenileme giderleri. Birim desteği"
+   ]
+  },
+  "yd-c74eef87": {
+   "ad": "Sanal Fuar Destekleri",
+   "kaynak": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/fuar-desteklerine-iliskin-genelge.pdf",
+   "baslik": "Kişilere ait ulaşım bileti veya destekleyici belgeler (biniş kartları/pasaportun söz konusu",
+   "belgeler": [
+    "Temsilcinin organizatörle ilişkisini gösterir belge (Türkiye Ticaret Sicili Gazetesi, Sosyal Güvenlik Kurumu, ilgili ülkenin yetkili kurumundan alınan belge, vb)",
+    "Yurt dışı fuar ziyareti talebinde bulunulması halinde",
+    "Fuara ve ziyarete ilişkin “Yurt Dışı Fuar Ziyareti Bilgi Formu” (EK-6)"
+   ]
+  },
+  "yd-d9b98dc8": {
+   "ad": "Kültür Yatırımları ve Girişimlerine Sigorta Prim Teşviki",
+   "kaynak": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/kultur_yatirim_ve_girisim_belgelerinin_belgelendirilmesi_yonetmeligi.pdf",
+   "baslik": "(2) Belge devri taleplerinde veya tespitleri durumunda aşağıda belirtilen belgelerin aslı veya aslını vermeye yetkili merci ya da Bakanlık",
+   "belgeler": [
+    "İşyeri açma ve çalışma ruhsatı",
+    "Şirket tesciline ilişkin Türkiye Ticaret Sicil Gazetesi ile şirkete ait imza sirküleri, isim tescili yapılmış ise tesciline ilişkin belge, vakıf veya dernek adına yapılmış ise vakıf senedi veya dernek tüzüğü ile imza sirküleri",
+    "Tahsisli taşınmazlarda ilgili kurumun uygun görüş yazısı, (3) Tahsisli yatırım ve girişimlerin tahsis koşulları saklı kalmak kaydıyla; belge devri talebinde ve tespitinde, tesise ilişkin Bakanlıkça yürütülen idari işlemler, bu talebin değerlendirilmesini engellemez. (4) Belge sahibinin değişmesi tesisin cezai sicilini ortadan kaldırmaz"
+   ]
+  },
+  "yd-e1c64f7e": {
+   "ad": "Yatırım Teşvik Sistemi (9903 Sayılı Karar)",
+   "kaynak": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/teblig-yatirim_tesvik_uygulamalari.pdf",
+   "baslik": "Belgelerin ibraz edilememesi durumunda tamamlama vizesine ilişkin talepler",
+   "belgeler": [
+    "Teşvik belgesi kapsamında ithali yapılan makine ve teçhizata ilişkin ilgili gümrük idaresinden temin edilecek gümrük giriş beyannamelerinin onaylı örneklerinin",
+    "Alımı gerçekleştirilen yerli makine ve teçhizata ait satıcı firmalardan temin edilecek fatura nüshalarının",
+    "Varsa diğer yatırım harcamalarına ait ilgili kurum ve kuruluşlardan temin edilecek belgelerin",
+    "Bina-inşaat harcamaları için ilgili belediyeden temin edilecek yapı ruhsatı ve/veya yapı kullanım izin belgesi örneğinin"
+   ]
+  },
+  "eximbank-bd2fdf4a": {
+   "ad": "Spesifik İhracat Kredi Sigortası",
+   "kaynak": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alacak-sigortasi/orta-ve-uzun-vadeli-alacak-sigortasi/spesifik-ihracat-kredi-sigortasi",
+   "baslik": "Aşağıda yer alan belgelerin ise Türk Eximbank tarafından başvuru sahibine sunulacak olan teklifin başvuru sahibince onaylanması durumunda onaylı teklif ile birlikte gönderilmesi gerekmektedir",
+   "belgeler": [
+    "Rüşvet Taahhütnamesi ve Muvafakatnamesi",
+    "Bağımsız bir danışman tarafından hazırlanacak Çevresel ve Sosyal Etki Değerlendirme Raporu"
+   ]
+  },
+  "eximbank-738703eb": {
+   "ad": "Uluslararası Proje Kredileri",
+   "kaynak": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alici-kredileri/uluslararasi-proje-kredileri",
+   "baslik": "Kredi başvurusunun borçlu tarafından yapılmasını müteakip yüklenici firmalarımızın aşağıdaki belgeleri Bankamıza sunması bekleriz",
+   "belgeler": [
+    "Türk Müşavir Mühendisler ve Mimarlar Birliği’ne kayıtlı FIDIC üyesi bağımsız bir Türk müşavir tarafından hazırlanmış ve onaylanmış Fizibilite Raporu",
+    "Hesap Durum Belgesi",
+    "Diğer belgeler"
+   ]
+  },
+  "tob-besilik-erkek-sigir": {
+   "ad": "Besilik Erkek Sığır Desteği",
+   "kaynak": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Besilik-Erkek-Sigir-Destegi",
+   "baslik": "Üye olmak zorundadır. Başvuru dilekçesi ekinde sunulacak belgeler şunlardır",
+   "belgeler": [
+    "Kesim ücreti faturası/alındı makbuzu/kesilecek hayvan veya karkasının alım satımına ilişkin satış belgesinin aslı, e-fatura veya aslı/dip koçanı il/ilçe müdürlüğü tarafından görülerek onaylanmış suretleri",
+    "TÜRKVET'ten alınmış kesim (düşüm) raporu",
+    "(Değişik:RG-4/11/2025-33067)1 Birlikler ve il/ilçe müdürlükleri, başvuruların KES'e zamanında kaydedilmesinden sorumludur",
+    "(Mülga:RG-4/11/2025-33067)1 (4) Başvuruların değerlendirilmesi, itiraz ve icmallerin düzenlenmesine dair usul ve esaslar şunlardır",
+    "Kırmızı et üretici birlikleri tarafından Bakanlık ilgili kayıt sistemlerinden alınan icmale esas tablo ve üreticilere ait başvuru belgeleri ilgili il/ilçe müdürlüğüne teslim edilir. Listelerdeki bilgilerin doğruluğundan birlikler sorumludur",
+    "İl/ilçe müdürlükleri Bakanlık kayıt sisteminden alınan veriler ve belgeler üzerinden gerekli kontrolleri yaparak desteklemeye esas icmal-1 listelerini düzenler",
+    "İcmal-1 listeleri, il/ilçe müdürlüklerinde üreticilere ve birliklerine duyurulmak üzere tutanakla askıya çıkarılır",
+    "Askı süresinde icmal-1 listelerine yapılan itirazlar, il/ilçe müdürlüklerince değerlendirilerek sonuçlandırılır. Askı süresince herhangi bir itiraz olmaz ise listelerdeki bilgiler doğru kabul edilir. Daha sonra yapılacak itirazlar değerlendirmeye alınmaz ve herhangi bir hak doğurmaz",
+    "İtiraz süresi bitiminde ilçe müdürlükleri tarafından düzenlenen icmal-2 listeleri onaylanarak",
+    "Belge üzerinden il müdürlüğüne gönderilir"
+   ]
+  }
+ }
+}
