@@ -730,7 +730,38 @@
     "yontem": "pdf",
     "form": "forms/kosgeb-ba79ca0b.pdf",
     "online": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "KOSGEB Yapay Zekâ Kredisi Yönergesi ve formları",
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9414/yapay-zek-kredisi"
+     },
+     "belgeler": [
+      "Yapay Zekâ Kredisi Başvuru Formu",
+      "Yapay Zekâ Kredisi Taahhütnamesi",
+      "Banka kesin teminat mektubu (kredi, teminat karşılığında en fazla 500.000 TL limitle GO Dijital tarafından tanımlanır)"
+     ],
+     "formlar": [
+      {
+       "ad": "Başvuru Formu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Yapay%20Zeka%20Kredi%20Programi/2026/Yapay_Zeka_Kredisi_Bas%CC%A7vuru_Formu_13.06.2026.pdf"
+      },
+      {
+       "ad": "Taahhütname",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Yapay%20Zeka%20Kredi%20Programi/2026/Yapay_Zeka_Kredisi_Taahhu%CC%88tnamesi_13.06.2026.pdf"
+      },
+      {
+       "ad": "Hizmet Sağlayıcılar Listesi",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Yapay%20Zeka%20Kredi%20Programi/2026/2026.09.28/Yapay_Zeka_Kredisi_Hizmet_Sag%CC%86lay%C4%B1c%C4%B1lar_Listesi.pdf"
+      },
+      {
+       "ad": "Yönerge",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Yapay%20Zeka%20Kredi%20Programi/2026/2026.09.28/Yapay_Zeka_Kredi_Yo%CC%88nergesi_Rev.02.pdf"
+      }
+     ],
+     "not": "Başvuru KOSGEB e-Hizmetler (e-Devlet ile giriş) üzerinden yapılır; işletmenin KOSGEB’e kayıtlı ve İşletme (KOBİ) Beyanı’nın güncel olması gerekir. Kredi süreci GO Dijital üzerinden yürür; kredi teminat mektubu geldikten sonra GO Dijital cüzdanına blokeli aktarılır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -897,7 +928,46 @@
     "formlar": [],
     "adimlar": [],
     "site": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi",
-    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
+    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "KOSGEB Girişimci Destek Programı – İş Geliştirme Desteği Başvuru Kontrol Formu",
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Giri%C5%9Fimcilik/2026/2026.10.05/Is_Gelistirme_Destegi_Basvuru_Kontrol_Formu.pdf"
+     },
+     "ek_kaynak": [
+      {
+       "ad": "Program sayfası ve yönerge",
+       "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi"
+      }
+     ],
+     "belgeler": [
+      "Uygulamalı Girişimcilik Eğitimi’ni tamamlamış olmak (eğitim sonrası başvuru onaylanır)",
+      "İş Kurma Desteği Başvuru Formu ve II. Bölüm (iş fikrine ilişkin bilgiler)",
+      "İş Geliştirme Desteği Proje Başvuru Formu ve II. Bölüm (proje bilgi dokümanı); formdaki fiyat araştırma tabloları doldurulmuş",
+      "İşletmenin son 3 yıl içinde kurulmuş olduğunu, girişimcinin en az %50 ortaklık payını ve münferiden temsil yetkisini gösteren ticaret sicili kayıtları (Teknogirişim rozeti sahiplerinde aranmaz)",
+      "Gazi, şehit yakını ya da engelliyseniz bu durum sistemden kontrol edilir"
+     ],
+     "formlar": [
+      {
+       "ad": "İş Kurma Desteği Başvuru Formu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Giri%C5%9Fimcilik/2026/2026.10.05/I%CC%87s%CC%A7_Kurma_Desteg%CC%86i_Bas%CC%A7vuru_Formu.pdf"
+      },
+      {
+       "ad": "İş Kurma Desteği Başvuru Formu II. Bölüm",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Giri%C5%9Fimcilik/2026/2026.10.05/Ek1-I%CC%87s%CC%A7_Kurma_Desteg%CC%86i_Bas%CC%A7vuru_Formu_II._Bo%CC%88lu%CC%88m_(02).pdf"
+      },
+      {
+       "ad": "İş Geliştirme Desteği Proje Başvuru Formu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Giri%C5%9Fimcilik/2026/2026.10.06/I%CC%87s%CC%A7_Gelis%CC%A7tirme_Desteg%CC%86i_Proje_Bas%CC%A7vuru_Formu_(08)_(1).pdf"
+      },
+      {
+       "ad": "İş Geliştirme Desteği Proje Başvuru Formu II. Bölüm (Word)",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Giri%C5%9Fimcilik/2026/2026.10.06/I%CC%87s%CC%A7_Gelis%CC%A7tirme_Desteg%CC%86i_Proje_Bas%CC%A7vuru_Formu_II._Bo%CC%88lu%CC%88m.docx"
+      }
+     ],
+     "not": "Başvuru KOSGEB e-Hizmetler (e-Devlet ile giriş) üzerinden yapılır; işletmenin KOSGEB’e kayıtlı ve İşletme (KOBİ) Beyanı’nın güncel olması gerekir.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1792,7 +1862,28 @@
     "formlar": [],
     "adimlar": [],
     "site": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1832-sanayide-yesil-donusum-cagrisi",
-    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "TÜBİTAK 1832 Sanayide Yeşil Dönüşüm Çağrısı 2026-3 Çağrı Duyurusu",
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-11/1832_2026_3_Cagri_Duyurusu.pdf"
+     },
+     "adimlar": [
+      "PRODİS’te kuruluş bazlı ön kaydı en geç 30 Aralık 2026’ya kadar yapın.",
+      "Proje önerisini ve ekleri PRODİS üzerinden 4 Ocak 2027’ye kadar gönderin."
+     ],
+     "belgeler": [
+      "Proje Önerisi (PRODİS’te elektronik olarak doldurulur)",
+      "Ekonomik Fizibilite Raporu (proje bütçesi 25 milyon TL üstü projelerde zorunlu)",
+      "Çevresel ve Sosyal Risk Yönetimi Beyan Formu ve destekleyici belgeleri",
+      "Banka Referans Mektubu – önerilen bütçenin kuruluş katkısı dışındaki kısmının %100’ü tutarında (Proje Önerisi A.3)",
+      "Kesinleşmiş son yıla ait kurumlar vergisi beyannamesi (A.3)",
+      "Yürütücü ve ortak kuruluşların ortaklık yapısını gösteren belge (A.2)",
+      "Spin-off başvurularında Spin-off Şirket Değerlendirme Formu (yesilsanayi.basvuru@tubitak.gov.tr adresine)"
+     ],
+     "not": "Kuruluşun tescili en az 2 yıllık olmalı (spin-off ve 1512/1812 ile kurulanlar hariç) ve proje ekibinde konuyla ilgili en az lisans mezunu bir şirket çalışanı bulunmalı. Sözleşme aşamasında geri ödemeli destek için %100 teminat istenir.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3285,7 +3376,20 @@
      "url": "https://eteydeb.tubitak.gov.tr/teydebanasayfa.htm",
      "ad": "Başvuru sistemi"
     },
-    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "TÜBİTAK 1505 Üniversite-Sanayi İşbirliği Destek Programı Uygulama Esasları",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/1505_programi_esaslar_islenmis_hali.pdf"
+     },
+     "belgeler": [
+      "PRODİS ön kaydı",
+      "Proje Öneri Bilgileri Formu (AGY105)",
+      "Müşteri kuruluş (şirket) ile yürütücü kuruluş (üniversite/araştırma kurumu) arasında imzalanan İşbirliği Sözleşmesi (başvuru ekinde)"
+     ],
+     "not": "Başvuru TÜBİTAK PRODİS (eteydeb.tubitak.gov.tr) üzerinden yapılır; önce kuruluşun TÜBİTAK kaydı güncel olmalı ve ön kayıt yapılmalıdır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3402,7 +3506,21 @@
      "url": "https://eteydeb.tubitak.gov.tr",
      "ad": "Başvuru sistemi"
     },
-    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "TÜBİTAK 1509 Uluslararası Sanayi Ar-Ge Projeleri Destekleme Programı Uygulama Esasları",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/1509_programi_esaslar_islenmis_hali.pdf"
+     },
+     "belgeler": [
+      "PRODİS ön kaydı (ön kayıt formu çıktısında belirtilen evraklarla)",
+      "AGY103 hazırlama kılavuzuna uygun proje önerisi",
+      "Ekonomik fizibilite raporu (pazar ve rakip analizi, müşteri ihtiyaçları; isteğe bağlı, proje önerisi ekinde)",
+      "Uluslararası ortaklık/çağrı belgeleri (Eureka, Eurostars vb. çağrı takvimine uygun)"
+     ],
+     "not": "Başvuru TÜBİTAK PRODİS (eteydeb.tubitak.gov.tr) üzerinden yapılır; önce kuruluşun TÜBİTAK kaydı güncel olmalı ve ön kayıt yapılmalıdır. Çağrıyla alınan başvurularda duyurudaki ön kayıt ve öneri son tarihleri geçerlidir.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8709,7 +8827,21 @@
      "url": "https://www.tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/icerik-1515-oncul-ar-ge-laboratuvarlari-destekleme-programi",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "TÜBİTAK 1515 Öncül Ar-Ge Laboratuvarları Destekleme Programı Uygulama Esasları",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/1515_uygulama-esaslari.pdf"
+     },
+     "belgeler": [
+      "Niyet Beyanı (TEYDEB sitesindeki Niyet Beyanı Kılavuzu’na uygun)",
+      "Ar-Ge Laboratuvarı Başvuru Formu (araştırma yol haritası, beklenen çıktılar, yönetim yapısı ve tahmini maliyet formları)",
+      "Ortak başvurularda ortaklar arasında imzalanan işbirliği sözleşmesi (başvuru formu ekinde)",
+      "Ana kuruluşun konsolide mali tabloları yoksa bağımsız denetçi onaylı mali tablolar"
+     ],
+     "not": "Başvuru TÜBİTAK PRODİS (eteydeb.tubitak.gov.tr) üzerinden yapılır; önce kuruluşun TÜBİTAK kaydı güncel olmalı ve ön kayıt yapılmalıdır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13091,7 +13223,31 @@
      "url": "https://eteydeb.tubitak.gov.tr/teydebanasayfa.htm",
      "ad": "Başvuru sistemi"
     },
-    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "TÜBİTAK 1831 Yeşil İnovasyon Teknoloji Mentörlük Çağrısı Duyurusu",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/1831_2024-1_cagri_duyurusu_0.pdf"
+     },
+     "belgeler": [
+      "Proje bazlı ön kayıt belgeleri (TÜBİTAK’a ulaştırılır)",
+      "Proje Öneri Formu (PRODİS)",
+      "Seçtiğiniz Çözüm Ortağı ile yapılan işbirliği sözleşmesi",
+      "İşletme (KOBİ) beyanı (çağrı Ek-1)"
+     ],
+     "ek_kaynak": [
+      {
+       "ad": "Ek-1 İşletme Beyanı",
+       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/ek-1_isletme_beyani.doc"
+      },
+      {
+       "ad": "Yeşil Dönüşüm Yol Haritası şablonu",
+       "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/yesil_donusum_yol_haritasi_sablonu_0.docx"
+      }
+     ],
+     "not": "Başvuru TÜBİTAK PRODİS (eteydeb.tubitak.gov.tr) üzerinden yapılır; önce kuruluşun TÜBİTAK kaydı güncel olmalı ve ön kayıt yapılmalıdır. Hizmet bedelinin %90’ını TÜBİTAK çözüm ortağına öder; KOBİ %10’u ve KDV’yi öder.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -14475,7 +14631,21 @@
      "baslik": "1503 - Proje Pazarları Destekleme Programı",
      "kontrol": "2026-12-07"
     },
-    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "TÜBİTAK 1503 Proje Pazarları Destekleme Programı Esasları",
+      "url": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/esaslar-1503_proje_pazarlari_destekleme_programi.pdf"
+     },
+     "belgeler": [
+      "Ön yazı",
+      "Proje Pazarı Öneri Bilgileri Formu (AGY104): etkinlik bilgileri, organizasyon ekibi, ikili görüşme planı, bütçe ve tahmini maliyet formu",
+      "Taahhütname (kuruluş yetkilisince)",
+      "Uluslararası etkinliklerde katılımcı kuruluşların katılım niyet mektupları (AGY104 ekinde)"
+     ],
+     "not": "Başvuru etkinlik tarihinden en az iki ay önce TEYDEB’e yapılır; yılın her iş günü başvurulabilir.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -17242,7 +17412,33 @@
     "formlar": [],
     "adimlar": [],
     "site": "https://edevlet.kosgeb.gov.tr/",
-    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
+    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "KOSGEB YÖNDE Destek Programı Başvuru ve Ödeme Belgeleri Tablosu",
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/YONDE/2026/2026.08.20/YO%CC%88NDE_-_Yo%CC%88nderlik_ve_Deg%CC%86erlendirme_Destek_Program%C4%B1_Bas%CC%A7vuru_ve_O%CC%88deme_Belgeleri_Tablosu_20.08.26.pdf"
+     },
+     "ek_kaynak": [
+      {
+       "ad": "Program sayfası ve yönerge",
+       "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9165/yonde-yonderlik-ve-degerlendirme-destek-programi"
+      }
+     ],
+     "belgeler": [
+      "YÖNDE Başvuru Formu",
+      "Hizmeti veren danışmana/kuruluşa ait fatura ya da fatura yerine geçen belge",
+      "Faturanın ödendiğini gösteren dekont ya da diğer ödeme belgeleri",
+      "Hizmetin çıktısı: Dijital Dönüşüm Değerlendirme Analizi ve Yol Haritası Raporu (TÜSSİDE Portalı’ndan), Yalın Olgunluk Değerlendirme Analizi Raporu ya da Sürdürülebilirlik Raporu ve güvence denetimi raporu"
+     ],
+     "formlar": [
+      {
+       "ad": "YÖNDE Başvuru Formu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/YONDE/2026/2026.06.01/YO%CC%88NDE_-_Yo%CC%88nderlik_ve_Deg%CC%86erlendirme_Destek_Program%C4%B1_Bas%CC%A7vuru_Formu_22.05.26.pdf"
+      }
+     ],
+     "not": "Başvuru KOSGEB e-Hizmetler (e-Devlet ile giriş) üzerinden yapılır; işletmenin KOSGEB’e kayıtlı ve İşletme (KOBİ) Beyanı’nın güncel olması gerekir. Ödeme talebinde YÖNDE ödeme talep formu da verilir; SGK ve vergi borcu yoktur yazıları KOSGEB’ce sistemden alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -17330,7 +17526,42 @@
     "formlar": [],
     "adimlar": [],
     "site": "https://edevlet.kosgeb.gov.tr/",
-    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
+    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "KOSGEB SEGEM Destek Programı Ön Başvuru ve Başvuru Kontrol Formları",
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/SEGEM/14.05.2026/FRM.42.00.19_SEGEM_Destek_Program%C4%B1__%C3%96n_Ba%C5%9Fvuru_Kontrol_Formu.pdf"
+     },
+     "ek_kaynak": [
+      {
+       "ad": "Program sayfası ve yönerge",
+       "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9327/sektorel-gelisim-merkezi-segem-destek-programi"
+      }
+     ],
+     "belgeler": [
+      "Ön Başvuru Formu (başvuru sahibi ve sorumluluk verilen kişi bilgileri eksiksiz)",
+      "Anonim şirket olduğunuzu gösteren ticaret sicili gazetesi",
+      "Model fabrika iş birliği protokolü / statü belgesi ya da Rekabetçi Sektörler Programı kapsamında kurulduğunuzu gösteren belge (veya sermayenin çoğunluğunun kamu kurumu, üniversite ya da meslek kuruluşuna ait olduğunu gösteren belge)",
+      "KOBİ’lere danışmanlık verecek en az 10 nitelikli kişinin SGK hizmet listesi ya da sözleşmeleri",
+      "Faaliyet kodları arasında 70.22.02 / 70.20.01 işletme ve idari danışmanlık faaliyeti",
+      "Başvuru Formu: performans hedefleri, giderlere ilişkin piyasa fiyat araştırması ve mali veriler eksiksiz"
+     ],
+     "formlar": [
+      {
+       "ad": "Ön Başvuru Formu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/SEGEM/14.05.2026/FRM.42.00.01_SEGEM_Destek_Program%C4%B1_%C3%96n_Ba%C5%9Fvuru_Formu.pdf"
+      },
+      {
+       "ad": "Başvuru Formu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/SEGEM/14.05.2026/FRM.42.00.03_SEGEM_Destek_Program%C4%B1_Ba%C5%9Fvuru_Formu.pdf"
+      },
+      {
+       "ad": "Hedef-Faaliyet Başvuru Formu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/SEGEM/14.05.2026/FRM.42.00.12_SEGEM_Destek_Program%C4%B1_Hedef-Faaliyet_Ba%C5%9Fvuru_Formu.pdf"
+      }
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -17515,7 +17746,38 @@
     "formlar": [],
     "adimlar": [],
     "site": "https://edevlet.kosgeb.gov.tr/",
-    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
+    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "KOSGEB KOBİ Dijital Dönüşüm Destek Programı Başvuru Kontrol Tablosu",
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.05.12/KOB%C4%B0_Dijital_D%C3%B6n%C3%BC%C5%9F%C3%BCm_Destek_Program%C4%B1_Ba%C5%9Fvuru_Kontrol_Tablosu.pdf"
+     },
+     "ek_kaynak": [
+      {
+       "ad": "Program sayfası ve yönerge",
+       "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9144/kobi-dijital-donusum-destek-programi"
+      }
+     ],
+     "belgeler": [
+      "Başvuru Formu (“KOSGEB’den Talep Edilen Giderler” bölümü eksiksiz)",
+      "Geçerlilik süresi içindeki dijital dönüşüm/olgunluk değerlendirme raporu",
+      "Güncel İşletme (KOBİ) Beyanı (küçük ya da orta işletme olmanız gerekir)",
+      "Son mali yıl öz kaynakların pozitif, son 3 mali yıldan birinde faaliyet kârının pozitif olduğunu gösteren mali tablolar",
+      "NACE Kısım C (imalat) ana faaliyet kodu; kod “Uygun Bulunmayan Sektör ve Faaliyetler Tablosu”nda olmamalı"
+     ],
+     "formlar": [
+      {
+       "ad": "Başvuru Formu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.05.12/KOB%C4%B0_Dijital_D%C3%B6n%C3%BC%C5%9F%C3%BCm_Destek_Program%C4%B1_Ba%C5%9Fvuru_Formu.pdf"
+      },
+      {
+       "ad": "Uygun Bulunmayan Sektör ve Faaliyetler Tablosu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KOB%C4%B0%20Dijital%20Donusum%20DP/2026/2026.05.12/KOB%C4%B0_Dijital_D%C3%B6n%C3%BC%C5%9F%C3%BCm_Destek_Program%C4%B1_Uygun_Bulunmayan_Sekt%C3%B6r_ve_Faaliyetler_Tablosu.pdf"
+      }
+     ],
+     "not": "Başvuru KOSGEB e-Hizmetler (e-Devlet ile giriş) üzerinden yapılır; işletmenin KOSGEB’e kayıtlı ve İşletme (KOBİ) Beyanı’nın güncel olması gerekir.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -17603,7 +17865,44 @@
     "formlar": [],
     "adimlar": [],
     "site": "https://edevlet.kosgeb.gov.tr/",
-    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
+    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "KOSGEB Küresel Rekabetçilik Destek Programı Başvuru Kontrol Formu",
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KURESEL%20REKABETC%C4%B0L%C4%B0K/2026/2026.09.16/Ku%CC%88resel_Rekabetc%CC%A7ilik_Destek_Program%C4%B1_Bas%CC%A7vuru_Kontrol_Formu.pdf"
+     },
+     "ek_kaynak": [
+      {
+       "ad": "Program sayfası ve yönerge",
+       "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9206/kuresel-rekabetcilik-destek-programi"
+      }
+     ],
+     "belgeler": [
+      "Proje Başvuru Formu (tüm bölümler eksiksiz)",
+      "Güncel İşletme (KOBİ) Beyanı",
+      "Seçtiğiniz başvuru kriterine göre: son 3 yılda her yıl artan ihracatı (ve gerekirse Ar-Ge harcamasını) gösteren kayıtlar",
+      "Öncelikli ürünler kriterinde geçerli Sanayi Sicil Belgesi",
+      "Turcorn 100 kriterinde Sanayi ve Teknoloji Bakanlığı’nın programa dahil olduğunuzu gösteren yazısı",
+      "Sektörel/bölgesel öncelik kriterinde çağrıda belirtilen belgeler",
+      "Personel Gider Tablosu (personel gideri talep ediliyorsa)"
+     ],
+     "formlar": [
+      {
+       "ad": "Proje Başvuru Formu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KURESEL%20REKABETC%C4%B0L%C4%B0K/2026/2026.11.23/Ku%CC%88resel_Rekabetc%CC%A7ilik_Destek_Program%C4%B1_Proje_Bas%CC%A7vuru_Formu.pdf"
+      },
+      {
+       "ad": "Personel Gider Tablosu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KURESEL%20REKABETC%C4%B0L%C4%B0K/2026/2026.05.04/Ku%CC%88resel_Rekabetc%CC%A7ilik_Destek_Program%C4%B1_Personel_Gider_Tablosu.pdf"
+      },
+      {
+       "ad": "Teknoloji Düzeyi Sınıflandırma Tablosu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KURESEL%20REKABETC%C4%B0L%C4%B0K/2026/2026.09.16/Ku%CC%88resel_Rekabetc%CC%A7ilik_Destek_Program%C4%B1_Teknoloji_Du%CC%88zeyi_S%C4%B1n%C4%B1fland%C4%B1rma_Tablosu.pdf"
+      }
+     ],
+     "not": "Başvuru KOSGEB e-Hizmetler (e-Devlet ile giriş) üzerinden yapılır; işletmenin KOSGEB’e kayıtlı ve İşletme (KOBİ) Beyanı’nın güncel olması gerekir. Kriterlerden en az birini sağlamanız gerekir.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -17691,7 +17990,43 @@
     "formlar": [],
     "adimlar": [],
     "site": "https://edevlet.kosgeb.gov.tr/",
-    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
+    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "KOSGEB Teknoloji Merkezi Destek Programı Kuruluş Desteği Başvuru Kontrol Tablosu",
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/TKENOLOJ%C4%B0%20MERKEZ%C4%B0%20DP/2026.10.20/Teknoloji_Merkezi_Destek_Program%C4%B1_Kurulus%CC%A7_Desteg%CC%86i_Bas%CC%A7vuru_Kontrol_Tablosu.pdf"
+     },
+     "ek_kaynak": [
+      {
+       "ad": "Program sayfası ve yönerge",
+       "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9297/teknoloji-merkezi-destek-programi"
+      }
+     ],
+     "belgeler": [
+      "Kuruluş Desteği Ön Başvuru Formu ve 3. Bölüm (kurulacak TEKMER bilgileri)",
+      "Kuruluş Desteği Başvuru Formu ve 5. Bölüm İş Planı",
+      "Taslak şirket esas sözleşmesi (işletici kuruluş anonim şirket olmalı)",
+      "TEKMER alanının mülkiyet, tahsis ya da kira belgeleri ve İş Planı 4.3 ile uyumlu dokümanlar",
+      "Proje Değerlendirme Kurulu ve TEKMER yöneticisine ilişkin bilgiler (yönergedeki şartlara uygun)",
+      "TGB yönetici şirketleri için bölge dışı kuluçka merkezinin Sanayi ve Teknoloji Bakanlığı’nca onaylandığını gösteren belge"
+     ],
+     "formlar": [
+      {
+       "ad": "Kuruluş Desteği Ön Başvuru Formu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Teknoloji%20Merkezleri%20DP-25.06.2026/Teknoloji_Merkezi_Destek_Program%C4%B1_Kurulu%C5%9F_Deste%C4%9Fi_%C3%96n_Ba%C5%9Fvuru_Formu.pdf"
+      },
+      {
+       "ad": "Kuruluş Desteği Başvuru Formu",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Teknoloji%20Merkezleri%20DP-25.06.2026/Teknoloji_Merkezi_Destek_Program%C4%B1_Kurulu%C5%9F_Deste%C4%9Fi_Ba%C5%9Fvuru_Formu.pdf"
+      },
+      {
+       "ad": "Başvuru Formu 5. Bölüm İş Planı (Word)",
+       "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Teknoloji%20Merkezleri%20DP-25.06.2026/Teknoloji_Merkezi_Destek_Program%C4%B1_Kurulu%C5%9F_Deste%C4%9Fi_Ba%C5%9Fvuru_Formu_5._B%C3%B6l%C3%BCm_%C4%B0%C5%9F_Plan%C4%B1.docx"
+      }
+     ],
+     "not": "TEKMER alanı Teknoloji Geliştirme Bölgesi sınırları içinde olmamalı ve daha önce kuruluş desteği alınmamış olmalıdır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -18469,7 +18804,24 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Aricilik/Arili-Kovan",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Tarım ve Orman Bakanlığı – Arıcılık Desteklemesi başvuru süreçleri",
+      "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Aricilik/Arili-Kovan"
+     },
+     "adimlar": [
+      "Birlik üyesiyseniz üyesi olduğunuz yetiştirici/üretici örgütüne, değilseniz il/ilçe tarım ve orman müdürlüğüne başvurun.",
+      "Kovan tespiti AKS kayıtlarına göre arılıkta en az iki müdürlük personelince yapılır; gezginci arıcılarda gidilen yerin müdürlüğü yapar.",
+      "İcmaller askıya çıkarılır; itiraz yoksa kesinleşir ve ödeme hesabınıza yatar."
+     ],
+     "belgeler": [
+      "Arıcılık Kayıt Sistemi (AKS) kaydı",
+      "AKS’den alınan destekleme başvuru dilekçesi (bilgilerin doğruluğu beyan edilerek)",
+      "Gezginci arıcılıkta arı nakil ve konaklama işlemlerinin mevzuata uygun yapılmış olması"
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -18535,7 +18887,21 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Besilik-Erkek-Sigir-Destegi",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Tarım ve Orman Bakanlığı – Besilik Erkek Sığır Desteği başvuru süreçleri",
+      "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Besilik-Erkek-Sigir-Destegi"
+     },
+     "belgeler": [
+      "TCKN/VKN, işletme numarası ve adres bilgilerini içeren başvuru dilekçesi",
+      "Kesim ücreti faturası / alındı makbuzu ya da hayvan veya karkas satış belgesinin aslı, e-faturası veya il/ilçe müdürlüğünce onaylı sureti",
+      "TÜRKVET’ten alınmış kesim (düşüm) raporu",
+      "Yıl içinde 6 baş ve üzeri kestirenler için kırmızı et üretici birliği üyeliği (birlik varsa)"
+     ],
+     "not": "Hayvanlar 12 aylıktan büyük, yurt içinde doğmuş, küpeli, TÜRKVET’e kayıtlı ve 90 günlük besi süresini işletmenizde tamamlamış olmalı. Başvuru il/ilçe müdürlüğüne ya da kırmızı et üretici birliğine yapılır; birlik ücret isteyemez.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -18601,7 +18967,22 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Cig-Sutun-Degerlendirilmesi",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Tarım ve Orman Bakanlığı – Çiğ Süt Desteği başvuru süreçleri",
+      "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Cig-Sutun-Degerlendirilmesi"
+     },
+     "belgeler": [
+      "İşletmenin ve hayvanların aynı işletme adına TARSİM ve TÜRKVET kaydı; ilçe bazında BSKS kaydı",
+      "Süt işleme tesisiyle yapılan sözleşmenin onaylı örneği (dilekçe ekinde il/ilçe müdürlüğüne verilir, BSKS’ye kaydedilir)",
+      "En fazla bir aylık düzenlenmiş satış belgelerinin asılları ya da nüshaları (fotokopi kabul edilmez)",
+      "Döner sermaye işletmesinden alınan makbuz ya da alındı belgesi",
+      "Başvurunun yapılacağı tarımsal amaçlı örgüte (birlik/kooperatif) üyelik"
+     ],
+     "not": "Başvuru, BSKS’ye veri girişi yetkili örgüt üzerinden ya da örgüt aracılığıyla il/ilçe müdürlüğüne yapılır. Döneminde başvurusunu ve evrakını tamamlamayan yararlanamaz.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -18668,7 +19049,19 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Ipek-Bocegi",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Tarım ve Orman Bakanlığı – İpek Böceği (Yaş Koza) Desteklemesi başvuru süreçleri",
+      "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Ipek-Bocegi"
+     },
+     "belgeler": [
+      "İpekböcekçiliği Kayıt Sistemi (İKS) kaydı",
+      "Yaş kozanın satılacağı kooperatife/işletmeye verilecek başvuru dilekçesi"
+     ],
+     "not": "Tohum Kozabirlik’ten ücretsiz alınır; kooperatif/işletme aldığı koza miktarını İKS’ye girer ve desteklemeye esas listeyi oluşturur.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -18734,7 +19127,27 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Suru-Yoneticisi-Istihdam-Destegi",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Tarım ve Orman Bakanlığı – Sürü Yöneticisi İstihdam Desteği başvuru süreçleri",
+      "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Suru-Yoneticisi-Istihdam-Destegi"
+     },
+     "belgeler": [
+      "Küçükbaş Hayvancılık Desteklemesi başvurusu (bu başvuru sürü yöneticisi desteğine de başvuru sayılır)",
+      "E-belgeden kaydettirilmiş başvuru dilekçesi (Ek-1)",
+      "Tebliğdeki diğer ek belgeler (Ek-2, Ek-3, Ek-4; HAYGEM duyurularında yayımlanır)",
+      "Sertifikalı çobanın istihdamı ve SGK primlerinin yıl içinde ödendiğini gösteren kayıtlar"
+     ],
+     "not": "Temel destek şartlarını sağlayan en az 150 baş kuzu/oğlak gerekir. Belgeleri işletme sahibi il/ilçe müdürlüğüne bizzat teslim eder.",
+     "ek_kaynak": [
+      {
+       "ad": "HAYGEM duyuruları (dilekçe ve ekler)",
+       "url": "https://www.tarimorman.gov.tr/HAYGEM"
+      }
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -18800,7 +19213,25 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Tiftik-Uretim",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Tarım ve Orman Bakanlığı – Tiftik Üretim Desteği başvuru süreçleri",
+      "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Tiftik-Uretim"
+     },
+     "belgeler": [
+      "Başvuru dilekçesi ve ek belgeler (HAYGEM duyurularında yayımlanır)",
+      "Tiftiğin Bakanlığa kayıtlı yün işleme tesisine ya da Tiftikbirlik/bağlı kooperatife satıldığını gösteren satış kaydı"
+     ],
+     "not": "Kayıtlı yün işleme tesisine satanlar işletmenin kayıtlı olduğu il/ilçe müdürlüğüne, diğerleri satış yaptıkları Tiftikbirlik/kooperatif ya da damızlık koyun keçi yetiştiricileri birliğine başvurur.",
+     "ek_kaynak": [
+      {
+       "ad": "HAYGEM duyuruları (dilekçe ve ekler)",
+       "url": "https://www.tarimorman.gov.tr/HAYGEM"
+      }
+     ],
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -18866,7 +19297,20 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/atık-desteği",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Tarım ve Orman Bakanlığı – Atık Desteği başvuru süreçleri",
+      "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/at%C4%B1k-deste%C4%9Fi"
+     },
+     "belgeler": [
+      "Atık yapan hayvanın küpeli ve TÜRKVET’e kayıtlı olması; atık tarihinde işletmenizde kayıtlı olması",
+      "Resmî veteriner hekimin düzenlediği atık tespit tutanağı (işletme no, küpe no ve gebeliğin kaçıncı ayında olduğu yazılı)",
+      "Atık (fetüs) ya da numunesinin il/ilçe müdürlüğünce Veteriner Kontrol Enstitüsüne gönderilmiş olması"
+     ],
+     "not": "Atığı fark ettiğinizde hemen il/ilçe müdürlüğüne ya da resmî veteriner hekime haber verin; tespit tutanağı olmadan destek ödenmez.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -18932,7 +19376,20 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/büyükbaş-hayvancılık-desteklemeleri",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Tarım ve Orman Bakanlığı – Büyükbaş Hayvancılık Desteklemeleri (Buzağı/Malak) başvuru süreçleri",
+      "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/b%C3%BCy%C3%BCkba%C5%9F-hayvanc%C4%B1l%C4%B1k-desteklemeleri"
+     },
+     "belgeler": [
+      "Buzağı/malağın TÜRKVET kaydı (doğduğu işletme no, cinsiyet, ana kulak no, doğum tarihi) ve en az 120 gün yaşamış olması",
+      "Programlı aşıların (dişilerde brusella ve şap, erkeklerde şap) yapılıp VETBİS’e kaydedilmiş olması",
+      "Yazılı başvuru: üye olduğunuz örgüt (birlik/kooperatif üst birliği) üzerinden ya da üye değilseniz il/ilçe müdürlüğüne"
+     ],
+     "not": "Soy kütüğü ilave desteği için başvuru damızlık sığır yetiştiricileri il birliği üzerinden yapılır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -19064,7 +19521,21 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/küçükbaş-hayvancılık-desteklemeleri",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Tarım ve Orman Bakanlığı – Küçükbaş Hayvancılık Desteklemeleri (Kuzu/Oğlak) başvuru süreçleri",
+      "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/k%C3%BC%C3%A7%C3%BCkba%C5%9F-hayvanc%C4%B1l%C4%B1k-desteklemeleri"
+     },
+     "belgeler": [
+      "Başvuru dilekçesi (dönemler: Eylül–Aralık, Nisan–15 Haziran ve Kasım)",
+      "Damızlık koyun keçi yetiştiricileri birliği üyeliği (il birliği olmayan illerde gerekmez)",
+      "Kuzu/oğlakların küpeli, TÜRKVET’e kayıtlı ve en az 120 gün yaşamış olması",
+      "Koyun-keçi vebası ve çiçeği aşılarının yapılıp VETBİS’e kaydedilmiş olması"
+     ],
+     "not": "Farklı illerde işletmeniz varsa her il için ayrı başvuru yapılır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -19941,6 +20412,29 @@
     "link": {
      "ad": "KOSGEB e-Hizmetler",
      "url": "https://www.kosgeb.gov.tr"
+    },
+    "hazirlik": {
+     "kaynak": {
+      "ad": "KOSGEB Kapasite Geliştirme Destek Programı Başvuru Kontrol Formu",
+      "url": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KAPAS%C4%B0TE%20GEL%C4%B0ST%C4%B0RME/2026/2026.08.21/04-Kapasite_Gelis%CC%A7tirme_Destek_Programi_Basvuru_Kontrol_Formu.pdf"
+     },
+     "ek_kaynak": [
+      {
+       "ad": "Program sayfası, yönerge ve başvuru kılavuzu",
+       "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9200/kapasite-gelistirme-destek-programi"
+      }
+     ],
+     "belgeler": [
+      "Proje Başvuru Formu (I. ve II. bölüm)",
+      "Kapasite Geliştirme Destek Programı Taahhütnamesi",
+      "Güncel İşletme (KOBİ) Beyanı (küçük ya da orta işletme)",
+      "İmalat (NACE C) işletmeleri için başvuru tarihinde geçerli Sanayi Sicil Belgesi",
+      "İmalat işletmeleri için son bir yıl içinde alınmış YODA (yalın olgunluk değerlendirme) raporu",
+      "Savunma sanayi projelerinde geçerli EYDEP sertifikası",
+      "Personel gideri talep ediliyorsa Personel Gider Tablosu"
+     ],
+     "not": "Başvuru KOSGEB e-Hizmetler (e-Devlet ile giriş) üzerinden yapılır; işletmenin KOSGEB’e kayıtlı ve İşletme (KOBİ) Beyanı’nın güncel olması gerekir. NACE C, 61, 62, 63 ya da 72’de faaliyet gerekir; hızlı büyüyen işletme, Teknogirişim rozeti ya da tedarikçi geliştirme protokolü kriterlerinden biri de aranır.",
+     "kontrol": "2026-12-10"
     }
    },
    "kredi": null,
