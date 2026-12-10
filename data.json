@@ -54,7 +54,8 @@
     "online": "https://kosgeb.gov.tr/site/tr/genel/destekdetay/9022/yesil-sanayi-destek-programi",
     "formlar": [],
     "adimlar": [],
-    "site": "https://kosgeb.gov.tr/site/tr/genel/destekdetay/9022/yesil-sanayi-destek-programi"
+    "site": "https://kosgeb.gov.tr/site/tr/genel/destekdetay/9022/yesil-sanayi-destek-programi",
+    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -768,7 +769,8 @@
     "adimlar": [],
     "site": "https://hibedestek.tarimorman.gov.tr/",
     "site_acilmiyor": true,
-    "site_ana": "https://www.tarimorman.gov.tr"
+    "site_ana": "https://www.tarimorman.gov.tr",
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -855,7 +857,8 @@
     "online": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi",
     "formlar": [],
     "adimlar": [],
-    "site": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi"
+    "site": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi",
+    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -947,7 +950,12 @@
     "formlar": [],
     "adimlar": [
      "Tarım ve Orman Bakanlığı, Tarım ve Orman İl/İlçe Müdürlükleri Link: https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler www.devletdestekleri.gov.tr 2/23/3"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1051,7 +1059,12 @@
     "formlar": [],
     "adimlar": [
      "T.C. Ziraat Bankası A.Ş Link: https://www.ziraatbank.com.tr/tr/girisimci/tarim"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ziraatbank.com.tr/tr/girisimci/tarim",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1143,7 +1156,8 @@
     "online": "https://www.siviltoplum.gov.tr/proje-destek-sistemi-prodes",
     "formlar": [],
     "adimlar": [],
-    "site": "https://www.siviltoplum.gov.tr/proje-destek-sistemi-prodes"
+    "site": "https://www.siviltoplum.gov.tr/proje-destek-sistemi-prodes",
+    "kurum_site": "https://www.siviltoplum.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1230,7 +1244,8 @@
     "online": "https://yatirimadestek.gov.tr/program/5b1ab195-31fb-4999-89c4-20b6a3f884be",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "kurum_site": "https://www.sanayi.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1358,7 +1373,8 @@
     "adimlar": [],
     "site": "https://etuys.sanayi.gov.tr/ebelge/",
     "site_acilmiyor": true,
-    "site_ana": "https://www.sanayi.gov.tr"
+    "site_ana": "https://www.sanayi.gov.tr",
+    "kurum_site": "https://www.sanayi.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1487,7 +1503,8 @@
     "adimlar": [],
     "site": "https://hibedestek.tarimorman.gov.tr",
     "site_acilmiyor": true,
-    "site_ana": "https://www.tarimorman.gov.tr"
+    "site_ana": "https://www.tarimorman.gov.tr",
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1735,7 +1752,8 @@
     "online": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1832-sanayide-yesil-donusum-cagrisi",
     "formlar": [],
     "adimlar": [],
-    "site": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1832-sanayide-yesil-donusum-cagrisi"
+    "site": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1832-sanayide-yesil-donusum-cagrisi",
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -1901,7 +1919,8 @@
     "adimlar": [
      "2008/85 sayılı Genelgede belirtilen belgelerin işyerinin bağlı olduğu Sosyal Güvenlik İl Müdürlüğüne/Sosyal Güvenlik Merkezine verilmesi gerekmektedir."
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "kurum_site": "https://www.sgk.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -2011,7 +2030,8 @@
     "adimlar": [],
     "site": "https://agtm.sanayi.gov.tr/",
     "site_acilmiyor": true,
-    "site_ana": "https://www.sanayi.gov.tr"
+    "site_ana": "https://www.sanayi.gov.tr",
+    "kurum_site": "https://www.sanayi.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -2123,7 +2143,8 @@
     "online": "https://guc.iskur.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "site": "https://guc.iskur.gov.tr/"
+    "site": "https://guc.iskur.gov.tr/",
+    "kurum_site": "https://www.iskur.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -2206,7 +2227,8 @@
     "online": "https://yatirimadestek.gov.tr/program/9606be0e-71fe-4381-a623-5697b8b28854",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "kurum_site": "https://www.sanayi.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -2312,7 +2334,12 @@
     "formlar": [],
     "adimlar": [
      "Tarım ve Orman Bakanlığı, Tarım ve Orman İl/İlçe Müdürlükleri Link: https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -2411,7 +2438,12 @@
      "Şirketler, pazara giriş projesi hazırlama desteği başvurusu ve destek ödemesi için ibraz edilmesi gereken belgelerle birlikte proje başvurusunu Destek Yöneyim Sistemi(DYS)/ Kayıtlı elektronik posta (KEP) üzerinden Ticaret Bakanlığı’na yapar.",
      "Pazara Giriş Projesi Hazırlama Desteği işleyişinin DYS üzerinden gerçekleştirilebilmesine ilişkin teknik düzenlemelerin tamamlandığının İhracat Genel Müdürlüğü tarafından ilan edilmesinin akabinde yapılacak iş ve işlemler DYS üzerinden yürütülür. Başvurusu KEP yoluyla gerçekleştirilen ancak destek ödemesi henüz gerçekleştirilmemiş desteklere ilişkin iş ve işlemler KEP üzerinden yürütülmeye devam olunur.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri- hakkinda-karara-iliskin-genelgeler/pazara-giris-projesi-hazirlama-destegi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/pazara-giris-projesi-hazirlama-destegi",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -2516,7 +2548,12 @@
     "adimlar": [
      "KTZ Yetkinlik Projesi başvurusu ve yurt dışı depo kira gideri ile depolama hizmet giderleri desteğine ilişkin ön onay başvurusu, gerekli belgeler ile birlikte Destek Yönetim Sistemi (DYS) üzerinden Ticaret Bakanlığına (İhracat Genel Müdürlüğü), destek ödemesi için başvurular ise DYS üzerinden incelemeci kuruluşa (İBGS) yapılır.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri- hakkinda-karara-iliskin-genelgeler/kuresel-tedarik-zinciri-destekleri"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/kuresel-tedarik-zinciri-destekleri",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -2624,7 +2661,12 @@
     "adimlar": [
      "Başvurular e-Devlet üzerinden yapılmaktadır."
     ],
-    "sekil": "e-devlet"
+    "sekil": "e-devlet",
+    "ozet_link": {
+     "url": "https://sinema.ktb.gov.tr/TR-143929/basvurular.html",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://www.ktb.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -2718,7 +2760,8 @@
      "Kültür varlıklarına ilişkin sponsorluk faaliyetleri Kültür Varlıkları ve Müzeler Genel Müdürlüğü, Emlak Dairesi Başkanlığı tarafından yürütülmektedir.",
      "Telefon: 0 (312) 470 63 76"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "kurum_site": "https://www.ktb.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -2810,7 +2853,12 @@
     "formlar": [],
     "adimlar": [
      "Tarım ve Orman Bakanlığı, Tarım ve Orman İl/İlçe Müdürlükleri Link: https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -2911,7 +2959,12 @@
      "Yurt dışı fuar organizasyonları kapsamındaki başvurularda inceleme mercii Ticaret Bakanlığınca belirlenir.",
      "Bireysel katılımı desteklenen fuarlara ilişkin başvurular katılımcının üyesi olduğu İBGS tarafından sonuçlandırılır.",
      "Yurt içi fuarlar için:"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/yurt-disi-ve-yurt-ici-fuar-destekleri",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3016,7 +3069,12 @@
     "formlar": [],
     "adimlar": [
      "Ticaret Bakanlığı (Uluslararası Hizmet Ticareti Genel Müdürlüğü) Link: https://ticaret.gov.tr/hizmet-ticareti/yurtdisi-muteahhitlik-teknik-musavirlik"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://ticaret.gov.tr/hizmet-ticareti/yurtdisi-muteahhitlik-teknik-musavirlik",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3116,7 +3174,12 @@
     "formlar": [],
     "adimlar": [
      "Destek programına proje başvuruları sadece elektronik ortamda http://eteydeb.tubitak.gov.tr adresindeki çevrimiçi (online) uygulama (Proje Değerlendirme ve İzleme Sistemi-PRODİS) üzerinden yapılabilmektedir. Söz konusu adresteki açıklamalar ve bilgilendirmeler doğrultusunda proje başvuruları yapılmalıdır."
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://eteydeb.tubitak.gov.tr/teydebanasayfa.htm",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3228,7 +3291,12 @@
     "formlar": [],
     "adimlar": [
      "TÜBİTAK, Proje başvuruları çevrimiçi olarak https://eteydeb.tubitak.gov.tr internet adresinden yapılır."
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://eteydeb.tubitak.gov.tr",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3335,7 +3403,8 @@
     "adimlar": [
      "Ticaret Bakanlığı ve Serbest Bölge Müdürlükleri.",
      "Link: https://ticaret.gov.tr/serbest-bolgeler/serbest-bolgeler-mevzuati"
-    ]
+    ],
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3436,7 +3505,12 @@
     "adimlar": [
      "Gerçekleştirilen faaliyete ilişkin harcamanın desteklenmesi için ödeme belgesi tarihinden itibaren en geç 6 ay içerisinde, başvuru belgelerinin ilgili incelemeci kuruluşa (üyesi olunan İhracatçı Birlikleri Genel Sekreterliği) ibraz edilmesi gerekir.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat- destekleri-hakkinda-karara-iliskin-genelgeler/cok-kanalli-zincir-magaza-destegi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/cok-kanalli-zincir-magaza-destegi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3550,7 +3624,12 @@
      "193, 5520 ve 5746 sayılı kanunlarla sağlanan Ar-Ge indiriminden yararlanmak için T.C. Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığına başvuru yapılır. TÜBİTAK’a başvuru yapılmaz.",
      "Maliye Bakanlığı Gelir İdaresi Başkanlığı, mükellef tarafından başvurusu yapılmış Ar-Ge İndirimine konu projenin, Ar-Ge faaliyeti olup olmadığına ilişkin değerlendirmesini yapmak üzere TÜBİTAK’a gönderir."
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "https://www.tubitak.gov.tr/tr/destekler/sanayi/sanayi-tesvikleri/icerik-tc-maliye-bakanligi-ar-ge-indirimi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3654,7 +3733,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3747,7 +3831,12 @@
     "adimlar": [
      "Şartları sağlayan sigortalılar için www.sgk.gov.tr web adresi üzerinden “e- SGK/İşveren/İşveren Sistemi/İşveren/Teşvikler ve Tanımlar/Teşvikten Faydalanılacak Sigortalı Tanımlama” menüleri seçilerek tanımlama işlemi yapılaması mümkün bulunmaktadır."
     ],
-    "sekil": "sistem"
+    "sekil": "sistem",
+    "ozet_link": {
+     "url": "http://www.sgk.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.sgk.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3871,7 +3960,12 @@
      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/finansal-kiralama-sirketlerine-yonelik-krediler",
      "baslik": "Finansal Kiralama İşlemlerine Yönelik Kredi Programı",
      "kontrol": "2026-12-07"
-    }
+    },
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -3972,7 +4066,12 @@
      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/reeskont-kredisi",
      "baslik": "Reeskont Kredisi",
      "kontrol": "2026-12-07"
-    }
+    },
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4065,7 +4164,12 @@
     "adimlar": [
      "YLDA’nın destek kapsamına alınması için, işbirliği kuruluşları tarafından fizibilite raporunu da içeren bir proje ile Ticaret Bakanlığı’na başvuru yapılması ve projenin Bakanlıkça uygun bulunması gerekir.",
      "Link: https://ticaret.gov.tr/hizmet-ticareti/doviz-kazandirici-hizmet-ticareti/destek- mevzuati"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://ticaret.gov.tr/hizmet-ticareti/doviz-kazandirici-hizmet-ticareti/destek-",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4165,7 +4269,12 @@
     "formlar": [],
     "adimlar": [
      "Tarım ve Orman Bakanlığı, Tarım ve Orman İl/İlçe Müdürlükleri Link: https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4267,7 +4376,8 @@
      "İşyerinin, teşvikten yararlanılacak takvim yılından önceki üç yıl süreyle bu Tebliğin 4.",
      "maddesinde aranılan tüm şartları sağlayıp sağlamadığı kurum sistemi tarafından otomatik olarak kontrol edilecektir. Teşvikten yararlanmak isteyen işverenler için başvuru şartı bulunmamaktadır. Sosyal Güvenlik İl Müdürlükleri/Sosyal Güvenlik Merkezlerine herhangi bir belge ibraz edilmesine gerek yoktur."
     ],
-    "sekil": "otomatik"
+    "sekil": "otomatik",
+    "kurum_site": "https://www.sgk.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4372,7 +4482,12 @@
     "formlar": [],
     "adimlar": [
      "TÜBİTAK, online başvuru yapabilmek için ARBİS bilgileriniz ile http://ardeb- pbs.tubitak.gov.tr adresine giriş yapabilirsiniz. ARBİS hesabınız yoksa, http://arbis.tubitak.gov.tr adresine girerek oluşturabilirsiniz. Elektronik başvuru tamamlandıktan sonra 14 gün içerisinde e-imza süreci tamamlanmayan proje başvuruları geçersiz sayılacaktır."
-    ]
+    ],
+    "ozet_link": {
+     "url": "http://ardeb-pbs.tubitak.gov.tr/",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4475,7 +4590,12 @@
     "formlar": [],
     "adimlar": [
      "E-devlet üzerinden başvuru için https://edevlet.ogm.gov.tr/"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://edevlet.ogm.gov.tr/",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4580,7 +4700,8 @@
     "adimlar": [
      "Teşvikten yararlanma şartlarını yerine getirenler için herhangi bir başvuru alınmaksızın sistem tarafından 5 puanlık prim teşviki uygulanmaktadır."
     ],
-    "sekil": "otomatik"
+    "sekil": "otomatik",
+    "kurum_site": "https://www.sgk.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4682,7 +4803,8 @@
     "adimlar": [
      "Dâhilde İşleme İzin Belgesi almak için elektronik ortamda Ticaret Bakanlığına (İhracat Genel Müdürlüğü) başvuru yapılır.",
      "Link: https://ticaret.gov.tr/ihracat/mevzuat/dahilde-isleme-rejimi Dâhilde İşleme İzni başvuruları ise e-Devlet üzerinden “Tek Pencere Sistemi E-başvuru Uygulaması” ile elektronik ortamdan gümrük idarelerine yapılır."
-    ]
+    ],
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4803,7 +4925,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4897,7 +5024,12 @@
     "adimlar": [
      "Ticaret Bakanlığı Destekten yararlanmak isteyen işbirliği kuruluşlarının, rapor desteği için “Rapor Desteği Başvuru Belgeleri” ile birlikte Destek Yönetim Sistemi (DYS) üzerinden Ticaret Bakanlığına (İhracat Genel Müdürlüğü) başvurmaları ve ön onay almaları gerekir.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat- destekleri-hakkinda-karara-iliskin-genelgeler/pazara-giris-rapor-destegi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/pazara-giris-rapor-destegi",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5014,7 +5146,12 @@
     ],
     "adimlar": [
      "Ticaret Bakanlığı İhracat Genel Müdürlüğü Link: https://ticaret.gov.tr/destekler/ihracat-destekleri"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://ticaret.gov.tr/destekler/ihracat-destekleri",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5127,7 +5264,8 @@
     "adimlar": [
      "Teşvik kapsamına giren sigortalıların e-Bildirge giriş ekranlarında yer alan “Engelli ve İşsizlik Teşvik Yönetimi” ekranından sisteme kodlanması gerekmektedir."
     ],
-    "sekil": "sistem"
+    "sekil": "sistem",
+    "kurum_site": "https://www.sgk.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5232,7 +5370,8 @@
     "adimlar": [
      "Uygun firmalarda başvuru şartı aranmayacaktır."
     ],
-    "sekil": "otomatik"
+    "sekil": "otomatik",
+    "kurum_site": "https://www.sgk.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5336,7 +5475,12 @@
     "formlar": [],
     "adimlar": [
      "Tarım ve Orman Bakanlığı, Tarım ve Orman İl/İlçe Müdürlükleri Link: https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5438,7 +5582,12 @@
     "adimlar": [
      "Destek kapsamına alınmak için DYS üzerinden Ticaret Bakanlığı’na, ödeme için ise incelemeci kuruluşa(şirketin üyesi olduğu ihracatçı birlikleri genel sekreterliği) başvuru yapılır.",
      "Link: https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda- karara-iliskin-genelgeler/yesil-mutabakata-uyum-projesi-destegi-responsible-programi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/yesil-mutabakata-uyum-projesi-destegi-responsible-programi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5539,7 +5688,12 @@
     "formlar": [],
     "adimlar": [
      "Tarım ve Orman Bakanlığı, Tarım ve Orman İl/İlçe Müdürlükleri Link: https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5636,7 +5790,8 @@
     "adimlar": [
      "İl Kültür ve Turizm Müdürlükleri aracılığıyla Kültür Varlıkları ve Müzeler Genel Müdürlüğü, Restorasyon Daire Başkanlığına başvurulmaktadır."
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "kurum_site": "https://www.ktb.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5733,7 +5888,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5822,7 +5982,8 @@
     "online": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler",
     "formlar": [],
     "adimlar": [],
-    "site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
+    "site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler",
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5928,7 +6089,8 @@
      "Görevlendirilecek kurumun ilan edilmesi beklenmektedir. Bununla birlikte genel anlamda yapılacak duyuruyu takiben başvuruların Radyo ve Televizyon Üst Kurulu Genel Evrak Birimine yapılması mümkündür.",
      "Telefon: 0 (312) 297 50 00"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "kurum_site": "https://www.ktb.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6030,7 +6192,12 @@
      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/katilim-bankaciligi-urunleri/katilim-finans-yatirim-kredisi",
      "baslik": "Murabaha (Kar Beyanı ile Satım) Finansmanı",
      "kontrol": "2026-12-07"
-    }
+    },
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6122,7 +6289,12 @@
     "formlar": [],
     "adimlar": [
      "Tarım ve Orman Bakanlığı, Tarım ve Orman İl/İlçe Müdürlükleri Link: https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6220,7 +6392,8 @@
     "adimlar": [
      "Başvuru şartı bulunmamaktadır."
     ],
-    "sekil": "otomatik"
+    "sekil": "otomatik",
+    "kurum_site": "https://www.sgk.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6326,7 +6499,12 @@
     "adimlar": [
      "İşbirliği kuruluşları, program başlangıç tarihinden en az 3 ay önce DYS üzerinden Ticaret Bakanlığına (İhracat Genel Müdürlüğü) başvururlar. Ödeme için ise işbirliği kuruluşlarının faaliyet bitiş tarihinden itibaren en geç 3 ay içerisinde destek başvurularını DYS üzerinden Ticaret Bakanlığına (İhracat Genel Müdürlüğü)/incelemeci kuruluşa(İBGS) iletmeleri gerekir.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri- hakkinda-karara-iliskin-genelgeler/sektorel-ticaret-heyeti-ve-alim-heyeti-destekleri"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/sektorel-ticaret-heyeti-ve-alim-heyeti-destekleri",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6436,7 +6614,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6532,7 +6715,12 @@
      "Kalkınma Yatırım Bankasının internet sitesinden ön başvuru alınmaktadır.(Başvuru linki:",
      "https://kalkinma.com.tr/)"
     ],
-    "site": "https://kalkinma.com.tr/"
+    "site": "https://kalkinma.com.tr/",
+    "ozet_link": {
+     "url": "https://kalkinma.com.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://kalkinma.com.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6634,7 +6822,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6727,7 +6920,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6821,7 +7019,12 @@
     "adimlar": [
      "e-Devlet hesabı üzerinden İnteraktif Vergi Dairesi’ne veya direkt olarak İnteraktif Vergi Dairesi adresine giriş yaparak vergi dairesine ve SGK’ya dilekçe oluşturulmalıdır. Genç girişimcilerin kazanç istisnasından faydalandığına dair belgeyi bağlı bulunduğu vergi dairesinden alarak Sosyal Güvenlik İl Müdürlüklerine/Sosyal Güvenlik Merkezlerine müracaat etmeleri gerekmektedir."
     ],
-    "sekil": "e-devlet"
+    "sekil": "e-devlet",
+    "ozet_link": {
+     "url": "https://dijital.gib.gov.tr/portal/login",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://www.sgk.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6928,7 +7131,12 @@
     "formlar": [],
     "adimlar": [
      "TÜBİTAK, başvurular ARBİS bilgileri ile http://ardeb-pbs.tubitak.gov.tr adresinden yapılmaktadır. ARBİS hesabının olmaması durumunda, http://arbis.tubitak.gov.tr adresine girerek hesap oluşturulmaktadır."
-    ]
+    ],
+    "ozet_link": {
+     "url": "http://ardeb-pbs.tubitak.gov.tr",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7034,7 +7242,12 @@
     "adimlar": [
      "SAYEM çağrısına başvuru yapmayı düşünen kurum/kuruluşların PRODİS başvurusu öncesinde sayem.basvuru@tubitak.gov.tr adresine e-posta atarak TÜBİTAK SAYEM sorumluları ile iletişime geçmesi önerilmektedir. Platformların oluşması ve gelişmesine katkı sağlanması hedeflenmektedir."
     ],
-    "sekil": "sistem"
+    "sekil": "sistem",
+    "ozet_link": {
+     "url": "https://www.tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/icerik-1704-sayem-sanayi-yenilik-ag-mekanizmasi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7149,7 +7362,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7245,7 +7463,12 @@
     "adimlar": [
      "Başvurular, Proje ve Destek Sistemi (EDSİS) üzerinden yapılmaktadır. Bütünleşik Bilgi Sistemi’ne üye olmanız gerekmektedir."
     ],
-    "sekil": "sistem"
+    "sekil": "sistem",
+    "ozet_link": {
+     "url": "https://giris.ayk.gov.tr/signin",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://www.ktb.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7340,7 +7563,8 @@
      "Başvuru, Kültür Varlıkları ve Müzeler Genel Müdürlüğüne yapılmaktadır.",
      "Telefon: 0 (312) 470 63 72"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "kurum_site": "https://www.ktb.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7445,7 +7669,12 @@
     "adimlar": [
      "Yurt dışı marka tescil desteği için şirketler ödeme belgesi tarihinden itibaren 6 ay içerisinde gerekli bilgi ve belgelerle birlikte üyesi oldukları incelemeci kuruluşa(İhracatçı Birliği) Destek Yönetim Sistemi (DYS) üzerinden başvurularını yaparlar.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri- hakkinda-karara-iliskin-genelgeler/yurt-disi-marka-tescil-destegi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/yurt-disi-marka-tescil-destegi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7550,7 +7779,8 @@
     "adimlar": [
      "Başvuru şartı bulunmamaktadır."
     ],
-    "sekil": "otomatik"
+    "sekil": "otomatik",
+    "kurum_site": "https://www.sgk.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7655,7 +7885,12 @@
     "adimlar": [
      "Destek başvuruları; pazara giriş belgesi desteğinde, şirket tarafından, gerekli belgelerle birlikte, desteğe konu pazara giriş belgesinin düzenlenme tarihinden itibaren; ruhsatlandırma ve kayıt işlemlerinde ise, anılan işlemlere ilişkin ödeme belgesi tarihinden itibaren 6 ay içerisinde, Destek Yöneyim Sistemi(DYS) üzerinden üyesi olunan İhracatçı Birliği Genel Sekreterliğine(İBGS)yapılır.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri- hakkinda-karara-iliskin-genelgeler/pazara-giris-belgesi-destegi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/pazara-giris-belgesi-destegi",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7766,7 +8001,12 @@
      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1515-oncul-ar-ge-laboratuvarlari-destekleme-programi",
      "baslik": "1515 - Öncül Ar-Ge Laboratuvarları Destekleme Programı",
      "kontrol": "2026-12-07"
-    }
+    },
+    "ozet_link": {
+     "url": "https://www.tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/icerik-1515-oncul-ar-ge-laboratuvarlari-destekleme-programi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7873,7 +8113,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7968,7 +8213,12 @@
      "Destek unsurlarından yararlanmak için tasarımcı şirket/tasarım ofisinin destek kapsamına alınması gerekir. Buna ilişkin kapsama alınma başvuruları Destek Yönetim Sistemi (DYS) üzerinden yapılır.",
      "Tasarımcı şirket/tasarım ofisinin destek ödemesinden yararlandırılabilmesi için gerekli belgelerle birlikte ödeme belgesi tarihinden itibaren en geç altı ay içerisinde incelemeci kuruluşa(tasarımcı şirket/tasarım ofisinin üyesi bulunduğu İhracatçı Birliği Genel Sekreterliği) DYS üzerinden başvurulur.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat- destekleri-hakkinda-karara-iliskin-genelgeler/tasarimci-sirket-ve-tasarim-ofisi-destegi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/tasarimci-sirket-ve-tasarim-ofisi-destegi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8081,7 +8331,12 @@
     "formlar": [],
     "adimlar": [
      "Tarım ve Orman Bakanlığı, T.C Ziraat Bankası A.Ş Link: https://www.ziraatbank.com.tr/tr/kurumsal/tarim/hizmetlerimiz/devlet-destekli- tarim-sigortalari https://web.tarsim.gov.tr/havuz/"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ziraatbank.com.tr/tr/kurumsal/tarim/hizmetlerimiz/devlet-destekli-",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8180,7 +8435,12 @@
     "adimlar": [
      "TEDA Başvurusu, Elektronik ağ adresinden https://teda.ktb.gov.tr/ indirilen formların İngilizce veya Türkçe olarak doldurulup imzalanıp/kaşelendikten sonra,",
      "EDES Başvurusu, Elektronik ağ adresinden https://kygm.ktb.gov.tr/TR-138650/edebiyat-destek.html indirildikten sonra doldurulup imzalanıp/kaşelendikten sonra elden ya da posta yoluyla Yayımlar Daire Başkanlığına müracaat etmek gerekir."
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://kygm.ktb.gov.tr/TR-138650/edebiyat-destek.html",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ktb.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8273,7 +8533,12 @@
     "adimlar": [
      "Destek kapsamına alınmak için Ticaret Bakanlığı’na, ödeme için ise incelemeci kuruluşa(şirketin üyesi olduğu ihracatçı birlikleri genel sekreterliği) başvuru yapılır.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat- destekleri-hakkinda-karara-iliskin-genelgeler/marka-ve-turquality-destekleri"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/marka-ve-turquality-destekleri",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8379,7 +8644,8 @@
     "adimlar": [
      "İl Çevre ve Şehircilik Müdürlükleri"
     ],
-    "sekil": null
+    "sekil": null,
+    "kurum_site": "https://csb.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8480,7 +8746,8 @@
     "online": "https://esube.iskur.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "site": "https://esube.iskur.gov.tr/"
+    "site": "https://esube.iskur.gov.tr/",
+    "kurum_site": "https://www.iskur.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8590,7 +8857,12 @@
     "adimlar": [
      "Tehlikeli ve çok tehlikeli sınıfta yer alan işyerlerine sahip işverenler, iş sağlığı ve güvenliği desteğinden yararlanmak için işyerlerinin tescil edildiği ünitelere tebliğde yer alan ek-1’de belirtilen başvuru formu ile müracaat ederler."
     ],
-    "sekil": null
+    "sekil": null,
+    "ozet_link": {
+     "url": "https://isgkatip.ailevecalisma.gov.tr/",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://www.sgk.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8695,7 +8967,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8789,7 +9066,8 @@
     "adimlar": [
      "Başvuru şartı bulunmamaktadır."
     ],
-    "sekil": "otomatik"
+    "sekil": "otomatik",
+    "kurum_site": "https://www.sgk.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8921,7 +9199,12 @@
      "İşbirliği kuruluşu, proje başvurusunu gerekli belgelerle birlikte DYS üzerinden Ticaret Bakanlığına iletir.",
      "Faaliyetlere ilişkin destek ödemesi başvuruları ise, faaliyet bitiş tarihinden itibaren en geç 3 ay içerisinde gerekli belgelerle birlikte DYS üzerinden incelemeci kuruluşa(İBGS) yapılır.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat- destekleri-hakkinda-karara-iliskin-genelgeler/ur-ge-proje-destegi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/ur-ge-proje-destegi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9027,7 +9310,8 @@
     "adimlar": [
      "Başvurular, Elektronik Teşvik Uygulama ve Yabancı Sermaye Bilgi Sistemi (E-TUYS) üzerinden yapılmaktadır.",
      "Link: https://www.sanayi.gov.tr/mevzuat/diger/mc0403018202 (erişim tarihi 12/11/2024)"
-    ]
+    ],
+    "kurum_site": "https://www.sanayi.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9139,7 +9423,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9233,7 +9522,12 @@
     "formlar": [],
     "adimlar": [
      "Ticaret Bakanlığı Link: https://ticaret.gov.tr/hizmet-ticareti/doviz-kazandirici-hizmet-ticareti/bilisim"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://ticaret.gov.tr/hizmet-ticareti/doviz-kazandirici-hizmet-ticareti/bilisim",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9343,7 +9637,12 @@
      "Başvurular https://eteydeb.tubitak.gov.tr internet adresinden çevrimiçi (online) gönderilecektir.",
      "Bilgi için:",
      "TEYDEB Teknoloji Transfer Mekanizmaları Destekleme Grubu E-posta: 1702@tubitak.gov.tr Esra YARDIMOĞLU Fatih Mert ÇİFTÇİ E-Posta: esra.yardimoglu@tubitak.gov.tr E-Posta: mert.ciftci@tubitak.gov.tr Tel: 0-312-2989350 Tel: 0-312-2989411 Hamdi AKSU Hamit TAŞ E-Posta: hamdi.aksu@tubitak.gov.tr E-Posta: hamit.tas@tubitak.gov.tr Tel: 0-312-2989410 Tel: 0-312-2989508 Onur ÜLGEN E-Posta: onur.ulgen@tubitak.gov.tr Tel: 0-312-2989693"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://eteydeb.tubitak.gov.tr",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9465,7 +9764,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9557,7 +9861,12 @@
     "formlar": [],
     "adimlar": [
      "Tarım ve Orman Bakanlığı, Tarım ve Orman İl/İlçe Müdürlükleri Link: https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9660,7 +9969,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9753,7 +10067,12 @@
     "formlar": [],
     "adimlar": [
      "Ticaret Bakanlığı Link: https://ticaret.gov.tr/hizmet-ticareti/doviz-kazandirici-hizmet-ticareti/hizmet- ihracatinin-tanimlanmasi-siniflandirilmasi-ve-desteklenmesi-hakkinda-karar"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://ticaret.gov.tr/hizmet-ticareti/doviz-kazandirici-hizmet-ticareti/hizmet-",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9910,7 +10229,12 @@
     "formlar": [],
     "adimlar": [
      "Ticaret Bakanlığı Link: https://ticaret.gov.tr/destekler/hizmet-sektoru-desteklerihizmet-sektoru- destekleri/d%C3%B6viz-kazandirici-hizmet-sekt%C3%B6rleri-markalasma-destegi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://ticaret.gov.tr/destekler/hizmet-sektoru-desteklerihizmet-sektoru-destekleri/d%C3%B6viz-kazandirici-hizmet-sekt%C3%B6rleri-markalasma-destegi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10015,7 +10339,12 @@
     "adimlar": [
      "Destek ödeme başvuruları “Yurt dışı Pazar Araştırması Desteği Başvuru Bilgi ve Belgeleri” ile birlikte, şirket çalışanının Türkiye’ye giriş tarihinden itibaren en geç 3 ay içerisinde DYS üzerinden incelemeci kuruluşa(İhracatçı Birliği) yapılır.",
      "Link:https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri- hakkinda-karara-iliskin-genelgeler/yurt-disi-pazar-arastirmasi-destegi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/yurt-disi-pazar-arastirmasi-destegi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10124,7 +10453,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10220,7 +10554,12 @@
      "İşbirliği kuruluşlarının destek başvurularını, faaliyetin gerçekleşmesini müteakip 3 aylık süre içerisinde DYS üzerinden yapmaları gerekir.",
      "Sanal fuar katılımları ve organizasyonları kapsamında destek başvuruları Ticaret Bakanlığına (İhracat Genel Müdürlüğü) belirlenen İBGS tarafından sonuçlandırılır.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat- destekleri-hakkinda-karara-iliskin-genelgeler/yurt-disi-ve-yurt-ici-fuar-destekleri"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/yurt-disi-ve-yurt-ici-fuar-destekleri",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10329,7 +10668,12 @@
     "adimlar": [
      "TÜBİTAK, Ulusal proje başvuruları, uidb-pbs.tubitak.gov.tr internet adresi üzerinden yalnızca elektronik imza (e-imza) kullanılarak yapılabilmektedir."
     ],
-    "sekil": "sistem"
+    "sekil": "sistem",
+    "ozet_link": {
+     "url": "http://uidb-pbs.tubitak.gov.tr/",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10426,7 +10770,12 @@
     "adimlar": [
      "Şartları sağlayan sigortalılar için www.sgk.gov.tr web adresi üzerinden “e-SGK/İşveren/İşveren Sistemi/İşveren/Teşvikler ve Tanımlar/Teşvikten Faydalanılacak Sigortalı Tanımlama” menüleri seçilerek tanımlama işlemi yapılaması mümkün bulunmaktadır."
     ],
-    "sekil": "sistem"
+    "sekil": "sistem",
+    "ozet_link": {
+     "url": "http://www.sgk.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.sgk.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10534,7 +10883,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10640,7 +10994,12 @@
     "adimlar": [
      "Doğrudan kefalet sistemi kapsamındaki kefaletler için başvurular KGF’ye; PGS ve PLS kapsamındaki kefaletler içinse başvurular, kredinin talep edildiği KGF ortağı olan aracı bankalara yapılmaktadır. KGF resmi internet sitesi www.kgf.com.tr"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.kgf.com.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.kgf.com.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10739,7 +11098,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10832,7 +11196,12 @@
     "adimlar": [
      "Şirketlerin destek ödemesinden yararlanabilmesi için gerekli belgelerle birlikte ödeme belgesi tarihinden itibaren en geç 6 ay içerisinde incelemeci kuruluşa DYS üzerinden başvuru yapması gerekmektedir.",
      "Link:https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat- destekleri-hakkinda-karara-iliskin-genelgeler/gemi-ve-yat-sektorunde-faaliyet- gosteren-sirketlere-tasarim-destegi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/gemi-ve-yat-sektorunde-faaliyet-gosteren-sirketlere-tasarim-destegi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10938,7 +11307,8 @@
     "adimlar": [
      "“Kültür Yatırım” veya “Kültür Girişim” belgelerinin işyerinin bağlı olduğu Sosyal Güvenlik İl Müdürlüğüne/Sosyal Güvenlik Merkezine verilmesi gerekmektedir."
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "kurum_site": "https://www.sgk.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11055,7 +11425,12 @@
     "adimlar": [
      "Şirketlerin, ön onay için Destek Yönetim Sistemi (DYS) üzerinden Ticaret Bakanlığına başvuru yapmaları gerekir. Destek ödemesi başvuruları ise ödeme belgesi tarihinden itibaren en geç 6 ay içerisinde gerekli belgeler ile DYS üzerinden Ticaret Bakanlığına/ İncelemeci Kuruluşa(Ticaret Bakanlığı tarafından görevlendirilen İhracatçı Birlikleri Genel Sekreterlikleri) yapılır.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri- hakkinda-karara-iliskin-genelgeler/yurt-disi-sirket-ve-yurt-disinda-yerlesik-sirkete-ait-marka- alim-destegi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/yurt-disi-sirket-ve-yurt-disinda-yerlesik-sirkete-ait-marka-alim-destegi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11160,7 +11535,12 @@
     "adimlar": [
      "Yurt dışı tanıtım desteği için şirketler, ödeme belgesi tarihinden itibaren 6 ay içerisinde gerekli bilgi ve belgelerle Destek Yönetim Sistemi (DYS) üzerinden incelemeci kuruluşa(üyesi olduğu İhracatçı Birliği Genel Sekreterliği) başvurularını yaparlar.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri- hakkinda-karara-iliskin-genelgeler/tanitim-destegi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/tanitim-destegi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11265,7 +11645,8 @@
     "adimlar": [
      "Kültür ve Turizm Bakanlığı, Yatırım ve İşletmeler Genel Müdürlüğü"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "kurum_site": "https://www.ktb.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11363,7 +11744,8 @@
     "formlar": [],
     "adimlar": [
      "Ticaret Bakanlığı ve Serbest Bölge Müdürlükleri Link: https://ticaret.gov.tr/serbest-bolgeler/serbest-bolgeler-mevzuati"
-    ]
+    ],
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11473,7 +11855,8 @@
     "adimlar": [
      "Orman İşletme Müdürlükleri"
     ],
-    "sekil": null
+    "sekil": null,
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11605,7 +11988,12 @@
      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi",
      "baslik": "1831 - Yeşil İnovasyon Teknoloji Mentörlük Çağrısı",
      "kontrol": "2026-12-07"
-    }
+    },
+    "ozet_link": {
+     "url": "https://eteydeb.tubitak.gov.tr/teydebanasayfa.htm",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11730,7 +12118,12 @@
     "adimlar": [
      "TÜBİTAK- İletişim: 1601@tubitak.gov.tr. Çağrılara göre Başvurular çevrimiçi olarak PRODİS üzerinden TÜBİTAK’a gönderilecektir. PRODİS uygulamasına https://eteydeb.tubitak.gov.tr adresinden erişilebilir. Bilgi için:",
      "Esra YARDIMOĞLU Hamit TAŞ E-Posta: esra.yardimoglu@tubitak.gov.tr E-Posta: hamit.tas@tubitak.gov.tr Tel: 0-312-2989350 Tel: 0-312-2989508 Fatih Mert ÇİFTÇİ Onur ÜLGEN Tel: 0-312-2989411 E-Posta: onur.ulgen@tubitak.gov.tr E-Posta: mert.ciftci@tubitak.gov.tr Tel: 0-312-2989693 Hamdi AKSU E-Posta: hamdi.aksu@tubitak.gov.tr Tel: 0-312-2989410"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://eteydeb.tubitak.gov.tr",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11841,7 +12234,12 @@
     "adimlar": [
      "TÜBİTAK, KAMAG için başvurular hem 1. Aşama hem de 2. Aşama için elektronik ortamda alınmaktadır. Elektronik başvuru sistemine http://ardeb-pbs.tubitak.gov.tr adresinden ulaşabilirsiniz. SAVTAG için ve ıslak imzalı belgelerin başvuru merci ARDEB:",
      "Araştırma Destek Programları Başkanlığı’dır."
-    ]
+    ],
+    "ozet_link": {
+     "url": "http://ardeb-pbs.tubitak.gov.tr",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11954,7 +12352,12 @@
     "online": "https://yatirimadestek.gov.tr/program/e59440bb-5fe5-4952-ae00-a2668a5355be",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/birim-kira-destegi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12043,7 +12446,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12138,7 +12546,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12232,7 +12645,12 @@
     "adimlar": [
      "Başvurunun internet sitesinde yayımlanan ve başvuru sırasında talep edilen evraklarla birlikte Bankaya yapılması gerekmektedir. (www.eximbank.gov.tr)"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "ozet_link": {
+     "url": "http://www.eximbank.gov.tr/",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.eximbank.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12332,7 +12750,8 @@
     "adimlar": [
      "Tarım ve Orman Bakanlığı, Tarım ve Orman İl/İlçe Müdürlükleri"
     ],
-    "sekil": null
+    "sekil": null,
+    "kurum_site": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12438,7 +12857,8 @@
     "adimlar": [
      "Bakanlık yurtdışı temsilciliklerine yapılır. Bakanlık yurtdışı temsilciliğinin bulunmadığı ülkelerde yapılan harcamalara ilişkin yurtdışı ödemeleri, faaliyetin yapıldığı ülkeye akredite olan Bakanlık yurtdışı temsilciliklerince yapılır."
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "kurum_site": "https://www.ktb.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12532,7 +12952,12 @@
     "adimlar": [
      "İşbirliği kuruluşları, başvuru belgeleri ile birlikte program başlangıç tarihinden en az 1 (bir) ay önce DYS üzerinden Ticaret Bakanlığına (İhracat Genel Müdürlüğü) onay başvurusunda bulunur. Ödeme için ise işbirliği kuruluşlarının, faaliyet bitiş tarihinden itibaren en geç 3 ay içerisinde gerekli belgelerle birlikte, DYS üzerinden Ticaret Bakanlığına (İhracat Genel Müdürlüğü)/incelemeci kuruluşa(İBGS) başvurması gerekmektedir.",
      "Link: https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri- hakkinda-karara-iliskin-genelgeler/sanal-ticaret-heyeti-destegi"
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/sanal-ticaret-heyeti-destegi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12643,7 +13068,12 @@
     "adimlar": [
      "Başvurular, Bilimsel Proje Sistemi (PROSİS) üzerinden yapılmaktadır. Bütünleşik Bilgi Sistemi’ne üye olmanız gerekmektedir."
     ],
-    "sekil": "sistem"
+    "sekil": "sistem",
+    "ozet_link": {
+     "url": "https://giris.ayk.gov.tr/signin",
+     "ad": "Başvuru sistemi"
+    },
+    "kurum_site": "https://www.ktb.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12749,7 +13179,8 @@
      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1503-proje-pazarlari-destekleme-programi",
      "baslik": "1503 - Proje Pazarları Destekleme Programı",
      "kontrol": "2026-12-07"
-    }
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12849,7 +13280,12 @@
     "formlar": [],
     "adimlar": [
      "Başvurular https://ufukavrupa.org.tr web adresinden yapılmaktadır."
-    ]
+    ],
+    "ozet_link": {
+     "url": "https://ufuk2020.org.tr/tr/destekler/aglara-uyelik-destegi",
+     "ad": "Kurumun program sayfası"
+    },
+    "kurum_site": "https://tubitak.gov.tr/tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12942,7 +13378,8 @@
     "adimlar": [
      "Telif Hakları Genel Müdürlüğü, Proje ve Eğitim Daire Başkanlığı Telefon: 0 (312) 470 68 14 E-posta: proje@telifhaklari.gov.tr"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "kurum_site": "https://www.ktb.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13035,7 +13472,8 @@
     "adimlar": [
      "Yatırım İşletmeler Genel Müdürlüğü, Kültür Merkezleri Daire Başkanlığı yigm.ktb.gov.tr Telefon: 0 (312) 470 71 25 – 470 71 24"
     ],
-    "sekil": "kurum"
+    "sekil": "kurum",
+    "kurum_site": "https://www.ktb.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13127,7 +13565,8 @@
     "adimlar": [],
     "site": "https://yatirimkredisi.sanayi.gov.tr/",
     "site_acilmiyor": true,
-    "site_ana": "https://www.sanayi.gov.tr"
+    "site_ana": "https://www.sanayi.gov.tr",
+    "kurum_site": "https://www.sanayi.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13245,7 +13684,8 @@
     "adimlar": [],
     "site": "https://evdes.enerji.gov.tr/",
     "site_acilmiyor": true,
-    "site_ana": "https://www.enerji.gov.tr"
+    "site_ana": "https://www.enerji.gov.tr",
+    "kurum_site": "https://enerji.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13364,7 +13804,8 @@
     "adimlar": [],
     "site": "https://evdes.enerji.gov.tr/",
     "site_acilmiyor": true,
-    "site_ana": "https://www.enerji.gov.tr"
+    "site_ana": "https://www.enerji.gov.tr",
+    "kurum_site": "https://enerji.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13454,7 +13895,8 @@
     "adimlar": [],
     "site": "https://turbelgesi.sanayi.gov.tr/",
     "site_acilmiyor": true,
-    "site_ana": "https://www.sanayi.gov.tr"
+    "site_ana": "https://www.sanayi.gov.tr",
+    "kurum_site": "https://www.sanayi.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13566,7 +14008,8 @@
     "adimlar": [],
     "site": "http://etuys.sanayi.gov.tr/",
     "site_acilmiyor": true,
-    "site_ana": "https://www.sanayi.gov.tr"
+    "site_ana": "https://www.sanayi.gov.tr",
+    "kurum_site": "https://www.sanayi.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -13683,7 +14126,8 @@
     "online": "https://yatirimadestek.gov.tr/program/f5f1d3a3-8129-496b-a24f-aa076d510107",
     "formlar": [],
     "adimlar": [],
-    "sekil": null
+    "sekil": null,
+    "kurum_site": "https://www.sanayi.gov.tr"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -15055,7 +15499,8 @@
     "online": "https://ticaret.gov.tr/data/6447baf113b8761694f892bb/E-%C4%B0HRACAT%20DESTEKLER%C4%B0NE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20GENELGE%2016.11.2026.pdf",
     "formlar": [],
     "adimlar": [],
-    "site": "https://ticaret.gov.tr/data/6447baf113b8761694f892bb/E-%C4%B0HRACAT%20DESTEKLER%C4%B0NE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20GENELGE%2016.11.2026.pdf"
+    "site": "https://ticaret.gov.tr/data/6447baf113b8761694f892bb/E-%C4%B0HRACAT%20DESTEKLER%C4%B0NE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20GENELGE%2016.11.2026.pdf",
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -15138,7 +15583,8 @@
     "online": "https://edevlet.kosgeb.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "site": "https://edevlet.kosgeb.gov.tr/"
+    "site": "https://edevlet.kosgeb.gov.tr/",
+    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -15225,7 +15671,8 @@
     "online": "https://edevlet.kosgeb.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "site": "https://edevlet.kosgeb.gov.tr/"
+    "site": "https://edevlet.kosgeb.gov.tr/",
+    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -15312,7 +15759,8 @@
     "online": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/ihracat-konsorsiyumu-destegi",
     "formlar": [],
     "adimlar": [],
-    "site": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/ihracat-konsorsiyumu-destegi"
+    "site": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/ihracat-konsorsiyumu-destegi",
+    "kurum_site": "https://www.ticaret.gov.tr/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -15408,7 +15856,8 @@
     "online": "https://edevlet.kosgeb.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "site": "https://edevlet.kosgeb.gov.tr/"
+    "site": "https://edevlet.kosgeb.gov.tr/",
+    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -15495,7 +15944,8 @@
     "online": "https://edevlet.kosgeb.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "site": "https://edevlet.kosgeb.gov.tr/"
+    "site": "https://edevlet.kosgeb.gov.tr/",
+    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
    },
    "kredi": null,
    "kaynak": "platform",
@@ -15582,7 +16032,8 @@
     "online": "https://edevlet.kosgeb.gov.tr/",
     "formlar": [],
     "adimlar": [],
-    "site": "https://edevlet.kosgeb.gov.tr/"
+    "site": "https://edevlet.kosgeb.gov.tr/",
+    "kurum_site": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
    },
    "kredi": null,
    "kaynak": "platform",

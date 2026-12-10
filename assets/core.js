@@ -855,7 +855,7 @@ async function infoPdf(x, values, p) {
     ...(donem ? [{ h2: "3. Başvuru dönemi" }, { p: donem }] : []),
     { h2: (donem ? "4" : "3") + ". Nereye ve nasıl başvurulur?" },
     ...(yer ? [{ p: yer }] : []), ...((x.basvuru.adimlar || []).length && !yer ? [{ ol: x.basvuru.adimlar }] : []),
-    { p: (x.resmi && x.basvuru.online === x.resmi.sayfa ? "Resmi program sayfası: " : "Başvuru adresi: ") + (x.basvuru.online || x.url) },
+    { p: "Başvuru adresi: " + basvuruSistemi(x).url },
     { h2: "Temel belgeler (çoğu başvuruda istenir)" }, { ul: TEMEL_BELGE.map(b => `${(values.belgeler || p?.belgeler || {})[b] ? "[Hazır]" : "[Eksik]"}  ${b}`) },
     ...((x.belgeler || []).length ? [{ h2: "Bu destek için hazırlanacak belgeler" }, { ul: x.belgeler }] : []),
     ...(resmiBelge.length ? [{ h2: "Resmi belgeler (çağrı metni, genelge, özet form)" }, { ul: resmiBelge }] : []),
@@ -943,6 +943,7 @@ const PORTAL = {
   teda: { ad: "TEDA Başvuru Sistemi", url: "https://teda.ktb.gov.tr/", giris: "" },
   edevlet: { ad: "e-Devlet Kapısı", url: "https://www.turkiye.gov.tr/", giris: "e-Devlet" }
 };
+const PLATFORM_RE = /yatirimadestek\.gov\.tr/i;
 function basvuruSistemi(x) {
   const t = (x.resmi?.bolumler || []).map(b => b.metin).join(" ") + " " + (x.sayfa?.metin || "");
   const yer = (x.resmi?.bolumler || []).find(b => b.baslik.startsWith("Başvuru yeri"))?.metin || "";
@@ -966,6 +967,12 @@ function basvuruSistemi(x) {
   const l = (yer.match(/https?:\/\/[^\s,;)]+|www\.[^\s,;)]+/g) || []).map(u => u.replace(/[.]+$/, "")).find(u => !/\.(pdf|docx?)$/i.test(u));
   if (l) return { ad: "Kurumun başvuru sayfası", url: /^http/.test(l) ? l : "https://" + l, giris: "", kaynak: "metin" };
   if (x.basvuru.kurum_sayfasi) return { ad: "Kurumun program sayfası", url: x.basvuru.kurum_sayfasi.url, giris: "", kaynak: "kurum" };
+  // Programın özet bilgi formundaki başvuru bağlantısı (scraper/platform_basvuru.py)
+  if (x.basvuru.ozet_link) return { ad: x.basvuru.ozet_link.ad, url: x.basvuru.ozet_link.url, giris: "", kaynak: "ozet" };
+  // Destekler Platformu'na hiç yönlendirme: kurumun kendi sitesi
+  const ilk = [x.sayfa?.url, x.basvuru.online, x.url].find(u => u && !PLATFORM_RE.test(u));
+  if (ilk) return { ad: "Kurumun sayfası", url: ilk, giris: "", kaynak: "sayfa" };
+  if (x.basvuru.kurum_site) return { ad: "Kurumun sitesi", url: x.basvuru.kurum_site, giris: "", kaynak: "kurum" };
   return { ad: "Kurumun sayfası", url: x.sayfa?.url || x.basvuru.online || x.url, giris: "", kaynak: "sayfa" };
 }
 
@@ -1012,4 +1019,20 @@ async function naceAra(q, n = 8) {
 }
 
 window.DB = { supa, belgeDoldur, formlar, C, BUNDLE, $, $$, esc, low, tl, short, num, sfx, toast, today, ILLER, OLCEK, SEKTOR, AMAC, TUR, SIRKET, ALANLAR, params, href, link, go, data, byId, LS, Store, classify, check, LEVEL_TAG, daysLeft, ruleAnalyze, aiAvailable, ai, saveFile, fillForm, infoPdf, writePdf, pdfLibs, fonts, plan, chartSVG, ozChart, checkNew, enablePush, asset, lang, setLang, kitleUyar, kitleMetni, ON_KOSUL, onKosullar, TEMEL_BELGE, istenenBelgeler, yonetici, basvuruSistemi, naceAra, naceVeri, SOZLUK, terim, icsDosya, indir, siteUrl, profilDoluluk };
+})();
+
+/* Açılır pencereler (geri bildirim, karşılaştırma, gerekenler) yumuşak kapanır: kapanma animasyonu bittikten sonra gerçekten kapatılır.
+   Kurulum rehberinin (kr-dlg) kendi kapanışı var. Hareket azaltma tercih edildiyse hemen kapanır. */
+(() => {
+  if (typeof HTMLDialogElement === "undefined") return;
+  const asil = HTMLDialogElement.prototype.close;
+  const azHareket = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+  HTMLDialogElement.prototype.close = function (...a) {
+    if (!this.open || this.id === "kr-dlg" || azHareket()) return asil.apply(this, a);
+    if (this.classList.contains("dlg-kapan")) return;
+    this.classList.add("dlg-kapan");
+    setTimeout(() => { this.classList.remove("dlg-kapan"); asil.apply(this, a); }, 200);
+  };
+  // Esc tuşu da aynı yumuşak kapanışı kullansın
+  document.addEventListener("cancel", e => { const d = e.target; if (d instanceof HTMLDialogElement && d.id !== "kr-dlg" && !azHareket()) { e.preventDefault(); d.close(); } }, true);
 })();

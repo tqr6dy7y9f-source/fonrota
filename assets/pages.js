@@ -892,7 +892,7 @@ function gerekenlerHTML(x) {
     ${bolum("Başvuru yeri") ? `<h3>Nereye başvurulur?</h3><div class="resmi-metin">${D.terim(bolum("Başvuru yeri"))}</div>` : ""}
     ${x.resmi && x.resmi.belgeler.length ? `<h3>Resmi belgeler</h3><ul class="docs">${x.resmi.belgeler.map(d => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.ad)}</a></li>`).join("")}</ul>` : ""}
     ${eylemHTML(x)}
-    <div class="actions"><a class="btn seal" ${link("destek", "id=" + x.id)}>Tüm ayrıntılar</a><a class="btn ghost" href="${esc((x.resmi && x.resmi.sayfa) || (x.sayfa && x.sayfa.url) || x.url)}" target="_blank" rel="noopener">Resmi sayfa ↗</a></div>`;
+    <div class="actions"><a class="btn seal" ${link("destek", "id=" + x.id)}>Tüm ayrıntılar</a><a class="btn ghost" href="${esc(D.basvuruSistemi(x).url)}" target="_blank" rel="noopener">Başvuru yeri ↗</a></div>`;
 }
 // Kullanıcının resmi şartlara verdiği cevaplara göre durum: "tam" (hepsine evet), "hayir" (en az bir hayır) veya null
 /* "Kimler yararlanabilir?" cevapları: hesapsızken tarayıcıda; Supabase hesabıyla girilmişse yalnızca hesapta
@@ -1175,7 +1175,7 @@ P.destek = async () => {
         <a class="btn seal" ${link("basvuru", "id=" + x.id)}>Başvuruya hazırla</a>
         <button class="btn ghost" type="button" id="sec">${secim.includes(x.id) ? "Rapordan çıkar" : "Özet rapora ekle"}</button>
         ${x.basvuru?.link ? `<a class="btn ghost" href="${esc(x.basvuru.link.url)}" target="_blank" rel="noopener">${esc(x.basvuru.link.ad)} ↗</a>` : ""}
-        <a class="btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener">Kurumun sayfası ↗</a>
+        <a class="btn ghost" href="${esc(/yatirimadestek\.gov\.tr/i.test(x.url) ? D.basvuruSistemi(x).url : x.url)}" target="_blank" rel="noopener">${/yatirimadestek\.gov\.tr/i.test(x.url) ? esc(D.basvuruSistemi(x).ad) : "Kurumun sayfası"} ↗</a>
       </div><div id="eylem-kutu">${eylemHTML(x)}</div></aside></div>`;
   { const hk = $("#hazir-kutu"); const ciz = pr => { hk.innerHTML = hazirlikHTML(x, pr); hazirlikBagla(hk, x, ciz); $("#ilk-adim").innerHTML = ilkAdimHTML(x, pr); }; ciz(p); }
   eylemBagla($("#eylem-kutu"), x);

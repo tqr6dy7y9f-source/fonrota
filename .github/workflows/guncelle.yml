@@ -30,6 +30,9 @@ jobs:
       - name: Platformdaki özet bilgi, başvuru sitesi ve son başvuru tarihlerini ekle
         run: python scraper/platform_ozet.py
         continue-on-error: true
+      - name: Platform programlarının başvuru adreslerini özet formlarından çıkar
+        run: python scraper/platform_basvuru.py
+        continue-on-error: true
       - name: Kurumların kendi program sayfalarını bul (başvuru bağlantıları)
         run: python scraper/kurum_sayfalari.py
         continue-on-error: true
