@@ -941,6 +941,7 @@ const PORTAL = {
   iskur: { ad: "İŞKUR e-Şube", url: "https://esube.iskur.gov.tr/", giris: "e-Devlet veya İŞKUR şifresi" },
   sgk: { ad: "SGK İşveren Sistemi", url: "https://uyg.sgk.gov.tr/IsverenSistemi", giris: "işyeri kullanıcı girişi" },
   teda: { ad: "TEDA Başvuru Sistemi", url: "https://teda.ktb.gov.tr/", giris: "" },
+  kays: { ad: "Kalkınma Ajansları Yönetim Sistemi (KAYS)", url: "https://kaysuygulama.sanayi.gov.tr/", giris: "" },
   edevlet: { ad: "e-Devlet Kapısı", url: "https://www.turkiye.gov.tr/", giris: "e-Devlet" }
 };
 const PLATFORM_RE = /yatirimadestek\.gov\.tr/i;
@@ -958,6 +959,7 @@ function basvuruSistemi(x) {
   else if (/^SGK/.test(k)) s = PORTAL.sgk;
   else if (/TEDA/.test(x.ad)) s = PORTAL.teda;
   else if (/e-Devlet üzerinden/i.test(yer)) s = PORTAL.edevlet;
+  else if (/Kalkınma Ajansı|\b[A-ZÇİĞÖŞÜ]{2,}KA\b|\(OKA\)/.test(k) && /\bKAYS\b/.test((x.sade?.nerede || "") + " " + yer)) s = PORTAL.kays;
   if (s) return { ...s, kaynak: "sistem" };
   // Destekler Platformu'nun özet bilgisinde yazan başvuru sitesi
   if (x.basvuru?.site) return x.basvuru.site_acilmiyor
@@ -970,10 +972,13 @@ function basvuruSistemi(x) {
   // Programın özet bilgi formundaki başvuru bağlantısı (scraper/platform_basvuru.py)
   if (x.basvuru.ozet_link) return { ad: x.basvuru.ozet_link.ad, url: x.basvuru.ozet_link.url, giris: "", kaynak: "ozet" };
   // Destekler Platformu'na hiç yönlendirme: kurumun kendi sitesi
-  const ilk = [x.sayfa?.url, x.basvuru.online, x.url].find(u => u && !PLATFORM_RE.test(u));
-  if (ilk) return { ad: "Kurumun sayfası", url: ilk, giris: "", kaynak: "sayfa" };
-  if (x.basvuru.kurum_site) return { ad: "Kurumun sitesi", url: x.basvuru.kurum_site, giris: "", kaynak: "kurum" };
-  return { ad: "Kurumun sayfası", url: x.sayfa?.url || x.basvuru.online || x.url, giris: "", kaynak: "sayfa" };
+  const aday = [x.basvuru.online, x.sayfa?.url, x.url].filter(u => u && !PLATFORM_RE.test(u) && !/\b(dunya\.com|aa\.com\.tr|hurriyet|milliyet|sabah|ntv|haberturk|bloomberght|ekonomim|sozcu)\b/i.test(u) && !/\.pdf(\?|$)/i.test(u));
+  const anaSayfaMi = u => { try { return new URL(u).pathname.replace(/\/+$/, "") === ""; } catch { return false; } };
+  const ilk = aday.find(u => !anaSayfaMi(u)) || aday[0];
+  if (!ilk && x.basvuru.kurum_site) return { ad: "Kurumun sitesi", url: x.basvuru.kurum_site, giris: "", kaynak: "kurum" };
+  const u = ilk || x.sayfa?.url || x.basvuru.online || x.url;
+  let alan = ""; try { alan = new URL(u).hostname.replace(/^www\./, ""); } catch {}
+  return { ad: alan ? `${k} (${alan})` : k, url: u, giris: "", kaynak: "sayfa" };
 }
 
 /* ---------- NACE kodu bulucu (Ticaret Bakanlığı / TÜİK NACE Rev.2.1 listesi) ---------- */

@@ -1100,13 +1100,11 @@ function basvuruKutusu(x) {
   if (!dugmeler.length && b.online && b.online !== platform)
     dugmeler.push(`<a class="btn seal" href="${esc(b.online)}" target="_blank" rel="noopener">Kurumun sitesine git ↗</a>`);
   const not = b.sekil === "otomatik" ? `<p class="bk-not ok">Bu destek için ayrıca başvuru gerekmiyor: şartları sağlıyorsanız kurumun sistemi otomatik uygular.</p>`
-    : b.sekil === "kurum" && !ks ? `<p class="bk-not">Başvuru çevrim içi değil; aşağıda yazan birime belgelerle yapılıyor.</p>` : "";
-  const kisa = ozetBlok(yer, 320, /^başvuru yeri/i);
+    : b.sekil === "kurum" && !ks ? `<p class="bk-not">Başvuru çevrim içi değil; kurumun ilgili birimine belgelerle yapılıyor.</p>` : "";
   return `<section class="basvuru-kutu" aria-labelledby="bk-baslik">
     <h2 id="bk-baslik">Nereye, nasıl başvurulur?</h2>
     ${not}
     ${sis.sistem ? `<p class="bk-not">Başvuru sistemi (<b translate="no">${esc(alanAdi(sis.sistem))}</b>) doğrudan bağlantıyla açılmayabiliyor. ${esc(alanAdi(sis.url))} sitesine girip oradan başvuru sistemine giriş yaparak ulaşın.</p>` : ""}
-    ${kisa ? `<blockquote class="bk-yer"><span class="small muted bk-etiket">Resmi metinde “Başvuru yeri”:</span>${kisa}</blockquote>` : ""}
     ${dugmeler.length ? `<div class="actions">${dugmeler.join("")}</div>` : `<p class="small muted">Kurumun bu program için ayrı bir başvuru sayfası bulamadık. Ayrıntılar aşağıdaki resmi özet formunda.</p>`}
     ${ks ? `<p class="small muted bk-kaynak">Bu sayfayı ${esc(x.kurum)} sitesinde programın adıyla birebir eşleştirdik; ${new Date(ks.kontrol).toLocaleDateString("tr-TR")} tarihinde açıldığını kontrol ettik.</p>` : ""}
     ${platform ? `<p class="small bk-kaynak"><a href="${esc(platform)}" target="_blank" rel="noopener">${/^platform-/.test(x.resmi.metin_kaynagi || "") ? "Destekler Platformu’ndaki sayfası" : "Destekler Platformu’ndaki resmi özet bilgi formu"} ↗</a></p>` : ""}
@@ -1238,7 +1236,7 @@ P.basvuru = async () => {
         <button class="btn ${pdfOk ? "ghost" : "seal"}" type="button" id="dl-info">${pdfOk ? "Hazırlık formunu da indir (PDF)" : "Hazırlık formunu indir (PDF)"}</button>
         <button class="btn ghost" type="button" id="muhasebe">↗ Muhasebecime gönder (PDF ile)</button><div class="paylas-sec" id="muh-sec" hidden></div>
         ${mode !== "bilgi" ? (() => { const sis = D.basvuruSistemi(x); return `<div class="sistem-kutu"><b>Başvuru yeri:</b> ${esc(sis.ad)}${sis.giris ? ` <span class="small muted">(${esc(sis.giris)} ile giriş)</span>` : ""}
-          ${sis.kaynak === "sayfa" ? `<p class="small muted" style="margin:4px 0 0">Kurum bu destek için bir online başvuru sistemi belirtmemiş; kurumun sayfası açılır.</p>` : ""}</div>
+          ${x.sade?.nerede && sis.kaynak !== "sistem" ? `<p class="small muted" style="margin:4px 0 0">${D.terim(x.sade.nerede)}</p>` : ""}</div>
           ${eklentiVar() ? `<a class="btn seal" href="${esc(sis.url)}" target="_blank" rel="noopener" id="open-site">🧩 Başvuru sitesini aç ve doldur ↗</a>
           <ol class="small muted adimlar"><li>Site yeni sekmede açılır${sis.giris ? `; <b>${esc(sis.giris)}</b> ile kendiniz giriş yapın (şifrenize dokunmayız)` : ""}.</li><li>Başvuru formuna geçin. Her adımda firma bilgileriniz kendiliğinden yazılır.</li><li>Dolmayan bir alan olursa alana tıklayın, sağdaki <b>FonRota</b> panelinden bilgiyi seçin.</li><li>Kontrol edin ve formu kendiniz gönderin.</li></ol>`
           : `<a class="btn ghost" href="${esc(sis.url)}" target="_blank" rel="noopener" id="open-site">Başvuru sitesini aç ↗</a><p class="small muted" style="margin:0">💡 <a ${link("eklenti")}>FonRota eklentisini</a> kurarsanız bu sitedeki form bilgilerinizle kendiliğinden dolar.</p>`}`; })() : ""}
