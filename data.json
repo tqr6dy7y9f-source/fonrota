@@ -3791,7 +3791,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4018,7 +4039,71 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Finansal Kiralama İşlemlerine Yönelik Kredi Programı sayfası – Gerekli Belgeler",
+      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/finansal-kiralama-sirketlerine-yonelik-krediler"
+     },
+     "belgeler": [
+      "Kredi Talep Formu",
+      "Firma Bilgi Formu",
+      "Muvafakatname (ihracatçı farklıysa)",
+      "Harcama Listesi"
+     ],
+     "formlar": [
+      {
+       "ad": "Kredi Talep Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/e13d9636-0f54-463e-8d58-39472d548e53/ek-1-leasing-talep-formu"
+      },
+      {
+       "ad": "Harcama Listesi",
+       "url": "https://www.eximbank.gov.tr/content/files/3af10179-81cf-4a2e-bde2-5ffce4f57110/harcama-listesi"
+      },
+      {
+       "ad": "Muvafakatname",
+       "url": "https://www.eximbank.gov.tr/content/files/bad22bff-ea46-4a99-bcdf-db9409386ef9/ek-3-muvafakatname-ihracatcisi-farkli-firmalar-icin"
+      },
+      {
+       "ad": "Uygulama Esasları",
+       "url": "https://www.eximbank.gov.tr/content/files/58bd7dd1-8613-46a0-a8d0-4801ca5ea7de/finansal-kiralama-uygulama-esaslari"
+      },
+      {
+       "ad": "EK 2-ELEKTRONİK BANKACILIK SÖZLEŞMESİ (1)",
+       "url": "https://www.eximbank.gov.tr/content/files/ec23d9a8-d78a-452f-9b9c-2d6655ce4bd7/ek-3-elektronik-bankacilik-sozlesmesi"
+      },
+      {
+       "ad": "Borçlu Cari Hesap Taahhütnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/89e4120c-3e65-404a-8d4c-e64869c07b3d/ek-1-bcht"
+      },
+      {
+       "ad": "Taahhütname ve Muvafakatname",
+       "url": "https://www.eximbank.gov.tr/content/files/662810ca-19e7-4736-9f2d-d6590474358c/ek-4-taahhutname-ve-muvafakatname"
+      }
+     ],
+     "ek_grup": {
+      "baslik": "Eximbank’la ilk kez çalışacaksanız ya da mali analiziniz güncel değilse: Kredi Başvuru Evrak Seti",
+      "belgeler": [
+       "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+       "GİB ve TAKPAS Muvafakatnamesi",
+       "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+       "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+       "Hazirun cetveli (yalnızca anonim şirketler)",
+       "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+       "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+       "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+       "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+       "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+       "KOBİ beyan formları"
+      ],
+      "kaynak": {
+       "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+       "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+      }
+     },
+     "not": "Başvuru bu evrak setiyle aracı bankaya yapılır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4124,7 +4209,112 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Reeskont Kredisi sayfası – Gerekli Belgeler",
+      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/reeskont-kredisi"
+     },
+     "belgeler": [
+      "Kredi Talep Formu",
+      "Banka avalini taşıyan bono ya da kesin teminat mektubu ile birlikte avalsiz bono (Eximbank nezdinde gayrinakdi limiti olan bir bankadan)",
+      "Muvafakatname ve muvafakatname veren firmanın imza sirküleri (ihracatçı farklıysa; turizm için ayrı form var)",
+      "Firma Taahhütnamesi (Ek-11A)",
+      "Yaptırım Taahhütnamesi (Ek-10)",
+      "Döviz Pozisyonu Bildirim Formu (Ek-12)"
+     ],
+     "formlar": [
+      {
+       "ad": "Kredi Talep Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/7f8c4bf1-c3d4-4c8c-9e10-77d861fa9ff6/YEN%C4%B0%20Reeskont%20Kredisi%20-%20Kredi%20Talep%20Formu"
+      },
+      {
+       "ad": "EK-2 A Reeskont Kredisi Muvafakatname",
+       "url": "https://www.eximbank.gov.tr/content/files/499bad6d-a219-44c5-8ff8-7cce33c00c2b/rk-muvafakatnamesi"
+      },
+      {
+       "ad": "EK-2 B Reeskont Kredisi Muvafakatname - Turizm",
+       "url": "https://www.eximbank.gov.tr/content/files/d324cf9c-9bb9-4d12-8fda-78c9d5f9f2e5/araci-ihracatci-muvafakatnamesi"
+      },
+      {
+       "ad": "Ek-10 Yaptırım Taahhütnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/8e76b71e-0bee-459d-b20b-f00d17a4723c/ihracat-taahhutnamesi"
+      },
+      {
+       "ad": "Ek-11 A Reeskont Kredisi Firma Taahhütnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/66ad4550-94a3-46cd-b167-f650ca1148d6/rk-firma-taahhutnamesi"
+      },
+      {
+       "ad": "Ek-11B Firma Taahhütnamesi (TSK)",
+       "url": "https://www.eximbank.gov.tr/content/files/bc0d599f-2f8b-4950-b2fe-688038e4831f/rk-firma-taahhutnamesi-tskgv-ve-bagli-kuruluslar-savunma-sanayi"
+      },
+      {
+       "ad": "Ek-12 Döviz Pozisyonu Bildirim Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/a445ae3e-6c9d-4a3d-a7eb-2606416ccd18/ek-12-doviz-pozisyonu-bildirim-formu"
+      },
+      {
+       "ad": "Avalsiz Bono Örneği",
+       "url": "https://www.eximbank.gov.tr/content/files/03022fea-126f-457e-a2fc-e8826977f0cb/Avalsiz%20Bono%20%C3%96rne%C4%9Fi"
+      },
+      {
+       "ad": "Ek-4/A Avalli Bono Örneği",
+       "url": "https://www.eximbank.gov.tr/content/files/6c6e2828-9e78-4ed6-b61a-751edf913dc8/rkue04-bono"
+      },
+      {
+       "ad": "Ek-5 Kesin Teminat Mektubu",
+       "url": "https://www.eximbank.gov.tr/content/files/0abc9272-64ef-4896-8397-f768927673bf/kesin-teminat-mektubu"
+      },
+      {
+       "ad": "Transfer Talimatı",
+       "url": "https://www.eximbank.gov.tr/content/files/42a92bb9-968a-4d5f-83ee-62e31ffd56ef/transfer-talimati"
+      },
+      {
+       "ad": "EK-12 Yüksek Teknoloji ve Yeni Pazar Taahhüdü",
+       "url": "https://www.eximbank.gov.tr/content/files/6ff9e544-85e0-427c-8e85-abe60e33c87a/yuksek-teknoloji-ve-yeni-pazar-taahhutnamesi"
+      },
+      {
+       "ad": "Yeni Pazar Olmayan Ülkeler Listesi",
+       "url": "https://www.eximbank.gov.tr/content/files/1732adce-4f72-4f88-bbe9-7f5fd0f2696c/yeni-pazar-olmayan-ulkeler-listesi"
+      },
+      {
+       "ad": "Yüksek Teknolojili Sanayi Ürünleri Listesi",
+       "url": "https://www.eximbank.gov.tr/content/files/46170322-c80d-4f6d-b1c2-c7de410dfb11/yuksek-teknolojili-sanayi-urunleri-listesi"
+      },
+      {
+       "ad": "Fatura / Özel Fatura / Serbest Bölge İşlem Formu Bildirimi",
+       "url": "https://www.eximbank.gov.tr/content/files/bea51ba1-fe36-4bd6-ae79-f88859ed57ff/Fatura%20%20%C3%96zel%20Fatura%20%20Serbest%20B%C3%B6lge%20%C4%B0%C5%9Flem%20Formu%20Bildirimi"
+      },
+      {
+       "ad": "Muvafakatname Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/21e7fd75-f809-4bd1-a035-5595f479f626/muvafakatname"
+      },
+      {
+       "ad": "Bildirim Formu-GB-ETGB",
+       "url": "https://www.eximbank.gov.tr/content/files/4660513c-5f2f-43b2-8e2f-ab33e938808c/bildirim-formu-gb-etgb"
+      }
+     ],
+     "ek_grup": {
+      "baslik": "Eximbank’la ilk kez çalışacaksanız ya da mali analiziniz güncel değilse: Kredi Başvuru Evrak Seti",
+      "belgeler": [
+       "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+       "GİB ve TAKPAS Muvafakatnamesi",
+       "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+       "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+       "Hazirun cetveli (yalnızca anonim şirketler)",
+       "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+       "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+       "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+       "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+       "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+       "KOBİ beyan formları"
+      ],
+      "kaynak": {
+       "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+       "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+      }
+     },
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -4983,7 +5173,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -5946,7 +6157,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6250,7 +6482,53 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Katılım Finans Yatırım Kredisi sayfası – Gerekli Belgeler",
+      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/katilim-bankaciligi-urunleri/katilim-finans-yatirim-kredisi"
+     },
+     "belgeler": [
+      "Finansman Talep Formu",
+      "Murabaha Bilgilendirme Formu (Ek-1)",
+      "Muvafakatname (Ek-3; malın ihracatçısı farklıysa)"
+     ],
+     "formlar": [
+      {
+       "ad": "Finansman Talep Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/d8ed0711-1a7b-42f0-8acc-2408a8e47c7a/kredi-talep-formu"
+      },
+      {
+       "ad": "Ek-1 Murabaha Bilgilendirme Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/6b4e2d00-27c8-43ea-8fe0-ae6afe4b8527/Ek-1%20Murabaha%20Bilgilendirme%20Formu"
+      },
+      {
+       "ad": "Ek-3 Muvafakatname",
+       "url": "https://www.eximbank.gov.tr/content/files/3a207748-1f40-40c7-8e78-bc02442f09d8/Ek-3%20Muvafakatname%20(mal%C4%B1n%20ihracat%C3%A7%C4%B1s%C4%B1n%C4%B1n%20farkl%C4%B1%20olmas%C4%B1%20halinde)"
+      }
+     ],
+     "ek_grup": {
+      "baslik": "Eximbank’la ilk kez çalışacaksanız ya da mali analiziniz güncel değilse: Kredi Başvuru Evrak Seti",
+      "belgeler": [
+       "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+       "GİB ve TAKPAS Muvafakatnamesi",
+       "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+       "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+       "Hazirun cetveli (yalnızca anonim şirketler)",
+       "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+       "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+       "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+       "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+       "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+       "KOBİ beyan formları"
+      ],
+      "kaynak": {
+       "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+       "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+      }
+     },
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6672,7 +6950,80 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank İhracata Yönelik Yatırım Kredisi sayfası – Gerekli Belgeler",
+      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/ihracata-yonelik-yatirim-kredisi"
+     },
+     "belgeler": [
+      "Kredi Talep Formu",
+      "YMM/SMMM onaylı Harcama Belgeleri Listesi (harcamalar faturaya bağlanmış olmalı)",
+      "Muvafakatname ve muvafakatname veren firmanın imza sirküleri (ihracatı başka bir firma yapacaksa)",
+      "Serbest bölge firmaları için Ticaret Bakanlığı Serbest Bölgeler, Yurtdışı Yatırım ve Hizmetler Genel Müdürlüğü’nce verilen geçerli “Üretim” veya “Alım-Satım” ruhsatının tasdikli örneği",
+      "Kapasite raporu (ilgili odaca tasdikli)",
+      "Yatırım Teşvik Belgesi (YTB) sureti (varsa)"
+     ],
+     "formlar": [
+      {
+       "ad": "Kredi Talep Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/e61088a6-5d05-4c73-a022-2d680beef6a3/YEN%C4%B0%20Harcama%20Belgesi%20Kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1%20Kulland%C4%B1r%C4%B1lan%20Krediler%20(OUV)-%20Kredi%20Talep%20Formu"
+      },
+      {
+       "ad": "Harcama Belgeleri Listesi",
+       "url": "https://www.eximbank.gov.tr/content/files/d160f317-8a15-45e5-81f3-0d384763bc50/harcama-listesi"
+      },
+      {
+       "ad": "Orta Uzun Vadeli İhracat Taahhütnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/d052d64d-ec1a-4680-8319-366c746a10a5/ouv-ihracat-taahhutnamesi%20(1)"
+      },
+      {
+       "ad": "İhracatçı Muvafakatnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/c7499f7b-ed8f-4b4b-b8ae-f63adb2f9dbb/muvafakatname%20(1)"
+      },
+      {
+       "ad": "Teminat Mektubu",
+       "url": "https://www.eximbank.gov.tr/content/files/054a3eae-0fdc-4eb0-a973-83cf135f4f60/teminat-mektubu"
+      },
+      {
+       "ad": "Transfer Talimatı",
+       "url": "https://www.eximbank.gov.tr/content/files/b7ac4464-9ab6-49f6-9000-0294df80c8ec/transfer-talimati%20(14)"
+      },
+      {
+       "ad": "Fatura / Özel Fatura / Serbest Bölge İşlem Formu Bildirimi",
+       "url": "https://www.eximbank.gov.tr/content/files/019dfe9d-8a3f-4e83-a21f-ba636876e799/Fatura%20%20%C3%96zel%20Fatura%20%20Serbest%20B%C3%B6lge%20%C4%B0%C5%9Flem%20Formu%20Bildirimi"
+      },
+      {
+       "ad": "Muvafakatname Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/a83fc6ee-4cca-49bd-beb0-6b6ddf08159b/muvafakatname-formu"
+      },
+      {
+       "ad": "Bildirim Formu-GB-ETGB",
+       "url": "https://www.eximbank.gov.tr/content/files/8327d7e6-9a1b-43f1-8baf-c8e324ec0f39/bildirim-formu-gb-etgb"
+      }
+     ],
+     "ek_grup": {
+      "baslik": "Eximbank’la ilk kez çalışacaksanız ya da mali analiziniz güncel değilse: Kredi Başvuru Evrak Seti",
+      "belgeler": [
+       "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+       "GİB ve TAKPAS Muvafakatnamesi",
+       "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+       "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+       "Hazirun cetveli (yalnızca anonim şirketler)",
+       "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+       "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+       "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+       "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+       "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+       "KOBİ beyan formları"
+      ],
+      "kaynak": {
+       "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+       "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+      }
+     },
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6880,7 +7231,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -6978,7 +7350,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7435,7 +7828,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -7958,7 +8372,41 @@
      "url": "https://www.ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/pazara-giris-belgesi-destegi",
      "ad": "Başvuru sistemi"
     },
-    "kurum_site": "https://www.ticaret.gov.tr/destekler"
+    "kurum_site": "https://www.ticaret.gov.tr/destekler",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Ticaret Bakanlığı Pazara Giriş Belgesi Desteği EK-1/A – Başvuru İçin Gerekli Belgeler",
+      "url": "https://ticaret.gov.tr/data/5b8d8f3013b876125c08b3a8/EK%201-A.pdf"
+     },
+     "ek_kaynak": [
+      {
+       "ad": "Destek kapsamındaki pazara giriş belgeleri listesi (EK-1/B)",
+       "url": "https://ticaret.gov.tr/data/5b8d8f3013b876125c08b3a8/EK-1B%20Destek%20Kapsam%C4%B1ndaki%20Pazara%20Giri%C5%9F%20Belgeleri%20(26.06.2026).pdf"
+      },
+      {
+       "ad": "Genelge (30.06.2025)",
+       "url": "https://ticaret.gov.tr/data/63341ce713b8769ec0647ebe/30.06.2025%20PAZARA%20G%C4%B0R%C4%B0%C5%9E%20BELGES%C4%B0NE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20GENELGE.pdf"
+      }
+     ],
+     "adimlar": [
+      "Başvuruyu, pazara giriş belgesinin düzenlendiği tarihten itibaren 6 ay içinde Destek Yönetim Sistemi (DYS) üzerinden üyesi olduğunuz ihracatçı birliğine (İBGS) yapın.",
+      "Yurt dışında düzenlenmiş belge, fatura ve ödeme belgeleri İBGS aracılığıyla Bakanlık yurt dışı temsilcisinin onayına sunulur."
+     ],
+     "belgeler": [
+      "Kapasite raporu / ekspertiz raporu / faaliyet belgesi",
+      "Belgenin alındığı kuruluşla yapılan sözleşme ya da kuruluşun hizmet fiyat listesi",
+      "Test/analiz ve tarım analiz raporlarına ilişkin İcmal Tablosu (EK-2; YMM onaylı ya da akredite kuruluşça hazırlanmış)",
+      "Pazara giriş belgesi (sertifika)",
+      "Belgeyi veren kuruluşun akreditasyon belgesi",
+      "Fatura",
+      "Ödeme belgeleri (banka dekontu, hesap ekstresi vb.)",
+      "Yabancı dildeki belgelerin tercümeleri",
+      "Sicil tasdiknamesi",
+      "Son sermaye yapısını gösteren Türkiye Ticaret Sicili Gazetesi / hazirun cetveli (DYS üzerinden kontrol edilir)"
+     ],
+     "not": "Pazara girişte avantaj sağlayan test/analiz raporlarında sözleşme, belge, akreditasyon, fatura, ödeme belgesi ve tercüme yerine EK-2 İcmal Tablosu yeterlidir. DYS’de kayıtlı ve geçerli belgeler yeniden istenmez.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -8186,7 +8634,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9040,7 +9509,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9496,7 +9986,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -9850,7 +10361,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10055,7 +10587,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -10539,7 +11092,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -11199,7 +11773,70 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Sevk Sonrası Reeskont Kredisi sayfası – Gerekli Belgeler",
+      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/sevk-sonrasi-reeskont-kredileri/kisa-vadeli-ihracat-kredi-sigortası-kapsaminda-sevk-sonrasi-reeskont-kredisi"
+     },
+     "belgeler": [
+      "Kredi Talep Formu (Ek-1)",
+      "Satış sözleşmesi veya proforma fatura örneği (Kırgızistan, Özbekistan, Tacikistan, Gürcistan, Rusya, Ukrayna, Belarus, Moldova’ya ihracatta satış sözleşmesi zorunlu)",
+      "Taşıma belgesi örneği (CMR, konşimento vb.)",
+      "Vade bilgisini içeren İngilizce faturanın aslı",
+      "Malın yurt dışına çıktığını gösteren damgalı gümrük beyannamesi ihracatçı nüshası",
+      "Muvafakatname ve muvafakatname veren firmanın imza sirküleri (ihracatı başka bir firma yapacaksa)",
+      "SSRK Firma Taahhütnamesi ve SSRK Muvafakatnamesi",
+      "TAKPAS ve GİB Muvafakatnamesi"
+     ],
+     "formlar": [
+      {
+       "ad": "Ek-1 Kredi Talep Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/a178ee31-2485-4c29-8312-832db9c8df07/YEN%C4%B0%20Sevk%20Sonras%C4%B1%20Reeskont%20Kredisi%20-%20Kredi%20Talep%20Formu"
+      },
+      {
+       "ad": "Kredi Başvuru Evrak Seti",
+       "url": "https://www.eximbank.gov.tr/content/files/779cfdcd-3115-41f4-957e-bd3e63d56ddb/kredi-analiz-belgeleri"
+      },
+      {
+       "ad": "TAKPAS ve GİB Muvafakatnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/65fbc355-2772-40f4-9c39-c5d32c4c73f5/takpas-ve-gib-muvafakatnamesi"
+      },
+      {
+       "ad": "Transfer Talimatı",
+       "url": "https://www.eximbank.gov.tr/content/files/2a2ca71a-5243-4a6f-81e1-b34d0bf9e8f7/transfer-talimati"
+      },
+      {
+       "ad": "SSRK Firma Taahhütnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/cc40c8a7-f976-4eec-83b7-65eb40b1671e/ssrk-taahhutnamesi"
+      },
+      {
+       "ad": "SSRK Muvafakatnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/f315e4ba-4ad9-46e5-b09e-68ae606ad56d/ssrk-muvafakatnamesi"
+      }
+     ],
+     "ek_grup": {
+      "baslik": "Eximbank’la ilk kez çalışacaksanız ya da mali analiziniz güncel değilse: Kredi Başvuru Evrak Seti",
+      "belgeler": [
+       "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+       "GİB ve TAKPAS Muvafakatnamesi",
+       "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+       "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+       "Hazirun cetveli (yalnızca anonim şirketler)",
+       "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+       "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+       "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+       "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+       "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+       "KOBİ beyan formları"
+      ],
+      "kaynak": {
+       "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+       "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+      }
+     },
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12547,7 +13184,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12647,7 +13305,69 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank İhracata Hazırlık Kredisi sayfası – Gerekli Belgeler",
+      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/kisa-vadeli-ihracat-kredileri/ihracata-hazirlik-kredisi"
+     },
+     "belgeler": [
+      "Kredi Talep Formu",
+      "Kesin teminat mektubu (Eximbank nezdinde gayrinakdi limiti olan bir bankadan)",
+      "Muvafakatname ve muvafakatname veren firmanın imza sirküleri (ihracatı başka bir firma yapacaksa)"
+     ],
+     "formlar": [
+      {
+       "ad": "Kredi Talep Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/5eb46c95-6c02-4a8d-9cd3-0c00ee23db8d/ihracata-hazirlik-kredisi-kredi-talep-formu"
+      },
+      {
+       "ad": "İhracatçı Muvafakatnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/d51d10e3-0d3e-4355-a038-051730d42cac/muvafakatname"
+      },
+      {
+       "ad": "Teminat Mektubu",
+       "url": "https://www.eximbank.gov.tr/content/files/a46718d3-127d-48f6-b07d-7dfc312fa1bb/ek-form-tm-teminat-mektubu"
+      },
+      {
+       "ad": "Transfer Talimatı",
+       "url": "https://www.eximbank.gov.tr/content/files/0965b201-3bc0-47f5-9202-ec81da6a8c6d/transfer-talimati%20(10)"
+      },
+      {
+       "ad": "Fatura / Özel Fatura / Serbest Bölge İşlem Formu Bildirimi",
+       "url": "https://www.eximbank.gov.tr/content/files/f4d5a7bf-7778-4dbe-bb5d-2d0ec65add9a/Fatura%20%20%C3%96zel%20Fatura%20%20Serbest%20B%C3%B6lge%20%C4%B0%C5%9Flem%20Formu%20Bildirimi"
+      },
+      {
+       "ad": "Muvafakatname Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/e2d5e657-046a-44a1-99b6-7c82b393f72e/muvafakatname-formu"
+      },
+      {
+       "ad": "Bildirim Formu-GB-ETGB",
+       "url": "https://www.eximbank.gov.tr/content/files/43b803b8-d654-465b-87ed-c65fcd60d27f/bildirim-formu-gb-etgb"
+      }
+     ],
+     "ek_grup": {
+      "baslik": "Eximbank’la ilk kez çalışacaksanız ya da mali analiziniz güncel değilse: Kredi Başvuru Evrak Seti",
+      "belgeler": [
+       "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+       "GİB ve TAKPAS Muvafakatnamesi",
+       "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+       "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+       "Hazirun cetveli (yalnızca anonim şirketler)",
+       "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+       "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+       "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+       "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+       "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+       "KOBİ beyan formları"
+      ],
+      "kaynak": {
+       "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+       "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+      }
+     },
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -12746,7 +13466,28 @@
      "url": "http://www.eximbank.gov.tr/",
      "ad": "Kurumun program sayfası"
     },
-    "kurum_site": "https://www.eximbank.gov.tr"
+    "kurum_site": "https://www.eximbank.gov.tr",
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+      "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+     },
+     "belgeler": [
+      "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+      "GİB ve TAKPAS Muvafakatnamesi",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+      "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+      "Hazirun cetveli (yalnızca anonim şirketler)",
+      "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+      "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+      "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+      "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+      "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+      "KOBİ beyan formları"
+     ],
+     "not": "Türk Eximbank kredi başvurularında firma mali analizi ve istihbarat çalışması için bu evrak setini ister; programa özel talep formu başvurduğunuz Eximbank şubesinden ya da aracı bankadan alınır.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "platform",
@@ -14921,10 +15662,68 @@
       "Proje Bilgi Formu (Eximbank verir)",
       "YMM/SMMM onaylı Harcama Belgeleri Listesi ve belge fotokopileri (Ek-2)",
       "Yapılan/yapılacak satın almalara (mağaza, tesis, marka, şirket vb.) ilişkin sözleşme örnekleri",
-      "Muvafakatname (ihracatçı ile imalatçı farklıysa)",
+      "Muvafakatname ve muvafakatname veren firmanın imza sirküleri (ihracatı başka bir firma yapacaksa)",
       "İmalatçılar için oda tasdikli kapasite raporu",
       "Serbest bölge firmaları için Ticaret Bakanlığı Serbest Bölgeler, Yurtdışı Yatırım ve Hizmetler Genel Müdürlüğü’nce verilen geçerli “Üretim” veya “Alım-Satım” ruhsatının tasdikli örneği"
      ],
+     "formlar": [
+      {
+       "ad": "Kredi Talep Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/e56abc22-ab3e-4ac9-8f40-d7e77a66386c/talep-formu%20(1)"
+      },
+      {
+       "ad": "Harcama Belgesi",
+       "url": "https://www.eximbank.gov.tr/content/files/ebf48456-e7c8-4b71-8ea7-882a99d31b82/harcama-belgesi"
+      },
+      {
+       "ad": "Değerlendirme Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/eea92621-3e33-479f-8e7e-6da2d9b49b73/degerlendirme-formu%20(1)"
+      },
+      {
+       "ad": "İhracatçı Muvafakatnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/2488300d-3a6a-4283-86a9-582fe274f2ac/muvafakatname%20(1)"
+      },
+      {
+       "ad": "Transfer Talimatı",
+       "url": "https://www.eximbank.gov.tr/content/files/f570c45b-0b5b-4eca-bdf0-1043a03c09de/transfer-talimati%20(18)"
+      },
+      {
+       "ad": "Fatura / Özel Fatura / Serbest Bölge İşlem Formu Bildirimi",
+       "url": "https://www.eximbank.gov.tr/content/files/6e5248ae-3682-4042-b542-ebcfc7bda704/Fatura%20%20%C3%96zel%20Fatura%20%20Serbest%20B%C3%B6lge%20%C4%B0%C5%9Flem%20Formu%20Bildirimi"
+      },
+      {
+       "ad": "Muvafakatname Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/a11f3f5b-a95a-46b5-9464-b0ec2f01b11f/muvafakatname-formu"
+      },
+      {
+       "ad": "Bildirim Formu-GB-ETGB",
+       "url": "https://www.eximbank.gov.tr/content/files/7d5f9c00-5a81-4ab4-a66a-a60bb8b23974/bildirim-formu-gb-etgb"
+      },
+      {
+       "ad": "Teminat Mektubu",
+       "url": "https://www.eximbank.gov.tr/content/files/0de3c580-eb02-49af-a0bd-c2bee853f42b/teminat-mektubu"
+      }
+     ],
+     "ek_grup": {
+      "baslik": "Eximbank’la ilk kez çalışacaksanız ya da mali analiziniz güncel değilse: Kredi Başvuru Evrak Seti",
+      "belgeler": [
+       "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+       "GİB ve TAKPAS Muvafakatnamesi",
+       "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+       "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+       "Hazirun cetveli (yalnızca anonim şirketler)",
+       "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+       "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+       "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+       "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+       "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+       "KOBİ beyan formları"
+      ],
+      "kaynak": {
+       "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+       "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+      }
+     },
      "kontrol": "2026-12-10"
     }
    },
@@ -14992,13 +15791,78 @@
     "adimlar": [],
     "hazirlik": {
      "kaynak": {
-      "ad": "Türk Eximbank IBRD Yeşil İhracat Destek Kredisi sayfası – Başvuru Evrakları",
+      "ad": "Türk Eximbank IBRD Yeşil İhracat Destek Kredisi sayfası – Gerekli Belgeler",
       "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/orta-uzun-vadeli-ihracat-kredileri/ibrd-yesil-ihracat-destek-kredisi"
      },
      "belgeler": [
       "Kredi Talep Formu",
-      "Harcama Belgeleri"
+      "Harcama Belgesi",
+      "Kesin Teminat Mektubu",
+      "Muvafakatname ve muvafakatname veren firmanın imza sirküleri (ihracatı başka bir firma yapacaksa)",
+      "Çevresel ve sosyal standartlara uyum ve sürdürülebilirlik süreçleri kapsamında Eximbank’ın isteyeceği dokümanlar"
      ],
+     "formlar": [
+      {
+       "ad": "Kredi Talep Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/924e72c5-bbcf-466a-8cb3-42bf6fb346c9/ibrd-yesil-ihracat-destek-kredisi-talep-formu"
+      },
+      {
+       "ad": "Harcama Belgeleri",
+       "url": "https://www.eximbank.gov.tr/content/files/97225488-4606-49a2-862c-09f76be581f2/harcama-belgeleri%20(2)"
+      },
+      {
+       "ad": "OUV İhracat Taahhütnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/27417c88-d444-4d48-92da-da43d2762ec1/ouv-ihracat-taahhutnamesi-3"
+      },
+      {
+       "ad": "İhracatçı Muvafakatnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/a1bf4827-5a1d-4685-a50c-5db8cd48ee81/ihracatci-muvafakatnamesi-5"
+      },
+      {
+       "ad": "IBRD Yeşil İhracat Destek Kredisi Taahhütnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/9e3a6068-9f97-43e1-8a41-a0296e7af732/ek-2-turk-eximbank-yesil-ihracat-destek-projesi-kredisi-taahhutnamesi"
+      },
+      {
+       "ad": "Fatura / Özel Fatura / Serbest Bölge İşlem Formu Bildirimi",
+       "url": "https://www.eximbank.gov.tr/content/files/a6913a77-6705-4cd0-b313-4494f138f121/fatura-ozel-fatura-serbest-bolge-islem-formu-bildirimi-1"
+      },
+      {
+       "ad": "Bildirim Formu-GB-ETGB",
+       "url": "https://www.eximbank.gov.tr/content/files/e88f937d-b62f-41ec-823e-4ee84246f6ac/bildirim-formu-gb-etgb-1"
+      },
+      {
+       "ad": "Muvafakatname Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/4dde564e-527a-416b-8006-b8f1a36adba5/muvafakatname-formu-2"
+      },
+      {
+       "ad": "Teminat Mektubu",
+       "url": "https://www.eximbank.gov.tr/content/files/c386cbf0-0d2c-49a2-aa1a-08ab2acccf0e/form-tm-3-1"
+      },
+      {
+       "ad": "Transfer Talimati",
+       "url": "https://www.eximbank.gov.tr/content/files/8dac867f-3276-418a-9cb0-25d07fbbfa29/transfer-talimati-11-1"
+      }
+     ],
+     "ek_grup": {
+      "baslik": "Eximbank’la ilk kez çalışacaksanız ya da mali analiziniz güncel değilse: Kredi Başvuru Evrak Seti",
+      "belgeler": [
+       "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+       "GİB ve TAKPAS Muvafakatnamesi",
+       "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+       "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+       "Hazirun cetveli (yalnızca anonim şirketler)",
+       "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+       "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+       "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+       "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+       "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+       "KOBİ beyan formları"
+      ],
+      "kaynak": {
+       "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+       "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+      }
+     },
      "kontrol": "2026-12-10"
     }
    },
@@ -15088,9 +15952,30 @@
       "Kredi Talep Formu",
       "Harcama Belgesi",
       "Kesin Teminat Mektubu",
-      "Muvafakatname (ihracatçı ile imalatçı farklıysa)",
-      "Çevresel ve sosyal standartlara uyum kapsamında istenecek dokümanlar"
+      "Muvafakatname ve muvafakatname veren firmanın imza sirküleri (ihracatı başka bir firma yapacaksa)",
+      "Çevresel ve sosyal standartlara uyum ve sürdürülebilirlik süreçleri kapsamında Eximbank’ın isteyeceği dokümanlar"
      ],
+     "formlar": [],
+     "ek_grup": {
+      "baslik": "Eximbank’la ilk kez çalışacaksanız ya da mali analiziniz güncel değilse: Kredi Başvuru Evrak Seti",
+      "belgeler": [
+       "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+       "GİB ve TAKPAS Muvafakatnamesi",
+       "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+       "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+       "Hazirun cetveli (yalnızca anonim şirketler)",
+       "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+       "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+       "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+       "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+       "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+       "KOBİ beyan formları"
+      ],
+      "kaynak": {
+       "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+       "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+      }
+     },
      "kontrol": "2026-12-10"
     }
    },
@@ -15176,7 +16061,38 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.eximbank.gov.tr/",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank TİM Wings Programı sayfası",
+      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/krediler/tim-wings-programi"
+     },
+     "belgeler": [
+      "TSE K 645 kriterlerine göre alınmış Kadın Girişimci Belgesi",
+      "TIM WINGS Bilgi Talep Formu ve Kayıt Formu"
+     ],
+     "ek_grup": {
+      "baslik": "Eximbank’la ilk kez çalışacaksanız ya da mali analiziniz güncel değilse: Kredi Başvuru Evrak Seti",
+      "belgeler": [
+       "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+       "GİB ve TAKPAS Muvafakatnamesi",
+       "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+       "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+       "Hazirun cetveli (yalnızca anonim şirketler)",
+       "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+       "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+       "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+       "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+       "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+       "KOBİ beyan formları"
+      ],
+      "kaynak": {
+       "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+       "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+      }
+     },
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -15251,7 +16167,26 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.eximbank.gov.tr/",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank Spesifik İhracat Kredi Sigortası sayfası – Gerekli Belgeler",
+      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/alacak-sigortasi/orta-ve-uzun-vadeli-alacak-sigortasi/spesifik-ihracat-kredi-sigortasi"
+     },
+     "belgeler": [
+      "Başvuru Formu",
+      "Firmayı temsil ve ilzama yetkili kişilerin güncel noter onaylı imza sirküleri",
+      "Yetkililerin T.C. kimlik numaralı kimlik fotokopileri (imza sirkülerinde varsa gerekmez)",
+      "Alıcının son üç yıla ait bağımsız denetimden geçmiş bilanço ve gelir tabloları (toplam vadeli satış 500.000 ABD dolarını aşan işlemlerde)",
+      "Başvuru sahibinin son üç yıla ait YMM/SMMM tasdikli bilanço ve gelir tabloları",
+      "İşleme ait satış sözleşmesi ya da taslağı (varsa)",
+      "Türk Eximbank Çevresel ve Sosyal Etki Bilgi Formu (vadesi 24 ay ve üzeri işlemler)",
+      "Poliçe tanzim ücretinin yatırıldığını gösteren dekont"
+     ],
+     "formlar": [],
+     "not": "Teklif onaylandıktan sonra ayrıca Rüşvet Taahhütnamesi ve Muvafakatnamesi ile (A/B risk kategorisindeki işlemlerde) bağımsız danışmanın Çevresel ve Sosyal Etki Değerlendirme Raporu istenir.",
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",
@@ -15399,7 +16334,109 @@
     "yontem": "bilgi",
     "form": null,
     "online": "https://www.eximbank.gov.tr/",
-    "adimlar": []
+    "adimlar": [],
+    "hazirlik": {
+     "kaynak": {
+      "ad": "Türk Eximbank İhracat Destek Finansmanı sayfası – Gerekli Belgeler",
+      "url": "https://www.eximbank.gov.tr/tr/urun-ve-hizmetlerimiz/faizsiz-bankacilik/faizsiz-bankacilik-urunleri/ihracat-destek-finansmani"
+     },
+     "belgeler": [
+      "Talep Formu",
+      "Muvafakatname (ihracatçı farklıysa; turizm için ayrı form var)",
+      "Yaptırım Taahhütnamesi",
+      "Firma Taahhütnamesi (Ek-4A; TSK ve bağlı kuruluşlar için Ek-4B)",
+      "Döviz Pozisyonu Bildirim Formu (Ek-5) ve Firma Döviz Pozisyon Beyanı (Ek-8)",
+      "Çift Kullanımlı ve Hassas Maddeler Beyan ve Taahhüt Formu",
+      "Teminat: avalli/avalsiz bono ya da teminat mektubu"
+     ],
+     "formlar": [
+      {
+       "ad": "Talep Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/bcc0cf39-ebcd-4567-b3ad-39812a6be874/ihracat-destek-finansmani-talep-formu"
+      },
+      {
+       "ad": "Muvafakatname",
+       "url": "https://www.eximbank.gov.tr/content/files/3598d91e-9ff9-44e2-adb4-53f1f99bd6a9/ek-1a-muvafakatname"
+      },
+      {
+       "ad": "Muvafakatname (Turizm)",
+       "url": "https://www.eximbank.gov.tr/content/files/d146571e-e8c1-41fd-83a1-c5d7b2926ad0/ek-1b-muvafakatname-turizm"
+      },
+      {
+       "ad": "Yaptırım Taahhütnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/bebe201d-08cb-48d6-ba47-dba20d396d6c/ek-3-yaptirim-taahhutnamesi"
+      },
+      {
+       "ad": "Ek-4A Firma Taahhütnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/f2919f06-66ae-43ce-ba40-27e93ca21fdd/ek-4a-firma-taahhutnamesi"
+      },
+      {
+       "ad": "Ek-4B Firma Taahhütnamesi (TSK)",
+       "url": "https://www.eximbank.gov.tr/content/files/e908548a-5fd3-4d94-b447-0397bcd1dbe9/ek-4b-firma-taah-tsk"
+      },
+      {
+       "ad": "Yüksek Teknoloji Taahhütnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/3a974c53-aedf-45f0-b4c4-9e5f83a9f1ec/ek-5-yuksek-teknoloji"
+      },
+      {
+       "ad": "Çift Kullanımlı ve Hassas Maddeler Beyan ve Taahhüt Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/3ac9313d-0580-4fbf-8b4f-fb182216504a/ek-6-cift-kullanimli-ve-hassas-maddeler-musteri-beyan-ve-taahhut-formu"
+      },
+      {
+       "ad": "Ek-5 Döviz Pozisyonu Bildirim Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/2d168647-9e45-4da1-8508-110540aea9d6/ek-5-doviz-pozisyonu-bildirim-formu"
+      },
+      {
+       "ad": "Ek-8 Firma Döviz Pozisyon Beyanı",
+       "url": "https://www.eximbank.gov.tr/content/files/29e193ee-afa8-447a-ad2d-a425fd977f47/ek-8-firma-doviz-pozisyon-beyani"
+      },
+      {
+       "ad": "GTİP Kodları",
+       "url": "https://www.eximbank.gov.tr/content/files/999b3df3-e60e-4685-9af4-93c93f6cddc4/ek-7-gtip-kodlari"
+      },
+      {
+       "ad": "Gümrük Beyannamesi Bildirim Formu",
+       "url": "https://www.eximbank.gov.tr/content/files/6eeb97ca-8b0c-40e9-aa6b-9f7736cc9778/ek-form-gb-bildirim-formu"
+      },
+      {
+       "ad": "Taahhüt Kapatma Muvafakatnamesi",
+       "url": "https://www.eximbank.gov.tr/content/files/9429d46b-b83e-4567-81a6-836735e4cd50/ek-form-taahhut-kapatma-formu-muvafakatname"
+      },
+      {
+       "ad": "Avalsiz Bono",
+       "url": "https://www.eximbank.gov.tr/content/files/f283c574-1dc5-4103-8966-17e674efbc26/ek-2b-avalsiz-bono"
+      },
+      {
+       "ad": "Avalli Bono Örneği",
+       "url": "https://www.eximbank.gov.tr/content/files/96976ff3-06d1-4b26-b508-09857e38326f/Ek-2A%20Avalli%20Bono%20%C3%96rne%C4%9Fi"
+      },
+      {
+       "ad": "Teminat Mektubu",
+       "url": "https://www.eximbank.gov.tr/content/files/62380c81-8902-438f-aba0-e443043536c6/Ek%20Form-TM"
+      }
+     ],
+     "ek_grup": {
+      "baslik": "Eximbank’la ilk kez çalışacaksanız ya da mali analiziniz güncel değilse: Kredi Başvuru Evrak Seti",
+      "belgeler": [
+       "Bilanço ve gelir tabloları (son 3 tam yıl ve cari dönem: kurumlar vergisi ve geçici vergi beyannameleri, cari dönem bilançosu)",
+       "GİB ve TAKPAS Muvafakatnamesi",
+       "Firmayı temsil ve ilzama yetkili kişilerin güncel imza sirküleri ve kimlik fotokopileri",
+       "Son 3 yıla ait detay mizanlar (gerekirse ara dönem detay mizanları)",
+       "Hazirun cetveli (yalnızca anonim şirketler)",
+       "Ticaret sicil gazeteleri (ilk kez kredili çalışacak firmalardan kuruluş gazetesi de)",
+       "Uzun vadeli borç itfa tablosu (yalnızca 3 yıldan uzun vadeli krediler için)",
+       "Bağımsız denetim raporu ve Kurumsal Yönetim İlkelerine Uyum Raporu (bankacılık sektöründeki toplam riski 100 milyon TL ve üzeri olanlar)",
+       "Kredi derecelendirme raporu (toplam riski 500 milyon TL ve üzeri olanlar)",
+       "Devam eden / tamamlanan işler tablosu (proje/taahhüt firmaları)",
+       "KOBİ beyan formları"
+      ],
+      "kaynak": {
+       "ad": "Türk Eximbank Kredi Başvuru Evrak Seti",
+       "url": "https://www.eximbank.gov.tr/content/files/3adf37df-0fa0-42b9-b170-8ce93fd87d14/kredi-basvuru-evrak-seti"
+      }
+     },
+     "kontrol": "2026-12-10"
+    }
    },
    "kredi": null,
    "kaynak": "kurum-sitesi",

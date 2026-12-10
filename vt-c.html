@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612100621"><\/script><script src="assets/en.js?v=202612100621"><\/script>');}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tüm destekler – FonRota</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FonRota">
+<meta property="og:title" content="Tüm destekler – FonRota">
+<meta property="og:description" content="Şirketinize ve KOBİ ölçeğinize uygun hibe, kredi ve teşvikleri bulun; başvuru formunuz otomatik dolsun.">
+<meta property="og:image" content="https://tqr6dy7y9f-source.github.io/fonrota/assets/icons/icon-512.png">
+<meta name="author" content="FonRota proje ekibi">
+<meta name="copyright" content="FonRota © 2026 FonRota proje ekibi. Tüm hakları saklıdır.">
+<meta name="description" content="Şirketinize ve KOBİ ölçeğinize uygun hibe, kredi ve teşvikleri bulun; başvuru formunuz otomatik dolsun.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#F3F6F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1C1F" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="FonRota">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=202612100621">
+</head>
+<body data-page="destekler">
+<header class="top" id="top"></header>
+<main data-page="destekler">
+<noscript><p class="notice" style="margin:20px auto;max-width:720px">Bu sayfa JavaScript ile çalışır. Tarayıcınızda JavaScript’i açıp sayfayı yenileyin.</p></noscript>
+<div class="wrap">
+  <h1 style="margin:28px 0 6px">Tüm destekler</h1>
+  <p class="muted">Şirketler, KOBİ’ler ve girişimciler için hibe, kredi ve teşvikler.</p>
+  <div id="notice"></div>
+  <div class="notice" id="cta-test" hidden>Hangi desteklere uygun olduğunuzu görmek için <a href="bul.html"><strong>kısa uygunluk testini</strong></a> yapın.</div>
+  <div class="bar-filters" role="group" aria-label="Filtreler">
+    <div class="chips" id="f-tur"><button class="chip" aria-pressed="true" data-v="">Hepsi</button><button class="chip" aria-pressed="false" data-v="hibe">Hibe</button><button class="chip" aria-pressed="false" data-v="kredi">Kredi</button><button class="chip" aria-pressed="false" data-v="vergi">Vergi, prim ve teşvik</button></div>
+    <label>Kurum <select class="input" id="f-kurum"></select></label>
+    <label>İl <select class="input" id="f-il"></select></label>
+    <label>Ölçek <select class="input" id="f-olcek"></select></label>
+    <label>Ara <input class="input" type="search" id="f-q" placeholder="ör. makine, ihracat"></label>
+    <label>Sırala <select class="input" id="f-sort"><option value="uygun">En uygun önce</option><option value="tarih">Son başvuru yakın</option><option value="tutar">Tutar yüksek</option></select></label>
+  </div>
+  <p class="small muted" id="count" aria-live="polite" style="padding-top:14px"></p>
+  <ul class="list" id="list"><li class="empty yukleniyor">Destekler yükleniyor…</li></ul>
+  <aside class="eksik-kutu"><div><b>Listemizde olmayan bir destek mi biliyorsunuz?</b><span>Gözümüzden kaçan bir hibe, kredi ya da teşvik varsa bize bildirin; kontrol edip ekleyelim.</span></div><button type="button" class="btn ghost" data-gb="eksik">➕ Eksik destek bildir</button></aside>
+</div>
+</main>
+<footer class="site" id="footer"></footer>
+<script src="config.js?v=202612100621"></script>
+<script src="assets/prompts.js?v=202612100621"></script>
+<script src="assets/core.js?v=202612100621"></script>
+</body>
+</html>

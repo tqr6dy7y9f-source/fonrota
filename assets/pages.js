@@ -832,10 +832,14 @@ function ozelHazirlikHTML(x, p, oz) {
     <h4 class="hz-alt">Hazırlayacağınız belgeler</h4>
     <div class="belge-liste ozel">${oz.belgeler.map(b => `<label><input type="checkbox" data-belge="${esc(b)}"${bel[b] ? " checked" : ""}> <span>${D.terim(b)}</span></label>`).join("")}</div>
     ${oz.not ? `<p class="small hz-not">${D.terim(oz.not)}</p>` : ""}
+    ${oz.ek_grup ? `<details class="hz-ek"><summary>${esc(oz.ek_grup.baslik)} <small>${oz.ek_grup.belgeler.filter(b => bel[b]).length}/${oz.ek_grup.belgeler.length}</small></summary>
+      <div class="belge-liste ozel">${oz.ek_grup.belgeler.map(b => `<label><input type="checkbox" data-belge="${esc(b)}"${bel[b] ? " checked" : ""}> <span>${D.terim(b)}</span></label>`).join("")}</div>
+      <p class="small muted hz-kaynak">Kaynak: <a href="${esc(oz.ek_grup.kaynak.url)}" target="_blank" rel="noopener">${esc(oz.ek_grup.kaynak.ad)} ↗</a></p></details>` : ""}
+    ${oz.formlar?.length ? `<h4 class="hz-alt">Kurumun resmi formları</h4><ul class="hz-form">${oz.formlar.map(f => `<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.ad)} ↗</a></li>`).join("")}</ul>` : ""}
     ${kaynakSatiri(oz)}</section>`;
 }
 function hazirlikBagla(kutu, x, yenile) {
-  $$("[data-belge]", kutu).forEach(i => i.onchange = async () => { const pr = await Store.profile() || {}; const b = { ...(pr.belgeler || {}), [i.dataset.belge]: i.checked }; await Store.saveProfile({ belgeler: b }); if (yenile) { yenile({ ...pr, belgeler: b }); const d = $(".hz.belge", kutu); if (d) d.open = true; } });
+  $$("[data-belge]", kutu).forEach(i => i.onchange = async () => { const pr = await Store.profile() || {}; const b = { ...(pr.belgeler || {}), [i.dataset.belge]: i.checked }; await Store.saveProfile({ belgeler: b }); if (yenile) { const ekAcik = !!$(".hz-ek[open]", kutu); yenile({ ...pr, belgeler: b }); const d = $(".hz.belge", kutu); if (d) d.open = true; const e = $(".hz-ek", kutu); if (e && ekAcik) e.open = true; } });
   $$("[data-hz]", kutu).forEach(i => {
     i.onclick = e => e.stopPropagation();
     i.onchange = async () => { const pr = await Store.profile() || {}; const h = { ...(pr.hazirlik || {}), [i.dataset.hz]: i.checked }; await Store.saveProfile({ hazirlik: h }); if (yenile) yenile({ ...pr, hazirlik: h }); };
