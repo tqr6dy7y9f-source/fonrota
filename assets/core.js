@@ -722,14 +722,17 @@ function metinBilgi(t) {
   // Kuruluş yılı: "2018'de kurduk", "2018 yılında kurulan", "5 yıldır", "geçen yıl kurduk", "yeni kurduk"
   const yil = s.match(/\b(19[5-9]\d|20[0-4]\d)\s*('?\s*(de|da|te|ta|den|dan|ten|tan)\b|yılında|senesinde|yılından beri|senesinden beri|tarihinde|kuruluş|kurul|beri)/);
   const kurYil = s.match(/kuruluş(umuz)?( yılı(mız)?)?[:\s]+(19[5-9]\d|20[0-4]\d)/);
-  const sure = s.match(new RegExp(SW + "\\s*(yıl|sene)(dır|dir|dur|dür|dan beri|den beri|lık bir|lik bir)"));
+  const sure = s.match(new RegExp(SW + "\\s*(yıl|sene)(dır|dir|dur|dür|dan beri|den beri|lık|lik)\\b"));
   if (kurYil) r.kurulusYili = +kurYil[4];
   else if (yil && +yil[1] <= buYil) r.kurulusYili = +yil[1];
-  else if (sure && n(sure[1]) != null && n(sure[1]) < 120) r.kurulusYili = buYil - n(sure[1]);
+  else if (/yeni (kurdu|kurul|açt)|(bu (yıl|sene))[^.]{0,40}?(kurdu|kurul|açt)/.test(s)) r.kurulusYili = buYil;
+  else if (sure && n(sure[1]) != null && n(sure[1]) < 120 && !/^\s*(bir )?(tecrübe|deneyim|birikim|meslek)/.test(s.slice(sure.index + sure[0].length))) r.kurulusYili = buYil - n(sure[1]);
   else if (/geçen (yıl|sene)[^.]{0,40}?(kur|açt|başla)/.test(s)) r.kurulusYili = buYil - 1;
   else if (/(bu (yıl|sene)|yeni)[^.]{0,40}?(kurdu|kurul|açt|başladı)|yeni kurulan|yeni kurulmuş|yeni açtı/.test(s)) r.kurulusYili = buYil;
   // İl
-  const il = ILLER.find(i => new RegExp("(^|[^a-zçğıöşü])" + low(i) + "(?=$|[^a-zçğıöşü]|')").test(s));
+  // "İstanbul'da", "istanbuldayım", "Ankaradan", "İzmirli", "Bursa'ya" gibi ekli yazımlar da tanınır
+  const EK = "(?:'?(?:da|de|ta|te|dan|den|tan|ten|daki|deki|taki|teki|lı|li|lu|lü|ya|ye|a|e|ın|in|un|ün|nın|nin|nun|nün)[a-zçğıöşü]{0,6})?";
+  const il = ILLER.find(i => new RegExp("(^|[^a-zçğıöşü])" + low(i) + EK + "(?=$|[^a-zçğıöşü])").test(s));
   if (il) r.il = il;
   // Ciro: "yıllık cirom 3 milyon", "ciromuz 25 milyon TL", "2,5 milyon lira satış"
   const ciro = s.match(/(ciro|satış|hasılat)[^.\d]{0,30}?(\d+(?:[.,]\d+)?)\s*(milyar|milyon|bin)/) || s.match(/(\d+(?:[.,]\d+)?)\s*(milyar|milyon|bin)\s*(tl|lira)?[^.]{0,20}(ciro|satış|hasılat)/);
