@@ -895,3 +895,11 @@ html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: tra
 .nav .arac-menu a[aria-current="page"] small{color:var(--muted)}
 .mobil-menu .mm-baslik{margin:10px 10px 0;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.arac-menu,.arac-btn .ok{transition:none}}
+
+/* Eklenti tanıtım videosu (gerçek KOSGEB formu) */
+.ekl-video{margin:12px 0 0}
+.ekl-video video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--line);background:#12343B;box-shadow:0 14px 34px -20px rgba(18,52,59,.5)}
+.ekl-video figcaption{margin-top:8px;font-size:14px;line-height:1.5;color:var(--muted)}
+.rh-video{grid-column:1/-1;border-top:1px solid var(--line);padding-top:22px}
+.rh-video h3{margin:0;font-size:19px}
+.rh-adim:has(.rh-video) .rh-gorsel{position:static}

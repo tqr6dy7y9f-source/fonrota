@@ -1781,6 +1781,12 @@ P.hesaplayici = async () => {};
 P.gizlilik = async () => {};
 
 /* ---------- Başlatma ---------- */
+function videolar() {
+  const vs = document.querySelectorAll("video[data-oto]"); if (!vs.length || !("IntersectionObserver" in window)) return;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const io = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting && !v.dataset.elle) v.play().catch(() => {}); else if (!e.isIntersecting) v.pause(); }), { threshold: 0.5 });
+  vs.forEach(v => { v.addEventListener("pause", () => { if (v.getBoundingClientRect().top < innerHeight && v.getBoundingClientRect().bottom > 0) v.dataset.elle = "1"; }); io.observe(v); });
+}
 async function run(page) {
   window.scrollTo(0, 0);
   ROOT = document.querySelector(`main[data-page="${page}"]`) || document;
@@ -1791,6 +1797,7 @@ async function run(page) {
     eklentiyeHesabiBildir();
     await (P[page] || P.index)();
   } catch (e) { console.error(e); }
+  try { videolar(); } catch { /* video yok */ }
 }
 if (D.BUNDLE) {
   window.__route = () => { const page = (location.hash.slice(1) || "index"); document.querySelectorAll("main[data-page]").forEach(m => m.hidden = m.dataset.page !== page); run(page); };
