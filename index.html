@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612101204"><\/script><script src="assets/en.js?v=202612101204"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612140811"><\/script><script src="assets/en.js?v=202612140811"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,8 +24,8 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612101204">
-<link rel="stylesheet" href="assets/ana.css?v=202612101204">
+<link rel="stylesheet" href="assets/style.css?v=202612140811">
+<link rel="stylesheet" href="assets/ana.css?v=202612140811">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -278,10 +278,10 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612101204"></script>
-<script src="assets/prompts.js?v=202612101204"></script>
-<script src="assets/core.js?v=202612101204"></script>
-<script src="assets/pages.js?v=202612101204"></script>
+<script src="config.js?v=202612140811"></script>
+<script src="assets/prompts.js?v=202612140811"></script>
+<script src="assets/core.js?v=202612140811"></script>
+<script src="assets/pages.js?v=202612140811"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -396,20 +396,19 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <script>
 (function(){
   var k=document.querySelector(".d-form"); if(!k) return;
-  var serit=k.querySelector(".df-serit"),sl=k.querySelectorAll(".df-slayt"),nk=k.querySelectorAll(".df-noktalar button"),n=sl.length,i=0,z=null,elle=false;
+  var serit=k.querySelector(".df-serit"),sl=k.querySelectorAll(".df-slayt"),nk=k.querySelectorAll(".df-noktalar button"),n=sl.length,i=0,z=null,gorunur=false;
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
   function git(j){i=(j+n)%n;serit.style.transform="translateX("+(-100*i)+"%)";for(var a=0;a<n;a++){sl[a].classList.toggle("on",a===i);sl[a].setAttribute("aria-hidden",a===i?"false":"true");sl[a].inert=a!==i;if(a===i)nk[a].setAttribute("aria-current","true");else nk[a].removeAttribute("aria-current");}}
   function dur(){clearInterval(z);z=null}
-  function basla(){if(azalt||elle||z)return;z=setInterval(function(){git(i+1)},4800)}
-  [].forEach.call(nk,function(b,a){b.onclick=function(){elle=true;dur();git(a)}});
-  [].forEach.call(k.querySelectorAll(".df-ok"),function(b){b.onclick=function(){elle=true;dur();git(i+(+b.dataset.yon))}});
-  k.addEventListener("mouseenter",dur);k.addEventListener("mouseleave",basla);k.addEventListener("focusin",dur);
+  function basla(){if(azalt||!gorunur)return;dur();z=setInterval(function(){git(i+1)},4800)}
+  [].forEach.call(nk,function(b,a){b.onclick=function(){git(a);basla()}});
+  [].forEach.call(k.querySelectorAll(".df-ok"),function(b){b.onclick=function(){git(i+(+b.dataset.yon));basla()}});
   var x0=null;k.addEventListener("touchstart",function(e){x0=e.touches[0].clientX},{passive:true});
-  k.addEventListener("touchend",function(e){if(x0==null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>40){elle=true;dur();git(i+(d<0?1:-1))}},{passive:true});
+  k.addEventListener("touchend",function(e){if(x0==null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>40){git(i+(d<0?1:-1));basla()}},{passive:true});
   git(0);
   var adim=k.closest(".yol-adim");
-  if(!("IntersectionObserver" in window)||!adim){basla();return;}
-  new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setTimeout(basla,2600);else dur()})},{threshold:.3}).observe(adim);
+  if(!("IntersectionObserver" in window)||!adim){gorunur=true;basla();return;}
+  new IntersectionObserver(function(es){es.forEach(function(e){gorunur=e.isIntersecting;if(gorunur)setTimeout(basla,2600);else dur()})},{threshold:.3}).observe(adim);
 })();
 </script>
 </body>

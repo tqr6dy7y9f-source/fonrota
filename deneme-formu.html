@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612101204"><\/script><script src="assets/en.js?v=202612101204"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612140811"><\/script><script src="assets/en.js?v=202612140811"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deneme formu – FonRota</title>
 <meta property="og:type" content="website">
@@ -26,7 +26,7 @@ h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:0 0 12px;color:var(--v
 p.soluk{color:var(--soluk);margin:0 0 6px}
 label{display:block;font-weight:600;margin:12px 0 4px;font-size:14px}
 input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--cizgi);border-radius:6px;font:inherit;background:var(--kart);color:var(--yazi)}
-textarea{min-height:80px}
+textarea{min-height:80px;field-sizing:content}.sinir{font-weight:400;color:var(--soluk)}
 .iki{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
 @media (max-width:600px){.iki{grid-template-columns:1fr}}
 table{width:100%;border-collapse:collapse}td{padding:6px 0;vertical-align:middle}td:first-child{width:42%;font-weight:600;font-size:14px;padding-right:12px}
@@ -75,7 +75,13 @@ button{background:var(--vurgu);color:#fff;border:none;border-radius:6px;padding:
 
     <h2 style="margin-top:22px">4. Proje</h2>
     <label for="proje">Proje Adı *</label><input id="proje" name="proje_adi" required>
-    <label for="ozet">Proje Özeti</label><textarea id="ozet" name="proje_ozeti"></textarea>
+    <label for="ozet">Proje Özeti <span class="sinir">(en fazla 600 karakter)</span></label><textarea id="ozet" name="proje_ozeti" maxlength="600"></textarea>
+    <label for="tarihce">İşletmenin Tarihçesi ve Deneyimleri</label><textarea id="tarihce" name="tarihce"></textarea>
+    <label for="mevcut">Proje Konusu ile İlgili Mevcut Durum</label><textarea id="mevcut" name="mevcut_durum"></textarea>
+    <label for="amac">Projenin Amacı ve Gerekçesi</label><textarea id="amac" name="amac"></textarea>
+    <label for="hedef">Projenin Hedefleri ve Faaliyetleri</label><textarea id="hedef" name="hedefler"></textarea>
+    <label for="risk">Riskler ve Önlemler</label><textarea id="risk" name="riskler"></textarea>
+    <label for="surd">Sürdürülebilirlik</label><textarea id="surd" name="surdurulebilirlik"></textarea>
     <label for="sifre">Başvuru takip şifresi belirleyin</label><input id="sifre" type="password" name="sifre">
     <label class="onay"><input type="checkbox" name="kvkk" required> Kişisel verilerin işlenmesine ilişkin aydınlatma metnini okudum. *</label>
     <p style="margin-top:16px"><button type="submit">Başvuruyu gönder</button></p>

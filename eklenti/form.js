@@ -12,7 +12,7 @@ async function hazirla() {
     $("#profil").innerHTML = `<b>Önce FonRota hesabınla giriş yap.</b><span class="muted">FonRota sitesinde giriş yaptığında bilgilerin eklentiye kendiliğinden gelir. <a href="${AYAR.SITE_URL}hesap.html" target="_blank">FonRota’yı aç</a></span>`;
     $("#birak").hidden = true; return;
   }
-  profil = kayit.p;
+  profil = await bilgiler();
   const dolu = Object.keys(ALAN_ADI).filter(k => profil[k]).length;
   $("#profil").innerHTML = `<b>${esc(profil.firmaUnvani || "Firma bilgilerin")}</b><span class="muted">${esc(kayit.hesap || kayit.email || "")} · ${dolu}/${Object.keys(ALAN_ADI).length} bilgi dolu · <a href="${AYAR.SITE_URL}hesap.html?sekme=profil" target="_blank">profili düzenle</a></span>`;
   const url = new URLSearchParams(location.search).get("url");
@@ -41,7 +41,7 @@ function durum(t, hata = false) { $("#durum").textContent = t; $("#durum").style
 async function doldur(bytes, ad) {
   $("#sonuc").innerHTML = ""; durum("Form dolduruluyor…");
   try {
-    const r = await FormDoldur.doldur(bytes, ad, profil, ALAN_ADI);
+    const r = await FormDoldur.doldur(bytes, ad, profil, TUM_ADI);
     if (sonBlob) URL.revokeObjectURL(sonBlob);
     sonBlob = URL.createObjectURL(r.blob);
     const yeniAd = FormDoldur.dosyaAdi(ad, r.uzanti);

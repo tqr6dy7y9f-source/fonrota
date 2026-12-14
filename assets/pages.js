@@ -1565,7 +1565,11 @@ P.eklenti = async () => {
     if (!eklentiVar()) return;  // eklenti yoksa bağlantı deneme formunu normal açar
     e.preventDefault(); const p = await Store.profile();
     if (!p || !p.olcek) { toast("Önce uygunluk testini yapın ya da giriş yapın; form bu bilgilerle dolacak."); return; }
-    const r = await eklentiyleAc(D.siteUrl("deneme-formu.html"), p, "Deneme formu");
+    const apps = await Store.list("apps").catch(() => []);
+    const son = apps.find(a => a.values && ANLATIM.some(k => a.values[k]));
+    const ek = son ? son.values : anlatimTaslak({ ad: "Örnek Destek Programı", amac: p.amaclar || [], alanlar: [] }, p);
+    const proje = Object.fromEntries(["projeAdi", "projeOzeti", ...ANLATIM].filter(k => ek[k]).map(k => [k, ek[k]]));
+    const r = await eklentiyleAc(D.siteUrl("deneme-formu.html"), { ...p, ...proje }, "Deneme formu");
     if (!r.tamam) { toast(r.hata || "Eklenti açamadı."); open(dene.href, "_blank"); }
   };
 };

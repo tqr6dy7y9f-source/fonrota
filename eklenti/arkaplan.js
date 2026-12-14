@@ -3,7 +3,7 @@ importScripts("ayar.js", "ortak.js");
 chrome.runtime.onInstalled.addListener(() => {
   chrome.contextMenus.removeAll(() => {
     chrome.contextMenus.create({ id: "fonrota", title: "FonRota ile doldur", contexts: ["editable"] });
-    Object.entries(ALAN_ADI).forEach(([k, ad]) => chrome.contextMenus.create({ id: "f:" + k, parentId: "fonrota", title: ad, contexts: ["editable"] }));
+    Object.entries(TUM_ADI).forEach(([k, ad]) => chrome.contextMenus.create({ id: "f:" + k, parentId: "fonrota", title: ad, contexts: ["editable"] }));
     // Kurum sayfasındaki PDF/Word form bağlantısı: indirip bilgilerle doldurur
     chrome.contextMenus.create({ id: "belge", title: "FonRota ile bu PDF/Word formunu doldur", contexts: ["link"],
       targetUrlPatterns: ["*://*/*.pdf", "*://*/*.pdf?*", "*://*/*.PDF", "*://*/*.docx", "*://*/*.docx?*", "*://*/*.doc", "*://*/*.doc?*"] });
@@ -14,11 +14,11 @@ chrome.contextMenus.onClicked.addListener(info => {
 });
 chrome.contextMenus.onClicked.addListener(async (info, tab) => {
   if (!String(info.menuItemId).startsWith("f:") || !tab) return;
-  const k = String(info.menuItemId).slice(2), kayit = await depo.al("profil");
+  const k = String(info.menuItemId).slice(2), t = (await takip.al())[tab.id], p = await bilgiler(t && t.ek);
   const hedef = { tabId: tab.id, frameIds: [info.frameId || 0] };
-  if (!kayit) return chrome.scripting.executeScript({ target: hedef, func: () => alert("FonRota: önce FonRota sitesinde giriş yapıp “Kurumun sitesinde otomatik doldur”a bas ya da eklenti simgesinden giriş yap.") });
+  if (!p) return chrome.scripting.executeScript({ target: hedef, func: () => alert("FonRota: önce FonRota sitesinde giriş yapıp “Kurumun sitesinde otomatik doldur”a bas ya da eklenti simgesinden giriş yap.") });
   await chrome.scripting.executeScript({ target: hedef, files: ["doldur.js"] });
-  const [r] = await chrome.scripting.executeScript({ target: hedef, func: (p, k, a) => window.__fonrota.alanaYaz(p, k, a), args: [kayit.p, k, ALAN_ADI] });
+  const [r] = await chrome.scripting.executeScript({ target: hedef, func: (p, k, a) => window.__fonrota.alanaYaz(p, k, a), args: [p, k, TUM_ADI] });
   if (r && r.result && r.result.hata) chrome.scripting.executeScript({ target: hedef, func: m => alert("FonRota: " + m), args: [r.result.hata] });
 });
 
@@ -44,8 +44,11 @@ chrome.runtime.onMessage.addListener((m, gonderen, cevap) => {
   (async () => {
     if (m.profil && typeof m.profil === "object") { const e = await depo.al("profil"); await depo.yaz("profil", { p: m.profil, zaman: Date.now(), email: (e && e.hesap) || m.profil.eposta || "", hesap: e && e.hesap, kaynak: "site" }); }
     if (!(await depo.al("profil"))) return cevap({ hata: "Profil yok. FonRota sitesinde giriş yap." });
+    // Proje anlatımı (proje adı, amacı, mevcut durum…) bu başvuruya özeldir: sekmeyle birlikte saklanır, son başvuru olarak da hatırlanır
+    const ek = projeAyikla(m.profil);
+    if (Object.keys(ek).length) await depo.yaz("basvuru", { ek, ad: m.ad || "", zaman: Date.now() });
     const tab = await chrome.tabs.create({ url: m.url, index: gonderen.tab.index + 1 });
-    const t = await takip.al(); t[tab.id] = { bitis: Date.now() + SURE, ad: m.ad }; await takip.yaz(t);
+    const t = await takip.al(); t[tab.id] = { bitis: Date.now() + SURE, ad: m.ad, ek }; await takip.yaz(t);
     cevap({ tamam: true });
   })();
   return true;
@@ -54,10 +57,10 @@ chrome.tabs.onUpdated.addListener(async (id, degisim, tab) => {
   if (degisim.status !== "complete" || !/^https?:/.test(tab.url || "")) return;
   const t = await takip.al(); const k = t[id]; if (!k) return;
   if (Date.now() > k.bitis) { delete t[id]; return takip.yaz(t); }
-  const kayit = await depo.al("profil"); if (!kayit) return;
+  const p = await bilgiler(k.ek); if (!p) return;
   try {
     await chrome.scripting.executeScript({ target: { tabId: id, allFrames: true }, files: ["doldur.js"] });
-    await chrome.scripting.executeScript({ target: { tabId: id, allFrames: true }, func: (p, a, ad) => window.__fonrota.otomatik(p, a, ad), args: [kayit.p, ALAN_ADI, k.ad || ""] });
+    await chrome.scripting.executeScript({ target: { tabId: id, allFrames: true }, func: (p, a, ad) => window.__fonrota.otomatik(p, a, ad), args: [p, TUM_ADI, k.ad || ""] });
   } catch (e) { /* bu siteye izin yok: kullanıcı eklenti simgesinden "Bu sayfayı doldur" ile doldurabilir */ chrome.action.setBadgeText({ tabId: id, text: "!" }); chrome.action.setTitle({ tabId: id, title: "FonRota: bu sayfayı doldurmak için tıkla" }); }
 });
 // Takip edilen sekmedeki bir bağlantı ya da pencere yeni sekme açarsa o sekme de doldurulur (kullanıcının açtığı boş sekmeler değil)

@@ -77,6 +77,14 @@
     for (const [k, kal] of ALAN) if (ad.some(t => kal.some(r => r.test(t)))) return k;
     return null;
   }
+  const UZUN = new Set(["konuAmac", "hedefEtki", "projeKonusu", "projeAmaci", "mevcutDurum", "projeHedefleri", "projeEtkisi", "riskler", "surdurulebilirlik", "isletmeTarihcesi", "urunTanitimi", "projeOzeti"]);
+  const cokSatirli = el => el.tagName === "TEXTAREA" || el.isContentEditable;
+  // Kutunun karakter sınırı metinden kısaysa son tam cümlede (yoksa son kelimede) kes
+  function sigdir(el, v) {
+    const n = el.maxLength; if (!(n > 0) || v.length <= n) return v;
+    const p = v.slice(0, n), c = Math.max(p.lastIndexOf(". "), p.lastIndexOf(".\n"), p.endsWith(".") ? p.length - 1 : -1);
+    return c > n * 0.5 ? p.slice(0, c + 1) : p.slice(0, p.lastIndexOf(" ") > 0 ? p.lastIndexOf(" ") : n);
+  }
   const uygun = el => !el.disabled && !el.readOnly && el.offsetParent !== null && !/^(hidden|password|file|checkbox|radio|submit|button|reset|image|search|range|color)$/i.test(el.type || "");
   function yaz(el, v) {
     if (el.tagName === "SELECT") {
@@ -85,6 +93,8 @@
     } else {
       if (el.type === "number" && !/^-?\d+([.,]\d+)?$/.test(String(v).trim())) v = String(v).replace(/[^\d]/g, "");
       if (el.type === "date") return false;  // elimizde yalnızca yıl var; tarihi kullanıcı seçsin
+      if (el.isContentEditable) { el.textContent = v; el.dispatchEvent(new Event("input", { bubbles: true })); return true; }
+      v = sigdir(el, String(v));
       const set = Object.getOwnPropertyDescriptor(el.tagName === "TEXTAREA" ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype, "value").set;
       set.call(el, v);  // React/Vue gibi kütüphaneler de değişikliği görsün
     }
@@ -121,7 +131,9 @@
         if (!k) { if (el.tagName !== "SELECT") sonuc.tanınmayan++; return; }
         if (!ustuneYaz && el.value && el.tagName !== "SELECT") return;
         if (k === "ihracat" && el.tagName !== "SELECT") return;
-        const v = deger(profil, k);
+        if (UZUN.has(k) && !cokSatirli(el)) return;  // uzun anlatım tek satırlık kutuya yazılmaz
+        let v = deger(profil, k);
+        if (v && UZUN.has(k)) v = sigdir(el, v);
         if (!v) { sonuc.bos.push(adi(adlar, k)); return; }
         if (yaz(el, v)) { isaretle(el, k, adlar); sonuc.dolan.push(adi(adlar, k)); }
       });

@@ -4,6 +4,19 @@ const ALAN_ADI = { firmaUnvani: "Firma unvanı", vkn: "Vergi kimlik no", vergiDa
   naceKodu: "NACE kodu", calisan: "Çalışan sayısı", ciro: "Yıllık net satış", yetkili: "Yetkili adı soyadı", telefon: "Telefon", eposta: "E-posta", il: "İl", adres: "Adres", isTanimi: "İş tanımı", ihracat: "İhracat durumu",
   yetkiliUnvan: "Yetkilinin unvanı", sicilNo: "Ticaret sicil no", kep: "KEP adresi", bilanco: "Mali bilanço toplamı", isletmeTuru: "İşletme türü", oncekiDestekler: "Daha önce alınan destekler" };
 
+// Başvuruya özel proje anlatımı: sitedeki başvuru sayfasında yazılır, "Başvuru sitesini aç" ile eklentiye gelir
+const PROJE_ADI = { projeAdi: "Proje adı", projeOzeti: "Proje özeti", projeSuresi: "Proje süresi", projeKonusu: "Projenin konusu", projeAmaci: "Projenin amacı ve gerekçesi",
+  mevcutDurum: "Mevcut durum", projeHedefleri: "Projenin hedefleri ve faaliyetleri", projeEtkisi: "Projenin pazara ve rekabete etkisi", riskler: "Riskler ve önlemler",
+  surdurulebilirlik: "Sürdürülebilirlik", isletmeTarihcesi: "İşletmenin tarihçesi", urunTanitimi: "Ürün tanıtımı" };
+const TUM_ADI = { ...ALAN_ADI, ...PROJE_ADI };
+const projeAyikla = p => Object.fromEntries(Object.keys(PROJE_ADI).filter(k => p && p[k]).map(k => [k, String(p[k])]));
+// Doldurmada kullanılan bilgi: profil + son hazırlanan başvurunun proje bilgileri (sekmeye özel olan önce gelir)
+async function bilgiler(ek) {
+  const kayit = await depo.al("profil"); if (!kayit) return null;
+  const son = await depo.al("basvuru");
+  return { ...kayit.p, ...((son && son.ek) || {}), ...(ek || {}) };
+}
+
 async function sb(yol, { method = "GET", body, token } = {}) {
   const r = await fetch(AYAR.SUPABASE_URL + yol, { method, headers: { apikey: AYAR.SUPABASE_ANON_KEY, Authorization: "Bearer " + (token || AYAR.SUPABASE_ANON_KEY), "Content-Type": "application/json" }, body: body && JSON.stringify(body) });
   const j = await r.json().catch(() => ({}));
