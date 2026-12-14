@@ -568,3 +568,7 @@ ul.df-kutu{padding-left:30px}ul.df-kutu li+li{margin-top:4px}
 .d-alan span small{font-size:11.5px}.d-alan.uzun{flex-direction:column;gap:4px}.d-alan.uzun b{font-weight:600;line-height:1.45}
 .df-noktalar{flex-wrap:nowrap;gap:6px;justify-content:center;min-width:0}.df-noktalar button{width:8px;height:8px}.df-noktalar button[aria-current]{width:20px}
 @media (prefers-reduced-motion:reduce){.df-pencere{transition:none}}
+
+/* Nasıl çalışır: eklenti videosu */
+.yol-video{max-width:900px;margin:48px auto 0;text-align:left}
+.yol-video h3{text-align:center;font-size:clamp(22px,2.6vw,28px);margin:0 0 6px}
