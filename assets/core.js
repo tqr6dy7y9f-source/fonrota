@@ -915,6 +915,15 @@ async function infoPdf(x, values, p) {
   return doc.save();
 }
 
+/* ---------- Ekibe e-posta: iletişim formu, geri bildirim ve eksik destek bildirimleri FormSubmit ile ekibin adresine gider ---------- */
+const EKIP_POSTA = "https://formsubmit.co/ajax/berranurkasapli@icloud.com";
+async function ekibeGonder(alanlar) {
+  try {
+    const r = await fetch(EKIP_POSTA, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ _template: "table", _captcha: "false", ...alanlar }) });
+    const j = await r.json().catch(() => ({})); return r.ok && String(j.success) === "true";
+  } catch { return false; }
+}
+
 /* ---------- Kredi geri ödeme planı ---------- */
 function plan(P, k) {
   const n = k.vade_ay - k.geri_odemesiz_ay, i = (k.faiz_yillik || 0) / 1200;
@@ -1073,7 +1082,7 @@ async function naceAra(q, n = 8) {
   return r.filter(o => o.p >= en * .55).slice(0, n).map(o => o.x);
 }
 
-window.DB = { metinBilgi, supa, belgeDoldur, formlar, C, BUNDLE, $, $$, esc, low, tl, short, num, sfx, toast, today, ILLER, OLCEK, SEKTOR, AMAC, TUR, SIRKET, ALANLAR, params, href, link, go, data, byId, LS, Store, classify, check, LEVEL_TAG, daysLeft, ruleAnalyze, aiAvailable, ai, saveFile, fillForm, infoPdf, writePdf, pdfLibs, fonts, plan, chartSVG, ozChart, checkNew, enablePush, asset, lang, setLang, kitleUyar, kitleMetni, ON_KOSUL, onKosullar, TEMEL_BELGE, istenenBelgeler, yonetici, basvuruSistemi, naceAra, naceVeri, SOZLUK, terim, icsDosya, indir, siteUrl, profilDoluluk };
+window.DB = { ekibeGonder, metinBilgi, supa, belgeDoldur, formlar, C, BUNDLE, $, $$, esc, low, tl, short, num, sfx, toast, today, ILLER, OLCEK, SEKTOR, AMAC, TUR, SIRKET, ALANLAR, params, href, link, go, data, byId, LS, Store, classify, check, LEVEL_TAG, daysLeft, ruleAnalyze, aiAvailable, ai, saveFile, fillForm, infoPdf, writePdf, pdfLibs, fonts, plan, chartSVG, ozChart, checkNew, enablePush, asset, lang, setLang, kitleUyar, kitleMetni, ON_KOSUL, onKosullar, TEMEL_BELGE, istenenBelgeler, yonetici, basvuruSistemi, naceAra, naceVeri, SOZLUK, terim, icsDosya, indir, siteUrl, profilDoluluk };
 })();
 
 /* Açılır pencereler (geri bildirim, karşılaştırma, gerekenler) yumuşak kapanır: kapanma animasyonu bittikten sonra gerçekten kapatılır.

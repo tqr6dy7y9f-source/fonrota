@@ -17,7 +17,11 @@ async function layout(page) {
       <a ${link("nasil")}${cur("nasil")} class="hide-m hide-l">Nasıl çalışır?</a>
       <a ${link("destekler")}${cur("destekler")} class="hide-s">Tüm destekler</a>
       <a ${link("bul")}${cur("bul")} class="hide-m">Uygunluk testi</a>
-      <a ${link("eklenti")}${cur("eklenti")} class="hide-m nav-eklenti">🧩 Eklenti</a>
+      <div class="nav-arac hide-m"><button type="button" class="arac-btn" id="arac-btn" aria-expanded="false" aria-controls="arac-menu"${["eklenti", "hesaplayici"].includes(page) ? ' data-aktif=""' : ""}>🧰 Araçlar <span class="ok" aria-hidden="true"></span></button>
+        <div class="arac-menu" id="arac-menu" hidden>
+          <a ${link("eklenti")}${cur("eklenti")}><b>🧩 Tarayıcı eklentisi</b><small>Kurumların başvuru formlarını bilgilerinizle doldurur</small></a>
+          <a ${link("hesaplayici")}${cur("hesaplayici")}><b>🧮 Hibe ve yatırım hesaplayıcı</b><small>Hibe, öz kaynak ve nakit ihtiyacınızı hesaplar</small></a>
+        </div></div>
       <a ${link("iletisim")}${cur("iletisim")} class="hide-m hide-l">Bize ulaşın</a>
       ${u ? `<a ${link("hesap")}${cur("hesap")} id="nav-hesap">Hesabım</a>`
           : `<a ${link("hesap", "sekme=giris")}${cur("hesap")} id="nav-hesap" class="hide-xs">Giriş yap</a><a class="btn sm seal nav-cta" ${link("hesap", "sekme=kayit")}><span class="uzun">Ücretsiz hesap aç</span><span class="kisa">Hesap aç</span></a>`}
@@ -29,12 +33,24 @@ async function layout(page) {
       <a ${link("nasil")}${cur("nasil")}>Nasıl çalışır?</a>
       <a ${link("destekler")}${cur("destekler")}>Tüm destekler</a>
       <a ${link("bul")}${cur("bul")}>Uygunluk testi</a>
-      <a ${link("hesaplayici")}${cur("hesaplayici")}>Hibe hesaplayıcı</a>
-      <a ${link("eklenti")}${cur("eklenti")}>Tarayıcı eklentisi</a>
+      <p class="mm-baslik">Araçlar</p>
+      <a ${link("eklenti")}${cur("eklenti")}>🧩 Tarayıcı eklentisi</a>
+      <a ${link("hesaplayici")}${cur("hesaplayici")}>🧮 Hibe ve yatırım hesaplayıcı</a>
       <a ${link("iletisim")}${cur("iletisim")}>Bize ulaşın</a>
       ${u ? "" : `<a ${link("hesap", "sekme=giris")}>Giriş yap</a>`}
     </div></nav>`;
   $("#lang").onclick = () => D.setLang(D.lang() === "en" ? "tr" : "en");
+  // Araçlar menüsü: tıklayınca ya da fareyle üstüne gelince açılır; dışarı tıklayınca ya da Esc ile kapanır
+  const ab = $("#arac-btn"), am = $("#arac-menu"), ak = ab && ab.parentElement;
+  if (ab) {
+    let z;
+    const ac = v => { clearTimeout(z); if (v) { am.hidden = false; requestAnimationFrame(() => am.classList.add("acik")); } else { am.classList.remove("acik"); z = setTimeout(() => { am.hidden = true; }, 180); } ab.setAttribute("aria-expanded", String(v)); };
+    ab.onclick = () => ac(ab.getAttribute("aria-expanded") !== "true");
+    if (matchMedia("(hover: hover)").matches) { ak.addEventListener("mouseenter", () => ac(true)); ak.addEventListener("mouseleave", () => { z = setTimeout(() => ac(false), 150); }); }
+    document.addEventListener("click", e => { if (!ak.contains(e.target) && ab.getAttribute("aria-expanded") === "true") ac(false); });
+    ak.addEventListener("keydown", e => { if (e.key === "Escape") { ac(false); ab.focus(); } });
+    ak.addEventListener("focusout", e => { if (!ak.contains(e.relatedTarget)) ac(false); });
+  }
   // Telefon menüsü: dar ekranda gizlenen bağlantılar burada
   const mb = $("#menu-btn"), mm = $("#mobil-menu");
   const menuKapat = () => { mm.hidden = true; mb.setAttribute("aria-expanded", "false"); mb.setAttribute("aria-label", "Menüyü aç"); };
@@ -184,13 +200,14 @@ async function geriBildirimAc(id) {
     } else if (!v.mesaj) { f.mesaj.focus(); return; }
     const btn = $("[type=submit]", f); btn.disabled = true; btn.textContent = "Gönderiliyor…";
     let tamam = false;
-    try { const sb = await D.supa(); if (sb) { const { error } = await sb.from("geri_bildirimler").insert(v); tamam = !error; } } catch { tamam = false; }
+    // Bildirim hem veritabanına yazılır hem ekibin e-postasına gider; biri başarılıysa ulaşmış sayılır
+    const kayit = (async () => { try { const sb = await D.supa(); if (!sb) return false; const { error } = await sb.from("geri_bildirimler").insert(v); return !error; } catch { return false; } })();
+    const posta = D.ekibeGonder({ _subject: `FonRota ${eksik ? "eksik destek" : "geri bildirim"}: ${x.ad}`, ...(v.eposta ? { _replyto: v.eposta } : {}),
+      "Tür": eksik ? "Eksik destek bildirimi" : "Geri bildirim", "Destek": `${x.ad} (${x.kurum})`, "Kimlik": x.id, "Konu": v.konu, "Mesaj": v.mesaj, "Gönderen e-posta": v.eposta || "-", "Sayfa": v.sayfa });
+    tamam = (await Promise.all([kayit, posta])).some(Boolean);
     if (tamam) { f.innerHTML = `<button type="button" class="g-kapat" aria-label="Kapat">×</button><h2>Teşekkürler</h2><p>Geri bildiriminiz bize ulaştı. Kontrol edip gerekiyorsa düzelteceğiz.</p><div class="actions"><button type="button" class="btn seal" data-kapat>Kapat</button></div>`;
       $$(".g-kapat,[data-kapat]", dl).forEach(b => b.onclick = () => dl.close()); return; }
-    // Sunucuya yazılamadıysa e-posta uygulamasıyla gönderilir; "alındı" denmez
-    const ADRES = "destek@fonrota.com";
-    location.href = `mailto:${ADRES}?subject=${encodeURIComponent("Geri bildirim: " + x.ad)}&body=${encodeURIComponent(`Destek: ${x.ad} (${x.kurum})\nKimlik: ${x.id}\nKonu: ${v.konu}\n\n${v.mesaj}`)}`;
-    durum.textContent = `Bildiriminiz e-posta uygulamanızda hazırlandı; göndermeyi unutmayın. Açılmadıysa ${ADRES} adresine yazabilirsiniz.`;
+    durum.textContent = "Bildiriminiz gönderilemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.";
     btn.disabled = false; btn.textContent = "Gönder";
   };
   dl.showModal(); (eksik ? f.ad : f.mesaj).focus();

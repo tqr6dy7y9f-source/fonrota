@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612140812"><\/script><script src="assets/en.js?v=202612140812"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612140820"><\/script><script src="assets/en.js?v=202612140820"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,8 +24,8 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612140812">
-<link rel="stylesheet" href="assets/ana.css?v=202612140812">
+<link rel="stylesheet" href="assets/style.css?v=202612140820">
+<link rel="stylesheet" href="assets/ana.css?v=202612140820">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -185,32 +185,65 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
           <div class="d-ust"><span class="d-baslik">KOSGEB · Kapasite Geliştirme · Proje Başvuru Formu</span><b class="d-yuzde">%100</b></div>
           <div class="mk-cubuk d-ilerle"><i></i></div>
           <div class="df-pencere"><div class="df-serit">
-            <section class="df-slayt" aria-label="1 / 5">
-              <p class="df-bolum">I. Bölüm · Başvuru bilgileri</p>
-              <div class="d-alan"><span>İşletme unvanı</span><b>Örnek Mobilya Ltd. Şti.</b></div>
-              <div class="d-alan"><span>Vergi no</span><b>1234567890</b></div>
-              <div class="d-alan"><span>Projenin kapsamı</span><b>Ölçek büyütme yatırımı</b></div>
-              <div class="d-alan"><span>Projenin adı</span><b>CNC ile verimli mobilya üretimi</b></div>
-              <div class="d-alan"><span>Yatırımın yapılacağı il</span><b>Samsun</b></div>
+            <section class="df-slayt">
+              <p class="df-bolum">I. BÖLÜM</p>
+              <div class="d-alan"><span>İşletme Ünvanı</span><b>Örnek Mobilya Ltd. Şti.</b></div>
+              <div class="d-alan"><span>Vergi No / T.C. Kimlik No</span><b>1234567890</b></div>
+              <div class="d-alan"><span>Yetkilinin Adı, Soyadı</span><b>Ayşe Yılmaz</b></div>
+              <div class="d-alan"><span>Projenin Kapsamı</span><b>☑ Ölçek Büyütme Yatırımı</b></div>
+              <div class="d-alan"><span>Projenin Adı</span><b>CNC ile verimli mobilya üretimi</b></div>
+              <div class="d-alan"><span>Proje Konusu Sektörü/Açıklaması</span><b>31.02 Mutfak mobilyalarının imalatı</b></div>
+              <div class="d-alan"><span>Yatırımın Yapılacağı İl</span><b>Samsun</b></div>
+              <div class="d-alan"><span>Toplam Proje Süresi (Dönem)</span><b>4 dönem</b></div>
+              <div class="d-alan uzun"><span>Projenin Kısa Tanıtımı <small>(100 kelimeyi aşmayacaktır)</small></span><b>5 eksenli CNC işleme merkezi ve otomatik kenar bantlama makinesiyle modüler mutfak dolabı hattı kurulacak; aylık kapasite 18 takımdan 30 takıma çıkacak, fire %14’ten %6’ya inecek.</b></div>
             </section>
-            <section class="df-slayt" aria-label="2 / 5">
-              <p class="df-bolum">2.12 · Proje konusu ile ilgili mevcut durum</p>
-              <p class="df-kutu" data-v="✓ dolduruldu">Kesim ve delme işlemleri bugün el aletleriyle yapılıyor; bir mutfak takımı ortalama 6 iş gününde bitiyor. Fire oranımız %14, aylık kapasitemiz 18 takım.</p>
+            <section class="df-slayt">
+              <p class="df-bolum">2.11. İŞLETMENİN TARİHÇESİ, MEVCUT FAALİYETLERİ, ORTAKLARI VE PROJE DENEYİMLERİ</p>
+              <p class="df-talimat">(İşletmenin tarihçesi, mevcut faaliyetleri kapsamında ürettiği ürün/ürün grupları, proje deneyimleri ile işletme sahibi/ortaklarının geçmiş deneyimleri, eğitimleri ve yürüttüğü faaliyetler açıklanacaktır, ayrıca başvuru yapan işletme dışında ortak olduğu firmaların adı ve vergi numaraları yazılacaktır.)</p>
+              <div class="df-kutu" data-v="✓ dolduruldu"><p><b>Tarihçe:</b> 2016’da Samsun’da kuruldu; bugün 12 kişi çalışıyor.</p><p><b>Ürün grupları:</b> masif ahşap mutfak dolabı, yatak odası takımı, sipariş üzerine özel ölçü mobilya.</p><p><b>Proje deneyimi:</b> 2023’te KOSGEB desteğiyle tasarım yazılımı alındı.</p><p><b>Ortaklar:</b> Ayşe Yılmaz (%60, iç mimar, 15 yıl sektör deneyimi), Mehmet Yılmaz (%40, mobilya ustası, 20 yıl).</p><p><b>Ortak olunan diğer firmalar:</b> yoktur.</p></div>
             </section>
-            <section class="df-slayt" aria-label="3 / 5">
-              <p class="df-bolum">2.13 · Projenin amacı ve gerekçesi</p>
-              <p class="df-kutu" data-v="✓ dolduruldu">CNC işleme merkezi alarak üretim süresini kısaltmak, fireyi düşürmek ve ihracata uygun standart kalitede üretim yapmak. El işçiliğine dayalı süreç artan siparişleri karşılayamıyor.</p>
+            <section class="df-slayt">
+              <p class="df-bolum">2.12. PROJE KONUSU İLE İLGİLİ MEVCUT DURUM</p>
+              <p class="df-talimat">(Proje konusuyla ilgili olarak işletmenin mevcut faaliyetleri ve ihtiyaçların mevcut durumda nasıl karşılandığı, diğer çalışmalar açıklanacaktır.)</p>
+              <div class="df-kutu" data-v="✓ dolduruldu"><p>Kesim ve delme el aletleri ve tezgâh testeresiyle yapılıyor; bir mutfak takımı ortalama 6 iş gününde bitiyor. Fire oranı %14, aylık kapasite 18 takım.</p><p>Hassas kesim gereken parçalar Samsun’daki bir atölyeye fason yaptırılıyor; bu, teslimi 3–4 gün uzatıyor. 2025’te 40 sipariş kapasite yetmediği için geri çevrildi.</p></div>
             </section>
-            <section class="df-slayt" aria-label="4 / 5">
-              <p class="df-bolum">2.15 · Projenin hedef ve faaliyetleri</p>
-              <ul class="df-kutu" data-v="✓ dolduruldu"><li>Aylık kapasite 18 takımdan 30 takıma çıkacak.</li><li>Fire oranı %14’ten %6’ya inecek.</li><li>Proje bitiminden sonraki 12 ayda ilk ihracat siparişi alınacak.</li></ul>
+            <section class="df-slayt">
+              <p class="df-bolum">2.13. PROJENİN AMACI VE GEREKÇESİ</p>
+              <p class="df-talimat">(Projeye hangi nedenlerle ihtiyaç duyulduğu, proje hazırlığı ve teknik fizibilite çalışmaları kapsamında yapılanlar ve proje ile nelerin amaçlandığı açıklanacaktır.)</p>
+              <div class="df-kutu" data-v="✓ dolduruldu"><p><b>Gerekçe:</b> El işçiliğine dayalı üretim artan siparişleri karşılayamıyor, fason kesim maliyeti ve süresi rekabeti zayıflatıyor.</p><p><b>Hazırlık ve fizibilite:</b> üç tedarikçiden teklif alındı, iki fuarda makine yerinde incelendi, atölye elektrik altyapısı makine gücüne göre ölçüldü.</p><p><b>Amaç:</b> kesim ve bantlamayı işletme içine almak, üretim süresini kısaltmak, ihracata uygun standart kalite sağlamak.</p></div>
             </section>
-            <section class="df-slayt" aria-label="5 / 5">
-              <p class="df-bolum">2.17 · Riskler, önlemler ve varsayımlar</p>
-              <p class="df-kutu" data-v="✓ dolduruldu">Makine teslimatında gecikme riskine karşı sözleşmeye teslim tarihi ve gecikme cezası maddesi eklenecek. Operatör eksikliğine karşı iki personel üreticinin eğitimine gönderilecek.</p>
+            <section class="df-slayt">
+              <p class="df-bolum">2.14. PROJENİN KONUSU</p>
+              <p class="df-talimat">(- Proje kapsamında gerçekleştirilecek faaliyetlere, -Proje ile işletmenin üretim/hizmet sunum kapasitesi, ürün/hizmet çeşitliliği, teknoloji düzeyi, teknik bilgi gelişimi, ihracat potansiyeli, insan kaynağı niteliği gibi konulara etkisine, - Proje çıktısının sektörde karşıladığı çözümlere ve başka sektörde uygulanabilirliğine yer verilecektir.)</p>
+              <div class="df-kutu" data-v="✓ dolduruldu"><ul><li><b>Faaliyetler:</b> CNC işleme merkezi ve kenar bantlama makinesinin alımı, kurulumu, 2 operatörün eğitimi, deneme üretimi.</li><li><b>Etkisi:</b> kapasite %67 artar; modüler ürün çeşidi 4’ten 10’a çıkar; CAD/CAM ile teknoloji düzeyi yükselir; eğitilen 2 operatörle insan kaynağı niteliği artar; standart ölçü sayesinde ihracat mümkün olur.</li><li><b>Sektöre çözüm:</b> bölgedeki küçük atölyelere fason hassas kesim hizmeti; yöntem kapı ve ofis mobilyasında da uygulanabilir.</li></ul></div>
+            </section>
+            <section class="df-slayt">
+              <p class="df-bolum">2.15. PROJENİN HEDEF VE FAALİYETLERİ</p>
+              <p class="df-talimat">(Proje hedef ve faaliyetlerinin aşağıdaki hedef kartları ile açıklanması gerekmektedir. Her bir hedef altında ilgili hedefe ulaşmak için yürütülecek faaliyetler ve faaliyetlerin çıktıları maddeler halinde listelenerek, her bir hedefle ilgili proje giderleri gerekçeleriyle birlikte anlatılacaktır. …)</p>
+              <div class="df-kutu" data-v="✓ dolduruldu"><p class="df-kart">Hedef Kartı 1</p><dl><dt>Hedef tanımı:</dt><dd>Aylık kapasiteyi 18 takımdan 30 takıma çıkarmak.</dd><dt>Hedef kapsamında yürütülecek faaliyetler:</dt><dd>Faaliyet 1.1- CNC işleme merkezi alımı ve kurulumu<br>Faaliyet 1.2- Kenar bantlama makinesi alımı ve kurulumu<br>Faaliyet 1.3- Operatör eğitimi</dd><dt>Çıktılar:</dt><dd>Kurulu ve çalışır 2 makine, sertifikalı 2 operatör, aylık 30 takım kapasite.</dd><dt>Hedefle ilgili giderler ve gerekçeleri:</dt><dd>Makine-teçhizat (kesim ve bantlamanın işletme içine alınması için), eğitim (makinelerin verimli kullanımı için).</dd></dl></div>
+            </section>
+            <section class="df-slayt">
+              <p class="df-bolum">2.16. PROJENİN HEDEFLERE, PAZARA VE REKABET DURUMUNA ETKİSİ</p>
+              <p class="df-talimat">(İşletmenin orta ve uzun dönemli hedefleri ile projenin bu hedeflere ulaşmada ne şekilde katkı sağlayacağı açıklanacaktır. Ayrıca, projenin işletmenin pazar payına, pazar genişliğine etkisi ile proje yerinin lojistik açıdan uygunluğuna yer verilecektir.)</p>
+              <div class="df-kutu" data-v="✓ dolduruldu"><p><b>Orta ve uzun dönem hedefler:</b> 3 yılda Karadeniz bölgesinde zincir mağazalara tedarikçi olmak, 5 yılda satışın %20’sini ihracattan sağlamak. Proje bu hedeflerin üretim altyapısını kurar.</p><p><b>Pazar payı ve genişliği:</b> geri çevrilen siparişler karşılanır; Gürcistan pazarına giriş mümkün olur.</p><p><b>Lojistik:</b> tesis Samsun Merkez OSB’de, limana 15 km ve otoyola 5 km uzaklıkta.</p></div>
+            </section>
+            <section class="df-slayt">
+              <p class="df-bolum">2.17. RİSKLER, ÖNLEMLER VE VARSAYIMLAR</p>
+              <p class="df-talimat">(Projenin uygulanma sürecinde ve sonrasında karşılaşılabilecek muhtemel riskler ve bunlara ilişkin alınacak önlemler ile proje uygulama sürecine olumlu etkisi olabilecek hususlar (varsayımlar) açıklanacaktır.)</p>
+              <div class="df-kutu" data-v="✓ dolduruldu"><ul><li><b>Risk:</b> makine teslimatında gecikme. <b>Önlem:</b> sözleşmeye teslim tarihi ve gecikme cezası maddesi.</li><li><b>Risk:</b> kalifiye operatör bulunamaması. <b>Önlem:</b> mevcut 2 personelin üreticinin eğitimine gönderilmesi.</li><li><b>Varsayımlar:</b> konut satışlarına bağlı mutfak mobilyası talebinin sürmesi; ahşap levha fiyatlarının olağan seyrinde kalması.</li></ul></div>
+            </section>
+            <section class="df-slayt">
+              <p class="df-bolum">2.19. PROJE YÖNETİMİ</p>
+              <p class="df-talimat">(Proje Yöneticisi ile işletme yöneticileri ve ilgili birimler arasında proje konusundaki iletişim ve koordinasyonun nasıl sağlanacağı, proje ilerleyişi ile ilgili gözden geçirme sistematiği, KOSGEB proje izleme süreçlerine ilişkin görev dağılımı açıklanacaktır. Proje Yöneticisi değişikliği durumunda proje yönetiminde aksama olmayacak şekilde kurgu oluşturulmalıdır. )</p>
+              <div class="df-kutu" data-v="✓ dolduruldu"><p><b>Proje yöneticisi:</b> Ayşe Yılmaz; üretimden Mehmet Yılmaz ve muhasebe sorumlusuyla haftalık toplantı yapılır.</p><p><b>Gözden geçirme:</b> her ay faaliyet-zaman planına göre ilerleme raporu hazırlanır.</p><p><b>KOSGEB izleme:</b> belgeleri muhasebe sorumlusu toplar, sisteme proje yöneticisi yükler.</p><p><b>Yönetici değişirse:</b> tüm kayıtlar ortak klasörde tutulur, görev Mehmet Yılmaz’a geçer.</p></div>
+            </section>
+            <section class="df-slayt">
+              <p class="df-bolum">2.20. SÜRDÜRÜLEBİLİRLİK</p>
+              <p class="df-talimat">(Proje tamamlandıktan sonra, projenin beklenen sonuçlarının sürdürülebilirliğinin nasıl sağlanacağı açıklanacaktır. Hem kurumsal, hem mali açıdan sürdürülebilirlik açıklamasına yer verilmelidir.)</p>
+              <div class="df-kutu" data-v="✓ dolduruldu"><p><b>Kurumsal:</b> eğitilen operatörler kadroda kalır, makine bakım planı ve üretim talimatları yazılı hâle getirilir.</p><p><b>Mali:</b> artan satış gelirleri ve fason kesim hizmeti geliri makinelerin bakım ve yedek parça giderlerini karşılar; kredi geri ödemesi bu gelirlerden yapılır.</p></div>
             </section>
           </div></div>
-          <div class="df-alt"><button class="df-ok" type="button" data-yon="-1" aria-label="Önceki bölüm">‹</button><span class="df-noktalar"><button type="button" aria-label="I. Bölüm" aria-current="true"></button><button type="button" aria-label="2.12 Mevcut durum"></button><button type="button" aria-label="2.13 Amaç ve gerekçe"></button><button type="button" aria-label="2.15 Hedef ve faaliyetler"></button><button type="button" aria-label="2.17 Riskler"></button></span><button class="df-ok" type="button" data-yon="1" aria-label="Sonraki bölüm">›</button></div>
+          <div class="df-alt"><button class="df-ok" type="button" data-yon="-1" aria-label="Önceki bölüm">‹</button><span class="df-noktalar"><button type="button" aria-label="I. Bölüm" aria-current="true"></button><button type="button" aria-label="2.11"></button><button type="button" aria-label="2.12"></button><button type="button" aria-label="2.13"></button><button type="button" aria-label="2.14"></button><button type="button" aria-label="2.15"></button><button type="button" aria-label="2.16"></button><button type="button" aria-label="2.17"></button><button type="button" aria-label="2.19"></button><button type="button" aria-label="2.20"></button></span><button class="df-ok" type="button" data-yon="1" aria-label="Sonraki bölüm">›</button></div>
         </div>
       </div>
       </li>
@@ -278,10 +311,10 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612140812"></script>
-<script src="assets/prompts.js?v=202612140812"></script>
-<script src="assets/core.js?v=202612140812"></script>
-<script src="assets/pages.js?v=202612140812"></script>
+<script src="config.js?v=202612140820"></script>
+<script src="assets/prompts.js?v=202612140820"></script>
+<script src="assets/core.js?v=202612140820"></script>
+<script src="assets/pages.js?v=202612140820"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -396,19 +429,21 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <script>
 (function(){
   var k=document.querySelector(".d-form"); if(!k) return;
-  var serit=k.querySelector(".df-serit"),sl=k.querySelectorAll(".df-slayt"),nk=k.querySelectorAll(".df-noktalar button"),n=sl.length,i=0,z=null,gorunur=false;
-  var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function git(j){i=(j+n)%n;serit.style.transform="translateX("+(-100*i)+"%)";for(var a=0;a<n;a++){sl[a].classList.toggle("on",a===i);sl[a].setAttribute("aria-hidden",a===i?"false":"true");sl[a].inert=a!==i;if(a===i)nk[a].setAttribute("aria-current","true");else nk[a].removeAttribute("aria-current");}}
-  function dur(){clearInterval(z);z=null}
-  function basla(){if(azalt||!gorunur)return;dur();z=setInterval(function(){git(i+1)},4800)}
+  var pen=k.querySelector(".df-pencere"),serit=k.querySelector(".df-serit"),sl=k.querySelectorAll(".df-slayt"),nk=k.querySelectorAll(".df-noktalar button"),n=sl.length,i=0,z=null,gorunur=false;
+  [].forEach.call(sl,function(s,a){s.setAttribute("aria-label",(a+1)+" / "+n)});
+  function sure(){return Math.min(11000,3000+sl[i].textContent.length*16)}
+  function boy(){pen.style.height=sl[i].offsetHeight+"px"}
+  function git(j){i=(j+n)%n;serit.style.transform="translateX("+(-100*i)+"%)";for(var a=0;a<n;a++){sl[a].classList.toggle("on",a===i);sl[a].setAttribute("aria-hidden",a===i?"false":"true");sl[a].inert=a!==i;if(a===i)nk[a].setAttribute("aria-current","true");else nk[a].removeAttribute("aria-current");}boy();}
+  function dur(){clearTimeout(z);z=null}
+  function basla(){dur();if(!gorunur)return;z=setTimeout(function(){git(i+1);basla()},sure())}
   [].forEach.call(nk,function(b,a){b.onclick=function(){git(a);basla()}});
   [].forEach.call(k.querySelectorAll(".df-ok"),function(b){b.onclick=function(){git(i+(+b.dataset.yon));basla()}});
   var x0=null;k.addEventListener("touchstart",function(e){x0=e.touches[0].clientX},{passive:true});
   k.addEventListener("touchend",function(e){if(x0==null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>40){git(i+(d<0?1:-1));basla()}},{passive:true});
+  addEventListener("resize",boy);
   git(0);
-  var adim=k.closest(".yol-adim");
-  if(!("IntersectionObserver" in window)||!adim){gorunur=true;basla();return;}
-  new IntersectionObserver(function(es){es.forEach(function(e){gorunur=e.isIntersecting;if(gorunur)setTimeout(basla,2600);else dur()})},{threshold:.3}).observe(adim);
+  if(!("IntersectionObserver" in window)){gorunur=true;basla();return;}
+  new IntersectionObserver(function(es){es.forEach(function(e){var once=gorunur;gorunur=e.isIntersecting;if(gorunur&&!once)basla();else if(!gorunur)dur()})},{threshold:.2}).observe(k);
 })();
 </script>
 </body>
