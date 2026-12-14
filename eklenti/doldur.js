@@ -20,7 +20,7 @@
     ["surdurulebilirlik", [/^surdurulebilirlik$/]],
     ["isletmeTarihcesi", [/tarihce/]],
     ["urunTanitimi", [/urun[a-z]* tanitim/, /^proje konusu urunun$/]],
-    ["projeOzeti", [/proje[a-z]* kisa tanitim/, /proje[a-z]* ozet/]],
+    ["projeOzeti", [/proje[a-z]* kisa tanitim/, /proje[a-z]* ozet(?! tablo)/]],
     ["projeAdi", [/^proje(nin)? (adi|ismi)$/]],
     ["projeSuresi", [/proje[a-z]* sure/]],
     ["vergiBirlikte", [/vergi daire(si)? ?(ve|\/)? ?(no|numara)/]],  // "Vergi dairesi/numarası" tek alanda
@@ -41,13 +41,13 @@
     ["kurulusYili", [/kurulus yil/, /kurulus tarih/, /tescil yil/]],
     ["calisan", [/^(?!.*(ongorulen|planlanan|hedeflenen|yeni|ek istihdam)).*(calisan sayi|personel sayi|isci sayi|istihdam (sayi|edilen)|calisan kisi)/]],
     ["ciro", [/net satis/, /\bciro/, /yillik satis/, /satis (gelir|hasilat)/, /hasilat/]],
-    ["eposta", [/e ?posta/, /^posta( adres[a-z]*)?$/, /\be ?mail/, /\bmail\b/]],
+    ["eposta", [/elektronik posta/, /e ?posta/, /^posta( adres[a-z]*)?$/, /\be ?mail/, /\bmail\b/]],
     ["telefon", [/telefon/, /\bgsm\b/, /cep tel/, /\btel\b/, /iletisim no/]],
     ["adres", [/adres/]],
     ["il", [/yatirimin yapilacagi il/, /^(il|sehir|bulundugu il|isletmenin bulundugu il|firma ili|il adi|il giriniz|faaliyette bulunulan il( ler)?)$/, /^il secin/, /\bil \/ ?ilce\b/]],
     ["soyad", [/^soy ?ad(i|iniz)?$/, /^soy ?isim/, /^last ?name$/, /^surname$/, /\blastname\b/]],
     ["ad", [/^ad(i|iniz)?$/, /^isim(iniz)?$/, /^first ?name$/, /\bfirstname\b/, /^given ?name$/]],
-    ["yetkili", [/^girisimci(nin)? (adi|ad soyad)/, /yetkili (ad|kisi|isim)/, /yetkili[a-z]* (ad|isim)/, /imza sahibi[a-z]* (ad|isim)/, /\badi (ve )?soyadi\b/, /(firma|isletme) sahibi/, /basvuru sahibi(nin)? (ad|isim)/, /temsilci/, /^ad ?soyad/, /^adi ?soyadi/, /^isim ?soyisim/, /iletisim kurulacak kisi/]],
+    ["yetkili", [/^girisimci(nin)? (adi|ad soyad)/, /yetkili (ad|kisi|isim)/, /yetkili[a-z]* (ad|isim)/, /imza sahibi[a-z]* (ad|isim)/, /\badi (ve )?soyadi\b/, /(firma|isletme) sahibi/, /basvuru sahibi(nin)? (ad|isim)/, /\btemsilci(si|nin)?( adi| ad soyad| isim|$)/, /^ad ?soyad/, /^adi ?soyadi/, /^isim ?soyisim/, /iletisim kurulacak kisi/]],
     ["firmaUnvani", [/unvan/, /(firma|sirket|isletme|kurum|kurulus) (adi|ismi)/, /^firma$/, /^sirket$/]],
   ];
   const EK_AD = { olcek: "İşletme ölçeği", kadin: "Kadın girişimci", ad: "Ad", soyad: "Soyadı", vergiBirlikte: "Vergi dairesi / no", konuAmac: "Projenin konusu ve amacı", hedefEtki: "Projenin hedefleri ve etkisi" };
@@ -266,6 +266,16 @@
       for (const [k, kal] of ALAN) if (kal.some(r => r.test(t))) {
         // Kâğıt formda tek başına "Adı" / "Soyadı" çoğunlukla bölünmüş bir etiketin parçasıdır ("Proje Sorumlusunun Adı ve / Soyadı", tablo başlığı); yanlış yazmaktansa boş bırakılır
         if (k === "ad" || k === "soyad") return null;
+        // Yönerge cümlesi ("… hakkında bilgi veriniz", "… ülkeleri belirtiniz"): kısa bilgi yeri değildir, anlatım istenir
+        if (!UZUN.has(k) && /(veriniz|belirtiniz|aciklayiniz|yaziniz|listeleyiniz|siralayiniz|ekleyiniz|doldurunuz)$/.test(t)) return null;
+        // Kılavuz cümlesi (yüklemle biten: "-dır, -melidir, olup, üzere"): etiket değildir
+        if (!UZUN.has(k) && t.split(" ").length > 3 && /(d[ıiuü]r|t[ıiuü]r|mal[ıi]d[ıi]r|mel[ıi]d[ıi]r|olup|uzere|edilir|yapilir)$/.test(t)) return null;
+        // Sayısal tablo başlığı ("Proje bütçe tablosu", "Gider hesaplaması"): serbest metin kutusu değildir
+        if (UZUN.has(k) && /tablo|hesap|butce|gider|maliyet/.test(t)) return null;
+        // Ortak / iştirakçi / eş başvuran kuruluşun bilgisi başvuru sahibinin bilgisi değildir
+        if (/istirakci|es basvuran|ortak kurulus|ortak kurum|paydas kurulus/.test(t) && FIRMA_BILGI.has(k)) return null;
+        // Soru cümlesi ("Ortağı olduğunuz başka şirket var mı?") firma bilgisi yeri değildir
+        if ((/\b(mi|mı|mu|mü)\s*\??\s*$|\?/.test(String(metin)) || /\bvarsa\b|\bbaska\b|diger (firma|sirket|isletme)/.test(t)) && FIRMA_BILGI.has(k)) return null;
         // Başka bir işletmenin bilgisi soruluyorsa (teklif alınan firma, danışman, tedarikçi, müşteri, rakip, ortak olunan firma) firma bilgisi yazılmaz
         if (/teklif|danisman|tedarik|musteri|rakip|alindigi|aldigi|hizmet saglayic|satici/.test(t) && FIRMA_BILGI.has(k)) return null;
         if (/ortak oldugu|ortaklarin|ortagin/.test(t) && ["firmaUnvani", "vkn", "vergiDairesi", "vergiBirlikte"].includes(k)) return null;
@@ -276,6 +286,10 @@
       return null;
     },
     deger: (p, k) => deger(p, k),
+    sade: t => sade(t),
+    // Başka bir kişinin/işletmenin bilgilerinin istendiği blok başlığı (enerji yöneticisi, projeyi hazırlayan EVD şirketi, danışman…)
+    baskasi: t => /enerji yonetici|proje yonetici|proje yurutucu|hazirlayan|\bevd\b|danisman|tedarik|teklif|kefil|referans|banka bilgi|muhasebeci|mali musavir/.test(sade(t)),
+    firmaBilgisi: k => FIRMA_BILGI.has(k) || ["ad", "soyad", "yetkiliUnvan", "cinsiyet", "uyruk", "egitim"].includes(k),
     secenek: (p, soru, s) => secenek(p, soru, s),
     alanAdi: (adlar, k) => adi(adlar, k),
     // Sağ tık menüsü: odaktaki alana seçilen bilgiyi yazar

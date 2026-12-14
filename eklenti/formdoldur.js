@@ -197,13 +197,31 @@
           dolan.push({ alan: ad(adlar, k), etiket: (soru ? soru.s.trim() + ": " : "") + sec.s.trim(), deger: "✓ işaretlendi", sayfa: n });
         }
         const sayac = {};
-        for (const o of ob) { if (/^\s*\d+(\.\d+)+\.?\s/.test(o.s)) continue; const k = F().etiketten(o.s); if (k && !UZUN.has(k)) sayac[k] = (sayac[k] || 0) + 1; }
+        // Sütun başlığı satırı ("Adı Soyadı | Ünvanı | Mesleği | Telefon No"): aynı satırda dört ya da daha fazla ayrı yazı
+        const baslikSatiri = o => ob.filter(b => !b.dolgu && Math.abs(b.y - o.y) < o.h * 0.6).length >= 4;
+        for (const o of ob) { if (/^\s*\d+(\.\d+)+\.?\s/.test(o.s) || baslikSatiri(o)) continue; const k = F().etiketten(o.s); if (k && !UZUN.has(k)) sayac[k] = (sayac[k] || 0) + 1; }
         for (const o of ob) {
           const baslik = /^\s*\d+(\.\d+)+\.?\s/.test(o.s);   // "2.11. ..." gibi numaralı bölüm başlığı
-          const uzun = o.satir.length === 1 && o.s.length > 60 && !baslik;   // paragraf satırı, etiket değil
+          // Paragraf satırı etiket değildir; tablo hücresindeki uzun etiket ("… itibarıyla çalışan sayısı (Kişi)") hariç
+          const hucreSagda = cizgi.some(c => c.x > o.x1 && c.x - o.x1 < 150 && c.y0 - 2 <= o.y + o.h * 0.35 && c.y1 + 2 >= o.y + o.h * 0.35);
+          const uzun = (o.satir.length === 1 && o.s.length > (hucreSagda ? 95 : 60) || o.s.length > 55 && /,\s+\S/.test(o.s)) && !baslik;   // virgüllü uzun satır cümledir
           if (uzun) continue;
           if (/^\s*\(|^[^(]*\)\s*$|(yazılacak|açıklanacak|belirtilecek|doldurulacak|getirilecek|atanacak)(tır)?\b/i.test(o.s) && !baslik) continue;   // formun kendi açıklama satırları ("Vergi No (… T.C. Kimlik No)" gibi parantezli etiketler değil)
           const k = F().etiketten(o.s); if (!k || yazilan.has(k + ":" + n + ":" + Math.round(o.y))) continue;
+          if (baslik && !UZUN.has(k)) continue;
+          if (!UZUN.has(k) && baslikSatiri(o)) continue;
+          // "4. Proje Süresi ve Takvimi" gibi tek numaralı bölüm başlığı da kısa bilgi yeri değildir (iki nokta ya da dolgu yoksa)
+          if (!UZUN.has(k) && /^\s*\d+\.\s+\S/.test(o.s) && !/[:：]/.test(o.s) && !o.dolguBas) continue;   // "3.1. Taahhütnamenin teslim edileceği adresler" gibi numaralı başlıklar kısa bilgi yeri değildir
+          if (!baslik) {
+            const s = o.s.trim(), kelime = s.split(/\s+/).length;
+            // Düzyazı: noktayla/virgülle biten cümle, küçük harfle başlayan devam satırı, iki noktanın ardında zaten yazı olan satır
+            if (/[.,;]$/.test(s) && kelime > 3) continue;
+            if (/^[a-zçğıöşü]/.test(s) && !/^e[\s\-–]?(posta|mail|tebligat)/i.test(s)) continue;
+            if (/^[^:：]{1,40}[:：]\s*[^\s.…_·\-:]/.test(s)) continue;
+            // Paragraf içindeki geniş satır: hemen üstünde ya da altında aynı hizada geniş bir satır daha var
+            const genisSatir = b => b.x1 - b.x0 > genis * 0.45;
+            if (genisSatir(o) && ob.some(b => b !== o && genisSatir(b) && Math.abs(b.x0 - o.x0) < 15 && Math.abs(b.y - o.y) < o.h * 1.9 && Math.abs(b.y - o.y) > o.h * 0.5)) continue;
+          }
           if (!baslik) {
             const ortaY = o.y + o.h * 0.35, satirdaki = () => cizgi.filter(c => c.y0 - 2 <= ortaY && c.y1 + 2 >= ortaY);
             // Sütun sayısı: sayfa çerçevesi (boydan boya, kenardaki) çizgiler hariç; çift çerçeve (36 ve 42 gibi) tek sütun sınırı sayılır
@@ -253,7 +271,14 @@
           }
           else if (UZUN.has(k)) continue;   // uzun anlatım etiketin yanına tek satır sıkıştırılmaz
           else if (sag.length) continue;     // etiket bir tablonun son sütununda: sağı tablonun dışıdır, oraya yazılmaz
-          else { x = (o.dolguBas || o.x1) + (o.dolguBas ? 2 : 8); son = genis - 36; }
+          else {
+            x = (o.dolguBas || o.x1) + (o.dolguBas ? 2 : 8); son = genis - 36;
+            // "Firma Adı            :" — iki nokta etiketten uzakta ayrı duruyorsa değer iki noktanın sağına yazılır
+            const iki = ob.find(b => b !== o && /^\s*[:：]\s*$/.test(b.s) && Math.abs(b.y - o.y) < o.h * 0.6 && b.x0 >= o.x1 - 1 && b.x0 - o.x1 < 220);
+            if (iki) { x = iki.x1 + 6; iki.dolgu = true; }
+            // Tablo hücresi, iki nokta ya da dolgu yoksa (başlık, düzyazı) yazılacak yer belli değildir
+            else if (!o.dolguBas && !/[:：]\s*$/.test(o.s)) continue;
+          }
           if (UZUN.has(k) && ust != null) {   // tablo hücresindeki uzun anlatım: hücreye sığdığı kadar, devamı ek sayfaya
             if (ob.some(b => b !== o && !b.dolgu && b.y < ust - 1 && b.y > alt + 1 && b.x1 > x && b.x0 < son)) continue;
             const tamam = kutuyaYaz(sayfa, font, { sol: x - 6, sag: son + 6, ust, alt }, v, mavi);
@@ -313,11 +338,18 @@
     // Kişi bloğu ("Adı Soyadı" satırından hemen sonra gelen tek başına "Unvanı") kişinin görev unvanıdır, firma unvanı değil.
     let kisiSatiri = -9, satirNo = 0;
     const yalinUnvan = t => /^(unvan|unvani|unvanı)$/i.test(String(t).trim().replace(/[:\s]+$/, "").toLocaleLowerCase("tr-TR").replace(/ı/g, "i").replace(/ü/g, "u"));
+    let baglam = "", sonTablo = null;
+    const oncekiMetin = el => { let n = el.previousSibling; for (let i = 0; n && i < 4; i++, n = n.previousSibling) if (n.localName === "p" && metin(n).trim()) return metin(n); return ""; };
     for (const tr of [...xml.getElementsByTagNameNS(W, "tr")]) {
       satirNo++;
       const hucre = [...tr.childNodes].filter(n => n.localName === "tc");
+      if (tr.parentNode !== sonTablo) { sonTablo = tr.parentNode; baglam = oncekiMetin(sonTablo); }
+      // Tek hücreli ya da yalnızca başlık içeren satır ("ENERJİ YÖNETİCİSİ BİLGİLERİ"): altındaki satırların bağlamı
+      const doluHucre = hucre.filter(h => metin(h).trim());
+      if (doluHucre.length === 1 && (hucre.length === 1 || /bilgi|bilgileri|hakkinda/i.test(F().sade(metin(doluHucre[0]))) || (!F().etiketten(metin(doluHucre[0])) && !/kimlik|imza|ka[sş]e|tarih|numara|\bno\b|unvan|görev|gorev|meslek|sertifika|adres|telefon|posta/i.test(metin(doluHucre[0]))))) { baglam = metin(doluHucre[0]); if (hucre.length === 1) continue; }
       for (let i = 0; i < hucre.length - 1; i++) {
         const et = metin(hucre[i]); const k = F().etiketten(et); if (!k) continue;
+        if (F().baskasi(baglam) && F().firmaBilgisi(k)) continue;   // başka bir kişinin/işletmenin bloğu: bizim bilgimiz yazılmaz
         if (["yetkili", "ad", "soyad"].includes(k) && !/unvan/i.test(et.toLocaleLowerCase("tr-TR").replace(/ü/g, "u"))) kisiSatiri = satirNo;
         if (k === "firmaUnvani" && yalinUnvan(et) && satirNo - kisiSatiri <= 2) continue;
         if (!dolgu(metin(hucre[i + 1]))) continue;
@@ -386,7 +418,13 @@
         const h1 = [...satir[i].childNodes].filter(n => n.localName === "tc"), h2 = [...satir[i + 1].childNodes].filter(n => n.localName === "tc");
         if (h1.length !== 1 || h2.length !== 1) continue;
         const et = metin(h1[0]); const k = et.length < 120 && F().etiketten(et);
-        if (uzunHedef(k, et, h2[0], h1[0].getElementsByTagNameNS(W, "r")[0])) i++;
+        if (uzunHedef(k, et, h2[0], h1[0].getElementsByTagNameNS(W, "r")[0])) { i++; continue; }
+        // Kısa bilgi ("Şirket unvanı" satırı, altında boş satır)
+        if (k && !UZUN.has(k) && !metin(h2[0]).trim() && !F().baskasi(oncekiMetin(tbl)) && !/[:：]\s*[^\s.…_·\-]/.test(et) && !/\?\s*$/.test(et)) {
+          const v = deger(profil, k); if (!v) { bos.add(ad(adlar, k)); continue; }
+          [...h2[0].getElementsByTagNameNS(W, "p")].forEach(p => p.remove());
+          yazUzun(h2[0], v, h1[0].getElementsByTagNameNS(W, "r")[0]); dolan.push({ alan: ad(adlar, k), etiket: et.trim(), deger: v }); i++;
+        }
       }
     }
     zip.file(yol, new XMLSerializer().serializeToString(xml));
