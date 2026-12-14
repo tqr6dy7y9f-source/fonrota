@@ -24,6 +24,9 @@
     ["projeAdi", [/^proje(nin)? (adi|ismi)$/]],
     ["projeSuresi", [/proje[a-z]* sure/]],
     ["vergiBirlikte", [/vergi daire(si)? ?(ve|\/)? ?(no|numara)/]],  // "Vergi dairesi/numarası" tek alanda
+    ["cinsiyet", [/^cinsiyet/]],
+    ["uyruk", [/^uyrug/]],
+    ["egitim", [/egitim durumu|ogrenim durumu|en son mezun/]],
     ["sicilNo", [/ticaret sicil/, /sicil (no|numara)/]],
     ["kep", [/\bkep\b/, /kayitli elektronik posta/]],
     ["bilanco", [/bilanco/, /aktif toplam/]],
@@ -38,16 +41,16 @@
     ["kurulusYili", [/kurulus yil/, /kurulus tarih/, /tescil yil/]],
     ["calisan", [/^(?!.*(ongorulen|planlanan|hedeflenen|yeni|ek istihdam)).*(calisan sayi|personel sayi|isci sayi|istihdam (sayi|edilen)|calisan kisi)/]],
     ["ciro", [/net satis/, /\bciro/, /yillik satis/, /satis (gelir|hasilat)/, /hasilat/]],
-    ["eposta", [/e ?posta/, /\be ?mail/, /\bmail\b/]],
+    ["eposta", [/e ?posta/, /^posta( adres[a-z]*)?$/, /\be ?mail/, /\bmail\b/]],
     ["telefon", [/telefon/, /\bgsm\b/, /cep tel/, /\btel\b/, /iletisim no/]],
     ["adres", [/adres/]],
     ["il", [/yatirimin yapilacagi il/, /^(il|sehir|bulundugu il|isletmenin bulundugu il|firma ili|il adi|il giriniz|faaliyette bulunulan il( ler)?)$/, /^il secin/, /\bil \/ ?ilce\b/]],
     ["soyad", [/^soy ?ad(i|iniz)?$/, /^soy ?isim/, /^last ?name$/, /^surname$/, /\blastname\b/]],
     ["ad", [/^ad(i|iniz)?$/, /^isim(iniz)?$/, /^first ?name$/, /\bfirstname\b/, /^given ?name$/]],
-    ["yetkili", [/yetkili (ad|kisi|isim)/, /yetkili[a-z]* (ad|isim)/, /imza sahibi[a-z]* (ad|isim)/, /\badi (ve )?soyadi\b/, /(firma|isletme) sahibi/, /basvuru sahibi(nin)? (ad|isim)/, /temsilci/, /^ad ?soyad/, /^adi ?soyadi/, /^isim ?soyisim/, /iletisim kurulacak kisi/]],
+    ["yetkili", [/^girisimci(nin)? (adi|ad soyad)/, /yetkili (ad|kisi|isim)/, /yetkili[a-z]* (ad|isim)/, /imza sahibi[a-z]* (ad|isim)/, /\badi (ve )?soyadi\b/, /(firma|isletme) sahibi/, /basvuru sahibi(nin)? (ad|isim)/, /temsilci/, /^ad ?soyad/, /^adi ?soyadi/, /^isim ?soyisim/, /iletisim kurulacak kisi/]],
     ["firmaUnvani", [/unvan/, /(firma|sirket|isletme|kurum|kurulus) (adi|ismi)/, /^firma$/, /^sirket$/]],
   ];
-  const EK_AD = { ad: "Ad", soyad: "Soyadı", vergiBirlikte: "Vergi dairesi / no", konuAmac: "Projenin konusu ve amacı", hedefEtki: "Projenin hedefleri ve etkisi" };
+  const EK_AD = { olcek: "İşletme ölçeği", kadin: "Kadın girişimci", ad: "Ad", soyad: "Soyadı", vergiBirlikte: "Vergi dairesi / no", konuAmac: "Projenin konusu ve amacı", hedefEtki: "Projenin hedefleri ve etkisi" };
   const adi = (adlar, k) => adlar[k] || EK_AD[k] || k;
   const ATLA = /(sifre|parola|password|captcha|guvenlik kod|dogrulama kod|\bt ?c kimlik|^kimlik no)/;  // T.C. kimlik no profilde yok; vergi kimlik no değil
 
@@ -121,6 +124,42 @@
     return String(v);
   }
 
+  // Seçenek işaretleme: yalnızca profilde kesin karşılığı olan seçenekler (ölçek, şirket türü, ihracat evet/hayır, kadın girişimci).
+  // Beyan, taahhüt, onay ve KVKK kutuları hiçbir zaman işaretlenmez; onları kişinin kendisi okuyup işaretler.
+  const BEYAN = /beyan|taahhut|onay|okudum|kabul|kvkk|aydinlatma|riza|izin veri|sozlesme|sartname/;
+  const SIRKET_KOK = ["sahis", "limited", "anonim", "kooperatif", "kollektif", "komandit"];
+  function secenek(p, soru, secT) {
+    const s = sade(secT), q = sade(soru);
+    if (!s || s.length > 45 || BEYAN.test(s) || BEYAN.test(q)) return "";
+    const ol = s.match(/^(mikro|kucuk|orta|buyuk)( olcekli| buyuklukte)?( isletme)?$/);
+    if (ol) return p.olcek && ol[1] === p.olcek ? "olcek" : "";
+    const kok = SIRKET_KOK.find(w => s.includes(w));
+    if (kok) return p.sirketTuru && sade(p.sirketTuru).includes(kok) ? "sirketTuru" : "";
+    if (/^(evet|hayir)$/.test(s) && /ihracat/.test(q)) return (p.ihracat === true && s === "evet") || (p.ihracat === false && s === "hayir") ? "ihracat" : "";
+    if (s === "kadin") return p.cinsiyet === "Kadın" || p.kadin === true || (p.ozelDurum || []).includes("kadin") ? "cinsiyet" : "";
+    if (s === "erkek") return p.cinsiyet === "Erkek" ? "cinsiyet" : "";
+    if (/^(t ?c|turkiye cumhuriyeti)$/.test(s) && /uyru[gk]/.test(q)) return p.uyruk === "T.C." ? "uyruk" : "";
+    if (/^diger\b/.test(s) && /uyru[gk]/.test(q)) return p.uyruk === "Diğer" ? "uyruk" : "";
+    const seviye = t => { t = sade(t); return /^okur/.test(t) ? 1 : /^ilk ?ogretim|^ilkokul/.test(t) ? 2 : /^orta ?ogretim|^lise/.test(t) ? 3 : /^on ?lisans/.test(t) ? 4 : /^lisans ?ustu|^yuksek lisans|^doktora/.test(t) ? 6 : /^lisans$/.test(t) ? 5 : 0; };
+    if (seviye(s) && p.egitim) return seviye(s) === seviye(p.egitim) ? "egitim" : "";
+    return "";
+  }
+  // Web formu: aynı adlı seçenek (radio) grubunda profile uyan seçeneği seçer; onay kutularına (checkbox) dokunmaz
+  function seceneklerSec(p, sonuc) {
+    const gruplar = {};
+    document.querySelectorAll('input[type="radio"]').forEach(r => { if (r.name && r.offsetParent !== null && !r.disabled) (gruplar[r.name] = gruplar[r.name] || []).push(r); });
+    for (const rs of Object.values(gruplar)) {
+      if (rs.some(r => r.checked)) continue;
+      const kap = rs[0].closest("fieldset, [role=radiogroup], .form-group, .field, .soru, tr") || rs[0].parentElement;
+      const soru = (kap && kap.querySelector("legend, [role=heading], label:not(:has(input))") || {}).textContent || rs[0].name;
+      for (const r of rs) {
+        const et = r.id && document.querySelector(`label[for="${CSS.escape(r.id)}"]`), metinR = (et || r.closest("label") || {}).textContent || r.value;
+        const k = secenek(p, soru, metinR);
+        if (k) { r.click(); isaretle(r.closest("label") || r, k, {}); sonuc.dolan.push(EK_AD[k] || k); break; }
+      }
+    }
+  }
+
   window.__fonrota = {
     // Sayfadaki tüm uygun alanları doldurur. ustuneYaz=false ise dolu alanlara dokunmaz.
     doldur(profil, adlar = {}, ustuneYaz = false) {
@@ -137,6 +176,7 @@
         if (!v) { sonuc.bos.push(adi(adlar, k)); return; }
         if (yaz(el, v)) { isaretle(el, k, adlar); sonuc.dolan.push(adi(adlar, k)); }
       });
+      try { seceneklerSec(profil, sonuc); } catch { /* seçenek grubu okunamadı */ }
       sonuc.dolan = [...new Set(sonuc.dolan)]; sonuc.bos = [...new Set(sonuc.bos)];
       return sonuc;
     },
@@ -222,10 +262,17 @@
       if (/imza|kase|\btarih(i)?\b|paraf/.test(t) && !/\b(ad|adi|soyad|soyadi|isim)\b/.test(t)) return null;   // "İmza", "Tarih" boş kalır; "imza sahibinin adı soyadı" doldurulur
       if (/vergi (no|numara|kimlik)/.test(t)) return /daire/.test(t) ? "vergiBirlikte" : "vkn";  // "Vergi No / T.C. Kimlik No" gibi birleşik etiketler
       if (ATLA.test(t)) return null;
-      for (const [k, kal] of ALAN) if (kal.some(r => r.test(t))) return k;
+      for (const [k, kal] of ALAN) if (kal.some(r => r.test(t))) {
+        // Kâğıt formda tek başına "Adı" / "Soyadı" çoğunlukla bölünmüş bir etiketin parçasıdır ("Proje Sorumlusunun Adı ve / Soyadı", tablo başlığı); yanlış yazmaktansa boş bırakılır
+        if (k === "ad" || k === "soyad") return null;
+        // Başka bir kurumun adı soruluyorsa (banka, finans kuruluşu, okul, işyeri, teklif alınan firma, danışman) firma unvanı yazılmaz
+        if (k === "firmaUnvani" && /finansal|banka|egitim|okul|universite|isyeri|teklif|danisman|tedarik|musteri|rakip/.test(t)) return null;
+        return k;
+      }
       return null;
     },
     deger: (p, k) => deger(p, k),
+    secenek: (p, soru, s) => secenek(p, soru, s),
     alanAdi: (adlar, k) => adi(adlar, k),
     // Sağ tık menüsü: odaktaki alana seçilen bilgiyi yazar
     alanaYaz(profil, k, adlar = {}) {

@@ -17,10 +17,10 @@ async function layout(page) {
       <a ${link("nasil")}${cur("nasil")} class="hide-m hide-l">Nasıl çalışır?</a>
       <a ${link("destekler")}${cur("destekler")} class="hide-s">Tüm destekler</a>
       <a ${link("bul")}${cur("bul")} class="hide-m">Uygunluk testi</a>
-      <div class="nav-arac hide-m"><button type="button" class="arac-btn" id="arac-btn" aria-expanded="false" aria-controls="arac-menu"${["eklenti", "hesaplayici"].includes(page) ? ' data-aktif=""' : ""}>🧰 Araçlar <span class="ok" aria-hidden="true"></span></button>
+      <div class="nav-arac hide-m"><button type="button" class="arac-btn" id="arac-btn" aria-expanded="false" aria-controls="arac-menu"${["eklenti", "hesaplayici"].includes(page) ? ' data-aktif=""' : ""}>Araçlar <span class="ok" aria-hidden="true"></span></button>
         <div class="arac-menu" id="arac-menu" hidden>
-          <a ${link("eklenti")}${cur("eklenti")}><b>🧩 Tarayıcı eklentisi</b><small>Kurumların başvuru formlarını bilgilerinizle doldurur</small></a>
-          <a ${link("hesaplayici")}${cur("hesaplayici")}><b>🧮 Hibe ve yatırım hesaplayıcı</b><small>Hibe, öz kaynak ve nakit ihtiyacınızı hesaplar</small></a>
+          <a ${link("eklenti")}${cur("eklenti")}><b><svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4v3a2 2 0 1 0 4 0V3h3v7h-3a2 2 0 1 0 0 4h3v7h-7v-3a2 2 0 1 0-4 0v3H3v-7h3a2 2 0 1 0 0-4H3V3h7z"/></svg>Tarayıcı eklentisi</b><small>Kurumların başvuru formlarını bilgilerinizle doldurur</small></a>
+          <a ${link("hesaplayici")}${cur("hesaplayici")}><b><svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12v5M8 16h2M12 16h2"/></svg>Hibe ve yatırım hesaplayıcı</b><small>Hibe, öz kaynak ve nakit ihtiyacınızı hesaplar</small></a>
         </div></div>
       <a ${link("iletisim")}${cur("iletisim")} class="hide-m hide-l">Bize ulaşın</a>
       ${u ? `<a ${link("hesap")}${cur("hesap")} id="nav-hesap">Hesabım</a>`
@@ -34,8 +34,8 @@ async function layout(page) {
       <a ${link("destekler")}${cur("destekler")}>Tüm destekler</a>
       <a ${link("bul")}${cur("bul")}>Uygunluk testi</a>
       <p class="mm-baslik">Araçlar</p>
-      <a ${link("eklenti")}${cur("eklenti")}>🧩 Tarayıcı eklentisi</a>
-      <a ${link("hesaplayici")}${cur("hesaplayici")}>🧮 Hibe ve yatırım hesaplayıcı</a>
+      <a ${link("eklenti")}${cur("eklenti")}>Tarayıcı eklentisi</a>
+      <a ${link("hesaplayici")}${cur("hesaplayici")}>Hibe ve yatırım hesaplayıcı</a>
       <a ${link("iletisim")}${cur("iletisim")}>Bize ulaşın</a>
       ${u ? "" : `<a ${link("hesap", "sekme=giris")}>Giriş yap</a>`}
     </div></nav>`;
@@ -1724,7 +1724,7 @@ P.hesap = async () => {
     const dl = D.profilDoluluk(p);
     tab.innerHTML = `<form id="pf" class="narrow"><div class="doluluk"><div class="dol-bar"><i style="width:${dl.yuzde}%"></i></div><span>Profiliniz %${dl.yuzde} dolu.${dl.eksik.length ? ` Eksik: ${esc(dl.eksik.join(", "))}. Eksik alanlar başvuru hazırlık formlarına boş geçer.` : " Tüm bilgiler tamam."}</span></div><p class="muted">Ölçeğiniz: <strong>${esc(OLCEK[p.olcek] || "henüz belirlenmedi")}</strong>. Sektör ve ihtiyaçlarınızı değiştirmek için <a ${link("bul")}>uygunluk testini</a> tekrar yapın.</p><div class="row">${alan.map(k => fieldHTML(k, p[k])).join("")}</div>
       <h2 class="profil-ek-baslik">Başvuru formlarında sık istenenler</h2><p class="small muted">VAP, TÜBİTAK, Ticaret Bakanlığı ve kalkınma ajansı formlarında sıkça istenen bilgiler. Girerseniz başvuru formları ve eklenti bunları da doldurur. Hepsi isteğe bağlıdır.</p>
-      <div class="row">${["yetkiliUnvan", "sicilNo", "kep", "bilanco", "isletmeTuru"].map(k => fieldHTML(k, p[k])).join("")}</div>
+      <div class="row">${["yetkiliUnvan", "sicilNo", "kep", "bilanco", "isletmeTuru", "cinsiyet", "uyruk", "egitim"].map(k => fieldHTML(k, p[k])).join("")}</div>
       <div class="profil-uzun">${fieldHTML("oncekiDestekler", p.oncekiDestekler)}</div>
       <div class="actions"><button class="btn seal" type="submit">Kaydet</button><button class="btn ghost" type="button" id="cikis">Çıkış yap</button></div>
       ${eklentiVar() ? "" : `<div class="eklenti-bant"><b>🧩 Bu bilgileri kurum formlarına kendiliğinden yazdırın</b><span>FonRota eklentisi, online başvuru formlarındaki unvan, vergi no, adres gibi alanları bu profilden doldurur. <a ${link("eklenti")}>Eklentiyi kurun →</a></span></div>`}</form>`;

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612140820"><\/script><script src="assets/en.js?v=202612140820"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612140830"><\/script><script src="assets/en.js?v=202612140830"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deneme formu – FonRota</title>
 <meta property="og:type" content="website">
@@ -27,6 +27,7 @@ p.soluk{color:var(--soluk);margin:0 0 6px}
 label{display:block;font-weight:600;margin:12px 0 4px;font-size:14px}
 input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--cizgi);border-radius:6px;font:inherit;background:var(--kart);color:var(--yazi)}
 textarea{min-height:80px;field-sizing:content}.sinir{font-weight:400;color:var(--soluk)}
+fieldset.secim{border:0;padding:0;margin:14px 0 0}fieldset.secim legend{font-weight:600;font-size:14px;margin-bottom:4px}fieldset.secim label{display:inline-flex;gap:6px;align-items:center;font-weight:400;margin:0 18px 0 0}fieldset.secim input{width:auto}
 .iki{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
 @media (max-width:600px){.iki{grid-template-columns:1fr}}
 table{width:100%;border-collapse:collapse}td{padding:6px 0;vertical-align:middle}td:first-child{width:42%;font-weight:600;font-size:14px;padding-right:12px}
@@ -63,6 +64,9 @@ button{background:var(--vurgu);color:#fff;border:none;border-radius:6px;padding:
       <tr><td>Toplam Çalışan Sayısı</td><td><input name="f12" type="number"></td></tr>
       <tr><td>Son Yıl Net Satış Hasılatı (TL)</td><td><input name="f13"></td></tr>
     </table>
+    <fieldset class="secim"><legend>İşletmenin ölçeği</legend><label><input type="radio" name="olcek" value="1"> Mikro işletme</label><label><input type="radio" name="olcek" value="2"> Küçük işletme</label><label><input type="radio" name="olcek" value="3"> Orta büyüklükte işletme</label></fieldset>
+    <fieldset class="secim"><legend>İhracat yapıyor musunuz?</legend><label><input type="radio" name="ihr" value="e"> Evet</label><label><input type="radio" name="ihr" value="h"> Hayır</label></fieldset>
+    <fieldset class="secim"><legend>Yetkilinin cinsiyeti</legend><label><input type="radio" name="cins" value="k"> Kadın</label><label><input type="radio" name="cins" value="e"> Erkek</label></fieldset>
 
     <h2 style="margin-top:22px">3. İletişim</h2>
     <div class="iki">

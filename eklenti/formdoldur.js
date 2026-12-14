@@ -33,7 +33,7 @@
   // Sayfadaki dikey çizgiler (tablo hücre sınırları): dikdörtgenler ve çizgilerden
   async function dikeyCizgiler(sayfa) {
     const OPS = window.pdfjsLib.OPS, ol = await sayfa.getOperatorList();
-    const out = [], yigin = []; let m = [1, 0, 0, 1, 0, 0];
+    const out = [], yigin = [], kareler = []; out.kareler = kareler; let m = [1, 0, 0, 1, 0, 0];
     const dikey = (x1, y1, x2, y2) => { if (Math.abs(x1 - x2) < 1.5 && Math.abs(y1 - y2) > 4) out.push({ x: (x1 + x2) / 2, y0: Math.min(y1, y2), y1: Math.max(y1, y2) }); };
     for (let i = 0; i < ol.fnArray.length; i++) {
       const fn = ol.fnArray[i], a = ol.argsArray[i];
@@ -48,6 +48,7 @@
             const p = [nokta(m, x, y), nokta(m, x + w, y), nokta(m, x + w, y + h), nokta(m, x, y + h)];
             const xs = p.map(q => q[0]), ys = p.map(q => q[1]);
             const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+            if (x1 - x0 > 4.5 && x1 - x0 < 15 && y1 - y0 > 4.5 && y1 - y0 < 15 && Math.abs((x1 - x0) - (y1 - y0)) < 3) kareler.push({ x: x0, y: y0, w: x1 - x0, h: y1 - y0 });   // seçenek kutucuğu
             if (x1 - x0 < 3) dikey((x0 + x1) / 2, y0, (x0 + x1) / 2, y1);         // ince dikdörtgen = dikey çizgi
             else if (y1 - y0 > 4) { dikey(x0, y0, x0, y1); dikey(x1, y0, x1, y1); }   // hücre kutusu: iki kenarı
           } else if (op === OPS.moveTo) { [cx, cy] = nokta(m, args[j], args[j + 1]); j += 2; }
@@ -176,16 +177,53 @@
       const sayfalar = doc.getPages(), mavi = rgb(0.05, 0.16, 0.48), yazilan = new Set(), ekler = [];
       for (let n = 1; n <= Math.min(pd.numPages, 40); n++) {
         const sp = await pd.getPage(n), sayfa = sayfalar[n - 1]; if (!sayfa) break;
-        const genis = sp.view[2], ob = await obekler(sp), cizgi = await dikeyCizgiler(sp);
+        const genis = sp.view[2], ob = await obekler(sp);
+        // Sayfa çerçevesi (boydan boya ya da sayfa kenarındaki çizgiler) hücre sınırı değildir
+        const tumCizgi = await dikeyCizgiler(sp), cizgi = tumCizgi.filter(c => c.y1 - c.y0 < sp.view[3] * 0.8 && c.x > 12 && c.x < genis - 12);
+        // Seçenek kutucukları: sağındaki yazı seçenektir, solundaki en yakın etiket sorudur ("İşletmenin Ölçeği", "İhracat yapıyor mu?")
+        for (const kt of tumCizgi.kareler.filter((k, i, a) => a.findIndex(b => Math.abs(b.x - k.x) < 2 && Math.abs(b.y - k.y) < 2) === i)) {
+          const kOrta = kt.y + kt.h / 2;
+          const sec = ob.filter(o => !o.dolgu && o.x0 >= kt.x + kt.w - 1 && o.x0 - (kt.x + kt.w) < 25 && Math.abs(o.y + o.h * 0.35 - kOrta) < kt.h).sort((a, b) => a.x0 - b.x0)[0];
+          if (!sec) continue;
+          const soru = ob.filter(o => !o.dolgu && o.x1 < kt.x - 2 && Math.abs(o.y - kt.y) < 45).sort((a, b) => Math.abs(a.y - kt.y) - Math.abs(b.y - kt.y))[0];
+          const k = F().secenek ? F().secenek(profil, soru ? soru.s : "", sec.s) : "";
+          if (!k) continue;
+          const { x, y, w, h } = kt, kal = Math.max(1.1, w * 0.13);
+          sayfa.drawLine({ start: { x: x + w * 0.2, y: y + h * 0.5 }, end: { x: x + w * 0.42, y: y + h * 0.22 }, thickness: kal, color: mavi });
+          sayfa.drawLine({ start: { x: x + w * 0.42, y: y + h * 0.22 }, end: { x: x + w * 0.85, y: y + h * 0.82 }, thickness: kal, color: mavi });
+          dolan.push({ alan: ad(adlar, k), etiket: (soru ? soru.s.trim() + ": " : "") + sec.s.trim(), deger: "✓ işaretlendi", sayfa: n });
+        }
+        const sayac = {};
+        for (const o of ob) { if (/^\s*\d+(\.\d+)+\.?\s/.test(o.s)) continue; const k = F().etiketten(o.s); if (k && !UZUN.has(k)) sayac[k] = (sayac[k] || 0) + 1; }
         for (const o of ob) {
           const baslik = /^\s*\d+(\.\d+)+\.?\s/.test(o.s);   // "2.11. ..." gibi numaralı bölüm başlığı
           const uzun = o.satir.length === 1 && o.s.length > 60 && !baslik;   // paragraf satırı, etiket değil
           if (uzun) continue;
-          if (/^\s*\(|\)\s*$|(yazılacak|açıklanacak|belirtilecek|doldurulacak)(tır)?\b/i.test(o.s) && !baslik) continue;   // formun kendi açıklama satırları
+          if (/^\s*\(|^[^(]*\)\s*$|(yazılacak|açıklanacak|belirtilecek|doldurulacak|getirilecek|atanacak)(tır)?\b/i.test(o.s) && !baslik) continue;   // formun kendi açıklama satırları ("Vergi No (… T.C. Kimlik No)" gibi parantezli etiketler değil)
           const k = F().etiketten(o.s); if (!k || yazilan.has(k + ":" + n + ":" + Math.round(o.y))) continue;
+          if (!baslik) {
+            const ortaY = o.y + o.h * 0.35, satirdaki = () => cizgi.filter(c => c.y0 - 2 <= ortaY && c.y1 + 2 >= ortaY);
+            // Sütun sayısı: sayfa çerçevesi (boydan boya, kenardaki) çizgiler hariç; çift çerçeve (36 ve 42 gibi) tek sütun sınırı sayılır
+            const xs = satirdaki().filter(c => c.y1 - c.y0 < 600 && c.x > 15 && c.x < genis - 15).map(c => c.x).sort((a, b) => a - b);
+            const cizgiler = xs.filter((x, i) => !i || x - xs[i - 1] > 9);
+            // Çok sütunlu veri tablosu (ortaklar, iş geçmişi…): satır başlıkları etiket değildir, kişi kişi elle doldurulur
+            if (cizgiler.length >= 6) continue;
+            // Aynı bilgi bu sayfada birden çok satırda isteniyorsa (teklif alınan firmaların telefonu gibi) bizim bilgimiz değildir
+            if (!UZUN.has(k) && sayac[k] > 1) continue;
+            // Etiketin sağında iki ya da daha fazla boş hücre varsa (yıl sütunları gibi) veri tablosudur; hangi sütun olduğu bilinemez
+            const sagX = cizgiler.filter(x => x > o.x1 - 1);
+            const bosHucre = (a, b) => b - a > 15 && !ob.some(d => d !== o && !d.dolgu && Math.abs(d.y - o.y) < Math.max(d.h, o.h) && d.x0 < b && d.x1 > a);
+            if (!UZUN.has(k) && sagX.length >= 3 && bosHucre(sagX[0], sagX[1]) && bosHucre(sagX[1], sagX[2])) continue;
+            // Değer hücresindeki açıklama yazısı ("Girişimcinin ikametgâh adresi", "Sistemden otomatik getirilecektir"): soldaki komşu hücrede etiket varsa bu bir etiket değildir
+            const solEtiket = ob.find(b => b !== o && !b.dolgu && Math.abs(b.y - o.y) < Math.max(b.h, o.h) && b.x1 < o.x0 - 2 && F().etiketten(b.s)
+              && satirdaki().map(c => c.x).filter(x => x > b.x1 && x < o.x0).sort((a, c) => a - c).filter((x, i, a) => !i || x - a[i - 1] > 9).length <= 1);
+            if (solEtiket) continue;
+          }
           const v = deger(profil, k); if (!v) { bos.add(ad(adlar, k)); continue; }
           if (UZUN.has(k)) {
             if (yazilan.has(k)) continue;
+            // Alt alta sıralanmış numaralı başlıklar bir içindekiler listesidir ("2.1 … 2.20 bölümleri ayrı dokümanda"): yazılacak yer değil
+            if (baslik && ob.some(b => b !== o && /^\s*\d+(\.\d+)+\.?\s/.test(b.s) && Math.abs(b.x0 - o.x0) < 12 && Math.abs(o.y - b.y) < o.h * 2.4)) continue;
             const kutu = kutuBul(o, cizgi, ob);
             // Başlık satırı (ör. "2.13. ...") ya da kutusu bulunan etiket: kutuya yazılır, sığmayan ek sayfaya
             if (kutu || /^\s*\d+(\.\d+)*\.?\s/.test(o.s)) {
@@ -204,6 +242,7 @@
           const hucre = sag.map((c, i) => [c, sag.slice(i + 1).find(d => d.x > c.x + 2)]).find(([c, d]) => (d ? d.x : genis - 36) - c.x >= 40);
           if (hucre) { const [c, d] = hucre; x = c.x + 4; son = (d ? d.x : genis - 36) - 4; ust = Math.min(c.y1, d ? d.y1 : c.y1); alt = Math.max(c.y0, d ? d.y0 : c.y0); }
           else if (UZUN.has(k)) continue;   // uzun anlatım etiketin yanına tek satır sıkıştırılmaz
+          else if (sag.length) continue;     // etiket bir tablonun son sütununda: sağı tablonun dışıdır, oraya yazılmaz
           else { x = (o.dolguBas || o.x1) + (o.dolguBas ? 2 : 8); son = genis - 36; }
           if (UZUN.has(k) && ust != null) {   // tablo hücresindeki uzun anlatım: hücreye sığdığı kadar, devamı ek sayfaya
             if (ob.some(b => b !== o && !b.dolgu && b.y < ust - 1 && b.y > alt + 1 && b.x1 > x && b.x0 < son)) continue;

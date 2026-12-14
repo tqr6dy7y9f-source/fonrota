@@ -2,7 +2,7 @@
 // AYAR: tools/eklenti.py config.js'den yazar (ayar.js)
 const ALAN_ADI = { firmaUnvani: "Firma unvanı", vkn: "Vergi kimlik no", vergiDairesi: "Vergi dairesi", sirketTuru: "Şirket türü", kurulusYili: "Kuruluş yılı",
   naceKodu: "NACE kodu", calisan: "Çalışan sayısı", ciro: "Yıllık net satış", yetkili: "Yetkili adı soyadı", telefon: "Telefon", eposta: "E-posta", il: "İl", adres: "Adres", isTanimi: "İş tanımı", ihracat: "İhracat durumu",
-  yetkiliUnvan: "Yetkilinin unvanı", sicilNo: "Ticaret sicil no", kep: "KEP adresi", bilanco: "Mali bilanço toplamı", isletmeTuru: "İşletme türü", oncekiDestekler: "Daha önce alınan destekler" };
+  yetkiliUnvan: "Yetkilinin unvanı", sicilNo: "Ticaret sicil no", kep: "KEP adresi", bilanco: "Mali bilanço toplamı", isletmeTuru: "İşletme türü", cinsiyet: "Cinsiyet", uyruk: "Uyruk", egitim: "Eğitim durumu", oncekiDestekler: "Daha önce alınan destekler" };
 
 // Başvuruya özel proje anlatımı: sitedeki başvuru sayfasında yazılır, "Başvuru sitesini aç" ile eklentiye gelir
 const PROJE_ADI = { projeAdi: "Proje adı", projeOzeti: "Proje özeti", projeSuresi: "Proje süresi", projeKonusu: "Projenin konusu", projeAmaci: "Projenin amacı ve gerekçesi",
