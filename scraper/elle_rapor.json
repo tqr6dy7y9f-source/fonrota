@@ -1,0 +1,156 @@
+{
+ "tarih": "2026-12-14",
+ "kirik": [
+  {
+   "id": "isbank-girisimci-kadin-paketi",
+   "ad": "Girişimci Kadın Destek Paketi",
+   "url": "https://www.isbank.com.tr/kampanyalar/girisimci-kadinlara-kredi-kampanyasi",
+   "hata": "ConnectTimeout"
+  },
+  {
+   "id": "tob-aricilik",
+   "ad": "Arıcılık Desteklemesi",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Aricilik/Arili-Kovan",
+   "hata": "ReadTimeout"
+  },
+  {
+   "id": "tob-besilik-erkek-sigir",
+   "ad": "Besilik Erkek Sığır Desteği",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Besilik-Erkek-Sigir-Destegi",
+   "hata": "ReadTimeout"
+  },
+  {
+   "id": "tob-cig-sut",
+   "ad": "Çiğ Süt Desteği",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Cig-Sutun-Degerlendirilmesi",
+   "hata": "ReadTimeout"
+  },
+  {
+   "id": "tob-ipek-bocegi",
+   "ad": "İpek Böceği (Yaş Koza) Desteklemesi",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Ipek-Bocegi",
+   "hata": "ReadTimeout"
+  },
+  {
+   "id": "tob-suru-yoneticisi",
+   "ad": "Sürü Yöneticisi (Çoban) İstihdam Desteği",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Suru-Yoneticisi-Istihdam-Destegi",
+   "hata": "ReadTimeout"
+  },
+  {
+   "id": "tob-tiftik",
+   "ad": "Tiftik Üretim Desteği",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/Tiftik-Uretim",
+   "hata": "ReadTimeout"
+  },
+  {
+   "id": "tob-atik",
+   "ad": "Atık (Yavru Atma) Desteği",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/atık-desteği",
+   "hata": "ReadTimeout"
+  },
+  {
+   "id": "tob-buyukbas",
+   "ad": "Büyükbaş Hayvancılık Desteklemeleri (Buzağı/Malak)",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/büyükbaş-hayvancılık-desteklemeleri",
+   "hata": "ReadTimeout"
+  },
+  {
+   "id": "tob-hayvan-suru-sagligi",
+   "ad": "Hayvan ve Sürü Sağlığı Desteği",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/hayvan-ve-sürü-sağlığı-desteği",
+   "hata": "ReadTimeout"
+  },
+  {
+   "id": "tob-kucukbas",
+   "ad": "Küçükbaş Hayvancılık Desteklemeleri (Kuzu/Oğlak)",
+   "url": "https://www.tarimorman.gov.tr/Konular/Tarimsal-Destekler/Hayvancilik-Desteklemeleri/küçükbaş-hayvancılık-desteklemeleri",
+   "hata": "ReadTimeout"
+  },
+  {
+   "id": "tkdk-ipard-3",
+   "ad": "IPARD III Kırsal Kalkınma Destek Programı",
+   "url": "https://www.tkdk.gov.tr/",
+   "hata": "ConnectTimeout"
+  },
+  {
+   "id": "halkbank-girisimci",
+   "ad": "Halk Girişimci Kredisi",
+   "url": "https://www.halkbankkobi.com.tr/tr/Girisimci/girisimci-bankacilik/girisimci-kredileri/halk-girisimci-kredisi.html",
+   "hata": "ConnectTimeout"
+  },
+  {
+   "id": "kuveytturk-lonca",
+   "ad": "Lonca Girişimcilik Merkezi Programı",
+   "url": "https://www.loncagirisim.com/",
+   "hata": "SSLError"
+  },
+  {
+   "id": "ige-ihracat-kalkani",
+   "ad": "İGE İhracat Kalkanı Destek Paketi",
+   "url": "https://dunya.com/sektorler/igeden-ihracatcilara-125-milyar-liralik-kalkan-haberi-843573",
+   "hata": "HTTP 403"
+  },
+  {
+   "id": "izka-yesil-donusum-td-2026",
+   "ad": "2026 Sanayide Yeşil Dönüşüm Teknik Destek Programı",
+   "url": "https://izka.org.tr/2026-yili-teknik-destek-programi/",
+   "hata": "ConnectTimeout"
+  }
+ ],
+ "kapanmis_olabilir": [],
+ "acilmis_olabilir": [],
+ "tarihi_gecen": [],
+ "kaynak_degisti": [
+  {
+   "ad": "KOSGEB – Destekler",
+   "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekler/3/destekler"
+  },
+  {
+   "ad": "İSTKA – Açık destek programları",
+   "url": "https://www.istka.org.tr/acik-destek-programlari"
+  },
+  {
+   "ad": "BEBKA – Ana sayfa (duyurular)",
+   "url": "https://bebka.org.tr/"
+  },
+  {
+   "ad": "TRAKYAKA – Açık olan destek programları",
+   "url": "https://www.trakyaka.org.tr/tr/33555/Acik-Olan-Destek-Programlari"
+  },
+  {
+   "ad": "Yapı Kredi – KOBİ",
+   "url": "https://www.yapikredi.com.tr/kobi/"
+  },
+  {
+   "ad": "İTÜ Çekirdek",
+   "url": "https://itucekirdek.com/"
+  },
+  {
+   "ad": "ODTÜ Teknokent",
+   "url": "https://odtuteknokent.com.tr/tr/"
+  }
+ ],
+ "kaynak_acilmadi": [
+  {
+   "ad": "TKDK – Ana sayfa ve çağrı duyuruları",
+   "url": "https://www.tkdk.gov.tr/",
+   "hata": "ConnectTimeout"
+  },
+  {
+   "ad": "İZKA – Destekler",
+   "url": "https://izka.org.tr/destekler/",
+   "hata": "ConnectTimeout"
+  },
+  {
+   "ad": "İZKA – 2026 Teknik destek programı",
+   "url": "https://izka.org.tr/2026-yili-teknik-destek-programi/",
+   "hata": "ConnectTimeout"
+  },
+  {
+   "ad": "DenizBank – KOBİ",
+   "url": "https://www.denizbank.com/kobi",
+   "hata": "ConnectionError"
+  }
+ ]
+}
