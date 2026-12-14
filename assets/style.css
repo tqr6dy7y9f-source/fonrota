@@ -903,3 +903,11 @@ html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: tra
 .rh-video{grid-column:1/-1;border-top:1px solid var(--line);padding-top:22px}
 .rh-video h3{margin:0;font-size:19px}
 .rh-adim:has(.rh-video) .rh-gorsel{position:static}
+
+/* Eklenti güncelleme uyarısı */
+.ekl-guncel{background:var(--seal-soft);border-bottom:1px solid var(--seal)}
+.ekl-guncel .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-block:8px;font-size:14.5px;color:var(--ink)}
+.ekl-guncel .wrap>span{flex:1 1 300px;min-width:0}
+.ekl-guncel-x{border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:var(--muted);padding:4px 8px}
+.ekl-guncelle{margin:30px 0 10px;padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.ekl-guncelle h2{margin:0 0 6px}

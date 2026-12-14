@@ -1452,6 +1452,18 @@ function belgeKutusuBagla(x, degerler) {
 
 /* ---------- FonRota eklentisiyle bağlantı ---------- */
 const eklentiVar = () => !!document.documentElement.dataset.fonrotaEklenti;
+// Geliştirici modunda kurulan eklenti kendiliğinden güncellenmez: kurulu sürüm sitedekinden eskiyse kullanıcıya söylenir
+const surumKucuk = (a, b) => { const x = String(a).split(".").map(Number), y = String(b).split(".").map(Number); for (let i = 0; i < 3; i++) { if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) < (y[i] || 0); } return false; };
+async function eklentiSonSurum() { try { return (await (await fetch("assets/eklenti-surum.json?v=" + surum(), { cache: "no-store" })).json()).surum; } catch { return null; } }
+async function eklentiGuncellemeUyarisi(page) {
+  const kurulu = document.documentElement.dataset.fonrotaEklenti; if (!kurulu) return;
+  const son = await eklentiSonSurum(); if (!son || !surumKucuk(kurulu, son)) return;
+  if (page !== "eklenti" && D.LS.get("ekl-guncel-kapat") === son) return;
+  const top = document.getElementById("top"); if (!top || document.getElementById("ekl-guncel")) return;
+  top.insertAdjacentHTML("afterend", `<div class="ekl-guncel" id="ekl-guncel" role="status"><div class="wrap"><span>🧩 FonRota eklentinizin yeni sürümü var (<b>${esc(kurulu)}</b> → <b>${esc(son)}</b>). Yeni sürüm formları daha doğru dolduruyor.</span>
+    <a class="btn sm seal" ${link("eklenti")} data-q="guncelle" onclick="setTimeout(()=>document.getElementById('guncelle')?.scrollIntoView({behavior:'smooth'}),300)">Nasıl güncellenir?</a>${page !== "eklenti" ? `<button type="button" class="ekl-guncel-x" aria-label="Kapat">×</button>` : ""}</div></div>`);
+  const x = document.querySelector(".ekl-guncel-x"); if (x) x.onclick = () => { D.LS.set("ekl-guncel-kapat", son); document.getElementById("ekl-guncel").remove(); };
+}
 
 /* İndirme sonrası kurulum rehberi: indirilen dosyayı gösteren ok + 5 adımlık pencere */
 function kurulumRehberi() {
@@ -1798,6 +1810,7 @@ async function run(page) {
     await (P[page] || P.index)();
   } catch (e) { console.error(e); }
   try { videolar(); } catch { /* video yok */ }
+  eklentiGuncellemeUyarisi(page).catch(e => console.warn('ekl-guncel', e));
 }
 if (D.BUNDLE) {
   window.__route = () => { const page = (location.hash.slice(1) || "index"); document.querySelectorAll("main[data-page]").forEach(m => m.hidden = m.dataset.page !== page); run(page); };

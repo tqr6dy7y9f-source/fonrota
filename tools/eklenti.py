@@ -36,4 +36,6 @@ with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
     for f in sorted(E.rglob("*")):
         if f.is_file() and not f.name.startswith("."):
             z.write(f, "fonrota-eklenti/" + str(f.relative_to(E)))
+# Sitedeki ve eklentideki "yeni sürüm var" uyarısı bu dosyayı okur
+(ROOT / "assets" / "eklenti-surum.json").write_text(json.dumps({"surum": m["version"]}) + "\n", encoding="utf-8")
 print("eklenti:", m["version"], "->", zp.relative_to(ROOT), zp.stat().st_size, "bayt")

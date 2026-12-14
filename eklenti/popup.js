@@ -52,4 +52,15 @@ async function doldur() {
       ${bos.length ? `<p class="muted" style="margin:6px 0 0">Profilinde boş olduğu için doldurulamadı: ${esc(bos.join(", "))}.</p>` : ""}</div>`);
   } catch (e) { goster(`<div class="sonuc hata">${esc(e.message.includes("Cannot access") ? "Tarayıcı bu sayfaya erişime izin vermiyor." : e.message)}</div>`); }
 }
-ciz();
+ciz().then(surumDenetle);
+// Sitede daha yeni bir sürüm varsa pencerenin üstünde söylenir (geliştirici modunda kurulan eklenti kendiliğinden güncellenmez)
+async function surumDenetle() {
+  try {
+    const son = (await (await fetch(AYAR.SITE_URL + "assets/eklenti-surum.json", { cache: "no-store" })).json()).surum, bu = chrome.runtime.getManifest().version;
+    const k = (a, b) => { const x = a.split(".").map(Number), y = b.split(".").map(Number); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) < (y[i] || 0); return false; };
+    if (!son || !k(bu, son)) return;
+    const d = document.createElement("p"); d.className = "guncel";
+    d.innerHTML = `Yeni sürüm var (${esc(bu)} → ${esc(son)}). <a href="${AYAR.SITE_URL}eklenti.html#guncelle" target="_blank">Nasıl güncellenir?</a>`;
+    kok.prepend(d);
+  } catch { /* site açılamadı */ }
+}
