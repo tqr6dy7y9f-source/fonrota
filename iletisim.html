@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612140811"><\/script><script src="assets/en.js?v=202612140811"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612140812"><\/script><script src="assets/en.js?v=202612140812"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bize ulaşın – FonRota</title>
 <meta property="og:type" content="website">
@@ -24,8 +24,8 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612140811">
-<link rel="stylesheet" href="assets/ana.css?v=202612140811">
+<link rel="stylesheet" href="assets/style.css?v=202612140812">
+<link rel="stylesheet" href="assets/ana.css?v=202612140812">
 </head>
 <body data-page="iletisim">
 <header class="top" id="top"></header>
@@ -45,41 +45,41 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
         <label for="iletisim-mesaj">Sorunuz</label>
         <textarea id="iletisim-mesaj" name="mesaj" placeholder="Sormak istediğiniz konuyu veya destek önerinizi buraya yazabilirsiniz..." required></textarea>
       </div>
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
       <div class="iletisim-alt">
-        <button type="submit" class="btn seal">Gönder</button>
+        <button type="submit" class="btn seal" id="iletisim-gonder">Gönder</button>
       </div>
       <p class="small muted" style="margin:0">E-posta adresinizi ve mesajınızı yalnızca size yanıt vermek için kullanırız. Ayrıntılar: <a href="gizlilik.html">Gizlilik ve KVKK</a>.</p>
     </form>
-    <div class="iletisim-onay" id="iletisim-onay" role="status">E-posta uygulamanız mesajınızla açıldı; göndermek için oradaki <b>Gönder</b> tuşuna basın. Açılmadıysa mesajınızı doğrudan <b id="iletisim-adres-2">destek@fonrota.com</b> adresine yazabilirsiniz.</div>
-    <p class="iletisim-adres">Doğrudan e-posta: <b id="iletisim-adres" translate="no">destek@fonrota.com</b> <button type="button" class="btn ghost sm" id="iletisim-kopyala">Adresi kopyala</button></p>
+    <div class="iletisim-onay" id="iletisim-onay" role="status"></div>
   </section>
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612140811"></script>
-<script src="assets/prompts.js?v=202612140811"></script>
-<script src="assets/core.js?v=202612140811"></script>
-<script src="assets/pages.js?v=202612140811"></script>
+<script src="config.js?v=202612140812"></script>
+<script src="assets/prompts.js?v=202612140812"></script>
+<script src="assets/core.js?v=202612140812"></script>
+<script src="assets/pages.js?v=202612140812"></script>
 <script>
 (function(){
-  var form=document.getElementById("fonrota-iletisim-form"), onay=document.getElementById("iletisim-onay");
-  var ADRES="destek@fonrota.com";
+  var form=document.getElementById("fonrota-iletisim-form"), onay=document.getElementById("iletisim-onay"), dugme=document.getElementById("iletisim-gonder");
   if(!form)return;
-  var k=document.getElementById("iletisim-kopyala");
-  if(k)k.addEventListener("click",function(){
-    var bitti=function(){k.textContent="Kopyalandı";setTimeout(function(){k.textContent="Adresi kopyala"},1600)};
-    try{navigator.clipboard.writeText(ADRES).then(bitti,function(){secim()})}catch(e){secim()}
-    function secim(){var r=document.createRange();r.selectNodeContents(document.getElementById("iletisim-adres"));var s=getSelection();s.removeAllRanges();s.addRange(r)}
-  });
+  // Mesaj FormSubmit üzerinden doğrudan ekibin e-postasına gider; kullanıcının e-posta uygulaması açılmaz
+  var HEDEF="https://formsubmit.co/ajax/berranurkasapli@icloud.com";
+  function goster(html,hata){onay.innerHTML=html;onay.classList.toggle("hata",!!hata);onay.style.display="block";}
   form.addEventListener("submit",function(e){
     e.preventDefault();
+    if(form._honey.value)return;
     var eposta=document.getElementById("iletisim-eposta").value.trim();
     var mesaj=document.getElementById("iletisim-mesaj").value.trim();
-    var konu=encodeURIComponent("FonRota Destek Sorusu ("+eposta+")");
-    var icerik=encodeURIComponent("Gönderen E-posta: "+eposta+"\n\nSoru:\n"+mesaj);
-    onay.style.display="block";
-    // Mesaj e-posta uygulamasıyla gönderilir; bu yüzden "alındı" denmez, kullanıcıya göndermesi hatırlatılır
-    window.location.href="mailto:"+ADRES+"?subject="+konu+"&body="+icerik;
+    if(!eposta||!mesaj)return;
+    dugme.disabled=true;dugme.textContent="Gönderiliyor…";onay.style.display="none";
+    fetch(HEDEF,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
+      body:JSON.stringify({_subject:"FonRota iletişim formu ("+eposta+")",_replyto:eposta,_template:"table",_captcha:"false","Gönderen e-posta":eposta,"Mesaj":mesaj,"Sayfa":location.href})})
+    .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=="true")throw new Error(j.message||"");});})
+    .then(function(){form.reset();goster("<b>Mesajınız gönderildi.</b> En kısa sürede e-posta adresinize dönüş yapacağız.");})
+    .catch(function(){goster("<b>Mesajınız gönderilemedi.</b> İnternet bağlantınızı kontrol edip tekrar deneyin.",true);})
+    .then(function(){dugme.disabled=false;dugme.textContent="Gönder";});
   });
 })();
 </script>
