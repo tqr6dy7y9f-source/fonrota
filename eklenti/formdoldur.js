@@ -33,7 +33,8 @@
   // Sayfadaki dikey çizgiler (tablo hücre sınırları): dikdörtgenler ve çizgilerden
   async function dikeyCizgiler(sayfa) {
     const OPS = window.pdfjsLib.OPS, ol = await sayfa.getOperatorList();
-    const out = [], yigin = [], kareler = []; out.kareler = kareler; let m = [1, 0, 0, 1, 0, 0];
+    const out = [], yigin = [], kareler = [], yatay = []; out.kareler = kareler; out.yatay = yatay; let m = [1, 0, 0, 1, 0, 0];
+    const yatayEkle = (x1, y1, x2, y2) => { if (Math.abs(y1 - y2) < 1.5 && Math.abs(x1 - x2) > 4) yatay.push({ y: (y1 + y2) / 2, x0: Math.min(x1, x2), x1: Math.max(x1, x2) }); };
     const dikey = (x1, y1, x2, y2) => { if (Math.abs(x1 - x2) < 1.5 && Math.abs(y1 - y2) > 4) out.push({ x: (x1 + x2) / 2, y0: Math.min(y1, y2), y1: Math.max(y1, y2) }); };
     for (let i = 0; i < ol.fnArray.length; i++) {
       const fn = ol.fnArray[i], a = ol.argsArray[i];
@@ -49,10 +50,12 @@
             const xs = p.map(q => q[0]), ys = p.map(q => q[1]);
             const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
             if (x1 - x0 > 4.5 && x1 - x0 < 15 && y1 - y0 > 4.5 && y1 - y0 < 15 && Math.abs((x1 - x0) - (y1 - y0)) < 3) kareler.push({ x: x0, y: y0, w: x1 - x0, h: y1 - y0 });   // seçenek kutucuğu
+            if (y1 - y0 < 3) yatayEkle(x0, (y0 + y1) / 2, x1, (y0 + y1) / 2);     // ince dikdörtgen = yatay çizgi
+            else if (x1 - x0 >= 3) { yatayEkle(x0, y0, x1, y0); yatayEkle(x0, y1, x1, y1); }
             if (x1 - x0 < 3) dikey((x0 + x1) / 2, y0, (x0 + x1) / 2, y1);         // ince dikdörtgen = dikey çizgi
             else if (y1 - y0 > 4) { dikey(x0, y0, x0, y1); dikey(x1, y0, x1, y1); }   // hücre kutusu: iki kenarı
           } else if (op === OPS.moveTo) { [cx, cy] = nokta(m, args[j], args[j + 1]); j += 2; }
-          else if (op === OPS.lineTo) { const [x, y] = nokta(m, args[j], args[j + 1]); j += 2; dikey(cx, cy, x, y); cx = x; cy = y; }
+          else if (op === OPS.lineTo) { const [x, y] = nokta(m, args[j], args[j + 1]); j += 2; dikey(cx, cy, x, y); yatayEkle(cx, cy, x, y); cx = x; cy = y; }
           else if (op === OPS.curveTo) j += 6; else if (op === OPS.curveTo2 || op === OPS.curveTo3) j += 4;
         }
       }
@@ -240,7 +243,14 @@
           // Uygun hücre yoksa (madde listesi, serbest metin) etiketin hemen yanına yazılır.
           let x, son, ust = null, alt = null;
           const hucre = sag.map((c, i) => [c, sag.slice(i + 1).find(d => d.x > c.x + 2)]).find(([c, d]) => (d ? d.x : genis - 36) - c.x >= 40);
-          if (hucre) { const [c, d] = hucre; x = c.x + 4; son = (d ? d.x : genis - 36) - 4; ust = Math.min(c.y1, d ? d.y1 : c.y1); alt = Math.max(c.y0, d ? d.y0 : c.y0); }
+          if (hucre) {
+            const [c, d] = hucre; x = c.x + 4; son = (d ? d.x : genis - 36) - 4; ust = Math.min(c.y1, d ? d.y1 : c.y1); alt = Math.max(c.y0, d ? d.y0 : c.y0);
+            // Dikey çizgiler bütün tablo boyunca tek parça çizilmişse üst/alt sınır tablonun değil satırın sınırı olmalı: hücreyi kesen yatay çizgilerden bulunur
+            const kesen = tumCizgi.yatay.filter(h => h.x0 <= x + 2 && h.x1 >= Math.min(son, x + 30));
+            const ustte = kesen.filter(h => h.y >= o.y + o.h * 0.6).map(h => h.y), altta = kesen.filter(h => h.y <= o.y + o.h * 0.2).map(h => h.y);
+            if (ustte.length) ust = Math.min(ust, Math.min(...ustte));
+            if (altta.length) alt = Math.max(alt, Math.max(...altta));
+          }
           else if (UZUN.has(k)) continue;   // uzun anlatım etiketin yanına tek satır sıkıştırılmaz
           else if (sag.length) continue;     // etiket bir tablonun son sütununda: sağı tablonun dışıdır, oraya yazılmaz
           else { x = (o.dolguBas || o.x1) + (o.dolguBas ? 2 : 8); son = genis - 36; }
@@ -323,25 +333,34 @@
     for (const p of [...xml.getElementsByTagNameNS(W, "p")]) {
       if (p.parentNode && p.parentNode.localName === "tc" && p.parentNode.parentNode && [...p.parentNode.parentNode.childNodes].filter(n => n.localName === "tc").length > 1) continue;  // tablo hücreleri yukarıda
       const t = metin(p); if (!/[:：]/.test(t) || t.length > 400) continue;
-      const parca = []; let yeni = "", bas = 0, degisti = false;
+      const parca = []; let yeni = "", bas = 0, degisti = false; const yerler = [];
       const re = /[:：]([\s.…_·\-]*)/g; let m;
       while ((m = re.exec(t))) {
         const etiket = t.slice(bas, m.index), dolguVar = /[.…_]{2,}/.test(m[1]) || m.index + m[0].length >= t.trimEnd().length;
         const k = dolguVar ? F().etiketten(etiket.trim()) : null;
         const v = k ? deger(profil, k) : "";
         if (k && !v) bos.add(ad(adlar, k));
-        if (k && v) { yeni += etiket + ": " + v + (m.index + m[0].length < t.length ? " " : ""); degisti = true; dolan.push({ alan: ad(adlar, k), etiket: etiket.trim(), deger: v }); }
+        if (k && v) { yeni += etiket + ": " + v + (m.index + m[0].length < t.length ? " " : ""); degisti = true; yerler.push([m.index + 1, m.index + m[0].length, " " + v + (m.index + m[0].length < t.length ? " " : "")]); dolan.push({ alan: ad(adlar, k), etiket: etiket.trim(), deger: v }); }
         else yeni += t.slice(bas, m.index + m[0].length);
         bas = m.index + m[0].length;
       }
       yeni += t.slice(bas);
       if (!degisti) continue;
-      const rs = [...p.getElementsByTagNameNS(W, "r")], ilk = rs.find(r => r.getElementsByTagNameNS(W, "t").length) || rs[0];
-      const yeniKosu = kosu(xml, ilk, yeni.replace(/\s+$/, ""));
-      const ilkRpr = ilk && ilk.getElementsByTagNameNS(W, "rPr")[0];   // satırın kendi biçimi (kalınlık dahil) korunur
-      if (ilkRpr) { const k = yeniKosu.getElementsByTagNameNS(W, "rPr")[0]; if (k) yeniKosu.replaceChild(ilkRpr.cloneNode(true), k); }
-      rs.forEach((r, i) => { if (i === 0 && r.parentNode) r.parentNode.insertBefore(yeniKosu, r); r.remove(); });
-      if (!rs.length) p.appendChild(yeniKosu);
+      // Metin düğümlerinin satırdaki konumları; her dolgu aralığı sondan başa doğru değiştirilir.
+      // Değer, dolgunun bulunduğu koşuya yazılır (etiket kalınsa değer kalın olmaz); etiketin koşularına dokunulmaz.
+      const tler = [...p.getElementsByTagNameNS(W, "t")]; let ofs = 0; const konum = tler.map(e => { const a = ofs; ofs += e.textContent.length; return [e, a, ofs]; });
+      for (const [a, b, deg] of yerler.reverse()) {
+        let yazildi = false;
+        const kesisen = konum.filter(([, s0, s1]) => s1 > a && s0 < b);
+        // Değer noktaların bulunduğu koşuya yazılır (etiketin koşusu, sonundaki boşluk dahil, olduğu gibi kalır)
+        const hedef = kesisen.find(([e, s0]) => /[.…_]/.test(e.textContent.slice(Math.max(0, a - s0), b - s0))) || kesisen[0];
+        for (const [e, s0] of kesisen) {
+          const tx = e.textContent, i0 = Math.max(0, a - s0), i1 = Math.min(tx.length, b - s0);
+          e.textContent = tx.slice(0, i0) + (e === hedef[0] ? (/\s$/.test(tx.slice(0, i0)) ? deg.replace(/^\s/, "") : deg) : "") + tx.slice(i1); yazildi = true;
+          e.setAttributeNS("http://www.w3.org/XML/1998/namespace", "xml:space", "preserve");
+        }
+        if (!yazildi) { const son = konum[konum.length - 1]; if (son) son[0].textContent += deg; }
+      }
     }
     // 3) Uzun anlatım: başlık (paragraf ya da tek hücreli satır) + altındaki boş kutu (tek hücreli tablo ya da satır)
     const tekHucre = tbl => { const satir = [...tbl.childNodes].filter(n => n.localName === "tr"); const h = satir[0] && [...satir[0].childNodes].filter(n => n.localName === "tc"); return satir.length === 1 && h && h.length === 1 ? h[0] : null; };

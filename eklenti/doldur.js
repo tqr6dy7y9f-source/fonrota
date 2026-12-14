@@ -37,7 +37,7 @@
     ["ihracat", [/ihracat yap(mis|iyor|ti|ma)/, /yurt ?disina (ihracat|satis)/]],
     ["isTanimi", [/(firma|isletme|sirket)[a-z]* hakkinda/, /faaliyet konusu/, /isletmenizi tanit/, /ne is yap/]],
     ["naceKodu", [/\bnace\b/, /faaliyet kod/]],
-    ["sirketTuru", [/sirket (turu|tipi)/, /hukuki (yapi|statu)/, /isletme (turu|tipi)/, /firma (turu|tipi)/]],
+    ["sirketTuru", [/^(hukuki )?statu(su)?$/, /sirket (turu|tipi)/, /hukuki (yapi|statu)/, /isletme (turu|tipi)/, /firma (turu|tipi)/]],
     ["kurulusYili", [/kurulus yil/, /kurulus tarih/, /tescil yil/]],
     ["calisan", [/^(?!.*(ongorulen|planlanan|hedeflenen|yeni|ek istihdam)).*(calisan sayi|personel sayi|isci sayi|istihdam (sayi|edilen)|calisan kisi)/]],
     ["ciro", [/net satis/, /\bciro/, /yillik satis/, /satis (gelir|hasilat)/, /hasilat/]],
@@ -52,6 +52,7 @@
   ];
   const EK_AD = { olcek: "İşletme ölçeği", kadin: "Kadın girişimci", ad: "Ad", soyad: "Soyadı", vergiBirlikte: "Vergi dairesi / no", konuAmac: "Projenin konusu ve amacı", hedefEtki: "Projenin hedefleri ve etkisi" };
   const adi = (adlar, k) => adlar[k] || EK_AD[k] || k;
+  const FIRMA_BILGI = new Set(["firmaUnvani", "vkn", "vergiDairesi", "vergiBirlikte", "telefon", "eposta", "adres", "yetkili", "kep", "il"]);
   const ATLA = /(sifre|parola|password|captcha|guvenlik kod|dogrulama kod|\bt ?c kimlik|^kimlik no)/;  // T.C. kimlik no profilde yok; vergi kimlik no değil
 
   const metin = el => (el ? el.textContent : "") || "";
@@ -258,15 +259,18 @@
     // PDF/Word formlarındaki etiket metninden profil alanını bulur (formdoldur.js kullanır)
     etiketten(metin) {
       const t = sade(String(metin || "").replace(/^[\s•·\-–*\d.)]+/, "").replace(/[:：]\s*$/, ""));
-      if (!t || t.length > 90 || /tebligat|\bkep\b|\buets\b|web|internet sitesi/.test(t)) return null;
+      if (!t || t.length > 90 || /tebligat|\buets\b|web|internet sitesi/.test(t)) return null;
       if (/imza|kase|\btarih(i)?\b|paraf/.test(t) && !/\b(ad|adi|soyad|soyadi|isim)\b/.test(t)) return null;   // "İmza", "Tarih" boş kalır; "imza sahibinin adı soyadı" doldurulur
       if (/vergi (no|numara|kimlik)/.test(t)) return /daire/.test(t) ? "vergiBirlikte" : "vkn";  // "Vergi No / T.C. Kimlik No" gibi birleşik etiketler
       if (ATLA.test(t)) return null;
       for (const [k, kal] of ALAN) if (kal.some(r => r.test(t))) {
         // Kâğıt formda tek başına "Adı" / "Soyadı" çoğunlukla bölünmüş bir etiketin parçasıdır ("Proje Sorumlusunun Adı ve / Soyadı", tablo başlığı); yanlış yazmaktansa boş bırakılır
         if (k === "ad" || k === "soyad") return null;
-        // Başka bir kurumun adı soruluyorsa (banka, finans kuruluşu, okul, işyeri, teklif alınan firma, danışman) firma unvanı yazılmaz
-        if (k === "firmaUnvani" && /finansal|banka|egitim|okul|universite|isyeri|teklif|danisman|tedarik|musteri|rakip/.test(t)) return null;
+        // Başka bir işletmenin bilgisi soruluyorsa (teklif alınan firma, danışman, tedarikçi, müşteri, rakip, ortak olunan firma) firma bilgisi yazılmaz
+        if (/teklif|danisman|tedarik|musteri|rakip|alindigi|aldigi|hizmet saglayic|satici/.test(t) && FIRMA_BILGI.has(k)) return null;
+        if (/ortak oldugu|ortaklarin|ortagin/.test(t) && ["firmaUnvani", "vkn", "vergiDairesi", "vergiBirlikte"].includes(k)) return null;
+        // Banka, finans kuruluşu, okul, işyeri adı: firma unvanı değildir
+        if (k === "firmaUnvani" && /finansal|banka|egitim|okul|universite|isyeri/.test(t)) return null;
         return k;
       }
       return null;
