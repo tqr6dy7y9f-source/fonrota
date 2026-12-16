@@ -164,9 +164,12 @@ let sb = null;
 async function supa() {
   if (!C.SUPABASE_URL || !C.SUPABASE_ANON_KEY) return null;
   if (sb) return sb;
-  await loadScript("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.js");
-  sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY); return sb;
+  if (supaYok) return null;
+  // Giriş kütüphanesi yüklenemezse (CDN engelli, reklam engelleyici, bağlantı yok) site hesapsız modda çalışmaya devam eder
+  try { await loadScript("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.js"); sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY); return sb; }
+  catch (e) { supaYok = true; console.warn("Giriş kütüphanesi yüklenemedi; hesapsız modda devam ediliyor.", e); return null; }
 }
+let supaYok = false;
 /* Yönetici (test) hesabı: config.js'deki YONETICI_EPOSTALARI ile tanınır; şifresi kodda yoktur, hesap sahibi belirler.
    Yönetim sekmesini görür ama yalnızca kendi profilini görür, başka kullanıcıların verisine erişemez.
    Profili boşsa ilk girişte aşağıdaki örnek (test) profil yüklenir. */

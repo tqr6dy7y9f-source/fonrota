@@ -443,11 +443,12 @@ function cesitlendir(rows) {
 const P = {};
 P.index = async () => {
   // Giriş yapmış kullanıcı eklenti düğmesiyle doğrudan kurulum sayfasına gider
-  if (await Store.user()) { const e = $("#eklenti-cta"); if (e) e.href = D.href ? D.href("eklenti") : "eklenti.html"; }
+  // Veriye dayalı bölümler önce: giriş kütüphanesi (CDN) yüklenemese de dolsunlar
   const d = await D.data(); const kurum = new Set(d.destekler.map(x => x.kurum)).size;
-  $("#stat").textContent = `${d.destekler.length} destek programı, ${kurum} kurum`;
-  oneCikanlar(d, kurum);
+  try { oneCikanlar(d, kurum); } catch (e) { console.warn("öne çıkanlar", e); }
   try { analizKartlari(d); } catch (e) { console.warn("analiz kartları", e); }
+  try { if (await Store.user()) { const e = $("#eklenti-cta"); if (e) e.href = D.href ? D.href("eklenti") : "eklenti.html"; } } catch { /* giriş kütüphanesi yok */ }
+  $("#stat").textContent = `${d.destekler.length} destek programı, ${kurum} kurum`;
   // Ana video site açılır açılmaz kendiliğinden başlar ve sonsuz döngüde döner; durdurma düğmesi yok.
   // Ana video site açılınca kendiliğinden başlar ve sürekli döner (işletim sistemi animasyon ayarından bağımsız)
   if ($("#video")) { const pl = player($("#video"), { autoplay: true, dongu: true }); window.__player = pl; }
