@@ -1249,3 +1249,37 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 #adimlar .asama .asama-acik{font-size:13px;line-height:1.45;color:var(--muted);font-weight:400}
 #adimlar .uy-ara{opacity:1;margin:0 0 4px;text-transform:none;letter-spacing:0;font-size:13px;font-weight:600}
 @media (max-width:520px){#adimlar .asama button{flex-direction:column;align-items:flex-start;gap:3px}}
+
+/* 3. aşama: resmî form görünümünde A, B, C sayfaları; öndeki sayfa dolar, sonra arkaya geçer */
+.hd-form .hy-belge.igep-yigin{position:relative;flex:1;min-height:0;overflow:visible;padding:0;border:0;background:none;box-shadow:none;margin-right:16px;margin-bottom:12px}
+.hd-form .igep-sayfa{position:absolute;inset:0;overflow-y:auto;padding:12px 16px 14px;background:#fff;color:#1a1a1a;border:1px solid #c8c8c8;border-radius:3px;font-family:Arial,Helvetica,sans-serif;
+  box-shadow:0 10px 24px -14px rgba(0,0,0,.45);transition:transform .6s cubic-bezier(.45,.05,.25,1),opacity .5s,filter .5s;scrollbar-width:thin}
+.hd-form .igep-sayfa{z-index:1;transform:translate(16px,14px);opacity:.55;filter:brightness(.96)}
+.hd-form .on-a [data-s="a"],.hd-form .on-b [data-s="b"],.hd-form .on-c [data-s="c"]{z-index:3;transform:none;opacity:1;filter:none}
+.hd-form .on-a [data-s="b"],.hd-form .on-b [data-s="c"],.hd-form .on-c [data-s="a"]{z-index:2;transform:translate(8px,7px);opacity:.85}
+.hd-form .sf-bas{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#555;border-bottom:1px solid #bbb;padding-bottom:6px;margin-bottom:8px}
+.hd-form .sf-hitap{margin:4px 0 6px;text-align:center;font-weight:700;font-size:13.5px;letter-spacing:.02em}
+.hd-form .sf-dilekce{margin:0 0 10px;font-size:12.5px;line-height:1.5;text-indent:1.5em}
+.hd-form .sf-bolum{margin:8px 0 0;padding:6px 9px;background:#e3e3e3;border:1px solid #9a9a9a;border-bottom:0;font-size:12.5px;font-weight:700;letter-spacing:.03em}
+.hd-form .igep-yigin .hy-tablo{display:table;width:100%;border-collapse:collapse;table-layout:fixed}
+.hd-form .igep-yigin .hy-tablo tbody{display:table-row-group}
+.hd-form .igep-yigin .hy-tablo tr{display:table-row}
+.hd-form .igep-yigin .hy-tablo th,.hd-form .igep-yigin .hy-tablo td{display:table-cell;border:1px solid #9a9a9a;padding:7px 9px;vertical-align:middle;min-height:0;border-radius:0;box-shadow:none}
+.hd-form .igep-yigin .hy-tablo th{width:40%;background:#f3f3f3;font-size:12.5px;font-weight:700;color:#222;line-height:1.3}
+.hd-form .igep-yigin .hy-tablo td{position:relative;background:#fff;padding-right:26px}
+.hd-form .igep-yigin .hy-tablo td i{display:block;color:#0b3d91;font-weight:600;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hd-form .igep-yigin .hy-tablo tr.yaziyor td{background:#fff6dd;border-color:#9a9a9a;box-shadow:none}
+.hd-form .igep-yigin .hy-tablo tr.dolu td{background:#eef7f1;border-color:#9a9a9a}
+.hd-form .igep-yigin .hy-tablo tr.dolu td::after{content:"✓";position:absolute;right:8px;top:50%;transform:translateY(-50%);color:#2F7D5B;font-weight:800}
+.hd-form .igep-yigin .hy-tablo tr.bos td{border-style:solid;background:#fff}
+.hd-form .igep-yigin .hy-tablo tr.bos td span{font-size:12px;color:#777;font-style:italic}
+.hd-form .sf-ornek{margin:8px 0 0;font-size:11px;color:#8a5f17}
+.hd-form .sf-onay{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 0;font-size:12.5px}
+.hd-form .sf-kutu{width:14px;height:14px;border:1.5px solid #333;flex:none}
+.hd-form .sf-onay em{font-style:normal;font-size:11px;font-weight:700;color:#8F3A3A;background:#F2DEDE;padding:1px 7px;border-radius:99px}
+.hd-form .sf-kbs{margin:12px 0 0;font-size:11.5px;line-height:1.5;color:#444;font-style:italic}
+.hd-form .sf-imza{display:flex;justify-content:space-between;gap:10px;margin-top:16px;padding-top:6px;border-top:1px solid #999;font-size:11.5px;color:#555}
+.hd:not(.hd-deste) .hd-form .igep-sayfa{position:relative;transform:none;opacity:1;filter:none;margin-bottom:10px;inset:auto}
+@media (max-width:520px){.hd-form .igep-yigin .hy-tablo th{width:44%;font-size:11.5px}.hd-form .sf-bas span:first-child{display:none}.hd-form .hy-belge.igep-yigin{margin-right:12px}}
+@media (prefers-reduced-motion:reduce){.hd-form .igep-sayfa{transition:none}}
+@media (max-width:520px){.hd-form .igep-yigin .hy-tablo th{width:36%;font-size:11px;padding:6px 7px}.hd-form .igep-yigin .hy-tablo td{padding:6px 22px 6px 7px}.hd-form .igep-yigin .hy-tablo td i{font-size:12px}.hd-form .igep-sayfa{padding:10px 10px 12px}}
