@@ -447,12 +447,32 @@ P.index = async () => {
   const d = await D.data(); const kurum = new Set(d.destekler.map(x => x.kurum)).size;
   $("#stat").textContent = `${d.destekler.length} destek programı, ${kurum} kurum`;
   oneCikanlar(d, kurum);
+  try { analizKartlari(d); } catch (e) { console.warn("analiz kartları", e); }
   // Ana video site açılır açılmaz kendiliğinden başlar ve sonsuz döngüde döner; durdurma düğmesi yok.
   // Ana video site açılınca kendiliğinden başlar ve sürekli döner (işletim sistemi animasyon ayarından bağımsız)
   if ($("#video")) { const pl = player($("#video"), { autoplay: true, dongu: true }); window.__player = pl; }
   kurBolumu();
 };
 
+/* Ana sayfa analiz kartları: sitenin kendi analizi örnek cümleye uygulanır, uygunluk kontrolü gerçek veriyle yapılır */
+function analizKartlari(d) {
+  const cumle = ($("#an-cumle") || {}).textContent; if (!cumle || !$("#an-profil")) return;
+  const a = D.ruleAnalyze(cumle), b = D.metinBilgi(cumle) || {};
+  const ol = b.calisan != null ? D.classify(b.calisan, b.ciro) : null;
+  const p = { sektorler: a.sektorler || [], amaclar: a.amaclar || [], il: b.il || "", calisan: b.calisan, olcek: ol && ol.olcek, ihracat: b.ihracat };
+  const satir = (k, v) => v ? `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>` : "";
+  $("#an-profil").innerHTML = satir("Sektör", p.sektorler.map(s => D.SEKTOR[s] || s).join(", ")) + satir("Ölçek", p.olcek ? (D.OLCEK[p.olcek] || p.olcek) : "") + satir("Çalışan", b.calisan != null ? b.calisan + " kişi" : "") + satir("İl", p.il);
+  const ihtiyac = [...p.amaclar.map(x => D.AMAC[x] || x), ...(b.ihracat && !p.amaclar.includes("ihracat") ? ["İhracat"] : [])];
+  $("#an-ihtiyac").innerHTML = ihtiyac.map(x => `<i>${esc(x)}</i>`).join("");
+  // Sonuçlar sayfasıyla aynı hesap: uygun + kontrol edilmesi gereken, hedefe uyanlar
+  const rows = d.destekler.map(x => ({ x, c: D.check(x, p) }));
+  const fit = rows.filter(r => r.c.level === "ok"), mid = rows.filter(r => r.c.level === "mid" || r.c.level === "kontrol"), no = rows.filter(r => r.c.level === "no");
+  const hedef = r => !p.amaclar.length || (r.x.amac || []).some(m => p.amaclar.includes(m));
+  const n = [...fit, ...mid].filter(hedef).length;
+  $("#an-sayi").textContent = n;
+  $("#an-dagilim").innerHTML = `<li><b>${fit.filter(hedef).length}</b> şartları uyuyor</li><li><b>${mid.filter(hedef).length}</b> bir şartı kontrol edilmeli</li><li><b>${no.length}</b> uymadığı için elendi</li><li><b>${d.destekler.length}</b> destek tarandı</li>`;
+  const h4 = document.querySelector("#h4 .h4-say"); if (h4) { h4.dataset.hedef = n; h4.textContent = n; }
+}
 /* Ana sayfa: son başvurusu en yakın 3 açık destek (veriden, her hafta kendiliğinden yenilenir) */
 function oneCikanlar(d, kurum) {
   const ul = $("#oc-liste"); if (!ul) return;

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612160739"><\/script><script src="assets/en.js?v=202612160739"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612160743"><\/script><script src="assets/en.js?v=202612160743"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,8 +24,8 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612160739">
-<link rel="stylesheet" href="assets/ana.css?v=202612160739">
+<link rel="stylesheet" href="assets/style.css?v=202612160743">
+<link rel="stylesheet" href="assets/ana.css?v=202612160743">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -219,6 +219,46 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     </div>
     <div class="yol-son"><a class="btn seal" href="bul.html">Uygunluk testine başla! →</a></div>
   </section>
+  <section class="analiz" id="analiz" aria-labelledby="an-baslik">
+    <p class="fark-ust">FonRota analiz merkezi</p>
+    <h2 id="an-baslik">İşletmenizi analiz eder, uygun fırsatları bulur</h2>
+    <p class="an-girdi">Örnek işletmenin yazdığı: <q id="an-cumle">Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.</q></p>
+    <div class="an-izgara">
+      <article class="an-kart" aria-labelledby="an1">
+        <p class="an-etiket"><span>1</span> İşletme analizi</p>
+        <h3 id="an1">Profil oluşturuldu</h3>
+        <dl class="an-satirlar" id="an-profil"></dl>
+        <p class="an-alt">İhtiyaçlar</p>
+        <div class="an-cipler" id="an-ihtiyac"></div>
+      </article>
+      <article class="an-kart" aria-labelledby="an2">
+        <p class="an-etiket"><span>2</span> Destek analizi</p>
+        <p class="an-buyuk"><b id="an-sayi">–</b><span>destek hedefinize uyuyor ve uygun olabilir</span></p>
+        <ul class="an-dagilim" id="an-dagilim"></ul>
+        <p class="an-alt">Değerlendirilen kriterler</p>
+        <div class="an-cipler kriter"><i>Sektör uyumu</i><i>İşletme ölçeği</i><i>İl</i><i>Yatırım amacı</i><i>Resmî “kimler yararlanabilir” şartları</i></div>
+      </article>
+    </div>
+    <p class="an-not">Kartlardaki bilgiler, sitenin kendi analizinin yukarıdaki örnek cümle üzerindeki gerçek çıktısıdır ve destek listesi her güncellendiğinde yeniden hesaplanır. Sonuç bir ön elemedir; desteği alacağınızı garanti etmez, son karar kurumundur.</p>
+    <p class="an-cta"><a class="btn ghost" href="bul.html">Kendi işletmeniz için deneyin →</a></p>
+  </section>
+  <section class="form-anlat" id="form-anlat" aria-labelledby="fa-baslik">
+    <div class="fa-metin">
+      <p class="fark-ust">Başvuru formu</p>
+      <h2 id="fa-baslik">Başvuru formunu baştan doldurmayın. FonRota bilgilerinizi hazırlasın.</h2>
+      <ol class="fa-adimlar">
+        <li><b>İşletme bilgilerinizi tanır</b><span>İşletme unvanı, vergi no, faaliyet alanı, çalışan sayısı, adres ve profilinizdeki diğer bilgiler formdaki doğru kutuya yazılır.</span></li>
+        <li><b>Proje bilgilerinizi ilgili bölümlere aktarır</b><span>Projenin amacı, mevcut durum, hedefler, faaliyetler, riskler ve sürdürülebilirlik gibi anlatım bölümleri kendi başlıklarının altına yazılır; kutuya sığmayan kısım ek sayfaya geçer.</span></li>
+        <li><b>Kontrol edip siz tamamlarsınız</b><span>İmza, kaşe, tarih ve kimlik numarası gibi alanları siz doldurursunuz; başvuruyu kurumun sisteminden kendiniz gönderirsiniz.</span></li>
+      </ol>
+      <p class="fa-link"><a href="eklenti.html#nasil-calisir">Gerçek KOSGEB formunda izleyin →</a></p>
+    </div>
+    <figure class="fa-gorsel">
+      <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>KOSGEB · Kapasite Geliştirme · Proje Başvuru Formu (Rev. 7)</span></div>
+      <img src="assets/img/hero-form.webp" width="1000" height="645" loading="lazy" alt="FonRota’nın doldurduğu gerçek KOSGEB Kapasite Geliştirme Proje Başvuru Formu: 2.11 işletmenin tarihçesi, 2.12 mevcut durum ve 2.13 projenin amacı bölümlerine metin yazılmış">
+      <figcaption>Gerçek form, örnek firma bilgileriyle dolduruldu.</figcaption>
+    </figure>
+  </section>
   <section class="one-cikan" id="one-cikan" aria-labelledby="oc-baslik">
     <p class="fark-ust">Son başvurusu yaklaşanlar</p>
     <h2 id="oc-baslik">Kaçırmadan bakın</h2>
@@ -328,10 +368,10 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612160739"></script>
-<script src="assets/prompts.js?v=202612160739"></script>
-<script src="assets/core.js?v=202612160739"></script>
-<script src="assets/pages.js?v=202612160739"></script>
+<script src="config.js?v=202612160743"></script>
+<script src="assets/prompts.js?v=202612160743"></script>
+<script src="assets/core.js?v=202612160743"></script>
+<script src="assets/pages.js?v=202612160743"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -469,15 +509,15 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
   var k=document.getElementById("h4"); if(!k) return;
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
   var say=k.querySelector(".h4-say"),yuz=k.querySelector(".h4-yuzde"),alanlar=[].slice.call(k.querySelectorAll(".h4-alan i"));
-  var hedef=+say.dataset.hedef, z=[], gorunur=false, calisiyor=false;
-  function son(){k.className="h4-pencere a1 a2 a3 a4 a5";say.textContent=hedef;yuz.textContent="%100";alanlar.forEach(function(a){a.textContent=a.dataset.v})}
+  var z=[], gorunur=false, calisiyor=false;
+  function son(){k.className="h4-pencere a1 a2 a3 a4 a5";say.textContent=say.dataset.hedef;yuz.textContent="%100";alanlar.forEach(function(a){a.textContent=a.dataset.v})}
   if(azalt){son();return;}
   function t(ms,f){z.push(setTimeout(f,ms))}
   function sayac(el,h,on,sure){var t0=performance.now();(function f(n){var x=Math.min(1,(n-t0)/sure);el.textContent=on+Math.round(h*(1-Math.pow(1-x,3)));if(x<1&&calisiyor)requestAnimationFrame(f)})(t0)}
   function yaz(el,metin,bitti){var i=0;(function f(){if(!calisiyor)return;el.textContent=metin.slice(0,++i);if(i<metin.length)z.push(setTimeout(f,metin.length>40?14:34));else if(bitti)bitti()})()}
   function tur(){
     k.className="h4-pencere";say.textContent="0";yuz.textContent="%0";alanlar.forEach(function(a){a.textContent=""});
-    t(300,function(){k.classList.add("a1");sayac(say,hedef,"",1300)});
+    t(300,function(){k.classList.add("a1");sayac(say,+say.dataset.hedef,"",1300)});
     t(900,function(){k.classList.add("a2")});
     t(2900,function(){k.classList.add("a3")});
     t(4600,function(){k.classList.add("a4");var n=0;(function sonraki(){if(n>=alanlar.length){k.classList.add("a5");yuz.textContent="%100";return}
@@ -494,7 +534,7 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 (function(){
   if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   if(!("IntersectionObserver" in window)) return;
-  var el=[].slice.call(document.querySelectorAll(".fark-kart, .fark h2, .fark-alt, .yol-video, .sss h2, .sss details, .vitrin > *, .kurumlar > *"));
+  var el=[].slice.call(document.querySelectorAll(".fark-kart, .fark h2, .fark-alt, .yol-video, .sss h2, .sss details, .vitrin > *, .kurumlar > *, .an-kart, .analiz h2, .fa-metin, .fa-gorsel, .oc-kart, .sf-kart, .kapanis"));
   if(!el.length) return;
   document.documentElement.classList.add("belir-js");
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add("belirdi");io.unobserve(t);setTimeout(function(){t.style.transitionDelay=""},1000)}})},{threshold:.15,rootMargin:"0px 0px -8% 0px"});
