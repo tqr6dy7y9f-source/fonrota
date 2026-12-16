@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");setTimeout(function(){document.documentElement.classList.remove("en-bekle")},4000);document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612161738"><\/script><script src="assets/en.js?v=202612161738"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");setTimeout(function(){document.documentElement.classList.remove("en-bekle")},4000);document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612161742"><\/script><script src="assets/en.js?v=202612161742"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,24 +24,21 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612161738">
-<link rel="stylesheet" href="assets/ana.css?v=202612161738">
+<link rel="stylesheet" href="assets/style.css?v=202612161742">
+<link rel="stylesheet" href="assets/ana.css?v=202612161742">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
 <main data-page="index">
   <section class="hero3" id="adimlar" aria-labelledby="adim-baslik">
     <div class="hero3-metin">
-      <h1 id="adim-baslik">Devlet desteklerinden hangisi size uygun, <span>iki dakikada öğrenin.</span></h1>
-      <p class="lead">Her işletmenin ihtiyaçları farklıdır: kimi yatırım yapmak, kimi üretim kapasitesini artırmak, kimi dijitalleşmek veya yeni pazarlara açılmak ister. FonRota; faaliyet alanınızı, büyüklüğünüzü ve ihtiyaçlarınızı değerlendirerek yararlanabileceğiniz hibe, teşvik ve finansman desteklerini belirlemenize yardımcı olur.</p>
-      <p class="asama-ust">FonRota nasıl çalışır?</p>
-      <ol class="asama" aria-label="FonRota nasıl çalışır?">
-        <li><button type="button" data-asama="0" data-detay="Sektör, faaliyet alanı, işletme bilgileri ve ihtiyaçlar." aria-pressed="true"><b>01</b><span>İşletmeni tanı</span></button></li>
-        <li><button type="button" data-asama="1" data-detay="KOBİ ölçeği ve diğer uygunluk kriterleri sistem tarafından değerlendirilir. Uygun destekler listelenir." aria-pressed="false"><b>02</b><span>Uygunluğunu test et, destekleri bul</span></button></li>
-        <li><button type="button" data-asama="2" data-detay="FonRota tarayıcı eklentisi, işletme profilinizde kayıtlı bilgileri destek başvuru formlarına otomatik aktarır. Bilgilerinizi tekrar tekrar yazmak zorunda kalmadan formunuzu kontrol edebilir ve başvuru sürecinize devam edebilirsiniz." aria-pressed="false"><b>03 <small>Son adım</small></b><span>Başvuru formlarını otomatik doldurun</span></button></li>
+      <h1 id="adim-baslik">Size uygun devlet desteklerini bulun. <span>Başvurunuzu kolaylaştırın.</span></h1>
+      <p class="lead">FonRota işletmenizi değerlendirir, uygun destekleri belirler ve başvuru formlarınızı otomatik doldurmanıza yardımcı olur.</p>
+      <ol class="asama" aria-label="Üç aşamada FonRota">
+        <li><button type="button" data-asama="0" aria-pressed="true"><b>01</b><span>İşletmenizi tanıtın</span><small class="asama-acik">Faaliyet ve işletme bilgilerinizi girin.</small></button></li>
+        <li><button type="button" data-asama="1" aria-pressed="false"><b>02</b><span>Uygun destekleri bulun</span><small class="asama-acik">Uygunluk kriterlerinizi değerlendirin.</small></button></li>
+        <li><button type="button" data-asama="2" aria-pressed="false"><b>03</b><span>Formları doldurun</span><small class="asama-acik">Eklentiyle bilgilerinizi otomatik aktarın.</small></button></li>
       </ol>
-      <p class="asama-detay" id="asama-detay" aria-live="polite">Sektör, faaliyet alanı, işletme bilgileri ve ihtiyaçlar.</p>
-      <p class="hero3-slogan">Daha az araştırma, daha doğru destek, daha kolay başvuru hazırlığı.</p>
       <div class="cta2">
         <a class="btn seal h4-ana" href="bul.html">Uygunluk testine başla →</a>
         <a class="btn ghost" href="eklenti.html#nasil-calisir">Form doldurmayı izle</a>
@@ -62,8 +59,8 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
         <div class="hd-ic hx-ekran aktif hx-sec hx-anl hx-bit"><p class="hd-baslik"><b>01</b>İşletmenizi tanıtın</p><p class="hx-yazi" data-v="Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.">Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.</p><p class="hx-ara">FonRota’nın çıkardığı</p><dl class="hx-cikti"><div class="on"><dt>Sektör</dt><dd>Mobilya imalatı · NACE 31.02</dd></div><div class="on"><dt>İhtiyaç</dt><dd>Makine alımı, ihracat</dd></div><div class="on"><dt>İl</dt><dd>Samsun</dd></div></dl></div>
       </figure>
       <figure class="hd-kart" data-i="2" id="hd-k3">
-        <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>Aşama 2/3 · Uygunluk testi</span></div>
-        <div class="hd-ic hx-ekran aktif hx-sec hx-anl hx-bit"><p class="hd-baslik"><b>02</b>KOBİ ölçeğiniz arka planda hesaplanır</p><div class="hx-satir on"><span>Çalışan sayısı</span><b>12 kişi</b></div><div class="hx-satir on"><span>Yıllık net satış</span><b>₺18.000.000</b></div><div class="hx-olcek"><i>Mikro<small>10 kişiden az</small></i><i class="hx-hedef">Küçük<small>50 kişiden az</small></i><i>Orta<small>250 kişiden az</small></i></div><p class="hx-sonuc">Sonuç: Küçük işletme</p></div>
+        <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>Aşama 2/3 · Uygunluk değerlendirmesi</span></div>
+        <div class="hd-ic hx-ekran aktif hx-sec hx-anl hx-bit"><p class="hd-baslik"><b>02</b>Uygun destekleri bulun</p><p class="hx-ara uy-ara">Arka planda değerlendirilen kriterler</p><div class="hx-satir on"><span>Çalışan sayısı</span><b>12 kişi</b></div><div class="hx-satir on"><span>Yıllık net satış</span><b>₺18.000.000</b></div><div class="hx-satir on"><span>Bilanço toplamı</span><b>₺14.500.000</b></div><div class="hx-satir on"><span>Sektör · il</span><b>İmalat · Samsun</b></div><p class="hx-sonuc">✓ Ölçek, sektör ve bölge şartları değerlendirildi</p></div>
       </figure>
       <figure class="hd-kart hd-resim" data-i="3" id="hd-k4">
         <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>Aşama 2/3 · Size uygun destek</span></div>
@@ -258,10 +255,10 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612161738"></script>
-<script src="assets/prompts.js?v=202612161738"></script>
-<script src="assets/core.js?v=202612161738"></script>
-<script src="assets/pages.js?v=202612161738"></script>
+<script src="config.js?v=202612161742"></script>
+<script src="assets/prompts.js?v=202612161742"></script>
+<script src="assets/core.js?v=202612161742"></script>
+<script src="assets/pages.js?v=202612161742"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
