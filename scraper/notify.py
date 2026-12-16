@@ -1,6 +1,6 @@
 """Yeni desteklere uygun kullanıcıları bulur; site içi bildirim, e-posta ve anlık bildirim gönderir.
 GitHub Actions'ta scrape.py'den sonra çalışır. Gerekli gizli anahtarlar (Settings > Secrets > Actions):
-SUPABASE_URL, SUPABASE_SERVICE_KEY, RESEND_API_KEY, MAIL_FROM, SITE_URL, VAPID_PRIVATE_KEY, VAPID_SUBJECT
+SUPABASE_URL, SUPABASE_SERVICE_KEY (Supabase › Project Settings › API Keys › Secret key, sb_secret_…), RESEND_API_KEY, MAIL_FROM, SITE_URL, VAPID_PRIVATE_KEY, VAPID_SUBJECT
 Eksik anahtar olan kanal atlanır."""
 import json, os
 from datetime import date
@@ -10,7 +10,9 @@ import requests
 ROOT = Path(__file__).resolve().parent
 ENV = os.environ.get
 SB, KEY = ENV("SUPABASE_URL"), ENV("SUPABASE_SERVICE_KEY")
-H = {"apikey": KEY or "", "Authorization": f"Bearer {KEY}", "Content-Type": "application/json"}
+# Yeni Supabase gizli anahtarı (sb_secret_…) yalnızca apikey başlığında gönderilir; eski service_role anahtarı (eyJ…) JWT olduğu için Authorization'da da gider
+H = {"apikey": KEY or "", "Content-Type": "application/json"}
+if KEY and KEY.startswith("eyJ"): H["Authorization"] = f"Bearer {KEY}"
 SITE = (ENV("SITE_URL") or "https://tqr6dy7y9f-source.github.io/fonrota").rstrip("/")
 
 
