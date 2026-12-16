@@ -1283,3 +1283,17 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 @media (max-width:520px){.hd-form .igep-yigin .hy-tablo th{width:44%;font-size:11.5px}.hd-form .sf-bas span:first-child{display:none}.hd-form .hy-belge.igep-yigin{margin-right:12px}}
 @media (prefers-reduced-motion:reduce){.hd-form .igep-sayfa{transition:none}}
 @media (max-width:520px){.hd-form .igep-yigin .hy-tablo th{width:36%;font-size:11px;padding:6px 7px}.hd-form .igep-yigin .hy-tablo td{padding:6px 22px 6px 7px}.hd-form .igep-yigin .hy-tablo td i{font-size:12px}.hd-form .igep-sayfa{padding:10px 10px 12px}}
+/* İlk ekran: sol tarafta maddeler, sağda daha büyük kartlar (yalnızca #adimlar) */
+#adimlar .ilk-madde{gap:9px;margin:0 0 16px}
+#adimlar .ilk-madde li b{font-size:15.5px;font-weight:600}
+#adimlar .hero3-slogan{margin:0 0 18px}
+@media (min-width:901px){#adimlar.hero3{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}#adimlar .hero3-gorsel{max-width:620px}}
+#adimlar .hd-deste .hd-kart{width:92%}
+#adimlar .hd-ic.hx-ekran{height:330px}
+#adimlar .hd-kart.kare .hd-ic.hx-ekran{height:420px}
+#adimlar .hd-form.kare .hd-ic.hx-ekran{height:440px}
+#adimlar .hd,#adimlar .hd.hd-deste{height:540px}
+@media (max-width:520px){#adimlar .hd-deste .hd-kart{width:94%}#adimlar .hd,#adimlar .hd.hd-deste{height:520px}#adimlar .hd-ic.hx-ekran{height:320px}#adimlar .hd-kart.kare .hd-ic.hx-ekran{height:400px}#adimlar .hd-form.kare .hd-ic.hx-ekran{height:420px}}
+@media (min-width:901px){#adimlar.hero3{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
+#adimlar .hero3-metin h1{font-size:clamp(30px,3.1vw,42px);line-height:1.08}
+#adimlar .hd-deste .hd-kart{width:96%}

@@ -1536,6 +1536,13 @@ window.FR_EN_SOZLUK = {
 "“Bu İşletme Geliştirme Destek Programı Başvuru Formu …………… tarafından …/…/20… tarihi …:… saatinde KBS üzerinden onaylanmıştır.”": "“This Business Development Support Programme Application Form was approved via KBS by …………… on …/…/20… at …:….”",
 "Yetkili adı soyadı · imza": "Authorised person · signature",
 "Kontrol edip gönderen sizsiniz": "You check and submit",
+"İşletmeniz için tüm destek fırsatları tek yerde. Daha kolay keşfedin, daha hızlı başvurun.": "Every support opportunity for your business in one place. {0|Discover more easily, apply faster.}",
+"FonRota ile kamu desteklerini araştırmak ve başvuru süreçlerini yönetmek artık daha kolay.": "With FonRota, researching public support and managing applications is now easier.",
+"189 destek programını tek yerde inceleyin.": "Browse 189 support programmes in one place.",
+"İşletmenize uygun hibe ve teşvikleri keşfedin.": "Discover grants and incentives that fit your business.",
+"Destek şartlarını ve başvuru kriterlerini öğrenin.": "Learn the conditions and application criteria.",
+"İşletme bilgilerinizi güvenle profilinizde saklayın.": "Keep your business details safely in your profile.",
+"Tarayıcı eklentisiyle başvuru formlarını otomatik doldurun.": "Fill in application forms automatically with the browser extension.",
 "Uygunluk testinin ilk adımında işletmenizin alanını kutucuklardan seçersiniz: imalat, tarım, bilişim, turizm, ticaret, hizmet ve diğerleri. Listede yoksa alanınızı kendiniz yazabilirsiniz.": "In the first step of the eligibility check you pick your sector from the tiles: manufacturing, agriculture, IT, tourism, trade, services and more. If yours is not listed, you can type it in.",
 "Ne iş yaptığınızı ve ne yapmak istediğinizi kendi cümlelerinizle yazın; yazdığınız metin analiz edilir, ihtiyaçlarınız ve iliniz kendiliğinden işaretlenir.": "Write what you do and what you want to achieve in your own words. We analyse the text and tick your needs and province automatically.",
 "Desteklerin çoğu işletmenin büyüklüğüne göre verilir. KOBİ yönetmeliğine göre mikro işletme 10 kişiden az çalışanı olan ve yıllık net satışı ya da mali bilançosu 10 milyon TL’yi aşmayan, küçük işletme 50 kişiden az ve 100 milyon TL’yi aşmayan, orta işletme 250 kişiden az ve 1 milyar TL’yi aşmayan işletmedir. Çalışan sayınızı ve cironuzu girin, ölçeğinizi biz hesaplayalım.": "Most programmes depend on the size of the business. Under the SME regulation, a {0|micro} enterprise has fewer than 10 employees and annual net sales or a balance sheet total of up to TRY 10 million; a {1|small} enterprise has fewer than 50 employees and up to TRY 100 million; a {2|medium} enterprise has fewer than 250 employees and up to TRY 1 billion. Enter your headcount and turnover and we work out your size.",
@@ -1550,6 +1557,7 @@ window.FR_EN_KURAL = (() => {
   const TUR = { hibe: "grant", kredi: "loan", "vergi / prim avantajı": "tax / premium advantage", "sigorta / garanti": "insurance / guarantee", teşvik: "incentive", "hibe ve geri ödemeli destek": "grant and repayable support", "geri ödemeli destek": "repayable support", avantaj: "advantage" };
   const liste = (s, bul) => s.split(/,\s*/).map(p => bul(p) ?? p).join(", ");
   return [
+    [/^(\d+) destek programını tek yerde inceleyin\.$/, "Browse $1 support programmes in one place."],
     [/^(Çalışan|Yıllık net satış|Mali bilanço): (.+)$/, (m) => ({ "Çalışan": "Employees", "Yıllık net satış": "Annual net sales", "Mali bilanço": "Balance sheet" })[m[1]] + ": " + m[2].replace(/ kişi$/, " people")],
     [/^sınır (.+)$/, (m) => "limit " + m[1].replace(/ kişi$/, " people")],
     [/^(\d{4}) · (\d+) yıllık$/, "$1 · $2 years"],

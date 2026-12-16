@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");setTimeout(function(){document.documentElement.classList.remove("en-bekle")},4000);document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612161749"><\/script><script src="assets/en.js?v=202612161749"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");setTimeout(function(){document.documentElement.classList.remove("en-bekle")},4000);document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612161801"><\/script><script src="assets/en.js?v=202612161801"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,21 +24,24 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612161749">
-<link rel="stylesheet" href="assets/ana.css?v=202612161749">
+<link rel="stylesheet" href="assets/style.css?v=202612161801">
+<link rel="stylesheet" href="assets/ana.css?v=202612161801">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
 <main data-page="index">
   <section class="hero3" id="adimlar" aria-labelledby="adim-baslik">
     <div class="hero3-metin">
-      <h1 id="adim-baslik">Size uygun devlet desteklerini bulun. <span>Başvurunuzu kolaylaştırın.</span></h1>
-      <p class="lead">FonRota işletmenizi değerlendirir, uygun destekleri belirler ve başvuru formlarınızı otomatik doldurmanıza yardımcı olur.</p>
-      <ol class="asama" aria-label="Üç aşamada FonRota">
-        <li><button type="button" data-asama="0" aria-pressed="true"><b>01</b><span>İşletmenizi tanıtın</span><small class="asama-acik">Faaliyet ve işletme bilgilerinizi girin.</small></button></li>
-        <li><button type="button" data-asama="1" aria-pressed="false"><b>02</b><span>Uygun destekleri bulun</span><small class="asama-acik">Uygunluk kriterlerinizi değerlendirin.</small></button></li>
-        <li><button type="button" data-asama="2" aria-pressed="false"><b>03</b><span>Formları doldurun</span><small class="asama-acik">Eklentiyle bilgilerinizi otomatik aktarın.</small></button></li>
-      </ol>
+      <h1 id="adim-baslik">İşletmeniz için tüm destek fırsatları tek yerde. <span>Daha kolay keşfedin, daha hızlı başvurun.</span></h1>
+      <p class="lead">FonRota ile kamu desteklerini araştırmak ve başvuru süreçlerini yönetmek artık daha kolay.</p>
+      <ul class="hero3-ozellik hero3-madde ilk-madde">
+        <li><b id="madde-sayi">189 destek programını tek yerde inceleyin.</b></li>
+        <li><b>İşletmenize uygun hibe ve teşvikleri keşfedin.</b></li>
+        <li><b>Destek şartlarını ve başvuru kriterlerini öğrenin.</b></li>
+        <li><b>İşletme bilgilerinizi güvenle profilinizde saklayın.</b></li>
+        <li><b>Tarayıcı eklentisiyle başvuru formlarını otomatik doldurun.</b></li>
+      </ul>
+      <p class="hero3-slogan">Daha az araştırma, daha doğru destek, daha kolay başvuru hazırlığı.</p>
       <div class="cta2">
         <a class="btn seal h4-ana" href="bul.html">Uygunluk testine başla →</a>
         <a class="btn ghost" href="eklenti.html#nasil-calisir">Form doldurmayı izle</a>
@@ -255,10 +258,10 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612161749"></script>
-<script src="assets/prompts.js?v=202612161749"></script>
-<script src="assets/core.js?v=202612161749"></script>
-<script src="assets/pages.js?v=202612161749"></script>
+<script src="config.js?v=202612161801"></script>
+<script src="assets/prompts.js?v=202612161801"></script>
+<script src="assets/core.js?v=202612161801"></script>
+<script src="assets/pages.js?v=202612161801"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -343,6 +346,7 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     DB.data().then(function(d){
       var veri=d.destekler||[],kurum={};veri.forEach(function(x){kurum[x.kurum]=1});
       document.getElementById("guven-sayi").textContent=veri.length+" destek, "+Object.keys(kurum).length+" kurum";
+      var ms=document.getElementById("madde-sayi");if(ms)ms.textContent=veri.length+" destek programını tek yerde inceleyin.";
     }).catch(function(){});
   }
   yukle();
