@@ -1020,3 +1020,47 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 .hy-tablo th,.hy-tablo td{padding-top:clamp(3px,.4vw,5px);padding-bottom:clamp(3px,.4vw,5px)}
 .hy-form .h3-rozet{left:auto;right:12px;bottom:12px}
 @media (max-width:520px){.hy::before{padding-top:calc(90% * .82 + 34px + 52px)}.hy-tablo{font-size:9.5px}.hy-tablo th,.hy-tablo td{padding:2.5px 5px}.hy-tablo td{padding-right:16px}}
+
+/* İlk ekran: 5 adım kartından oluşan deste; öndeki kart canlanır, sonra arkaya geçer */
+.hd{position:relative;height:500px;margin-bottom:8px}
+.hd-kart{position:absolute;top:0;left:0;width:86%;margin:0;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(18,52,59,.6);transform-origin:0 0;
+  transition:transform .85s cubic-bezier(.45,.05,.25,1),opacity .6s,width .85s cubic-bezier(.45,.05,.25,1),filter .6s}
+.hd-kart[data-p="0"]{z-index:5;transform:none}
+.hd-kart[data-p="1"]{z-index:4;transform:translate(7%,22px) scale(.95);filter:brightness(.98)}
+.hd-kart[data-p="2"]{z-index:3;transform:translate(14%,44px) scale(.9);filter:brightness(.96)}
+.hd-kart[data-p="3"],.hd-kart[data-p="4"]{z-index:2;transform:translate(14%,44px) scale(.9);opacity:0}
+.hd-kart:not([data-p="0"]) .hd-ic,.hd-kart:not([data-p="0"]) .hd-alt{opacity:.35}
+.hd-kart.cik{animation:hd-cik .9s cubic-bezier(.45,.05,.25,1) forwards}
+@keyframes hd-cik{0%{z-index:6;transform:none;opacity:1}45%{z-index:6;transform:translate(-14%,-10px) rotate(-5deg) scale(.97);opacity:1}55%{z-index:1;opacity:.6}100%{z-index:1;transform:translate(14%,44px) scale(.9);opacity:0}}
+.hd-ic.hx-ekran{position:relative;inset:auto;visibility:visible;opacity:1;transform:none;height:352px;box-sizing:border-box;padding:16px 18px 0;overflow:hidden;text-align:left;transition:opacity .5s}
+.hd-baslik{display:flex;align-items:center;gap:9px;margin:0 0 12px;font:700 18px/1.2 "Bricolage Grotesque",sans-serif;color:var(--ink)}
+.hd-baslik b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--seal);color:#1b1305;display:grid;place-items:center;font:800 13px/1 Figtree,sans-serif}
+.hd-alt{margin:0;padding:11px 18px 13px;border-top:1px solid var(--line);background:var(--soft);font-size:13.5px;font-weight:600;color:var(--ink);line-height:1.35;transition:opacity .5s}
+.hd-alt::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);margin-right:8px;vertical-align:1px}
+.hd .hx-sektor i{padding:13px 6px}.hd .hx-sonuc{margin-top:12px}
+.hd .hx-yazi{min-height:0}
+/* son adım: form öne çıkar, büyür */
+.hd.form-onde .hd-form[data-p="0"]{width:100%}
+.hd.form-onde .hd-kart:not(.hd-form){opacity:0}
+.hd-form .hd-ic.hx-ekran{height:352px;padding:12px 14px 0}
+.hd-form .hd-baslik{margin-bottom:8px}
+.hd-form .hy-belge{aspect-ratio:auto;padding:12px 14px 10px;border:1px solid #c9c9c9;box-shadow:0 6px 16px -10px rgba(0,0,0,.35)}
+.hd-form .hy-tablo{font-size:12.5px}.hd-form .hy-tablo th,.hd-form .hy-tablo td{padding:4px 8px}
+.hd.form-onde .hd-form .hy-tablo{font-size:13.5px}
+.hd-rozet{margin:10px 0 0;display:inline-block;background:var(--ok);color:#fff;font-weight:700;font-size:13.5px;padding:6px 13px;border-radius:99px;opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}
+.hd-form.bitti .hd-rozet{opacity:1;transform:none}
+@media (max-width:900px){.hd-kart{width:90%}}
+@media (max-width:520px){.hd{height:540px}.hd-kart{width:92%}.hd-ic.hx-ekran{height:392px;padding:14px 13px 0}.hd-form .hd-ic.hx-ekran{height:392px}
+  .hd-kart[data-p="1"]{transform:translate(4%,18px) scale(.95)}.hd-kart[data-p="2"],.hd-kart[data-p="3"],.hd-kart[data-p="4"]{transform:translate(8%,36px) scale(.9)}
+  .hd .hx-sektor i{padding:10px 4px}.hd-form .hy-tablo,.hd.form-onde .hd-form .hy-tablo{font-size:11px}.hd-form .hy-tablo th{width:40%}}
+@media (prefers-reduced-motion:reduce){.hd-kart{transition:none}.hd-kart.cik{animation:none}}
+/* deste: arkadaki kartlar alttan görünür; son adımda form büyür */
+.hd-kart{transform-origin:50% 100%}
+.hd-kart[data-p="1"]{transform:translateY(16px) scale(.95)}
+.hd-kart[data-p="2"]{transform:translateY(32px) scale(.9)}
+.hd-kart[data-p="3"],.hd-kart[data-p="4"]{transform:translateY(32px) scale(.9)}
+@keyframes hd-cik{0%{z-index:6;transform:none;opacity:1}45%{z-index:6;transform:translate(-18%,-14px) rotate(-5deg) scale(.97);opacity:1}55%{z-index:1;opacity:.6}100%{z-index:1;transform:translateY(32px) scale(.9);opacity:0}}
+.hd-form .hd-ic.hx-ekran{height:404px}
+.hd.form-onde .hd-form[data-p="0"]{width:100%;transform:none}
+@media (max-width:520px){.hd{height:560px}.hd-kart{width:100%}.hd-form .hd-ic.hx-ekran{height:430px}
+  .hd-kart[data-p="1"]{transform:translateY(14px) scale(.95)}.hd-kart[data-p="2"],.hd-kart[data-p="3"],.hd-kart[data-p="4"]{transform:translateY(28px) scale(.9)}}
