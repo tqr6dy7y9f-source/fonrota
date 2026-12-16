@@ -1109,3 +1109,27 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 @media (max-width:560px){.ozellik .fark-liste.ozellik-liste{grid-template-columns:1fr}.ozellik-kart{display:grid;grid-template-columns:44px 1fr;column-gap:14px}
   .ozellik-kart .fark-ikon{grid-row:1/4}.ozellik-kart .ozellik-metin{margin-bottom:8px}.eklenti-tanitim .btn,.oc-tum .btn{display:block;width:100%;text-align:center;box-sizing:border-box}}
 .ozellik h2{margin-bottom:28px}
+
+/* İlk ekran: ilk iki kartlı tasarımın görünümü, beş kartla. Öndeki kart tam, arkadaki sağa-aşağı kaymış ve hafif eğik; sırayla öne geçerler */
+.hd.hd-deste{height:478px}
+.hd-deste .hd-kart{width:86%;border-radius:14px;transform-origin:50% 50%;transition:transform .9s cubic-bezier(.45,.05,.25,1),box-shadow .9s,filter .9s,opacity .6s}
+.hd-deste .hd-kart[data-p="0"]{z-index:5;transform:none;box-shadow:0 30px 60px -28px rgba(18,52,59,.6)}
+.hd-deste .hd-kart[data-p="1"]{z-index:4;transform:translate(16%,64px) scale(.9) rotate(1.4deg);filter:saturate(.85) brightness(.97);box-shadow:0 18px 40px -26px rgba(18,52,59,.45);opacity:1}
+.hd-deste .hd-kart[data-p="2"],.hd-deste .hd-kart[data-p="3"],.hd-deste .hd-kart[data-p="4"]{z-index:2;transform:translate(16%,64px) scale(.9) rotate(1.4deg);opacity:0}
+.hd-deste .hd-kart:not([data-p="0"]) .hd-ic{opacity:1}
+.hd.form-onde .hd-kart:not(.hd-form)[data-p="1"]{opacity:1}
+.hd.form-onde .hd-form[data-p="0"]{width:86%}
+.hd-kart.cik{animation:hd-cik2 .9s cubic-bezier(.45,.05,.25,1) forwards}
+@keyframes hd-cik2{0%{z-index:6;transform:none;opacity:1}45%{z-index:6;transform:translate(-12%,-12px) rotate(-4deg);opacity:1}55%{z-index:1;opacity:.7}100%{z-index:1;transform:translate(16%,64px) scale(.9) rotate(1.4deg);opacity:0}}
+.hd-ic.hx-ekran{height:300px}
+.hd-kart.kare .hd-ic.hx-ekran{height:392px}
+.hd-resim .hd-ic.hx-ekran{height:auto;padding:0}
+.hd-resim img{display:block;width:100%;height:auto}
+.hd-kart:not(.kare) .hx-sektor i{padding:10px 6px}
+.hd-kart:not(.kare) .hx-sonuc{margin-top:10px}
+@media (max-width:520px){.hd.hd-deste{height:470px}.hd-deste .hd-kart{width:90%}.hd-ic.hx-ekran{height:300px}.hd-kart.kare .hd-ic.hx-ekran{height:380px}
+  .hd-deste .hd-kart[data-p="1"],.hd-deste .hd-kart[data-p="2"],.hd-deste .hd-kart[data-p="3"],.hd-deste .hd-kart[data-p="4"]{transform:translate(11%,52px) scale(.9) rotate(1.4deg)}
+  @keyframes hd-cik2{0%{z-index:6;transform:none;opacity:1}45%{z-index:6;transform:translate(-8%,-10px) rotate(-4deg);opacity:1}55%{z-index:1;opacity:.7}100%{z-index:1;transform:translate(11%,52px) scale(.9) rotate(1.4deg);opacity:0}}}
+@media (prefers-reduced-motion:reduce){.hd-kart.cik{animation:none}}
+.hd-form.kare .hd-ic.hx-ekran{height:412px}.hd.hd-deste{height:486px}@media (max-width:520px){.hd-form.kare .hd-ic.hx-ekran{height:400px}.hd.hd-deste{height:480px}}
+.hd,.hd.hd-deste{height:486px}@media (max-width:520px){.hd,.hd.hd-deste{height:488px}}
