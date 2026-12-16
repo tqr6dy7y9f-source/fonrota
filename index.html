@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612160808"><\/script><script src="assets/en.js?v=202612160808"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612160821"><\/script><script src="assets/en.js?v=202612160821"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,8 +24,8 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612160808">
-<link rel="stylesheet" href="assets/ana.css?v=202612160808">
+<link rel="stylesheet" href="assets/style.css?v=202612160821">
+<link rel="stylesheet" href="assets/ana.css?v=202612160821">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -75,7 +75,7 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
           <div class="h4-alan"><span>Vergi No</span><i data-v="1234567890"></i></div>
           <div class="h4-alan"><span>Projenin Adı</span><i data-v="CNC ile verimli mobilya üretimi"></i></div>
           <div class="h4-alan"><span>Yatırımın Yapılacağı İl</span><i data-v="Samsun"></i></div>
-          <div class="h4-alan uzun"><span>2.13 Projenin amacı</span><i data-v="El işçiliğine dayalı üretim artan siparişleri karşılayamıyor; CNC ile süre kısalacak, fire düşecek."></i></div>
+          <div class="h4-alan"><span>Yıllık Çalışan Sayısı</span><i data-v="12"></i></div>
           <div class="h4-tamam">✓ Eklenti 11 alanı doldurdu</div>
         </div>
       </div>
@@ -84,6 +84,67 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     <a class="hero-asagi" href="#nasil">Nasıl çalışır?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
   </section>
 <div class="wrap">
+  <section class="analiz" id="analiz" aria-labelledby="an-baslik">
+    <p class="fark-ust">FonRota analiz merkezi</p>
+    <h2 id="an-baslik">İşletmenizi analiz eder, uygun fırsatları bulur</h2>
+    <p class="an-girdi">Örnek işletmenin yazdığı: <q id="an-cumle">Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.</q></p>
+    <div class="an-izgara">
+      <article class="an-kart" aria-labelledby="an1">
+        <p class="an-etiket"><span>1</span> İşletme analizi <em class="an-demo">örnek işletme</em></p>
+        <h3 id="an1">Örnek Mobilya Ltd. Şti.</h3>
+        <dl class="an-satirlar" id="an-profil">
+          <div><dt>Sektör · NACE</dt><dd>İmalat · 31.02</dd></div>
+          <div><dt>İşletme türü</dt><dd>Bağımsız işletme</dd></div>
+          <div><dt>KOBİ ölçeği</dt><dd>Küçük işletme</dd></div>
+          <div><dt>Çalışan</dt><dd>12 kişi</dd></div>
+          <div><dt>Yıllık net satış</dt><dd>₺18.000.000</dd></div>
+          <div><dt>İl</dt><dd>Samsun</dd></div>
+        </dl>
+        <p class="an-sonuc" id="an-olcek">KOBİ ölçeği: 50 kişiden az çalışan ve 100 milyon ₺ altında yıllık net satış veya bilanço olduğu için.</p>
+        <p class="an-alt">İhtiyaç</p>
+        <div class="an-cipler" id="an-ihtiyac"><i>Makine ve yatırım</i><i>İhracat ve yurt dışı</i></div>
+      </article>
+      <article class="an-kart" aria-labelledby="an2">
+        <p class="an-etiket"><span>2</span> Destek analizi</p>
+        <p class="an-buyuk" id="an2"><b id="an-sayi">103</b><span>destek hedefinize uyuyor ve uygun olabilir · <span id="an-taranan">189</span> destek tarandı</span></p>
+        <ul class="an-eslesen" id="an-eslesen">
+          <li><div><b>Kapasite Geliştirme Destek Programı</b><small>KOSGEB · kredi</small></div><em>Uygun olabilir</em><p>Ölçek, sektör, bölge şartları uyuyor.</p></li>
+          <li><div><b>Teknoloji Hamlesi Programı Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı</b><small>Sanayi ve Teknoloji Bakanlığı · hibe</small></div><em>Uygun olabilir</em><p>Ölçek, sektör, bölge şartları uyuyor.</p></li>
+          <li><div><b>Yurt Dışı ve Yurt İçi Fuar Destekleri</b><small>Ticaret Bakanlığı · hibe</small></div><em>Uygun olabilir</em><p>Ölçek, sektör, bölge, faaliyet şartları uyuyor.</p></li>
+        </ul>
+        <p class="an-alt">Elenenlerden örnek</p>
+        <ul class="an-elenen" id="an-elenen">
+          <li><b>Cazibe Merkezleri Programı Yatırım Desteği</b><small>Sanayi ve Teknoloji Bakanlığı · hibe</small><p>Samsun, programın illeri arasında değil.</p></li>
+          <li><b>Anadoludakiler: Turizm ve Yöresel Değerler Teknik Destek ve Turizm Fizibilite Desteği (2026)</b><small>Orta Karadeniz Kalkınma Ajansı (OKA) · hibe</small><p>Yalnızca turizm sektörü için.</p></li>
+        </ul>
+      </article>
+    </div>
+    <p class="an-not">Profil bilgileri örnektir; analiz ve eşleştirme, sitenin kendi kurallarının gerçek destek verisi üzerindeki sonucudur ve her güncellemede yeniden hesaplanır. Sonuç bir ön elemedir; desteği garanti etmez, son karar kurumundur. <a href="bul.html">Kendi işletmeniz için deneyin →</a></p>
+  </section>
+  <section class="form-anlat" id="form-anlat" aria-labelledby="fa-baslik">
+    <div class="fa-ust">
+      <p class="fark-ust">Başvuru formu</p>
+      <h2 id="fa-baslik">İşletme bilgilerinizi bir kez kaydedin, başvuru formlarında tekrar yazmayın.</h2>
+    </div>
+    <div class="ff-demo" id="ff-demo">
+      <div class="ff-profil">
+        <p class="ff-bas"><b>FonRota işletme profili</b><em>Kayıtlı</em></p>
+        <ul id="ff-profil"><li data-i="0"><span>Firma unvanı</span><b>Örnek Mobilya Ltd. Şti.</b></li><li data-i="1"><span>Vergi numarası</span><b>1234567890</b></li><li data-i="2"><span>Vergi dairesi</span><b>Samsun Gazi</b></li><li data-i="3"><span>Şirket türü</span><b>Limited şirket</b></li><li data-i="4"><span>Kuruluş yılı</span><b>2016</b></li><li data-i="5"><span>NACE kodu</span><b>31.02</b></li><li data-i="6"><span>Çalışan sayısı</span><b>12</b></li><li data-i="7"><span>Yıllık ciro</span><b>18.000.000 TL</b></li><li data-i="8"><span>Yetkili</span><b>Ayşe Yılmaz</b></li><li data-i="9"><span>Telefon</span><b>0362 555 12 34</b></li><li data-i="10"><span>E-posta</span><b>info@ornekmobilya.com.tr</b></li><li data-i="11"><span>İl</span><b>Samsun</b></li><li data-i="12"><span>Adres</span><b>Samsun Merkez OSB 12. Cadde No: 4, İlkadım</b></li><li data-i="13"><span>KEP adresi</span><b>ornekmobilya@hs01.kep.tr</b></li><li data-i="14"><span>Ticaret sicil no</span><b>12345</b></li></ul>
+      </div>
+      <div class="ff-ok" aria-hidden="true">→</div>
+      <div class="ff-form" aria-hidden="true">
+        <div class="h3-bar"><i></i><i></i><i></i><span>Kurumun online başvuru ekranı · örnek görünüm</span></div>
+        <div class="ff-govde">
+          <div class="ff-ilerle"><span id="ff-say">0</span> / 15 alan<i><b id="ff-cubuk"></b></i></div>
+          <div class="ff-alan" data-i="0"><label>Firma Unvanı</label><i data-v="Örnek Mobilya Ltd. Şti."></i></div><div class="ff-alan" data-i="1"><label>Vergi Kimlik No</label><i data-v="1234567890"></i></div><div class="ff-alan" data-i="2"><label>Vergi Dairesi</label><i data-v="Samsun Gazi"></i></div><div class="ff-alan" data-i="3"><label>Şirket Türü</label><i data-v="Limited şirket"></i></div><div class="ff-alan" data-i="4"><label>Kuruluş Yılı</label><i data-v="2016"></i></div><div class="ff-alan" data-i="5"><label>Faaliyet (NACE) Kodu</label><i data-v="31.02"></i></div><div class="ff-alan" data-i="6"><label>Çalışan Sayısı</label><i data-v="12"></i></div><div class="ff-alan" data-i="7"><label>Yıllık Net Satış (TL)</label><i data-v="18000000"></i></div><div class="ff-alan" data-i="8"><label>Yetkili Adı Soyadı</label><i data-v="Ayşe Yılmaz"></i></div><div class="ff-alan" data-i="9"><label>Telefon</label><i data-v="0362 555 12 34"></i></div><div class="ff-alan" data-i="10"><label>E-posta</label><i data-v="info@ornekmobilya.com.tr"></i></div><div class="ff-alan" data-i="11"><label>İl</label><i data-v="Samsun"></i></div><div class="ff-alan" data-i="12"><label>İşletme Adresi</label><i data-v="Samsun Merkez OSB 12. Cadde No: 4, İlkadım"></i></div><div class="ff-alan" data-i="13"><label>KEP Adresi</label><i data-v="ornekmobilya@hs01.kep.tr"></i></div><div class="ff-alan" data-i="14"><label>Ticaret Sicil No</label><i data-v="12345"></i></div>
+          <div class="ff-alan ff-sifre"><label>Başvuru şifresi</label><i>••••••</i><small>dokunulmaz</small></div>
+          <label class="ff-onay"><span class="ff-kutu"></span>Bilgilerin doğruluğunu onaylıyorum <small>işaretlenmez</small></label>
+          <div class="ff-sonuc">✓ 15 alan dolduruldu · Gönder düğmesine siz basarsınız</div>
+        </div>
+      </div>
+    </div>
+    <p class="ff-not">Bu canlandırmadaki form örnektir; etiketler ve değerler FonRota eklentisinin bu etiketlerde gerçekte yazdığıyla aynıdır (eklenti kodu bu formda denendi: 15 alanın 15’i doldu). Gerçek kurum ekranında eklenti alanları etiketlerinden tanır; tanıyamadığı alanı boş bırakır, şifre ve onay kutularına dokunmaz, formu göndermez. <a href="deneme-formu.html">Deneme formunda kendiniz deneyin</a> · Aynı bilgiler kurumların PDF ve Word formlarına da yazılır: <a href="eklenti.html#nasil-calisir">gerçek KOSGEB formu videosu</a>.</p>
+  </section>
   <section class="yol" id="nasil" aria-labelledby="yol-baslik">
     <p class="yol-ust">Adım adım</p>
     <h2 id="yol-baslik">Nasıl çalışır?</h2>
@@ -219,64 +280,6 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     </div>
     <div class="yol-son"><a class="btn seal" href="bul.html">Uygunluk testine başla! →</a></div>
   </section>
-  <section class="analiz" id="analiz" aria-labelledby="an-baslik">
-    <p class="fark-ust">FonRota analiz merkezi</p>
-    <h2 id="an-baslik">İşletmenizi analiz eder, uygun fırsatları bulur</h2>
-    <p class="an-girdi">Örnek işletmenin yazdığı: <q id="an-cumle">Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.</q></p>
-    <div class="an-izgara">
-      <article class="an-kart" aria-labelledby="an1">
-        <p class="an-etiket"><span>1</span> İşletme analizi</p>
-        <h3 id="an1">Profil oluşturuldu</h3>
-        <dl class="an-satirlar" id="an-profil"><div><dt>Sektör</dt><dd>İmalat</dd></div><div><dt>Ölçek</dt><dd>Küçük işletme</dd></div><div><dt>Çalışan</dt><dd>12 kişi</dd></div><div><dt>İl</dt><dd>Samsun</dd></div></dl>
-        <p class="an-alt">İhtiyaçlar</p>
-        <div class="an-cipler" id="an-ihtiyac"><i>Makine ve yatırım</i><i>İhracat ve yurt dışı</i></div>
-      </article>
-      <article class="an-kart" aria-labelledby="an2">
-        <p class="an-etiket"><span>2</span> Destek analizi</p>
-        <p class="an-buyuk"><b id="an-sayi">103</b><span>destek hedefinize uyuyor ve uygun olabilir</span></p>
-        <ul class="an-dagilim" id="an-dagilim"><li><b>86</b> şartları uyuyor</li><li><b>17</b> bir şartı kontrol edilmeli</li><li><b>21</b> uymadığı için elendi</li><li><b>189</b> destek tarandı</li></ul>
-        <p class="an-alt">Değerlendirilen kriterler</p>
-        <div class="an-cipler kriter"><i>Sektör uyumu</i><i>İşletme ölçeği</i><i>İl</i><i>Yatırım amacı</i><i>Resmî “kimler yararlanabilir” şartları</i></div>
-      </article>
-    </div>
-    <p class="an-not">Kartlardaki bilgiler, sitenin kendi analizinin yukarıdaki örnek cümle üzerindeki gerçek çıktısıdır ve destek listesi her güncellendiğinde yeniden hesaplanır. Sonuç bir ön elemedir; desteği alacağınızı garanti etmez, son karar kurumundur.</p>
-    <p class="an-cta"><a class="btn ghost" href="bul.html">Kendi işletmeniz için deneyin →</a></p>
-  </section>
-  <section class="form-anlat" id="form-anlat" aria-labelledby="fa-baslik">
-    <div class="fa-metin">
-      <p class="fark-ust">Başvuru formu</p>
-      <h2 id="fa-baslik">Başvuru formunu baştan doldurmayın. FonRota bilgilerinizi hazırlasın.</h2>
-      <ol class="fa-adimlar">
-        <li><b>İşletme bilgilerinizi tanır</b><span>İşletme unvanı, vergi no, faaliyet alanı, çalışan sayısı, adres ve profilinizdeki diğer bilgiler formdaki doğru kutuya yazılır.</span></li>
-        <li><b>Proje bilgilerinizi ilgili bölümlere aktarır</b><span>Projenin amacı, mevcut durum, hedefler, faaliyetler, riskler ve sürdürülebilirlik gibi anlatım bölümleri kendi başlıklarının altına yazılır; kutuya sığmayan kısım ek sayfaya geçer.</span></li>
-        <li><b>Kontrol edip siz tamamlarsınız</b><span>İmza, kaşe, tarih ve kimlik numarası gibi alanları siz doldurursunuz; başvuruyu kurumun sisteminden kendiniz gönderirsiniz.</span></li>
-      </ol>
-      <p class="fa-link"><a href="eklenti.html#nasil-calisir">Gerçek KOSGEB formunda izleyin →</a></p>
-    </div>
-    <figure class="fa-gorsel">
-      <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>KOBİ beyannamesi (İşletme Beyanı) · Word</span></div>
-      <img src="assets/img/isletme-beyani.webp" width="1000" height="671" loading="lazy" alt="Eklentinin doldurduğu resmî İşletme Beyanı: unvan, ilgili sektör, adres, telefon, e-posta, vergi kimlik no ve vergi dairesi yazılmış; Bağımsız işletme işaretlenmiş; Tablo A’da onaylı son hesap dönemi için 12 çalışan, 18.000.000 TL net satış ve 9.500.000 TL bilanço yazılmış">
-      <figcaption>Gerçek form, gerçek eklenti; örnek firma bilgileri.</figcaption>
-    </figure>
-    <div class="eslesme">
-      <h3>İşletme bilgilerinizi tekrar tekrar girmeyin</h3>
-      <p class="small muted">Profilinizdeki bilgiler, KOSGEB, TÜBİTAK ve bakanlık programlarında istenen resmî <b>KOBİ beyannamesinde</b> (İşletme Beyanı) şu yerlere yazıldı. Bu tablo, eklentinin bu form üzerindeki gerçek sonucudur.</p>
-      <div class="es-tablo" role="table" aria-label="Profil alanlarının formdaki yerleri">
-        <div class="es-bas" role="row"><span role="columnheader">FonRota profili</span><span role="columnheader">Örnek değer</span><span role="columnheader">Formdaki yeri</span></div>
-        <div role="row"><span role="cell">Firma unvanı</span><span role="cell">Örnek Mobilya Ltd. Şti.</span><span role="cell">Adı veya ticaret unvanı</span></div>
-        <div role="row"><span role="cell">Sektör ve NACE kodu</span><span role="cell">İmalat (NACE 31.02)</span><span role="cell">İlgili sektör</span></div>
-        <div role="row"><span role="cell">Adres</span><span role="cell">Samsun Merkez OSB 12. Cadde No: 4</span><span role="cell">Adres</span></div>
-        <div role="row"><span role="cell">Telefon, e-posta</span><span role="cell">0362 555 12 34 · info@ornekmobilya.com.tr</span><span role="cell">Tel, E-posta</span></div>
-        <div role="row"><span role="cell">Vergi kimlik no, vergi dairesi</span><span role="cell">1234567890 · Samsun Gazi</span><span role="cell">T.C. Kimlik No/Vergi Kimlik No ve Vergi Dairesi</span></div>
-        <div role="row"><span role="cell">İşletme türü</span><span role="cell">Bağımsız işletme</span><span role="cell">İşletme Türü kutusu ☒</span></div>
-        <div role="row"><span role="cell">Çalışan sayısı</span><span role="cell">12</span><span role="cell">Tablo A · Yıllık Çalışan Sayısı (YİB)</span></div>
-        <div role="row"><span role="cell">Yıllık net satış</span><span role="cell">18.000.000 TL</span><span role="cell">Tablo A · Net Satış Hasılatı</span></div>
-        <div role="row"><span role="cell">Mali bilanço toplamı</span><span role="cell">9.500.000 TL</span><span role="cell">Tablo A · Mali Bilanço Toplamı</span></div>
-        <div role="row"><span role="cell">Yetkili adı soyadı</span><span role="cell">Ayşe Yılmaz</span><span role="cell">İmza sahibinin adı ve soyadı</span></div>
-      </div>
-      <p class="es-bos"><b>Bilerek boş bırakılanlar:</b> imza ve tarih; önceki hesap dönemi (profilde yok); Tablo B (yalnızca ortak ya da bağlı işletmesi olanlar doldurur).</p>
-    </div>
-  </section>
   <section class="one-cikan" id="one-cikan" aria-labelledby="oc-baslik">
     <p class="fark-ust">Son başvurusu yaklaşanlar</p>
     <h2 id="oc-baslik">Kaçırmadan bakın</h2>
@@ -294,28 +297,6 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
       <li class="fark-kart"><span class="fark-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span><h3>Formunuz hazır gelsin</h3><p class="fark-eski"><span class="gizli-etiket">Eskiden: </span><span>Her başvuruda aynı bilgileri baştan yazmak</span></p><p class="fark-yeni"><span class="gizli-etiket">FonRota ile: </span><span>Bir kez girin, formlar kendiliğinden dolsun</span></p></li>
     </ul>
     <div class="fark-vitrin">
-      <article class="vitrin-kart">
-        <div class="vitrin-metin">
-          <span class="vitrin-etiket">Tarayıcı eklentisi</span>
-          <h3>Kurumun sitesindeki formu eklenti doldursun</h3>
-          <p>Online başvuru ekranlarında firma unvanı, vergi numarası, adres gibi alanları tek tek yazmayın. FonRota eklentisi bilgilerinizi forma aktarır; kontrol edip gönder tuşuna siz basarsınız. Şifre alanlarına ve onay kutularına hiç dokunmaz.</p>
-          <a class="vitrin-link" href="eklenti.html">Eklentiyi incele →</a>
-        </div>
-        <div class="vitrin-gorsel" aria-hidden="true">
-          <div class="vg-tarayici">
-            <div class="vg-cubuk"><i></i><i></i><i></i><span>🔒 ornek-basvuru-sitesi.com</span><b>FR</b></div>
-            <div class="vg-form">
-              <div class="vg-alan"><span>Firma unvanı</span><em class="dolu">Örnek Mobilya Ltd. Şti.</em></div>
-              <div class="vg-alan"><span>Vergi numarası</span><em class="dolu">1234567890</em></div>
-              <div class="vg-alan"><span>E-posta</span><em class="dolu">info@ornekmobilya.com</em></div>
-              <div class="vg-alan"><span>İl</span><em class="dolu">Samsun</em></div>
-              <div class="vg-alan"><span>Çalışan sayısı</span><em class="dolu">12</em></div>
-              <div class="vg-alan"><span>Şifre</span><em class="sifre">••••••</em></div>
-            </div>
-            <div class="vg-durum">✓ 5 alan dolduruldu · şifreye dokunulmadı</div>
-          </div>
-        </div>
-      </article>
       <article class="vitrin-kart">
         <div class="vitrin-metin">
           <span class="vitrin-etiket">Bildirimler · örnek görünüm</span>
@@ -386,10 +367,10 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612160808"></script>
-<script src="assets/prompts.js?v=202612160808"></script>
-<script src="assets/core.js?v=202612160808"></script>
-<script src="assets/pages.js?v=202612160808"></script>
+<script src="config.js?v=202612160821"></script>
+<script src="assets/prompts.js?v=202612160821"></script>
+<script src="assets/core.js?v=202612160821"></script>
+<script src="assets/pages.js?v=202612160821"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -552,11 +533,35 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 (function(){
   if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   if(!("IntersectionObserver" in window)) return;
-  var el=[].slice.call(document.querySelectorAll(".fark-kart, .fark h2, .fark-alt, .yol-video, .sss h2, .sss details, .vitrin > *, .kurumlar > *, .an-kart, .analiz h2, .fa-metin, .fa-gorsel, .eslesme, .oc-kart, .sf-kart, .kapanis"));
+  var el=[].slice.call(document.querySelectorAll(".fark-kart, .fark h2, .fark-alt, .yol-video, .sss h2, .sss details, .vitrin > *, .kurumlar > *, .an-kart, .analiz h2, .ff-demo, .oc-kart, .sf-kart, .kapanis"));
   if(!el.length) return;
   document.documentElement.classList.add("belir-js");
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add("belirdi");io.unobserve(t);setTimeout(function(){t.style.transitionDelay=""},1000)}})},{threshold:.15,rootMargin:"0px 0px -8% 0px"});
   el.forEach(function(e,i){e.classList.add("belir");e.style.transitionDelay=(i%4)*70+"ms";io.observe(e)});
+})();
+</script>
+<script>
+/* Form canlandırması: profil satırı vurgulanır, karşılığı olan form alanı yazılarak dolar; döngü. Ekranda değilken durur. */
+(function(){
+  var k=document.getElementById("ff-demo"); if(!k) return;
+  var pr=[].slice.call(k.querySelectorAll("#ff-profil li")),al=[].slice.call(k.querySelectorAll(".ff-alan[data-i]")),say=document.getElementById("ff-say"),cub=document.getElementById("ff-cubuk"),z=[],calis=false;
+  var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function son(){k.classList.add("bitti");al.forEach(function(a){a.classList.add("dolu");a.querySelector("i").textContent=a.querySelector("i").dataset.v});say.textContent=al.length;cub.style.width="100%"}
+  if(azalt){son();return}
+  function t(ms,f){z.push(setTimeout(f,ms))}
+  function tur(){
+    k.classList.remove("bitti");pr.forEach(function(p){p.classList.remove("aktif","aktarildi")});al.forEach(function(a){a.classList.remove("dolu","aktif");a.querySelector("i").textContent=""});say.textContent="0";cub.style.width="0";
+    var n=0;(function sonraki(){ if(!calis) return;
+      if(n>=al.length){k.classList.add("bitti");t(4200,tur);return}
+      var a=al[n],p=pr[n],i=a.querySelector("i"),v=i.dataset.v,c=0;
+      pr.forEach(function(x){x.classList.remove("aktif")});p.classList.add("aktif");a.classList.add("aktif");
+      (function yaz(){ if(!calis) return; i.textContent=v.slice(0,++c); if(c<v.length) z.push(setTimeout(yaz,v.length>20?16:30)); else { a.classList.remove("aktif");a.classList.add("dolu");p.classList.add("aktarildi");n++;say.textContent=n;cub.style.width=(n/al.length*100)+"%";z.push(setTimeout(sonraki,140)) } })();
+    })();
+  }
+  function basla(){if(calis)return;calis=true;tur()}
+  function dur(){calis=false;z.forEach(clearTimeout);z=[];son()}
+  if(!("IntersectionObserver" in window)){basla();return}
+  new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)basla();else dur()})},{threshold:.3}).observe(k);
 })();
 </script>
 </body>
