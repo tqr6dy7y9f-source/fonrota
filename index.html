@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612161637"><\/script><script src="assets/en.js?v=202612161637"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612161641"><\/script><script src="assets/en.js?v=202612161641"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,8 +24,8 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612161637">
-<link rel="stylesheet" href="assets/ana.css?v=202612161637">
+<link rel="stylesheet" href="assets/style.css?v=202612161641">
+<link rel="stylesheet" href="assets/ana.css?v=202612161641">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -59,12 +59,12 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     <div class="hero3-metin">
       <h2 class="h1-gibi" id="adim-baslik">Devlet desteklerinden hangisi size uygun, <span>iki dakikada öğrenin.</span></h2>
       <p class="lead">Her işletmenin ihtiyaçları farklıdır: kimi yatırım yapmak, kimi üretim kapasitesini artırmak, kimi dijitalleşmek veya yeni pazarlara açılmak ister. FonRota; faaliyet alanınızı, büyüklüğünüzü ve ihtiyaçlarınızı değerlendirerek yararlanabileceğiniz hibe, teşvik ve finansman desteklerini belirlemenize yardımcı olur.</p>
-      <ul class="hero3-ozellik hero3-madde">
-        <li><b>İşletmenize uygun fırsatları analiz eder</b></li>
-        <li><b>Desteklerin başvuru koşullarını karşılaştırır</b></li>
-        <li><b>Uygun olmayan destekleri nedenleriyle açıklar</b></li>
-        <li><b>Başvuruda gereken işletme bilgilerinizi kolayca kullanmanızı sağlar</b></li>
-      </ul>
+      <ol class="asama" aria-label="FonRota üç aşamada">
+        <li><button type="button" data-asama="0" data-detay="Sektör, faaliyet alanı, işletme bilgileri ve ihtiyaçlar alınır. Çalışan sayısı, ciro ve bilanço gibi bilgiler de burada değerlendirilir." aria-pressed="true"><b>01</b><span>İşletmeni tanı</span></button></li>
+        <li><button type="button" data-asama="1" data-detay="Sistem işletmenizin bilgilerini destek programlarının koşullarıyla karşılaştırır; KOBİ ölçeğiniz de arka planda hesaplanır. Uygun, olası uygun ve uygun olmayan destekler gerekçeleriyle gösterilir." aria-pressed="false"><b>02</b><span>Uygunluğunu test et, destekleri bul</span></button></li>
+        <li><button type="button" data-asama="2" data-detay="FonRota tarayıcı eklentisi kayıtlı işletme bilgilerinizi destek başvuru formlarına aktarır. Bilgileri siz kontrol eder, başvuruyu kendiniz gönderirsiniz." aria-pressed="false"><b>03</b><span>Eklentiyle formları doldur</span></button></li>
+      </ol>
+      <p class="asama-detay" id="asama-detay" aria-live="polite">Sektör, faaliyet alanı, işletme bilgileri ve ihtiyaçlar alınır. Çalışan sayısı, ciro ve bilanço gibi bilgiler de burada değerlendirilir.</p>
       <p class="hero3-slogan">Daha az araştırma, daha doğru destek, daha kolay başvuru hazırlığı.</p>
       <div class="cta2">
         <a class="btn seal h4-ana" href="bul.html">Uygunluk testine başla →</a>
@@ -78,24 +78,24 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     </div>
     <div class="hero3-gorsel"><div class="hd" id="hd" role="region" tabindex="0" aria-label="FonRota adım adım: alan seçimi, işletme analizi, KOBİ ölçeği, uygun destekler, başvuru formu">
       <figure class="hd-kart" data-i="0" id="hd-k1">
-        <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>Uygunluk testi · Faaliyet alanı · 1/5</span></div>
-        <div class="hd-ic hx-ekran aktif hx-sec hx-anl hx-bit"><p class="hd-baslik"><b>1</b>Alanınızı seçin</p><div class="hx-sektor"><i class="hx-hedef on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l5 3V10l5 3V6l8 4v11z"/><path d="M7 17h2M12 17h2M17 17h1"/></svg>İmalat</i><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 13c-4 0-6-3-6-6 4 0 6 2 6 6zM12 11c0-4 3-6 6-6 0 4-2 6-6 6z"/><path d="M5 21h14"/></svg>Tarım</i><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 9l-2 2 2 2M15 9l2 2-2 2M8 20h8"/></svg>Bilişim</i><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 20V9l7-5 7 5v11"/><path d="M10 20v-5h4v5"/></svg>Turizm</i><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-1.5 11h-13z"/><path d="M8 9V7a4 4 0 0 1 8 0v2"/></svg>Ticaret</i><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 21a7 7 0 0 1 14 0"/></svg>Hizmet</i></div><p class="hx-sonuc">✓ Seçilen alan: İmalat</p></div>
+        <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>Aşama 1/3 · İşletmeni tanı</span></div>
+        <div class="hd-ic hx-ekran aktif hx-sec hx-anl hx-bit"><p class="hd-baslik"><b>01</b>Alanınızı seçin</p><div class="hx-sektor"><i class="hx-hedef on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l5 3V10l5 3V6l8 4v11z"/><path d="M7 17h2M12 17h2M17 17h1"/></svg>İmalat</i><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 13c-4 0-6-3-6-6 4 0 6 2 6 6zM12 11c0-4 3-6 6-6 0 4-2 6-6 6z"/><path d="M5 21h14"/></svg>Tarım</i><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 9l-2 2 2 2M15 9l2 2-2 2M8 20h8"/></svg>Bilişim</i><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 20V9l7-5 7 5v11"/><path d="M10 20v-5h4v5"/></svg>Turizm</i><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-1.5 11h-13z"/><path d="M8 9V7a4 4 0 0 1 8 0v2"/></svg>Ticaret</i><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 21a7 7 0 0 1 14 0"/></svg>Hizmet</i></div><p class="hx-sonuc">✓ Seçilen alan: İmalat</p></div>
       </figure>
       <figure class="hd-kart kare" data-i="1" id="hd-k2">
-        <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>Uygunluk testi · İşletme bilgisi · 2/5</span></div>
-        <div class="hd-ic hx-ekran aktif hx-sec hx-anl hx-bit"><p class="hd-baslik"><b>2</b>İşletmenizi tanıtın</p><p class="hx-yazi" data-v="Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.">Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.</p><p class="hx-ara">FonRota’nın çıkardığı</p><dl class="hx-cikti"><div class="on"><dt>Sektör</dt><dd>Mobilya imalatı · NACE 31.02</dd></div><div class="on"><dt>İhtiyaç</dt><dd>Makine alımı, ihracat</dd></div><div class="on"><dt>İl</dt><dd>Samsun</dd></div></dl></div>
+        <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>Aşama 1/3 · İşletmeni tanı</span></div>
+        <div class="hd-ic hx-ekran aktif hx-sec hx-anl hx-bit"><p class="hd-baslik"><b>01</b>İşletmenizi tanıtın</p><p class="hx-yazi" data-v="Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.">Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.</p><p class="hx-ara">FonRota’nın çıkardığı</p><dl class="hx-cikti"><div class="on"><dt>Sektör</dt><dd>Mobilya imalatı · NACE 31.02</dd></div><div class="on"><dt>İhtiyaç</dt><dd>Makine alımı, ihracat</dd></div><div class="on"><dt>İl</dt><dd>Samsun</dd></div></dl></div>
       </figure>
       <figure class="hd-kart" data-i="2" id="hd-k3">
-        <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>Uygunluk testi · KOBİ ölçeği · 3/5</span></div>
-        <div class="hd-ic hx-ekran aktif hx-sec hx-anl hx-bit"><p class="hd-baslik"><b>3</b>KOBİ ölçeğinizi belirleyin</p><div class="hx-satir on"><span>Çalışan sayısı</span><b>12 kişi</b></div><div class="hx-satir on"><span>Yıllık net satış</span><b>₺18.000.000</b></div><div class="hx-olcek"><i>Mikro<small>10 kişiden az</small></i><i class="hx-hedef">Küçük<small>50 kişiden az</small></i><i>Orta<small>250 kişiden az</small></i></div><p class="hx-sonuc">Sonuç: Küçük işletme</p></div>
+        <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>Aşama 2/3 · Uygunluk testi</span></div>
+        <div class="hd-ic hx-ekran aktif hx-sec hx-anl hx-bit"><p class="hd-baslik"><b>02</b>KOBİ ölçeğiniz arka planda hesaplanır</p><div class="hx-satir on"><span>Çalışan sayısı</span><b>12 kişi</b></div><div class="hx-satir on"><span>Yıllık net satış</span><b>₺18.000.000</b></div><div class="hx-olcek"><i>Mikro<small>10 kişiden az</small></i><i class="hx-hedef">Küçük<small>50 kişiden az</small></i><i>Orta<small>250 kişiden az</small></i></div><p class="hx-sonuc">Sonuç: Küçük işletme</p></div>
       </figure>
       <figure class="hd-kart hd-resim" data-i="3" id="hd-k4">
-        <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>fonrota · destek sayfası · 4/5</span></div>
+        <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>Aşama 2/3 · Size uygun destek</span></div>
         <div class="hd-ic hx-ekran aktif"><img src="assets/img/hero-destek.webp" width="1000" height="678" alt="FonRota’da KOSGEB Kapasite Geliştirme Destek Programı sayfası: Uygun olabilir etiketi, kredi türü, 20 milyon TL üst limit, yıl boyunca başvurulabilir"></div>
       </figure>
       <figure class="hd-kart kare hd-form bitti" data-i="4" id="hd-k5">
-        <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>KOSGEB · Proje Başvuru Formu (Rev. 7) · örnek firma · 5/5</span></div>
-        <div class="hd-ic hx-ekran aktif hx-sec hx-anl hx-bit"><p class="hd-baslik"><b>5</b>Eklentiyle başvuru formu otomatik dolar</p><div class="hy-belge"><p class="hy-bas">KAPASİTE GELİŞTİRME DESTEK PROGRAMI<b>PROJE BAŞVURU FORMU</b></p><p class="hy-bolum">I. BÖLÜM – İŞLETME BİLGİLERİ</p><table class="hy-tablo"><tr class="dolu"><th>İşletme Ünvanı</th><td><i data-v="Örnek Mobilya Ltd. Şti.">Örnek Mobilya Ltd. Şti.</i></td></tr><tr class="dolu"><th>Vergi Kimlik No</th><td><i data-v="1234567890">1234567890</i></td></tr><tr class="dolu"><th>NACE Kodu</th><td><i data-v="31.02">31.02</i></td></tr><tr class="dolu"><th>Çalışan Sayısı</th><td><i data-v="12">12</i></td></tr><tr class="dolu"><th>Telefon</th><td><i data-v="0362 555 12 34">0362 555 12 34</i></td></tr><tr class="dolu"><th>E-posta</th><td><i data-v="info@ornekmobilya.com.tr">info@ornekmobilya.com.tr</i></td></tr><tr class="dolu"><th>İşletme Adresi</th><td><i data-v="Samsun Merkez OSB 12. Cadde No: 4, İlkadım">Samsun Merkez OSB 12. Cadde No: 4, İlkadım</i></td></tr></table><p class="hy-bolum hy-bolum2">II. BÖLÜM – PROJE BİLGİLERİ<small>Proje bilgilerini siz yazarsınız</small></p><table class="hy-tablo hy-proje"><tr><th>Projenin Adı</th><td><span class="hy-bos"></span></td></tr><tr><th>Projenin Kapsamı</th><td><span class="hy-bos"></span></td></tr><tr><th>Toplam Proje Süresi</th><td><span class="hy-bos"></span></td></tr><tr class="uzun"><th>Projenin Amacı ve Gerekçesi</th><td><span class="hy-bos"></span></td></tr><tr class="uzun"><th>Projenin Hedefleri</th><td><span class="hy-bos"></span></td></tr></table></div><p class="hd-rozet">✓ Eklenti 7 alanı doldurdu · gönderen sizsiniz</p></div>
+        <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>Aşama 3/3 · KOSGEB Proje Başvuru Formu · örnek firma</span></div>
+        <div class="hd-ic hx-ekran aktif hx-sec hx-anl hx-bit"><p class="hd-baslik"><b>03</b>Eklentiyle başvuru formu otomatik dolar</p><div class="hy-belge"><p class="hy-bas">KAPASİTE GELİŞTİRME DESTEK PROGRAMI<b>PROJE BAŞVURU FORMU</b></p><p class="hy-bolum">I. BÖLÜM – İŞLETME BİLGİLERİ</p><table class="hy-tablo"><tr class="dolu"><th>İşletme Ünvanı</th><td><i data-v="Örnek Mobilya Ltd. Şti.">Örnek Mobilya Ltd. Şti.</i></td></tr><tr class="dolu"><th>Vergi Kimlik No</th><td><i data-v="1234567890">1234567890</i></td></tr><tr class="dolu"><th>NACE Kodu</th><td><i data-v="31.02">31.02</i></td></tr><tr class="dolu"><th>Çalışan Sayısı</th><td><i data-v="12">12</i></td></tr><tr class="dolu"><th>Telefon</th><td><i data-v="0362 555 12 34">0362 555 12 34</i></td></tr><tr class="dolu"><th>E-posta</th><td><i data-v="info@ornekmobilya.com.tr">info@ornekmobilya.com.tr</i></td></tr><tr class="dolu"><th>İşletme Adresi</th><td><i data-v="Samsun Merkez OSB 12. Cadde No: 4, İlkadım">Samsun Merkez OSB 12. Cadde No: 4, İlkadım</i></td></tr></table><p class="hy-bolum hy-bolum2">II. BÖLÜM – PROJE BİLGİLERİ<small>Proje bilgilerini siz yazarsınız</small></p><table class="hy-tablo hy-proje"><tr><th>Projenin Adı</th><td><span class="hy-bos"></span></td></tr><tr><th>Projenin Kapsamı</th><td><span class="hy-bos"></span></td></tr><tr><th>Toplam Proje Süresi</th><td><span class="hy-bos"></span></td></tr><tr class="uzun"><th>Projenin Amacı ve Gerekçesi</th><td><span class="hy-bos"></span></td></tr><tr class="uzun"><th>Projenin Hedefleri</th><td><span class="hy-bos"></span></td></tr></table></div><p class="hd-rozet">✓ Eklenti 7 alanı doldurdu · gönderen sizsiniz</p></div>
       </figure>
     </div>
     </div>
@@ -319,10 +319,10 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612161637"></script>
-<script src="assets/prompts.js?v=202612161637"></script>
-<script src="assets/core.js?v=202612161637"></script>
-<script src="assets/pages.js?v=202612161637"></script>
+<script src="config.js?v=202612161641"></script>
+<script src="assets/prompts.js?v=202612161641"></script>
+<script src="assets/core.js?v=202612161641"></script>
+<script src="assets/pages.js?v=202612161641"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -502,9 +502,12 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
   var C=[].slice.call(k.querySelectorAll(".hd-kart")),n=C.length,on=0;
   function q(s,e){return [].slice.call(e.querySelectorAll(s))}
   var N=[].slice.call(document.querySelectorAll(".hd-adim a")),kac=document.querySelector(".hd-kac b");
-  function isaretle(j){N.forEach(function(a,x){if(x===j)a.setAttribute("aria-current","step");else a.removeAttribute("aria-current")});if(kac)kac.textContent=j+1;}
+  var AS=[].slice.call(document.querySelectorAll(".asama button")),asDet=document.getElementById("asama-detay"),ASAMA_ILK=[0,2,4];
+  function asamaSec(s){AS.forEach(function(b,x){b.setAttribute("aria-pressed",x===s?"true":"false")});if(asDet&&AS[s])asDet.textContent=AS[s].dataset.detay;}
+  function isaretle(j){N.forEach(function(a,x){if(x===j)a.setAttribute("aria-current","step");else a.removeAttribute("aria-current")});if(kac)kac.textContent=j+1;asamaSec(j<2?0:j<4?1:2);}
   function yerles(){C.forEach(function(c,j){var p=(j-on+n)%n;c.setAttribute("data-p",p)});k.classList.toggle("form-onde",C[on].classList.contains("hd-form"));isaretle(on)}
   var git=null;   // animasyon kurulunca atanır
+  AS.forEach(function(b,s){b.addEventListener("click",function(){var j=ASAMA_ILK[s];asamaSec(s);if(git){git(j);return;}k.scrollTo({left:C[j].offsetLeft-k.offsetLeft,behavior:"smooth"});});});
   N.forEach(function(a,j){a.addEventListener("click",function(ev){ev.preventDefault();if(git){git(j);return;}
     isaretle(j);tik=Date.now();k.scrollTo({left:C[j].offsetLeft-k.offsetLeft,behavior:"smooth"});});});
   // yedek görünümde (kartlar yan yana) kaydırınca gösterge izler

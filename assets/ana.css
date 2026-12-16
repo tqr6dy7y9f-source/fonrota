@@ -1171,3 +1171,16 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 .hero3-metin h2.h1-gibi{font-size:clamp(28px,3vw,40px);line-height:1.08;margin:0 0 14px;text-wrap:balance}
 .hero3-metin h2.h1-gibi span{color:var(--seal-ink)}
 #adimlar{scroll-margin-top:calc(var(--ust,64px) + 8px)}
+
+/* Üç aşama: büyük, tıklanabilir kartlar; seçili aşamanın açıklaması altında */
+.asama{list-style:none;margin:4px 0 12px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.asama button{width:100%;height:100%;text-align:left;display:flex;flex-direction:column;gap:6px;padding:14px 14px 13px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer;box-shadow:0 10px 24px -20px rgba(18,52,59,.5);transition:border-color .25s,box-shadow .25s,transform .25s}
+.asama button b{font:700 22px/1 "Bricolage Grotesque",sans-serif;color:var(--muted);transition:color .25s}
+.asama button span{font-weight:700;font-size:14.5px;line-height:1.3}
+.asama button:hover{border-color:var(--seal);transform:translateY(-2px)}
+.asama button[aria-pressed="true"]{border-color:var(--seal);box-shadow:0 0 0 2px var(--seal-soft),0 16px 30px -22px rgba(18,52,59,.55)}
+.asama button[aria-pressed="true"] b{color:var(--seal-ink)}
+.asama-detay{margin:0 0 14px;font-size:15px;line-height:1.55;color:var(--muted);min-height:4.65em}
+.hd-baslik b{font-size:11.5px}
+@media (max-width:520px){.asama{grid-template-columns:1fr}.asama button{flex-direction:row;align-items:center;gap:12px;padding:12px 14px}.asama-detay{min-height:0}}
+@media (prefers-reduced-motion:reduce){.asama button:hover{transform:none}}
