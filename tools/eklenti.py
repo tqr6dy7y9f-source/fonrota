@@ -48,6 +48,8 @@ with zipfile.ZipFile(zf, "w", zipfile.ZIP_DEFLATED) as z:
         if f.is_file() and not f.name.startswith(".") and f.name != "manifest.json":
             z.write(f, str(f.relative_to(E)))
     z.writestr("manifest.json", json.dumps(mf, ensure_ascii=False, indent=2) + "\n")
+# Aynı paket .xpi uzantısıyla da: Safari .zip'i indirince kendiliğinden açar, .xpi'ye dokunmaz; Mozilla ikisini de kabul eder
+import shutil; shutil.copyfile(zf, ROOT / "assets" / "fonrota-eklenti-firefox.xpi")
 print("firefox:", zf.relative_to(ROOT), zf.stat().st_size, "bayt")
 # Sitedeki ve eklentideki "yeni sürüm var" uyarısı bu dosyayı okur
 (ROOT / "assets" / "eklenti-surum.json").write_text(json.dumps({"surum": m["version"]}) + "\n", encoding="utf-8")
