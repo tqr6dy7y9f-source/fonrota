@@ -1160,3 +1160,14 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 .hero3-metin .lead{font-size:clamp(15.5px,1.25vw,17px);line-height:1.55;margin-bottom:14px;max-width:none}
 .hero3-slogan{margin:0 0 18px;font-weight:700;color:var(--seal-ink);font-size:15.5px}
 #nasil{scroll-margin-top:calc(var(--ust,64px) + 8px)}
+
+/* İlk ekran: eklenti merkezde; altında 5 adımlı bölüm */
+.ekl-hero .hero3-madde li b{font-size:16.5px}
+.ekl-not{margin:12px 0 0;font-size:14px;color:var(--muted)}
+.ekl-ekran{position:relative;margin:0;border-radius:14px;overflow:hidden;background:var(--surface);border:1px solid var(--line);box-shadow:0 30px 60px -28px rgba(18,52,59,.6)}
+.ekl-ekran img{display:block;width:100%;height:auto}
+.ekl-ekran .h3-rozet{right:12px;left:auto}
+.adim-hero{padding-top:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.hero3-metin h2.h1-gibi{font-size:clamp(28px,3vw,40px);line-height:1.08;margin:0 0 14px;text-wrap:balance}
+.hero3-metin h2.h1-gibi span{color:var(--seal-ink)}
+#adimlar{scroll-margin-top:calc(var(--ust,64px) + 8px)}

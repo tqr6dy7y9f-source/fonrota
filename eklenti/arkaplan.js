@@ -1,5 +1,6 @@
 /*! FonRota eklentisi — arka plan: sağ tık menüsü ve FonRota sitesinden açılan sekmelerde otomatik doldurma */
-importScripts("ayar.js", "ortak.js");
+// Chrome: hizmet çalışanı, yardımcı dosyaları kendisi yükler. Firefox: arka plan sayfası, dosyaları manifest yükler.
+if (typeof importScripts === "function") importScripts("ayar.js", "ortak.js");
 chrome.runtime.onInstalled.addListener(() => {
   chrome.contextMenus.removeAll(() => {
     chrome.contextMenus.create({ id: "fonrota", title: "FonRota ile doldur", contexts: ["editable"] });

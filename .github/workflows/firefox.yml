@@ -1,0 +1,47 @@
+name: Firefox eklentisini imzala
+# Firefox, Mozilla'nın imzalamadığı eklentileri kalıcı olarak kurdurmaz.
+# Bu iş, eklentinin Firefox paketini Mozilla Add-ons (AMO) üzerinden "listelenmemiş" (yalnızca sitemizden dağıtılan)
+# olarak imzalatır ve imzalı dosyayı assets/fonrota-eklenti.xpi olarak depoya ekler.
+# Gerekli GitHub secrets: AMO_JWT_ISSUER ve AMO_JWT_SECRET (addons.mozilla.org › Developer Hub › API anahtarları).
+# Anahtarlar yoksa iş bir şey yapmadan biter.
+on:
+  push:
+    branches: [main]
+    paths: ["eklenti/manifest.json"]   # sürüm değişince yeniden imzalanır
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  imzala:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Anahtarlar var mı?
+        id: anahtar
+        env:
+          ISSUER: ${{ secrets.AMO_JWT_ISSUER }}
+        run: |
+          if [ -z "$ISSUER" ]; then echo "AMO anahtarları tanımlı değil; imzalama atlandı."; echo "var=0" >> "$GITHUB_OUTPUT"; else echo "var=1" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-node@v4
+        if: steps.anahtar.outputs.var == '1'
+        with:
+          node-version: "20"
+      - name: Firefox paketini aç ve imzala
+        if: steps.anahtar.outputs.var == '1'
+        env:
+          WEB_EXT_API_KEY: ${{ secrets.AMO_JWT_ISSUER }}
+          WEB_EXT_API_SECRET: ${{ secrets.AMO_JWT_SECRET }}
+        run: |
+          mkdir -p ff imzali
+          cd ff && unzip -q ../assets/fonrota-eklenti-firefox.zip && cd ..
+          npx --yes web-ext@8 sign --source-dir ff --artifacts-dir imzali --channel unlisted
+          cp imzali/*.xpi assets/fonrota-eklenti.xpi
+      - name: İmzalı dosyayı depoya ekle
+        if: steps.anahtar.outputs.var == '1'
+        run: |
+          git config user.name "eklenti-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add assets/fonrota-eklenti.xpi
+          git diff --cached --quiet || git commit -m "Firefox eklentisi imzalandı"
+          git pull --rebase -X theirs origin main || true
+          git push

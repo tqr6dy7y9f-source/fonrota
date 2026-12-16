@@ -36,6 +36,19 @@ with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
     for f in sorted(E.rglob("*")):
         if f.is_file() and not f.name.startswith("."):
             z.write(f, "fonrota-eklenti/" + str(f.relative_to(E)))
+# Firefox paketi: arka plan sayfası (hizmet çalışanı yerine), sabit eklenti kimliği ve veri bildirimi; manifest zip'in kökünde olmalı
+mf = json.loads(json.dumps(m))
+mf["background"] = {"scripts": ["ayar.js", "ortak.js", "arkaplan.js"]}
+mf["browser_specific_settings"] = {"gecko": {"id": "fonrota-eklenti@fonrota", "strict_min_version": "128.0",
+    # Eklenti yalnızca giriş için e-posta ve şifreyi FonRota'nın sunucusuna gönderir
+    "data_collection_permissions": {"required": ["authenticationInfo"]}}}
+zf = ROOT / "assets" / "fonrota-eklenti-firefox.zip"
+with zipfile.ZipFile(zf, "w", zipfile.ZIP_DEFLATED) as z:
+    for f in sorted(E.rglob("*")):
+        if f.is_file() and not f.name.startswith(".") and f.name != "manifest.json":
+            z.write(f, str(f.relative_to(E)))
+    z.writestr("manifest.json", json.dumps(mf, ensure_ascii=False, indent=2) + "\n")
+print("firefox:", zf.relative_to(ROOT), zf.stat().st_size, "bayt")
 # Sitedeki ve eklentideki "yeni sürüm var" uyarısı bu dosyayı okur
 (ROOT / "assets" / "eklenti-surum.json").write_text(json.dumps({"surum": m["version"]}) + "\n", encoding="utf-8")
 print("eklenti:", m["version"], "->", zp.relative_to(ROOT), zp.stat().st_size, "bayt")
