@@ -931,3 +931,16 @@ html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: tra
 .ekl-ayrinti{margin:10px 0;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:0 18px}
 .ekl-ayrinti summary{cursor:pointer;font-weight:700;padding:14px 0;font-size:16px}
 .ekl-ayrinti[open] summary{border-bottom:1px solid var(--line);margin-bottom:6px}
+
+/* Hesabım özet panosu */
+.pano{margin:14px 0 22px}
+.pano-kutular{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.pano-kutu{display:flex;flex-direction:column;gap:2px;padding:14px 14px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);text-decoration:none;transition:border-color .2s,transform .2s}
+.pano-kutu:hover{border-color:var(--seal);transform:translateY(-2px)}
+.pano-kutu b{font:700 26px/1.1 "Bricolage Grotesque",sans-serif;color:var(--seal-ink)}
+.pano-kutu span{font-weight:700;font-size:14px}
+.pano-kutu small{color:var(--muted);font-size:12.5px;line-height:1.35;overflow-wrap:anywhere}
+.pano-araclar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+@media (max-width:900px){.pano-kutular{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.pano-kutu{padding:12px}.pano-kutu b{font-size:22px}}
+@media (prefers-reduced-motion:reduce){.pano-kutu:hover{transform:none}}

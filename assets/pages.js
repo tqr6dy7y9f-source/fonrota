@@ -1708,6 +1708,36 @@ P.rapor = async () => {
 };
 
 /* ---------- Hesap: giriş, kayıt, profil, başvurular, bildirimler ---------- */
+/* Hesabım özet panosu: mevcut özellikleri (uygun destekler, yaklaşan tarihler, başvuru takibi, bildirimler, profil, rapor, karşılaştırma) tek bakışta gösterir */
+function ozetPanoHTML(d, p, apps, unread) {
+  const testVar = !!(p && (p.olcek || (p.sektorler || []).length));
+  const hedef = x => !(p.amaclar || []).length || (x.amac || []).some(a => p.amaclar.includes(a));
+  const uygun = testVar ? d.destekler.filter(x => ["ok", "kontrol", "mid"].includes(D.check(x, p).level) && hedef(x)) : [];
+  const takip = new Set(apps.map(a => a.id));
+  const yakin = d.destekler.filter(x => tarihli(x) && D.daysLeft(x.son_basvuru) >= 0 && D.daysLeft(x.son_basvuru) <= 30 && (takip.has(x.id) || uygun.includes(x)))
+    .sort((a, b) => a.son_basvuru.localeCompare(b.son_basvuru));
+  const say = {}; apps.forEach(a => { const k = DURUMLAR[durumSira(a.durum)]; say[k] = (say[k] || 0) + 1; });
+  const durumMetni = DURUMLAR.filter(k => say[k]).map(k => `${say[k]} ${k.toLocaleLowerCase("tr")}`).join(" · ");
+  const dl = D.profilDoluluk(p || {});
+  const secim = D.LS.get("secim", []), kars = D.LS.get("kars", []);
+  const kutu = (sayi, baslik, alt, href) => `<a class="pano-kutu" ${href}><b>${sayi}</b><span>${baslik}</span><small>${alt}</small></a>`;
+  const gun = yakin.length ? D.daysLeft(yakin[0].son_basvuru) : null;
+  return `<section class="pano" aria-label="Özet">
+    <div class="pano-kutular">
+      ${testVar ? kutu(uygun.length, "size uygun olabilir", "Destek listenizi görün →", link("sonuclar"))
+                : kutu("—", "uygun destek", "Uygunluk testini yapın →", link("bul"))}
+      ${kutu(yakin.length, "30 gün içinde kapanıyor", yakin.length ? `En yakını ${gun === 0 ? "bugün" : gun + " gün sonra"}: ${esc(yakin[0].ad.length > 40 ? yakin[0].ad.slice(0, 39) + "…" : yakin[0].ad)}` : "Yakın tarihli son başvuru yok", link("hesap", "sekme=basvurular"))}
+      ${kutu(apps.length, "başvuru takipte", apps.length ? esc(durumMetni) : "Bir desteği takibe alın →", link("hesap", "sekme=basvurular"))}
+      ${kutu(unread, "okunmamış bildirim", "Yeni destek ve son tarih uyarıları", link("hesap", "sekme=bildirimler"))}
+      ${kutu("%" + dl.yuzde, "profil dolu", dl.eksik.length ? "Eksikleri tamamlayın; formlar daha çok dolar" : "Formlar için hazır", link("hesap", "sekme=profil"))}
+    </div>
+    <div class="pano-araclar">
+      <a class="btn sm ghost" ${link("rapor")}>Özet raporu indir (PDF)${secim.length ? ` · ${secim.length} destek` : ""}</a>
+      <a class="btn sm ghost" ${link("destekler")}>Destekleri karşılaştır${kars.length ? ` · ${kars.length} seçili` : ""}</a>
+      ${eklentiVar() ? "" : `<a class="btn sm ghost" ${link("eklenti")}>Eklentiyi kur</a>`}
+    </div>
+  </section>`;
+}
 P.hesap = async () => {
   const u = await Store.user(); const box = $("#hesap"); const sekme = params().get("sekme");
   const sonraP = params().get("sonra"); if (sonraP && /^[a-z-]+$/.test(sonraP)) D.LS.set("geri", sonraP);
@@ -1783,7 +1813,9 @@ P.hesap = async () => {
   const s = ["profil", "basvurular", "bildirimler", ...(admin ? ["yonetim"] : [])].includes(sekme) ? sekme : "profil";
   const p = await Store.profile() || {}; const d = await D.data();
   const notifs = await Store.list("notifs"); const unread = notifs.filter(n => !n.read).length;
+  const tumApps = await Store.list("apps");
   box.innerHTML = `<h1 style="margin-top:26px">Merhaba ${esc(u.ad || "")}</h1>
+    ${ozetPanoHTML(d, p, tumApps, unread)}
     <div class="tabs"><a ${link("hesap", "sekme=profil")} aria-current="${s === "profil"}">Firma profili</a><a ${link("hesap", "sekme=basvurular")} aria-current="${s === "basvurular"}">Başvurularım</a><a ${link("hesap", "sekme=bildirimler")} aria-current="${s === "bildirimler"}">Bildirimler${unread ? ` (${unread})` : ""}</a>${admin ? `<a ${link("hesap", "sekme=yonetim")} aria-current="${s === "yonetim"}">Yönetim</a>` : ""}</div><div id="tab"></div>`;
   const tab = $("#tab");
   if (s === "profil") {

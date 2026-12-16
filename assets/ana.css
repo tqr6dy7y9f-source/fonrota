@@ -1147,3 +1147,7 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 @media (max-width:520px){.hd-form .hy-belge{max-height:292px}.hy-bolum2 small{display:none}}
 .fark.bildirim-bolum{margin-top:0;padding-top:8px;padding-bottom:0}
 .hy-proje th{white-space:normal;overflow:visible;line-height:1.25}@media (max-width:520px){.hd-form .hy-belge{max-height:262px}.hd-form .hd-rozet{font-size:12.5px}}
+.et-yol{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:10px}
+.et-yol li{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.et-yol b{display:block;font-size:15px;color:var(--ink);margin-bottom:3px}
+.et-yol span{display:block;font-size:14px;line-height:1.5;color:var(--muted)}
