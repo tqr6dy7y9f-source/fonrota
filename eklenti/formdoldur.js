@@ -21,7 +21,7 @@
   const sayi = v => { const n = Number(String(v).replace(/[^\d]/g, "")); return n ? new Intl.NumberFormat("tr-TR").format(n) : v; };
   function deger(profil, k) {
     let v = F().deger(profil, k); if (!v) return "";
-    if (k === "ciro") v = sayi(v) + " TL";
+    if (k === "ciro" || k === "bilanco") v = sayi(v) + " TL";
     return String(v);
   }
   const ad = (adlar, k) => F().alanAdi(adlar || {}, k);
@@ -353,6 +353,8 @@
         if (["yetkili", "ad", "soyad"].includes(k) && !/unvan/i.test(et.toLocaleLowerCase("tr-TR").replace(/ü/g, "u"))) kisiSatiri = satirNo;
         if (k === "firmaUnvani" && yalinUnvan(et) && satirNo - kisiSatiri <= 2) continue;
         if (!dolgu(metin(hucre[i + 1]))) continue;
+        const birlesik = hucre[i + 1].getElementsByTagNameNS(W, "vMerge")[0];   // dikey birleşik hücrenin devamı: görünmez, yazılmaz
+        if (birlesik && birlesik.getAttributeNS(W, "val") !== "restart" && birlesik.getAttribute("w:val") !== "restart") continue;
         const v = deger(profil, k); if (!v) { bos.add(ad(adlar, k)); continue; }
         const p = hucre[i + 1].getElementsByTagNameNS(W, "p")[0] || hucre[i + 1].appendChild(xml.createElementNS(W, "w:p"));
         [...p.getElementsByTagNameNS(W, "r")].forEach(r => r.remove());   // nokta/çizgi dolgusu silinir
@@ -426,6 +428,36 @@
           yazUzun(h2[0], v, h1[0].getElementsByTagNameNS(W, "r")[0]); dolan.push({ alan: ad(adlar, k), etiket: et.trim(), deger: v }); i++;
         }
       }
+    }
+    // 4) Sütun başlıklı tablo (KOBİ beyanı Tablo A): başlık satırında çalışan / net satış / bilanço sütunları,
+    //    "Onaylı son hesap dönemi" satırına profildeki son yıl bilgileri yazılır. Önceki dönem bilinmediği için boş kalır.
+    for (const tbl of [...xml.getElementsByTagNameNS(W, "tbl")]) {
+      const satir = [...tbl.childNodes].filter(n => n.localName === "tr"), hucreler = tr => [...tr.childNodes].filter(n => n.localName === "tc");
+      const bas = satir.findIndex(tr => hucreler(tr).filter(h => ["calisan", "ciro", "bilanco"].includes(F().etiketten(metin(h)))).length >= 2);
+      if (bas < 0) continue;
+      const sutun = hucreler(satir[bas]).map(h => { const k = F().etiketten(metin(h)); return ["calisan", "ciro", "bilanco"].includes(k) ? k : null; });
+      const hedef = satir.slice(bas + 1).find(tr => /^onayli son hesap donemi$/.test(F().sade(metin(hucreler(tr)[0] || tr))));
+      if (!hedef || hucreler(hedef).length !== sutun.length) continue;
+      hucreler(hedef).forEach((h, i) => {
+        const k = sutun[i]; if (!k || metin(h).trim()) return;
+        const v = deger(profil, k); if (!v) { bos.add(ad(adlar, k)); return; }
+        [...h.getElementsByTagNameNS(W, "p")].forEach(p => p.remove());
+        yazUzun(h, v, hucreler(satir[bas])[i].getElementsByTagNameNS(W, "r")[0]);
+        dolan.push({ alan: ad(adlar, k), etiket: metin(hucreler(satir[bas])[i]).trim() + " · Onaylı son hesap dönemi", deger: v });
+      });
+    }
+    // 5) Seçenekler: "☐ Seçenek" ya da tek başına seçenek hücresi ("Bağımsız işletme"); profile uyan işaretlenir
+    for (const p of [...xml.getElementsByTagNameNS(W, "p")]) {
+      const t = metin(p).trim(); if (!t || t.length > 45) continue;
+      const kutulu = /^[☐□❑]\s*/.test(t), sec = t.replace(/^[☐□❑]\s*/, "");
+      const hucre = p.parentNode && p.parentNode.localName === "tc" ? p.parentNode : null;
+      if (!kutulu && !(hucre && metin(hucre).trim() === t)) continue;
+      const k = F().secenek(profil, "", sec);
+      if (!k || (!kutulu && k !== "isletmeTuru")) continue;   // kutusuz hücrelerde yalnızca işletme türü
+      const tler = [...p.getElementsByTagNameNS(W, "t")];
+      if (kutulu) { const ilk = tler.find(e => /[☐□❑]/.test(e.textContent)); if (ilk) ilk.textContent = ilk.textContent.replace(/[☐□❑]/, "☒"); }
+      else if (tler[0]) { tler[0].textContent = "☒ " + tler[0].textContent.replace(/^\s+/, ""); tler[0].setAttributeNS("http://www.w3.org/XML/1998/namespace", "xml:space", "preserve"); }
+      dolan.push({ alan: ad(adlar, k), etiket: sec, deger: "✓ işaretlendi" });
     }
     zip.file(yol, new XMLSerializer().serializeToString(xml));
     const blob = await zip.generateAsync({ type: "blob", mimeType: "application/vnd.openxmlformats-officedocument.wordprocessingml.document" });

@@ -36,6 +36,7 @@
     ["vergiDairesi", [/vergi daire/]],
     ["ihracat", [/ihracat yap(mis|iyor|ti|ma)/, /yurt ?disina (ihracat|satis)/]],
     ["isTanimi", [/(firma|isletme|sirket)[a-z]* hakkinda/, /faaliyet konusu/, /isletmenizi tanit/, /ne is yap/]],
+    ["sektorAdi", [/^ilgili sektor/, /^(faaliyet|isletmenin|firmanin) sektoru?$/, /^sektoru?$/]],
     ["naceKodu", [/\bnace\b/, /faaliyet kod/]],
     ["sirketTuru", [/^(hukuki )?statu(su)?$/, /sirket (turu|tipi)/, /hukuki (yapi|statu)/, /isletme (turu|tipi)/, /firma (turu|tipi)/]],
     ["kurulusYili", [/kurulus yil/, /kurulus tarih/, /tescil yil/]],
@@ -50,7 +51,7 @@
     ["yetkili", [/^girisimci(nin)? (adi|ad soyad)/, /yetkili (ad|kisi|isim)/, /yetkili[a-z]* (ad|isim)/, /imza sahibi[a-z]* (ad|isim)/, /\badi (ve )?soyadi\b/, /(firma|isletme) sahibi/, /basvuru sahibi(nin)? (ad|isim)/, /\btemsilci(si|nin)?( adi| ad soyad| isim|$)/, /^ad ?soyad/, /^adi ?soyadi/, /^isim ?soyisim/, /iletisim kurulacak kisi/]],
     ["firmaUnvani", [/unvan/, /(firma|sirket|isletme|kurum|kurulus) (adi|ismi)/, /^firma$/, /^sirket$/]],
   ];
-  const EK_AD = { olcek: "İşletme ölçeği", kadin: "Kadın girişimci", ad: "Ad", soyad: "Soyadı", vergiBirlikte: "Vergi dairesi / no", konuAmac: "Projenin konusu ve amacı", hedefEtki: "Projenin hedefleri ve etkisi" };
+  const EK_AD = { sektorAdi: "Sektör", isletmeTuru: "İşletme türü", olcek: "İşletme ölçeği", kadin: "Kadın girişimci", ad: "Ad", soyad: "Soyadı", vergiBirlikte: "Vergi dairesi / no", konuAmac: "Projenin konusu ve amacı", hedefEtki: "Projenin hedefleri ve etkisi" };
   const adi = (adlar, k) => adlar[k] || EK_AD[k] || k;
   const FIRMA_BILGI = new Set(["firmaUnvani", "vkn", "vergiDairesi", "vergiBirlikte", "telefon", "eposta", "adres", "yetkili", "kep", "il"]);
   const ATLA = /(sifre|parola|password|captcha|guvenlik kod|dogrulama kod|\bt ?c kimlik|^kimlik no)/;  // T.C. kimlik no profilde yok; vergi kimlik no değil
@@ -113,6 +114,11 @@
     if (k === "vergiBirlikte") return [p.vergiDairesi, p.vkn].filter(Boolean).join(" / ");
     if (k === "ihracat") return p.ihracat === true ? "Evet" : p.ihracat === false ? "Hayır" : "";
     if (k === "yetkili") return p.yetkili || p.ad || "";
+    if (k === "sektorAdi") {
+      const ad = { imalat: "İmalat", tarim: "Tarım ve gıda", bilisim: "Bilişim", turizm: "Turizm", enerji: "Enerji", saglik: "Sağlık", ticaret: "Ticaret", hizmet: "Hizmet", insaat: "İnşaat", lojistik: "Lojistik" };
+      const s = (p.sektorler || []).map(x => ad[x]).filter(Boolean).join(", ");
+      return s ? s + (p.naceKodu ? ` (NACE ${p.naceKodu})` : "") : (p.naceKodu ? `NACE ${p.naceKodu}` : "");
+    }
     if (k === "konuAmac") return [p.projeKonusu, p.projeAmaci].filter(Boolean).join("\n");
     if (k === "hedefEtki") return [p.projeHedefleri, p.projeEtkisi].filter(Boolean).join("\n");
     if (k === "ad" || k === "soyad") {  // "Berra Nur Kasaplı" -> ad: "Berra Nur", soyad: "Kasaplı"
@@ -132,6 +138,8 @@
   function secenek(p, soru, secT) {
     const s = sade(secT), q = sade(soru);
     if (!s || s.length > 45 || BEYAN.test(s) || BEYAN.test(q)) return "";
+    const tu = s.match(/^(bagimsiz|ortak|bagli) isletme$/);
+    if (tu) return p.isletmeTuru && sade(p.isletmeTuru).startsWith(tu[1]) ? "isletmeTuru" : "";
     const ol = s.match(/^(mikro|kucuk|orta|buyuk)( olcekli| buyuklukte)?( isletme)?$/);
     if (ol) return p.olcek && ol[1] === p.olcek ? "olcek" : "";
     const kok = SIRKET_KOK.find(w => s.includes(w));

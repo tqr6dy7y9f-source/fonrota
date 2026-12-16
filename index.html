@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612160751"><\/script><script src="assets/en.js?v=202612160751"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612160808"><\/script><script src="assets/en.js?v=202612160808"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,8 +24,8 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612160751">
-<link rel="stylesheet" href="assets/ana.css?v=202612160751">
+<link rel="stylesheet" href="assets/style.css?v=202612160808">
+<link rel="stylesheet" href="assets/ana.css?v=202612160808">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -254,10 +254,28 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
       <p class="fa-link"><a href="eklenti.html#nasil-calisir">Gerçek KOSGEB formunda izleyin →</a></p>
     </div>
     <figure class="fa-gorsel">
-      <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>KOSGEB · Kapasite Geliştirme · Proje Başvuru Formu (Rev. 7)</span></div>
-      <img src="assets/img/hero-form.webp" width="1000" height="645" loading="lazy" alt="FonRota’nın doldurduğu gerçek KOSGEB Kapasite Geliştirme Proje Başvuru Formu: 2.11 işletmenin tarihçesi, 2.12 mevcut durum ve 2.13 projenin amacı bölümlerine metin yazılmış">
-      <figcaption>Gerçek form, örnek firma bilgileriyle dolduruldu.</figcaption>
+      <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>KOBİ beyannamesi (İşletme Beyanı) · Word</span></div>
+      <img src="assets/img/isletme-beyani.webp" width="1000" height="671" loading="lazy" alt="Eklentinin doldurduğu resmî İşletme Beyanı: unvan, ilgili sektör, adres, telefon, e-posta, vergi kimlik no ve vergi dairesi yazılmış; Bağımsız işletme işaretlenmiş; Tablo A’da onaylı son hesap dönemi için 12 çalışan, 18.000.000 TL net satış ve 9.500.000 TL bilanço yazılmış">
+      <figcaption>Gerçek form, gerçek eklenti; örnek firma bilgileri.</figcaption>
     </figure>
+    <div class="eslesme">
+      <h3>İşletme bilgilerinizi tekrar tekrar girmeyin</h3>
+      <p class="small muted">Profilinizdeki bilgiler, KOSGEB, TÜBİTAK ve bakanlık programlarında istenen resmî <b>KOBİ beyannamesinde</b> (İşletme Beyanı) şu yerlere yazıldı. Bu tablo, eklentinin bu form üzerindeki gerçek sonucudur.</p>
+      <div class="es-tablo" role="table" aria-label="Profil alanlarının formdaki yerleri">
+        <div class="es-bas" role="row"><span role="columnheader">FonRota profili</span><span role="columnheader">Örnek değer</span><span role="columnheader">Formdaki yeri</span></div>
+        <div role="row"><span role="cell">Firma unvanı</span><span role="cell">Örnek Mobilya Ltd. Şti.</span><span role="cell">Adı veya ticaret unvanı</span></div>
+        <div role="row"><span role="cell">Sektör ve NACE kodu</span><span role="cell">İmalat (NACE 31.02)</span><span role="cell">İlgili sektör</span></div>
+        <div role="row"><span role="cell">Adres</span><span role="cell">Samsun Merkez OSB 12. Cadde No: 4</span><span role="cell">Adres</span></div>
+        <div role="row"><span role="cell">Telefon, e-posta</span><span role="cell">0362 555 12 34 · info@ornekmobilya.com.tr</span><span role="cell">Tel, E-posta</span></div>
+        <div role="row"><span role="cell">Vergi kimlik no, vergi dairesi</span><span role="cell">1234567890 · Samsun Gazi</span><span role="cell">T.C. Kimlik No/Vergi Kimlik No ve Vergi Dairesi</span></div>
+        <div role="row"><span role="cell">İşletme türü</span><span role="cell">Bağımsız işletme</span><span role="cell">İşletme Türü kutusu ☒</span></div>
+        <div role="row"><span role="cell">Çalışan sayısı</span><span role="cell">12</span><span role="cell">Tablo A · Yıllık Çalışan Sayısı (YİB)</span></div>
+        <div role="row"><span role="cell">Yıllık net satış</span><span role="cell">18.000.000 TL</span><span role="cell">Tablo A · Net Satış Hasılatı</span></div>
+        <div role="row"><span role="cell">Mali bilanço toplamı</span><span role="cell">9.500.000 TL</span><span role="cell">Tablo A · Mali Bilanço Toplamı</span></div>
+        <div role="row"><span role="cell">Yetkili adı soyadı</span><span role="cell">Ayşe Yılmaz</span><span role="cell">İmza sahibinin adı ve soyadı</span></div>
+      </div>
+      <p class="es-bos"><b>Bilerek boş bırakılanlar:</b> imza ve tarih; önceki hesap dönemi (profilde yok); Tablo B (yalnızca ortak ya da bağlı işletmesi olanlar doldurur).</p>
+    </div>
   </section>
   <section class="one-cikan" id="one-cikan" aria-labelledby="oc-baslik">
     <p class="fark-ust">Son başvurusu yaklaşanlar</p>
@@ -368,10 +386,10 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612160751"></script>
-<script src="assets/prompts.js?v=202612160751"></script>
-<script src="assets/core.js?v=202612160751"></script>
-<script src="assets/pages.js?v=202612160751"></script>
+<script src="config.js?v=202612160808"></script>
+<script src="assets/prompts.js?v=202612160808"></script>
+<script src="assets/core.js?v=202612160808"></script>
+<script src="assets/pages.js?v=202612160808"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -534,7 +552,7 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 (function(){
   if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   if(!("IntersectionObserver" in window)) return;
-  var el=[].slice.call(document.querySelectorAll(".fark-kart, .fark h2, .fark-alt, .yol-video, .sss h2, .sss details, .vitrin > *, .kurumlar > *, .an-kart, .analiz h2, .fa-metin, .fa-gorsel, .oc-kart, .sf-kart, .kapanis"));
+  var el=[].slice.call(document.querySelectorAll(".fark-kart, .fark h2, .fark-alt, .yol-video, .sss h2, .sss details, .vitrin > *, .kurumlar > *, .an-kart, .analiz h2, .fa-metin, .fa-gorsel, .eslesme, .oc-kart, .sf-kart, .kapanis"));
   if(!el.length) return;
   document.documentElement.classList.add("belir-js");
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add("belirdi");io.unobserve(t);setTimeout(function(){t.style.transitionDelay=""},1000)}})},{threshold:.15,rootMargin:"0px 0px -8% 0px"});

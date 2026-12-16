@@ -765,3 +765,15 @@ ul.df-kutu{padding-left:30px}ul.df-kutu li+li{margin-top:4px}
 .belir-js .an-kart.belirdi:hover,.belir-js .oc-kart.belirdi:hover{transform:translateY(-4px)}
 @media (prefers-reduced-motion:reduce){.belir-js .an-kart.belirdi:hover,.belir-js .oc-kart.belirdi:hover{transform:none}}
 .form-anlat h2{font-size:clamp(24px,2.5vw,32px);max-width:none}
+
+/* Profil → form eşleştirmesi */
+.eslesme{grid-column:1/-1;margin-top:8px;padding:22px 24px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}
+.eslesme h3{margin:0 0 6px;font-size:20px}
+.es-tablo{display:grid;margin-top:12px;border-top:1px solid var(--line)}
+.es-tablo>div{display:grid;grid-template-columns:1fr 1.2fr 1.3fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.es-tablo>div span:nth-child(2){font-weight:600;color:#1f3f9c}
+.es-tablo .es-bas{font-size:12.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.es-tablo .es-bas span:nth-child(2){color:var(--muted);font-weight:700}
+.es-bos{margin:12px 0 0;font-size:14px;color:var(--muted)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .es-tablo>div span:nth-child(2){color:#9db7ff}}
+@media (max-width:640px){.es-tablo>div{grid-template-columns:1fr;gap:2px}.es-tablo .es-bas{display:none}.es-tablo>div span:first-child{font-size:12.5px;color:var(--muted)}}
