@@ -1187,3 +1187,53 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 .asama-ust{margin:2px 0 8px;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--seal-ink)}
 .asama button b small{font:700 11px/1 Figtree,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--seal-ink);background:var(--seal-soft);padding:3px 7px;border-radius:99px;margin-left:6px;vertical-align:3px}
 .asama-detay{min-height:3.1em;margin-bottom:10px}.hero3-slogan{margin-bottom:12px}
+
+/* 3. aşama formu (yalnızca destedeki form kartı): okunur tipografi, örnek online başvuru ekranı, eklenti şeridi */
+.hd-form .hd-ic.hx-ekran{display:flex;flex-direction:column;gap:8px;padding-bottom:12px}
+.hd-form .hd-baslik{margin:0;font-size:19px}
+.hd-form .eklenti-serit{display:grid;grid-template-columns:auto auto 1fr;grid-template-areas:"l n d" "c c c" "e e e";align-items:center;gap:4px 8px;padding:8px 12px;border-radius:12px;background:var(--ink);color:#fff;font-size:13px;box-shadow:0 10px 24px -14px rgba(18,52,59,.8)}
+.hd-form .es-logo{grid-area:l;width:16px;height:16px;border-radius:50%;background:#E0AE57;box-shadow:inset 0 0 0 4px #F4E7CF}
+.hd-form .eklenti-serit>b{grid-area:n;font-size:13.5px}
+.hd-form .es-durum{grid-area:d;justify-self:end;opacity:.9}.hd-form .es-durum b{color:#E0AE57;font-size:14.5px}
+.hd-form .es-cubuk{grid-area:c;height:5px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+.hd-form .es-cubuk i{display:block;height:100%;width:100%;background:#6FC79C;transition:width .35s}
+.hd-form .eklenti-serit em{grid-area:e;font-style:normal;font-size:12px;opacity:.75}
+.hd-form .hy-belge.igep{flex:1;min-height:0;max-height:none;aspect-ratio:auto;overflow-y:auto;position:relative;padding:0 14px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font-family:Figtree,sans-serif;box-shadow:none}
+.hd-form .igep-bas{position:sticky;top:0;z-index:1;margin:0 -14px 4px;padding:12px 14px 10px;background:var(--surface);border-bottom:2px solid var(--ink)}
+.hd-form .igep-bas small{display:block;font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.hd-form .igep-bas>b{display:block;font:700 19px/1.2 "Bricolage Grotesque",sans-serif;margin-top:2px}
+.hd-form .igep-demo{display:inline-block;margin-top:6px;font-size:11.5px;font-weight:700;color:var(--seal-ink);background:var(--seal-soft);padding:2px 8px;border-radius:99px}
+.hd-form .igep-bolum{display:flex;align-items:center;gap:8px;margin:14px 0 8px;font:700 15.5px/1.2 "Bricolage Grotesque",sans-serif;color:var(--ink)}
+.hd-form .igep-bolum b{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;background:var(--ink);color:var(--surface);font:800 12px/1 Figtree,sans-serif}
+.hd-form .hy-tablo{width:100%;table-layout:auto;border-collapse:separate;font-size:inherit}
+.hd-form .hy-tablo tbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
+.hd-form .hy-tablo tr{display:flex;flex-direction:column;gap:4px;min-width:0}
+.hd-form .hy-tablo tr.genis{grid-column:1/-1}
+.hd-form .hy-tablo th,.hd-form .hy-tablo td{display:block;border:0;padding:0;background:none;width:auto;height:auto;text-align:left;white-space:normal}
+.hd-form .hy-tablo th{font-size:12.5px;font-weight:600;color:var(--muted);line-height:1.3}
+.hd-form .hy-tablo td{position:relative;min-height:38px;border:1px solid var(--line);border-radius:8px;background:var(--surface);padding:0 30px 0 11px;display:flex;align-items:center;transition:background .3s,border-color .3s,box-shadow .3s}
+.hd-form .hy-tablo td i{color:var(--ink);font-weight:600;font-size:14px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hd-form .hy-tablo tr.yaziyor td{background:var(--seal-soft);border-color:var(--seal);box-shadow:0 0 0 3px color-mix(in srgb,var(--seal) 18%,transparent)}
+.hd-form .hy-tablo tr.dolu td{background:var(--ok-soft);border-color:color-mix(in srgb,var(--ok) 55%,var(--line))}
+.hd-form .hy-tablo tr.dolu td::after{content:"✓";position:absolute;right:10px;top:50%;transform:translateY(-50%);color:var(--ok);font-weight:800}
+.hd-form .hy-tablo tr.bos td{border-style:dashed;background:var(--bg)}
+.hd-form .hy-tablo tr.bos td span{font-size:12.5px;color:var(--muted);font-style:italic}
+.hd-form .hy-tablo tr.secim td::after{content:"▾";position:absolute;right:10px;color:var(--muted)}
+.hd-form .hy-tablo tr.uzun td{min-height:58px;align-items:flex-start;padding-top:9px}
+.hd-form .igep-onay{display:flex;align-items:center;gap:9px;margin:14px 0 0;font-size:13.5px;color:var(--ink)}
+.hd-form .igep-kutu{flex:none;width:18px;height:18px;border:1.5px solid var(--muted);border-radius:4px;background:var(--surface)}
+.hd-form .igep-onay em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--no);background:var(--no-soft);padding:2px 7px;border-radius:99px}
+.hd-form .igep-alt{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.hd-form .igep-gonder{padding:8px 18px;border-radius:8px;background:var(--line);color:var(--muted);font-weight:700}
+.hd-form .hd-rozet{position:absolute;left:18px;bottom:14px;margin:0;z-index:2;box-shadow:0 10px 22px -10px rgba(0,0,0,.45)}
+.hd-form{position:absolute}
+.hd:not(.hd-deste) .hd-form{position:relative}
+@media (max-width:520px){.hd-form .hy-tablo tbody{grid-template-columns:1fr}.hd-form .eklenti-serit em{display:none}.hd-form .hd-baslik{font-size:17px}}
+.hd-form .hd-rozet{display:none}
+.hd-form .eklenti-serit{grid-template-areas:"l n d" "c c c";padding:8px 12px 9px}
+.hd-form .es-son{display:none;grid-area:c;font-size:12.5px;font-weight:700;color:#6FC79C}
+.hd-form.ekl-bitti .es-cubuk{display:none}.hd-form.ekl-bitti .es-son{display:block}
+.asama button b{display:flex;align-items:center;flex-wrap:nowrap;white-space:nowrap}
+.asama button b small{white-space:nowrap}
+.hd-form .igep-bas{position:static}
+@media (max-width:520px){.hd-form .igep-bas>b{font-size:16.5px}.hd-form .igep-bas small{font-size:11px}.hd-form .igep-demo{font-size:10.5px}.hd-form .eklenti-serit{font-size:12px;padding:7px 10px}.hd-form .es-son{font-size:11.5px}}
