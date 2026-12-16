@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612161609"><\/script><script src="assets/en.js?v=202612161609"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612161613"><\/script><script src="assets/en.js?v=202612161613"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,8 +24,8 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612161609">
-<link rel="stylesheet" href="assets/ana.css?v=202612161609">
+<link rel="stylesheet" href="assets/style.css?v=202612161613">
+<link rel="stylesheet" href="assets/ana.css?v=202612161613">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -33,12 +33,14 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
   <section class="hero3">
     <div class="hero3-metin">
       <h1>Devlet desteklerinden hangisi size uygun, <span>iki dakikada öğrenin.</span></h1>
-      <p class="lead">KOSGEB, TÜBİTAK, kalkınma ajansları ve bakanlıkların hibe, kredi ve teşvikleri tek yerde. Size uygun destekleri bulun, başvuru formlarınızı bilgilerinizle otomatik doldurun.</p>
-      <ul class="hero3-ozellik">
-        <li><b>Size uyan destekler</b><span>Sektörünüze, ölçeğinize ve ilinize göre</span></li>
-        <li><b>Şartlar tek tek</b><span>Resmî program metninden, kaynağıyla</span></li>
-        <li><b>Başvuru formu otomatik dolar</b><span>PDF, Word ve online formlar; gönderen sizsiniz</span></li>
+      <p class="lead">Her işletmenin ihtiyaçları farklıdır: kimi yatırım yapmak, kimi üretim kapasitesini artırmak, kimi dijitalleşmek veya yeni pazarlara açılmak ister. FonRota; faaliyet alanınızı, büyüklüğünüzü ve ihtiyaçlarınızı değerlendirerek yararlanabileceğiniz hibe, teşvik ve finansman desteklerini belirlemenize yardımcı olur.</p>
+      <ul class="hero3-ozellik hero3-madde">
+        <li><b>İşletmenize uygun fırsatları analiz eder</b></li>
+        <li><b>Desteklerin başvuru koşullarını karşılaştırır</b></li>
+        <li><b>Uygun olmayan destekleri nedenleriyle açıklar</b></li>
+        <li><b>Başvuruda gereken işletme bilgilerinizi kolayca kullanmanızı sağlar</b></li>
       </ul>
+      <p class="hero3-slogan">Daha az araştırma, daha doğru destek, daha kolay başvuru hazırlığı.</p>
       <div class="cta2">
         <a class="btn seal h4-ana" href="bul.html">Uygunluk testine başla →</a>
         <a class="btn ghost" href="eklenti.html#nasil-calisir">Form doldurmayı izle</a>
@@ -255,10 +257,10 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612161609"></script>
-<script src="assets/prompts.js?v=202612161609"></script>
-<script src="assets/core.js?v=202612161609"></script>
-<script src="assets/pages.js?v=202612161609"></script>
+<script src="config.js?v=202612161613"></script>
+<script src="assets/prompts.js?v=202612161613"></script>
+<script src="assets/core.js?v=202612161613"></script>
+<script src="assets/pages.js?v=202612161613"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -523,6 +525,20 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
       await OYNA[i](K[i]);son(K[i]);await bekle(200);
     }
   })();
+})();
+</script>
+<script>
+/* Ana sayfada "Nasıl çalışır?" bağlantıları (üst menü ve ilk ekrandaki ok) bölüme yumuşakça kayar */
+(function(){
+  var hedef=document.getElementById("nasil"); if(!hedef) return;
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a"); if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.button) return;
+    var h=a.getAttribute("href")||""; if(!/^#nasil$|(^|\/)nasil\.html$/.test(h)) return;
+    e.preventDefault();e.stopImmediatePropagation();
+    var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+    hedef.scrollIntoView({behavior:azalt?"auto":"smooth",block:"start"});
+    if(history.replaceState)history.replaceState(null,"","#nasil");
+  },true);
 })();
 </script>
 </body>

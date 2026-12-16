@@ -1151,3 +1151,12 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 .et-yol li{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 .et-yol b{display:block;font-size:15px;color:var(--ink);margin-bottom:3px}
 .et-yol span{display:block;font-size:14px;line-height:1.5;color:var(--muted)}
+
+/* İlk ekran metni: kısa maddeler ve slogan; "Nasıl çalışır?" bölümüne kayınca üst menünün altında durur */
+.hero3-madde{gap:7px;margin-bottom:14px}
+.hero3-madde li{padding-left:28px}
+.hero3-madde li b{font-size:15.5px;font-weight:600}
+.hero3-madde li::before{top:1px}
+.hero3-metin .lead{font-size:clamp(15.5px,1.25vw,17px);line-height:1.55;margin-bottom:14px;max-width:none}
+.hero3-slogan{margin:0 0 18px;font-weight:700;color:var(--seal-ink);font-size:15.5px}
+#nasil{scroll-margin-top:calc(var(--ust,64px) + 8px)}
