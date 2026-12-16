@@ -50,8 +50,17 @@ def push(user_id, items):
 
 def main():
     new_ids = json.loads((ROOT / "new_ids.json").read_text()) if (ROOT / "new_ids.json").exists() else []
-    if not new_ids or not SB or not KEY:
-        print("Bildirim yok (yeni destek yok veya Supabase ayarlanmamış)."); return
+    if not SB or not KEY:
+        print("Bildirim yok: Supabase anahtarları (SUPABASE_URL, SUPABASE_SERVICE_KEY) GitHub'a girilmemiş."); return
+    # Bağlantı denetimi: yeni destek olmasa da anahtarların çalıştığı kayıtlarda görünsün
+    r = requests.get(f"{SB}/rest/v1/profiles?select=id", headers={**H, "Prefer": "count=exact", "Range": "0-0"}, timeout=30)
+    if r.status_code >= 400:
+        print(f"Supabase bağlantısı KURULAMADI ({r.status_code}): anahtarı kontrol edin. {r.text[:200]}"); return
+    print(f"Supabase bağlantısı tamam: {r.headers.get('content-range', '?').split('/')[-1]} kullanıcı profili.")
+    print("E-posta kanalı:", "açık" if ENV("RESEND_API_KEY") and ENV("MAIL_FROM") else "kapalı (RESEND_API_KEY / MAIL_FROM yok)",
+          "· Anlık bildirim:", "açık" if ENV("VAPID_PRIVATE_KEY") else "kapalı (VAPID_PRIVATE_KEY yok)")
+    if not new_ids:
+        print("Bildirim yok: bu hafta yeni destek yok."); return
     data = {x["id"]: x for x in json.loads((ROOT.parent / "data.json").read_text(encoding="utf-8"))["destekler"]}
     new = [data[i] for i in new_ids if i in data]
     profiles = requests.get(f"{SB}/rest/v1/profiles?select=id,data,notify_email", headers=H, timeout=30).json()
