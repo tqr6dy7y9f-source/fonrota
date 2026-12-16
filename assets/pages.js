@@ -457,23 +457,25 @@ P.index = async () => {
 
 /* Ana sayfa analiz kartları: sitenin kendi analizi örnek cümleye uygulanır, uygunluk kontrolü gerçek veriyle yapılır */
 function analizKartlari(d) {
-  const cumle = ($("#an-cumle") || {}).textContent; if (!cumle || !$("#an-profil")) return;
+  // Analiz bölümü sayfada olmasa da hesap yapılır: ilk ekran ve "Nasıl çalışır?" sayıları buradan gelir
+  const cumle = ($("#an-cumle") || {}).textContent || "Samsun’da 12 kişiyle mobilya üretiyoruz. CNC makinesi almak ve ihracata başlamak istiyoruz.";
+  const yok = {};
   // Örnek işletmenin profili: cümleden analizle çıkanlar + örnek kayıt bilgileri (unvan, NACE, işletme türü, ciro)
   const a = D.ruleAnalyze(cumle), b = D.metinBilgi(cumle) || {};
   const ORNEK = { firmaUnvani: "Örnek Mobilya Ltd. Şti.", naceKodu: "31.02", isletmeTuru: "Bağımsız işletme", ciro: 18000000 };
   const ol = b.calisan != null ? D.classify(b.calisan, ORNEK.ciro) : null;
   const p = { sektorler: a.sektorler || [], amaclar: a.amaclar || [], il: b.il || "", calisan: b.calisan, ciro: ORNEK.ciro, olcek: ol && ol.olcek, ihracat: b.ihracat };
   const satir = (k, v) => v ? `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>` : "";
-  $("#an-profil").innerHTML = satir("Sektör · NACE", [p.sektorler.map(s => D.SEKTOR[s] || s).join(", "), ORNEK.naceKodu].filter(Boolean).join(" · "))
+  ($("#an-profil") || yok).innerHTML = satir("Sektör · NACE", [p.sektorler.map(s => D.SEKTOR[s] || s).join(", "), ORNEK.naceKodu].filter(Boolean).join(" · "))
     + satir("İşletme türü", ORNEK.isletmeTuru) + satir("KOBİ ölçeği", p.olcek ? (D.OLCEK[p.olcek] || p.olcek) : "")
     + satir("Çalışan", b.calisan != null ? b.calisan + " kişi" : "") + satir("Yıllık net satış", tl(ORNEK.ciro)) + satir("İl", p.il);
-  if (ol && ol.neden && $("#an-olcek")) $("#an-olcek").textContent = "KOBİ ölçeği: " + ol.neden;
-  $("#an-ihtiyac").innerHTML = [...p.amaclar.map(x => D.AMAC[x] || x), ...(b.ihracat && !p.amaclar.includes("ihracat") ? ["İhracat"] : [])].map(x => `<i>${esc(x)}</i>`).join("");
+  if (ol && ol.neden && $("#an-olcek")) ($("#an-olcek") || yok).textContent = "KOBİ ölçeği: " + ol.neden;
+  ($("#an-ihtiyac") || yok).innerHTML = [...p.amaclar.map(x => D.AMAC[x] || x), ...(b.ihracat && !p.amaclar.includes("ihracat") ? ["İhracat"] : [])].map(x => `<i>${esc(x)}</i>`).join("");
   // Sonuçlar sayfasıyla aynı hesap
   const rows = d.destekler.map(x => ({ x, c: D.check(x, p) }));
   const hedef = r => !p.amaclar.length || (r.x.amac || []).some(m => p.amaclar.includes(m));
   const uygun = rows.filter(r => ["ok", "mid", "kontrol"].includes(r.c.level) && hedef(r));
-  $("#an-sayi").textContent = uygun.length; $("#an-taranan").textContent = d.destekler.length;
+  ($("#an-sayi") || yok).textContent = uygun.length; ($("#an-taranan") || yok).textContent = d.destekler.length;
   const ds = document.querySelector("#nasil .d-say"); if (ds) { ds.dataset.hedef = uygun.length; if (ds.textContent !== "0") ds.textContent = uygun.length; }
   const a3 = document.querySelector("#hd .hx-say"); if (a3) { a3.dataset.hedef = uygun.length; a3.textContent = uygun.length; }
   const h4 = document.querySelector("#h4 .h4-say"); if (h4) { h4.dataset.hedef = uygun.length; h4.textContent = uygun.length; }
@@ -481,13 +483,13 @@ function analizKartlari(d) {
   const gerekce = r => { const t = (r.c.r || []).filter(q => q.hard && q.ok).map(q => q.t.split(":")[0].toLocaleLowerCase("tr")); return t.length ? t.join(", ").replace(/^./, c => c.toLocaleUpperCase("tr")) + " şartları uyuyor." : "Temel şartlar uyuyor."; };
   const once = ["kosgeb-kapasite-gelistirme", "yd-a99207fc", "yd-10ccb0b2"];
   const sec = [...once.map(id => uygun.find(r => r.x.id === id && r.c.level === "ok")).filter(Boolean), ...uygun.filter(r => r.c.level === "ok" && !once.includes(r.x.id))].slice(0, 3);
-  $("#an-eslesen").innerHTML = sec.map(r => `<li><div><b><a ${link("destek", "id=" + r.x.id)}>${esc(r.x.ad)}</a></b><small>${esc(r.x.kurum)} · ${esc(tur(r.x))}</small></div><em>Uygun olabilir</em><p>${esc(gerekce(r))}</p></li>`).join("");
+  ($("#an-eslesen") || yok).innerHTML = sec.map(r => `<li><div><b><a ${link("destek", "id=" + r.x.id)}>${esc(r.x.ad)}</a></b><small>${esc(r.x.kurum)} · ${esc(tur(r.x))}</small></div><em>Uygun olabilir</em><p>${esc(gerekce(r))}</p></li>`).join("");
   // Elenenler: hangi kesin şartın uymadığı, okunur cümleyle
   const neden = r => { const q = (r.c.r || []).find(q => q.hard && !q.ok); if (!q) return "Şartlar uymuyor."; const [k, v] = [q.t.split(":")[0], (q.t.split(":")[1] || "").trim()];
     if (/bölge/i.test(k)) return `${p.il}, programın illeri arasında değil.`; if (/sektör/i.test(k)) return `Yalnızca ${v.toLocaleLowerCase("tr")} sektörü için.`; if (/ölçek/i.test(k)) return `Yalnızca ${v.toLocaleLowerCase("tr")} için.`; return q.t; };
   const elenen = rows.filter(r => r.c.level === "no");
   const el = [...["yd-87175d4c", "oka-bolgesel-destek"].map(id => elenen.find(r => r.x.id === id)).filter(Boolean), ...elenen].filter((r, i, a) => a.indexOf(r) === i).slice(0, 2);
-  $("#an-elenen").innerHTML = el.map(r => `<li><b>${esc(r.x.ad)}</b><small>${esc(r.x.kurum)} · ${esc(tur(r.x))}</small><p>${esc(neden(r))}</p></li>`).join("");
+  ($("#an-elenen") || yok).innerHTML = el.map(r => `<li><b>${esc(r.x.ad)}</b><small>${esc(r.x.kurum)} · ${esc(tur(r.x))}</small><p>${esc(neden(r))}</p></li>`).join("");
 }
 /* Ana sayfa: son başvurusu en yakın 3 açık destek (veriden, her hafta kendiliğinden yenilenir) */
 function oneCikanlar(d, kurum) {
