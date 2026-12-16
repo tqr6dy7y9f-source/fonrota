@@ -572,3 +572,38 @@ ul.df-kutu{padding-left:30px}ul.df-kutu li+li{margin-top:4px}
 /* Nasıl çalışır: eklenti videosu */
 .yol-video{max-width:900px;margin:48px auto 0;text-align:left}
 .yol-video h3{text-align:center;font-size:clamp(22px,2.6vw,28px);margin:0 0 6px}
+
+/* Ana sayfa açılışı: solda metin, sağda gerçek ürün ekranları */
+.hero3{max-width:1240px;width:100%;box-sizing:border-box;margin:0 auto;padding:44px max(16px,env(safe-area-inset-right,0px)) 26px max(16px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center;position:relative}
+.hero3-metin h1{font-size:clamp(30px,3.3vw,44px);line-height:1.08;margin:0 0 14px;text-wrap:balance}
+.hero3-metin h1 span{color:var(--seal-ink)}
+.hero3-metin .lead{font-size:clamp(17px,1.5vw,19px);color:var(--muted);margin:0 0 18px;max-width:46ch}
+.hero3-ozellik{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:10px}
+.hero3-ozellik li{position:relative;padding-left:30px;line-height:1.4}
+.hero3-ozellik li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--ok-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232f7d5b' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/12px no-repeat}
+.hero3-ozellik b{display:block;font-size:16.5px}.hero3-ozellik span{font-size:15px;color:var(--muted)}
+.hero3 .cta2{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}
+.hero3 .guven{justify-content:flex-start}
+.hero3-gorsel{position:relative;padding:0;min-width:0}
+.h3-yigin{position:relative;padding-bottom:64px}
+.h3-ekran{margin:0;border-radius:14px;overflow:hidden;background:var(--surface);border:1px solid var(--line);box-shadow:0 24px 50px -28px rgba(18,52,59,.55)}
+.h3-ekran img{display:block;width:100%;height:auto}
+.h3-bar{display:flex;align-items:center;gap:6px;padding:8px 12px;background:var(--soft);border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
+.h3-bar i{width:9px;height:9px;border-radius:50%;background:var(--line)}.h3-bar span{margin-left:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.h3-destek{width:88%}
+.h3-form{position:absolute;right:0;bottom:24px;width:66%;transform:rotate(1.2deg)}
+.h3-rozet{position:absolute;left:12px;bottom:12px;background:var(--ok);color:#fff;font-weight:700;font-size:13.5px;padding:6px 12px;border-radius:99px;box-shadow:0 8px 20px -8px rgba(0,0,0,.4)}
+.h3-not{margin:10px 0 0;font-size:12.5px;color:var(--muted)}
+.hero3 .hero-asagi{grid-column:1/-1;justify-self:center}
+@media (max-width:900px){
+  .hero3{grid-template-columns:1fr;gap:28px;padding-top:26px}
+  .h3-yigin{padding-bottom:56px}
+  .h3-destek{width:92%}.h3-form{width:72%;bottom:20px}
+}
+@media (max-width:520px){ .h3-form{width:80%} .h3-rozet{font-size:12px;padding:5px 10px} .hero3 .cta2 .btn{flex:1 1 100%;text-align:center} }
+.hero3 .cta2{flex-direction:row;justify-content:flex-start;align-items:center}
+.hero3 .cta2 .btn{width:auto;font-size:17px;padding:14px 24px;min-height:0}
+.hero3 .guven{display:flex;flex-wrap:wrap;gap:6px 18px;padding:0;margin:0}
+@media (max-width:520px){ .hero3 .cta2 .btn{width:100%} .hero3 .guven{justify-content:center} }
+.hero3 .cta2 .btn{font-size:16.5px;padding:13px 20px}
+.hero3 .hero-asagi{position:static;transform:none;margin:6px auto 0;left:auto;bottom:auto}

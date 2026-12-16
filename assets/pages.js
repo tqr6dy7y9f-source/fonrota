@@ -448,8 +448,7 @@ P.index = async () => {
   $("#stat").textContent = `${d.destekler.length} destek programı, ${kurum} kurum`;
   // Ana video site açılır açılmaz kendiliğinden başlar ve sonsuz döngüde döner; durdurma düğmesi yok.
   // Ana video site açılınca kendiliğinden başlar ve sürekli döner (işletim sistemi animasyon ayarından bağımsız)
-  const pl = player($("#video"), { autoplay: true, dongu: true });
-  window.__player = pl;
+  if ($("#video")) { const pl = player($("#video"), { autoplay: true, dongu: true }); window.__player = pl; }
   kurBolumu();
 };
 
@@ -1588,7 +1587,8 @@ P.eklenti = async () => {
     </ol>`;
   }
   const ua = navigator.userAgent, chromium = /Chrome\/|Edg\//.test(ua) && !/Mobile/.test(ua), telefon = /iPhone|iPad|Android|Mobile/.test(ua);
-  $("#eklenti-not").textContent = eklentiVar() ? `✓ Eklenti bu tarayıcıda kurulu (sürüm ${document.documentElement.dataset.fonrotaEklenti}).` : telefon ? "Eklenti bilgisayardaki Chrome veya Edge için. Bu sayfayı bilgisayarınızda açın." : !chromium ? "Bu tarayıcı eklentiyi desteklemiyor; Chrome veya Edge ile açın." : "Sürüm 1.5 · Ücretsiz · Mağaza gerektirmez";
+  $("#eklenti-not").textContent = eklentiVar() ? `✓ Eklenti bu tarayıcıda kurulu (sürüm ${document.documentElement.dataset.fonrotaEklenti}).` : telefon ? "Eklenti bilgisayardaki Chrome veya Edge için. Bu sayfayı bilgisayarınızda açın." : !chromium ? "Bu tarayıcı eklentiyi desteklemiyor; Chrome veya Edge ile açın." : "Ücretsiz · Mağaza gerektirmez";
+  eklentiSonSurum().then(son => { const n = $("#eklenti-not"); if (!son || !n) return; if (!eklentiVar()) n.textContent = `Sürüm ${son} · ` + n.textContent; });
   const dene = $("#dene");
   if (dene) dene.onclick = async e => {
     if (!eklentiVar()) return;  // eklenti yoksa bağlantı deneme formunu normal açar

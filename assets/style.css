@@ -911,3 +911,23 @@ html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: tra
 .ekl-guncel-x{border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:var(--muted);padding:4px 8px}
 .ekl-guncelle{margin:30px 0 10px;padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
 .ekl-guncelle h2{margin:0 0 6px}
+
+/* Eklenti sayfası: kısa giriş, video, 4 adım, izinler */
+.ekl-ust{padding-top:8px}
+.ekl-rozet{display:inline-block;margin:0 0 10px;padding:4px 12px;border-radius:99px;background:var(--seal-soft);color:var(--seal-ink);font-size:13px;font-weight:700}
+.ekl-ust h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+.ekl-dugmeler{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 8px}
+.ekl-video-bolum{margin:26px 0 8px}.ekl-video-bolum h2{margin:0 0 4px}
+.ekl-dort{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:a}
+.ekl-dort li{counter-increment:a;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:flex;flex-direction:column;gap:6px;min-width:0}
+.ekl-dort li::before{content:counter(a);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--seal);color:#1b1305;font-weight:700;font-size:14px}
+.ekl-dort b{font-size:16px}.ekl-dort span{font-size:14px;color:var(--muted);line-height:1.5}
+@media (max-width:760px){.ekl-dort{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.ekl-dort{grid-template-columns:1fr}}
+.ekl-izin{margin:30px 0 10px;padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.ekl-izin h2{margin:0 0 4px}
+.ekl-izin dl{margin:12px 0}.ekl-izin dt{font-weight:700;margin-top:12px}.ekl-izin dt span{font-weight:400;color:var(--muted);font-size:14px}
+.ekl-izin dd{margin:3px 0 0;font-size:15px;line-height:1.55}
+.ekl-ayrinti{margin:10px 0;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:0 18px}
+.ekl-ayrinti summary{cursor:pointer;font-weight:700;padding:14px 0;font-size:16px}
+.ekl-ayrinti[open] summary{border-bottom:1px solid var(--line);margin-bottom:6px}
