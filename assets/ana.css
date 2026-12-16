@@ -1071,3 +1071,16 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 .hd:not(.hd-deste) .hd-kart .hd-ic,.hd:not(.hd-deste) .hd-kart .hd-alt{opacity:1}
 .hd:focus-visible{outline:2px solid var(--seal);outline-offset:4px;border-radius:16px}
 @media (max-width:520px){.hd:not(.hd-deste) .hd-kart{flex-basis:92%}}
+
+/* İlk ekran: adım listesi ve 1/5 göstergesi; kart altı açıklamalar kaldırıldı */
+.hd-ust{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.hd-adim{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;flex:1;min-width:0}
+.hd-adim a{display:flex;align-items:center;gap:6px;padding:5px 10px 5px 5px;border:1px solid var(--line);border-radius:99px;background:var(--surface);color:var(--muted);font-size:12.5px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .25s,border-color .25s,color .25s}
+.hd-adim a b{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--ink);font-size:11px}
+.hd-adim a:hover{border-color:var(--seal);color:var(--ink)}
+.hd-adim a[aria-current]{background:var(--seal-soft);border-color:var(--seal);color:var(--ink)}
+.hd-adim a[aria-current] b{background:var(--seal);color:#1b1305}
+.hd-kac{flex:none;font-size:13px;font-weight:700;color:var(--muted)}.hd-kac b{color:var(--seal-ink);font-size:15px}
+.hd{height:452px}
+@media (max-width:620px){.hd-adim a span{display:none}.hd-adim a{padding:5px}.hd-adim a[aria-current] span{display:inline}.hd-adim a[aria-current]{padding-right:10px}}
+@media (max-width:520px){.hd{height:488px}}
