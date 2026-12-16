@@ -1133,3 +1133,17 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 @media (prefers-reduced-motion:reduce){.hd-kart.cik{animation:none}}
 .hd-form.kare .hd-ic.hx-ekran{height:412px}.hd.hd-deste{height:486px}@media (max-width:520px){.hd-form.kare .hd-ic.hx-ekran{height:400px}.hd.hd-deste{height:480px}}
 .hd,.hd.hd-deste{height:486px}@media (max-width:520px){.hd,.hd.hd-deste{height:488px}}
+
+.bildirim-bolum{padding-block:clamp(32px,5vw,56px) 0}
+.form-anlat .eklenti-tanitim{margin-bottom:0}
+
+/* Son kart: form kendi içinde kayar; II. BÖLÜM (proje bilgileri) boş kalır */
+.hd-form .hy-belge{max-height:300px;overflow-y:auto;scrollbar-width:thin}
+.hy-bolum2{margin-top:12px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.hy-bolum2 small{font-weight:500;font-size:10.5px;color:#555;white-space:nowrap}
+.hy-proje td{background:#fff}
+.hy-proje tr.uzun td{height:3.2em;vertical-align:top}
+.hy-bos{display:block;min-height:1em}
+@media (max-width:520px){.hd-form .hy-belge{max-height:292px}.hy-bolum2 small{display:none}}
+.fark.bildirim-bolum{margin-top:0;padding-top:8px;padding-bottom:0}
+.hy-proje th{white-space:normal;overflow:visible;line-height:1.25}@media (max-width:520px){.hd-form .hy-belge{max-height:262px}.hd-form .hd-rozet{font-size:12.5px}}

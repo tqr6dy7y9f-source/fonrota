@@ -474,6 +474,7 @@ function analizKartlari(d) {
   const hedef = r => !p.amaclar.length || (r.x.amac || []).some(m => p.amaclar.includes(m));
   const uygun = rows.filter(r => ["ok", "mid", "kontrol"].includes(r.c.level) && hedef(r));
   $("#an-sayi").textContent = uygun.length; $("#an-taranan").textContent = d.destekler.length;
+  const ds = document.querySelector("#nasil .d-say"); if (ds) { ds.dataset.hedef = uygun.length; if (ds.textContent !== "0") ds.textContent = uygun.length; }
   const a3 = document.querySelector("#hd .hx-say"); if (a3) { a3.dataset.hedef = uygun.length; a3.textContent = uygun.length; }
   const h4 = document.querySelector("#h4 .h4-say"); if (h4) { h4.dataset.hedef = uygun.length; h4.textContent = uygun.length; }
   const tur = x => (TUR[x.tur] || x.tur || "").toLocaleLowerCase("tr");
