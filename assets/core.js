@@ -264,7 +264,7 @@ const Store = {
   async list(k) {
     const s = await supa(); const u = s && await this.user();
     if (u && k === "apps") { const { data: r } = await s.from("applications").select("*").eq("user_id", u.id); return (r || []).map(a => ({ id: a.program_id, durum: a.status, tarih: a.updated_at, values: a.values })); }
-    if (u && k === "notifs") { const { data: r } = await s.from("notifications").select("*").eq("user_id", u.id).order("created_at", { ascending: false }); return (r || []).map(n => ({ nid: n.id, id: n.program_id, tarih: n.created_at, read: n.read })); }
+    if (u && k === "notifs") { const { data: r } = await s.from("notifications").select("*").eq("user_id", u.id).order("created_at", { ascending: false }); return (r || []).map(n => ({ nid: n.id, id: n.program_id, tarih: n.created_at, read: n.read, tur: n.tur || "yeni" })); }
     return LS.get(k, []);
   },
   async saveApp(a) {

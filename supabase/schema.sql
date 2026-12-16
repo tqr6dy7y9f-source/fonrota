@@ -80,3 +80,8 @@ create table if not exists geri_bildirimler (
 );
 alter table geri_bildirimler enable row level security;
 create policy "herkes geri bildirim gönderebilir" on geri_bildirimler for insert to anon, authenticated with check (true);
+
+-- Son başvuru hatırlatmaları (supabase/hatirlatma.sql ile aynı)
+alter table notifications add column if not exists tur text not null default 'yeni';
+alter table notifications drop constraint if exists notifications_user_id_program_id_key;
+create unique index if not exists notifications_kullanici_destek_tur on notifications (user_id, program_id, tur);
