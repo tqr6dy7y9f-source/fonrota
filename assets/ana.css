@@ -1184,3 +1184,6 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 .hd-baslik b{font-size:11.5px}
 @media (max-width:520px){.asama{grid-template-columns:1fr}.asama button{flex-direction:row;align-items:center;gap:12px;padding:12px 14px}.asama-detay{min-height:0}}
 @media (prefers-reduced-motion:reduce){.asama button:hover{transform:none}}
+.asama-ust{margin:2px 0 8px;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--seal-ink)}
+.asama button b small{font:700 11px/1 Figtree,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--seal-ink);background:var(--seal-soft);padding:3px 7px;border-radius:99px;margin-left:6px;vertical-align:3px}
+.asama-detay{min-height:3.1em;margin-bottom:10px}.hero3-slogan{margin-bottom:12px}

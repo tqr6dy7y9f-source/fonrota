@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612161659"><\/script><script src="assets/en.js?v=202612161659"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612161707"><\/script><script src="assets/en.js?v=202612161707"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,47 +24,23 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612161659">
-<link rel="stylesheet" href="assets/ana.css?v=202612161659">
+<link rel="stylesheet" href="assets/style.css?v=202612161707">
+<link rel="stylesheet" href="assets/ana.css?v=202612161707">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
 <main data-page="index">
-  <section class="hero3 ekl-hero" aria-labelledby="ekl-baslik">
+  <section class="hero3" id="adimlar" aria-labelledby="adim-baslik">
     <div class="hero3-metin">
-      <p class="hero3-ust">FonRota tarayıcı eklentisi</p>
-      <h1 id="ekl-baslik">Başvuru formlarını <span>tek tek doldurmayın.</span></h1>
-      <p class="lead">FonRota, işletme bilgilerinizi tarayıcı üzerinden başvuru formuna otomatik aktarır.</p>
-      <ul class="hero3-ozellik hero3-madde">
-        <li><b>İşletme bilgileri otomatik doldurulur</b></li>
-        <li><b>Aynı bilgileri tekrar tekrar yazmanız gerekmez</b></li>
-        <li><b>Kontrol ve başvuru gönderimi sizde kalır</b></li>
-      </ul>
-      <div class="cta2">
-        <a class="btn seal h4-ana" href="eklenti.html">FonRota tarayıcı eklentisini keşfedin →</a>
-        <a class="btn ghost" href="#adimlar">Önce uygun desteği bulun ↓</a>
-      </div>
-      <p class="ekl-not">Chrome ve Edge ile online başvuru formlarında kullanım · Ücretsiz</p>
-    </div>
-    <div class="hero3-gorsel">
-      <figure class="h3-ekran ekl-ekran">
-        <div class="h3-bar" aria-hidden="true"><i></i><i></i><i></i><span>KOSGEB · Proje Başvuru Formu (Rev. 7)</span></div>
-        <img src="assets/img/hero-form.webp" width="1000" height="645" alt="FonRota eklentisinin doldurduğu gerçek KOSGEB Kapasite Geliştirme Proje Başvuru Formu (örnek firma bilgileriyle)">
-        <figcaption class="h3-rozet">✓ Eklenti 11 alanı doldurdu</figcaption>
-      </figure>
-      <p class="h3-not">Gerçek ekran: eklentinin örnek firma bilgileriyle doldurduğu KOSGEB formu.</p>
-    </div>
-  </section>
-  <section class="hero3 adim-hero" id="adimlar" aria-labelledby="adim-baslik">
-    <div class="hero3-metin">
-      <h2 class="h1-gibi" id="adim-baslik">Devlet desteklerinden hangisi size uygun, <span>iki dakikada öğrenin.</span></h2>
+      <h1 id="adim-baslik">Devlet desteklerinden hangisi size uygun, <span>iki dakikada öğrenin.</span></h1>
       <p class="lead">Her işletmenin ihtiyaçları farklıdır: kimi yatırım yapmak, kimi üretim kapasitesini artırmak, kimi dijitalleşmek veya yeni pazarlara açılmak ister. FonRota; faaliyet alanınızı, büyüklüğünüzü ve ihtiyaçlarınızı değerlendirerek yararlanabileceğiniz hibe, teşvik ve finansman desteklerini belirlemenize yardımcı olur.</p>
-      <ol class="asama" aria-label="FonRota üç aşamada">
-        <li><button type="button" data-asama="0" data-detay="Sektör, faaliyet alanı, işletme bilgileri ve ihtiyaçlar alınır. Çalışan sayısı, ciro ve bilanço gibi bilgiler de burada değerlendirilir." aria-pressed="true"><b>01</b><span>İşletmeni tanı</span></button></li>
-        <li><button type="button" data-asama="1" data-detay="Sistem işletmenizin bilgilerini destek programlarının koşullarıyla karşılaştırır; KOBİ ölçeğiniz de arka planda hesaplanır. Uygun, olası uygun ve uygun olmayan destekler gerekçeleriyle gösterilir." aria-pressed="false"><b>02</b><span>Uygunluğunu test et, destekleri bul</span></button></li>
-        <li><button type="button" data-asama="2" data-detay="FonRota tarayıcı eklentisi kayıtlı işletme bilgilerinizi destek başvuru formlarına aktarır. Bilgileri siz kontrol eder, başvuruyu kendiniz gönderirsiniz." aria-pressed="false"><b>03</b><span>Eklentiyle formları doldur</span></button></li>
+      <p class="asama-ust">FonRota nasıl çalışır?</p>
+      <ol class="asama" aria-label="FonRota nasıl çalışır?">
+        <li><button type="button" data-asama="0" data-detay="Sektör, faaliyet alanı, işletme bilgileri ve ihtiyaçlar." aria-pressed="true"><b>01</b><span>İşletmeni tanı</span></button></li>
+        <li><button type="button" data-asama="1" data-detay="KOBİ ölçeği ve diğer uygunluk kriterleri sistem tarafından değerlendirilir. Uygun destekler listelenir." aria-pressed="false"><b>02</b><span>Uygunluğunu test et, destekleri bul</span></button></li>
+        <li><button type="button" data-asama="2" data-detay="Tarayıcı eklentisi işletme bilgilerini online başvuru formuna otomatik aktarır. Kullanıcı kontrol eder ve başvuruyu kendisi gönderir." aria-pressed="false"><b>03 <small>Son adım</small></b><span>Eklentiyle başvuru formlarını doldur</span></button></li>
       </ol>
-      <p class="asama-detay" id="asama-detay" aria-live="polite">Sektör, faaliyet alanı, işletme bilgileri ve ihtiyaçlar alınır. Çalışan sayısı, ciro ve bilanço gibi bilgiler de burada değerlendirilir.</p>
+      <p class="asama-detay" id="asama-detay" aria-live="polite">Sektör, faaliyet alanı, işletme bilgileri ve ihtiyaçlar.</p>
       <p class="hero3-slogan">Daha az araştırma, daha doğru destek, daha kolay başvuru hazırlığı.</p>
       <div class="cta2">
         <a class="btn seal h4-ana" href="bul.html">Uygunluk testine başla →</a>
@@ -319,10 +295,10 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612161659"></script>
-<script src="assets/prompts.js?v=202612161659"></script>
-<script src="assets/core.js?v=202612161659"></script>
-<script src="assets/pages.js?v=202612161659"></script>
+<script src="config.js?v=202612161707"></script>
+<script src="assets/prompts.js?v=202612161707"></script>
+<script src="assets/core.js?v=202612161707"></script>
+<script src="assets/pages.js?v=202612161707"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
