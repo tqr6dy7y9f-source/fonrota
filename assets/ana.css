@@ -985,3 +985,38 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
   .hx-sektor{gap:7px}.hx-sektor i{padding:12px 4px;font-size:13px}
 }
 @media (prefers-reduced-motion:reduce){.hx-ekran,.hx-ekran *{transition:none!important}}
+
+/* İlk ekran: iki kart üst üste, kendiliğinden yer değiştirir */
+.hy{padding-bottom:0}
+.hy::before{content:"";display:block;padding-top:calc(86% * .678 + 34px + 64px)}
+.hy-kart{position:absolute;top:0;left:0;width:86%;transform-origin:50% 50%;transition:transform .9s cubic-bezier(.45,.05,.25,1),box-shadow .9s,filter .9s,z-index 0s .45s}
+.hy-kart.on{z-index:2;transform:none;box-shadow:0 30px 60px -28px rgba(18,52,59,.6)}
+.hy-kart.arka{z-index:1;transform:translate(16%,64px) scale(.9) rotate(1.4deg);filter:saturate(.85) brightness(.97);box-shadow:0 18px 40px -26px rgba(18,52,59,.45)}
+.hy-kart.on.hy-form{animation:hy-gec .9s cubic-bezier(.45,.05,.25,1)}
+.hy-kart.on.hy-destek{animation:hy-gec2 .9s cubic-bezier(.45,.05,.25,1)}
+@keyframes hy-gec{0%{transform:translate(16%,64px) scale(.9) rotate(1.4deg)}45%{transform:translate(40%,20px) scale(.95) rotate(2deg)}100%{transform:none}}
+@keyframes hy-gec2{0%{transform:translate(16%,64px) scale(.9) rotate(1.4deg)}45%{transform:translate(40%,20px) scale(.95) rotate(2deg)}100%{transform:none}}
+/* gerçek kurum formu görünümü */
+.hy-belge{aspect-ratio:1000/678;background:#fff;color:#1a1a1a;padding:4.5% 5% 0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;overflow:hidden}
+.hy-bas{margin:0;text-align:center;font-size:clamp(9px,1.05vw,11.5px);letter-spacing:.03em;color:#333}
+.hy-bas b{display:block;font-size:clamp(11px,1.3vw,14px);letter-spacing:.05em;color:#111;margin-top:2px}
+.hy-bolum{margin:2.4% 0 0;background:#d9d9d9;border:1px solid #888;border-bottom:0;padding:3px 7px;font-size:clamp(9px,1vw,11px);font-weight:700}
+.hy-tablo{width:100%;border-collapse:collapse;table-layout:fixed;font-size:clamp(9.5px,1.05vw,12px)}
+.hy-tablo th,.hy-tablo td{border:1px solid #888;padding:clamp(3px,.45vw,5px) 7px;text-align:left;vertical-align:middle}
+.hy-tablo th{width:36%;background:#f2f2f2;font-weight:700;color:#222}
+.hy-tablo td{position:relative;height:1.35em;padding-right:22px}
+.hy-tablo i{font-style:normal;color:#0b3d91;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.hy-tablo tr.yaziyor td{background:#fff6dd}
+.hy-tablo tr.dolu td{background:#eef7f1}
+.hy-tablo tr.dolu td::after{content:"✓";position:absolute;right:6px;top:50%;transform:translateY(-50%);color:#2F7D5B;font-weight:800}
+.hy-form .h3-rozet{opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s}
+.hy-form.bitti .h3-rozet{opacity:1;transform:none}
+.hy-form.arka .h3-rozet{opacity:0}
+@media (max-width:520px){.hy-kart{width:90%}.hy::before{padding-top:calc(90% * .678 + 34px + 52px)}.hy-kart.arka{transform:translate(11%,52px) scale(.9) rotate(1.4deg)}}
+@media (prefers-reduced-motion:reduce){.hy-kart{transition:none;animation:none!important}}
+.hy-belge{aspect-ratio:1000/820;padding:4% 4.5% 0}
+.hy::before{padding-top:calc(86% * .82 + 34px + 64px)}
+.hy-tablo th{width:38%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hy-tablo th,.hy-tablo td{padding-top:clamp(3px,.4vw,5px);padding-bottom:clamp(3px,.4vw,5px)}
+.hy-form .h3-rozet{left:auto;right:12px;bottom:12px}
+@media (max-width:520px){.hy::before{padding-top:calc(90% * .82 + 34px + 52px)}.hy-tablo{font-size:9.5px}.hy-tablo th,.hy-tablo td{padding:2.5px 5px}.hy-tablo td{padding-right:16px}}
