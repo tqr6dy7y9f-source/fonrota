@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612161000"><\/script><script src="assets/en.js?v=202612161000"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612161012"><\/script><script src="assets/en.js?v=202612161012"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,27 +24,22 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612161000">
-<link rel="stylesheet" href="assets/ana.css?v=202612161000">
+<link rel="stylesheet" href="assets/style.css?v=202612161012">
+<link rel="stylesheet" href="assets/ana.css?v=202612161012">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
 <main data-page="index">
   <section class="hero3">
     <div class="hero3-metin">
-      <h1>Devlet desteklerinden hangisi size uygun, <span>iki dakikada öğrenin.</span></h1>
-      <p class="lead">KOSGEB, TÜBİTAK, kalkınma ajansları ve bakanlıkların hibe, kredi ve teşvikleri tek yerde. Size uyanları bulalım, başvuru formunuzu dolduralım.</p>
-      <ul class="hero3-ozellik">
-        <li><b>Size uyan destekler</b><span>Sektörünüze, ölçeğinize ve ilinize göre</span></li>
-        <li><b>Şartlar tek tek</b><span>Resmî program metninden, kaynağıyla</span></li>
-        <li><b>Başvuru formu otomatik dolar</b><span>PDF, Word ve online formlar; gönderen sizsiniz</span></li>
-      </ul>
+      <p class="hero3-ust">KOBİ’ler için akıllı destek rehberi</p>
+      <h1>İşletmenize uygun <span>devlet desteklerini keşfedin.</span></h1>
+      <p class="lead">Destekleri bulun, uygunluğunuzu değerlendirin ve başvuru formlarınızı daha kolay hazırlayın.</p>
       <div class="cta2">
-        <a class="btn seal h4-ana" href="bul.html">Uygunluk testine başla →</a>
-        <a class="btn ghost" href="eklenti.html#nasil-calisir">Form doldurmayı izle</a>
+        <a class="btn seal h4-ana" href="bul.html">Ücretsiz uygunluk testine başla →</a>
       </div>
       <ul class="guven" id="guven">
-        <li>Uygunluk testi ücretsiz, hesap gerekmez</li>
+        <li>Hesap açmadan deneyin · Ücretsiz başlayın</li>
         <li id="guven-sayi">160 destek, 20 kurum</li>
       </ul>
       <p class="small muted" id="stat" hidden></p>
@@ -76,6 +71,33 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     <a class="hero-asagi" href="#nasil">Nasıl çalışır?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
   </section>
 <div class="wrap">
+  <section class="fark ozellik" id="neden" aria-labelledby="fark-baslik">
+    <p class="fark-ust">FonRota ne yapar?</p>
+    <h2 id="fark-baslik">Destek bulmaktan başvuruya kadar <span>tek platform</span></h2>
+    <ul class="fark-liste ozellik-liste">
+      <li class="fark-kart ozellik-kart"><span class="fark-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><h3>Destekleri keşfedin</h3><p class="ozellik-metin">KOSGEB’den kalkınma ajanslarına, işletmenize uygun programları tek listede bulun.</p><a class="ozellik-link" href="destekler.html">Destekleri gör →</a></li>
+      <li class="fark-kart ozellik-kart"><span class="fark-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></span><h3>Uygunluğu kontrol edin</h3><p class="ozellik-metin">Ölçek, sektör ve il şartlarınızı resmî program metnine göre tek tek görün.</p><a class="ozellik-link" href="bul.html">Teste başla →</a></li>
+      <li class="fark-kart ozellik-kart"><span class="fark-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span><h3>Başvuruyu hazırlayın</h3><p class="ozellik-metin">Bilgilerinizi bir kez girin; PDF ve Word başvuru formları sizin bilgilerinizle dolsun.</p><a class="ozellik-link" href="destekler.html">Bir destek seçin →</a></li>
+      <li class="fark-kart ozellik-kart"><span class="fark-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3h4v3a2 2 0 1 0 4 0V3h1a2 2 0 0 1 2 2v4h-3a2 2 0 1 0 0 4h3v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-6h3a2 2 0 1 0 0-4H3V5a2 2 0 0 1 2-2z"/></svg></span><h3>Eklentiyi kullanın</h3><p class="ozellik-metin">Kurumların online başvuru ekranlarında alanlar kendiliğinden dolar; gönderen sizsiniz.</p><a class="ozellik-link" href="eklenti.html">Eklentiyi tanıyın →</a></li>
+    </ul>
+    <div class="fark-vitrin">
+      <article class="vitrin-kart">
+        <div class="vitrin-metin">
+          <span class="vitrin-etiket">Bildirimler · örnek görünüm</span>
+          <h3>Size uyan yeni destek çıkınca ilk siz öğrenin</h3>
+          <p>Destek listesi her hafta resmi kaynaklardan yeniden taranır. Profilinize uyan yeni bir program yayımlandığında ya da kaydettiğiniz bir desteğin son başvuru tarihi yaklaştığında haber veririz.</p>
+          <a class="vitrin-link" href="hesap.html?sekme=kayit">Ücretsiz hesapla bildirimleri aç →</a>
+        </div>
+        <div class="vitrin-gorsel" aria-hidden="true">
+          <div class="vg-bildirimler">
+            <div class="vg-bil"><small>FonRota · şimdi</small><b>Size uygun yeni destek</b><span>Profilinize uyan bir program yayımlandı.</span></div>
+            <div class="vg-bil"><small>FonRota · 2 sa önce</small><b>Son başvuruya 7 gün</b><span>Kaydettiğiniz destek kapanmak üzere.</span></div>
+            <div class="vg-bil soluk"><small>FonRota · dün</small><b>Formunuz hazır</b><span>Bilgilerinizle dolduruldu, kontrol edin.</span></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
   <section class="analiz" id="analiz" aria-labelledby="an-baslik">
     <p class="fark-ust">FonRota analiz merkezi</p>
     <h2 id="an-baslik">İşletmenizi analiz eder, uygun fırsatları bulur</h2>
@@ -112,22 +134,6 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
       </article>
     </div>
     <p class="an-not">Profil bilgileri örnektir; analiz ve eşleştirme, sitenin kendi kurallarının gerçek destek verisi üzerindeki sonucudur ve her güncellemede yeniden hesaplanır. Sonuç bir ön elemedir; desteği garanti etmez, son karar kurumundur. <a href="bul.html">Kendi işletmeniz için deneyin →</a></p>
-  </section>
-  <section class="form-anlat" id="form-anlat" aria-labelledby="fa-baslik">
-    <div class="fa-ust">
-      <p class="fark-ust">Başvuru formu</p>
-      <h2 id="fa-baslik">İşletme bilgilerinizi bir kez kaydedin, başvuru formlarında tekrar yazmayın.</h2>
-    </div>
-    <div class="fs-serit" id="fs-serit">
-      <ol class="fs-ray" aria-label="Form doldurma adımları">
-      <li class="fs-kart fs-k1"><p class="vk-et"><b>1</b> Bilgileriniz kayıtlı</p><div class="fs-gorsel" aria-hidden="true"><div class="fs-profil"><p class="fs-pbas"><b>FonRota işletme profili</b><em>Kayıtlı</em></p><ul><li><span>Firma unvanı</span><b>Örnek Mobilya Ltd. Şti.</b></li><li><span>Vergi no</span><b>1234567890</b></li><li><span>NACE kodu</span><b>31.02</b></li><li><span>Çalışan</span><b>12</b></li><li><span>Telefon</span><b>0362 555 12 34</b></li><li><span>E-posta</span><b>info@ornekmobilya.com.tr</b></li><li><span>Adres</span><b>Samsun Merkez OSB 12. Cadde No: 4, İlkadım</b></li></ul></div></div><p class="fs-alt">İşletme bilgilerinizi FonRota hesabınıza bir kez kaydedersiniz.</p></li>
-      <li class="fs-kart fs-k2"><p class="vk-et"><b>2</b> Başvuru sayfası açılır</p><div class="fs-gorsel" aria-hidden="true"><div class="tar fs-tar"><div class="tar-ust"><span class="n"><i></i><i></i><i></i></span><span class="tar-adres">Kurumun başvuru sayfası</span></div><div class="fs-form"><div class="fs-alan"><span>Firma Unvanı</span><i data-v="Örnek Mobilya Ltd. Şti."></i></div><div class="fs-alan"><span>Vergi Kimlik No</span><i data-v="1234567890"></i></div><div class="fs-alan"><span>NACE Kodu</span><i data-v="31.02"></i></div><div class="fs-alan"><span>Çalışan Sayısı</span><i data-v="12"></i></div><div class="fs-alan"><span>Telefon</span><i data-v="0362 555 12 34"></i></div><div class="fs-alan"><span>E-posta</span><i data-v="info@ornekmobilya.com.tr"></i></div><div class="fs-alan"><span>Adres</span><i data-v="Samsun Merkez OSB 12. Cadde No: 4, İlkadım"></i></div><div class="fs-alan fs-sifre"><span>Şifre</span><i>••••••</i></div></div></div><p class="fs-durum"><b>7</b> boş alan</p></div><p class="fs-alt">Kurumun online başvuru sayfasını her zamanki gibi açarsınız.</p></li>
-      <li class="fs-kart fs-k3"><p class="vk-et"><b>3</b> Eklenti alanları tanır</p><div class="fs-gorsel" aria-hidden="true"><div class="tar fs-tar"><div class="tar-ust"><span class="n"><i></i><i></i><i></i></span><span class="tar-adres">Kurumun başvuru sayfası</span><span class="tar-ek"></span></div><div class="fs-form"><div class="fs-alan tani"><span>Firma Unvanı</span><i data-v="Örnek Mobilya Ltd. Şti."></i></div><div class="fs-alan tani"><span>Vergi Kimlik No</span><i data-v="1234567890"></i></div><div class="fs-alan tani"><span>NACE Kodu</span><i data-v="31.02"></i></div><div class="fs-alan tani"><span>Çalışan Sayısı</span><i data-v="12"></i></div><div class="fs-alan tani"><span>Telefon</span><i data-v="0362 555 12 34"></i></div><div class="fs-alan tani"><span>E-posta</span><i data-v="info@ornekmobilya.com.tr"></i></div><div class="fs-alan tani"><span>Adres</span><i data-v="Samsun Merkez OSB 12. Cadde No: 4, İlkadım"></i></div><div class="fs-alan fs-sifre"><span>Şifre</span><i>••••••</i></div></div></div><p class="fs-durum">FonRota: <b class="fs-say">7</b> alan tanındı</p></div><p class="fs-alt">Eklenti alanları etiketlerinden tanır; şifre alanını atlar.</p></li>
-      <li class="fs-kart fs-k4"><p class="vk-et"><b>4</b> Bilgiler aktarılır</p><div class="fs-gorsel" aria-hidden="true"><div class="tar fs-tar"><div class="tar-ust"><span class="n"><i></i><i></i><i></i></span><span class="tar-adres">Kurumun başvuru sayfası</span><span class="tar-ek"></span></div><div class="fs-form"><div class="fs-alan dolu"><span>Firma Unvanı</span><i data-v="Örnek Mobilya Ltd. Şti.">Örnek Mobilya Ltd. Şti.</i></div><div class="fs-alan dolu"><span>Vergi Kimlik No</span><i data-v="1234567890">1234567890</i></div><div class="fs-alan dolu"><span>NACE Kodu</span><i data-v="31.02">31.02</i></div><div class="fs-alan dolu"><span>Çalışan Sayısı</span><i data-v="12">12</i></div><div class="fs-alan dolu"><span>Telefon</span><i data-v="0362 555 12 34">0362 555 12 34</i></div><div class="fs-alan dolu"><span>E-posta</span><i data-v="info@ornekmobilya.com.tr">info@ornekmobilya.com.tr</i></div><div class="fs-alan dolu"><span>Adres</span><i data-v="Samsun Merkez OSB 12. Cadde No: 4, İlkadım">Samsun Merkez OSB 12. Cadde No: 4, İlkadım</i></div><div class="fs-alan fs-sifre"><span>Şifre</span><i>••••••</i></div></div></div><p class="fs-durum">Aktarılıyor · <b class="fs-say">7</b> / 7</p></div><p class="fs-alt">Kayıtlı bilgiler doğru alanlara kendiliğinden yazılır.</p></li>
-      <li class="fs-kart fs-k5"><p class="vk-et"><b>5</b> Alanlar tamamlandı</p><div class="fs-gorsel" aria-hidden="true"><div class="tar fs-tar"><div class="tar-ust"><span class="n"><i></i><i></i><i></i></span><span class="tar-adres">Kurumun başvuru sayfası</span><span class="tar-ek"></span></div><div class="fs-form"><div class="fs-alan dolu"><span>Firma Unvanı</span><i data-v="Örnek Mobilya Ltd. Şti.">Örnek Mobilya Ltd. Şti.</i></div><div class="fs-alan dolu"><span>Vergi Kimlik No</span><i data-v="1234567890">1234567890</i></div><div class="fs-alan dolu"><span>NACE Kodu</span><i data-v="31.02">31.02</i></div><div class="fs-alan dolu"><span>Çalışan Sayısı</span><i data-v="12">12</i></div><div class="fs-alan dolu"><span>Telefon</span><i data-v="0362 555 12 34">0362 555 12 34</i></div><div class="fs-alan dolu"><span>E-posta</span><i data-v="info@ornekmobilya.com.tr">info@ornekmobilya.com.tr</i></div><div class="fs-alan dolu"><span>Adres</span><i data-v="Samsun Merkez OSB 12. Cadde No: 4, İlkadım">Samsun Merkez OSB 12. Cadde No: 4, İlkadım</i></div><div class="fs-alan fs-sifre"><span>Şifre</span><i>••••••</i></div></div></div><p class="fs-durum">✓ 7 alan dolduruldu</p></div><p class="fs-alt">Kontrol eder, Gönder düğmesine siz basarsınız.</p></li>
-      </ol>
-    </div>
-    <p class="ff-not">Kartlardaki form örnek görünümdür; değerler eklentinin bu etiketlere gerçekte yazdığıyla aynıdır. Eklenti tanımadığı alanı boş bırakır, şifre, imza ve onay kutularına dokunmaz, formu göndermez. <a href="deneme-formu.html">Deneme formunda kendiniz deneyin</a> · <a href="eklenti.html#nasil-calisir">gerçek KOSGEB formunda videoyu izleyin</a></p>
   </section>
   <section class="yol" id="nasil" aria-labelledby="yol-baslik">
     <p class="yol-ust">Adım adım</p>
@@ -211,37 +217,37 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
   </section>
   <section class="one-cikan" id="one-cikan" aria-labelledby="oc-baslik">
     <p class="fark-ust">Son başvurusu yaklaşanlar</p>
-    <h2 id="oc-baslik">Kaçırmadan bakın</h2>
+    <h2 id="oc-baslik">İşletmeniz için doğru destek burada</h2>
     <p class="oc-haber" id="oc-haber">Destek listesi her hafta resmi kaynaklardan yeniden taranır.</p>
     <ul class="oc-liste" id="oc-liste"></ul>
-    <p class="oc-tum"><a href="destekler.html">Tüm destekleri gör →</a></p>
+    <p class="oc-tum"><a class="btn ghost" href="destekler.html">Tüm destekleri incele →</a></p>
   </section>
-  <section class="fark" id="neden" aria-labelledby="fark-baslik">
-    <p class="fark-ust">Neden FonRota?</p>
-    <h2 id="fark-baslik">Daha kısa sürede, <span>daha kolay başvuru</span></h2>
-    <p class="fark-alt">Kurum portallarında saatler süren işi sizin yerinize biz yapıyoruz.</p>
-    <ul class="fark-liste">
-      <li class="fark-kart"><span class="fark-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><h3>Tek yerde bul</h3><p class="fark-eski"><span class="gizli-etiket">Eskiden: </span><span>Her kurumun sitesini tek tek gezmek</span></p><p class="fark-yeni"><span class="gizli-etiket">FonRota ile: </span><span>Hepsi tek listede, her hafta güncel</span></p></li>
-      <li class="fark-kart"><span class="fark-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></span><h3>Uygun musunuz, hemen görün</h3><p class="fark-eski"><span class="gizli-etiket">Eskiden: </span><span>Uzun yönetmelikleri kendiniz okumak</span></p><p class="fark-yeni"><span class="gizli-etiket">FonRota ile: </span><span>Ölçeğinizi ve şartları biz kontrol ederiz</span></p></li>
-      <li class="fark-kart"><span class="fark-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span><h3>Formunuz hazır gelsin</h3><p class="fark-eski"><span class="gizli-etiket">Eskiden: </span><span>Her başvuruda aynı bilgileri baştan yazmak</span></p><p class="fark-yeni"><span class="gizli-etiket">FonRota ile: </span><span>Bir kez girin, formlar kendiliğinden dolsun</span></p></li>
-    </ul>
-    <div class="fark-vitrin">
-      <article class="vitrin-kart">
-        <div class="vitrin-metin">
-          <span class="vitrin-etiket">Bildirimler · örnek görünüm</span>
-          <h3>Size uyan yeni destek çıkınca ilk siz öğrenin</h3>
-          <p>Destek listesi her hafta resmi kaynaklardan yeniden taranır. Profilinize uyan yeni bir program yayımlandığında ya da kaydettiğiniz bir desteğin son başvuru tarihi yaklaştığında haber veririz.</p>
-          <a class="vitrin-link" href="hesap.html?sekme=kayit">Ücretsiz hesapla bildirimleri aç →</a>
-        </div>
-        <div class="vitrin-gorsel" aria-hidden="true">
-          <div class="vg-bildirimler">
-            <div class="vg-bil"><small>FonRota · şimdi</small><b>Size uygun yeni destek</b><span>Profilinize uyan bir program yayımlandı.</span></div>
-            <div class="vg-bil"><small>FonRota · 2 sa önce</small><b>Son başvuruya 7 gün</b><span>Kaydettiğiniz destek kapanmak üzere.</span></div>
-            <div class="vg-bil soluk"><small>FonRota · dün</small><b>Formunuz hazır</b><span>Bilgilerinizle dolduruldu, kontrol edin.</span></div>
-          </div>
-        </div>
-      </article>
+  <section class="form-anlat" id="form-anlat" aria-labelledby="fa-baslik">
+    <div class="fa-ust eklenti-tanitim">
+      <div class="et-metin">
+        <p class="fark-ust">FonRota tarayıcı eklentisi</p>
+        <h2 id="fa-baslik">Başvuru formlarıyla zaman kaybetmeyin</h2>
+        <p class="et-alt">İşletme bilgilerinizi bir kez kaydedin; eklenti kurumların online başvuru ekranlarında, PDF ve Word formlarında bu bilgileri doğru alanlara yazsın. Kontrol edip gönderen sizsiniz.</p>
+        <ul class="et-rozet"><li>Chrome ve Edge</li><li>PDF, Word ve online formlar</li><li>Ücretsiz</li></ul>
+        <a class="btn seal" id="eklenti-cta" href="hesap.html?sekme=kayit&amp;sonra=eklenti">Eklentiyi ücretsiz kur →</a>
+      </div>
+      <figure class="et-video ekl-video">
+        <video controls muted playsinline preload="metadata" poster="assets/video/eklenti-kosgeb.jpg" data-oto aria-label="FonRota eklentisinin gerçek KOSGEB başvuru formlarını doldurması">
+          <source src="assets/video/eklenti-kosgeb.mp4" type="video/mp4">
+        </video>
+        <figcaption>Gerçek eklenti, KOSGEB’in başvuru formlarını örnek firma bilgileriyle dolduruyor (70 sn, ses yok).</figcaption>
+      </figure>
     </div>
+    <div class="fs-serit" id="fs-serit">
+      <ol class="fs-ray" aria-label="Form doldurma adımları">
+      <li class="fs-kart fs-k1"><p class="vk-et"><b>1</b> Bilgileriniz kayıtlı</p><div class="fs-gorsel" aria-hidden="true"><div class="fs-profil"><p class="fs-pbas"><b>FonRota işletme profili</b><em>Kayıtlı</em></p><ul><li><span>Firma unvanı</span><b>Örnek Mobilya Ltd. Şti.</b></li><li><span>Vergi no</span><b>1234567890</b></li><li><span>NACE kodu</span><b>31.02</b></li><li><span>Çalışan</span><b>12</b></li><li><span>Telefon</span><b>0362 555 12 34</b></li><li><span>E-posta</span><b>info@ornekmobilya.com.tr</b></li><li><span>Adres</span><b>Samsun Merkez OSB 12. Cadde No: 4, İlkadım</b></li></ul></div></div><p class="fs-alt">İşletme bilgilerinizi FonRota hesabınıza bir kez kaydedersiniz.</p></li>
+      <li class="fs-kart fs-k2"><p class="vk-et"><b>2</b> Başvuru sayfası açılır</p><div class="fs-gorsel" aria-hidden="true"><div class="tar fs-tar"><div class="tar-ust"><span class="n"><i></i><i></i><i></i></span><span class="tar-adres">Kurumun başvuru sayfası</span></div><div class="fs-form"><div class="fs-alan"><span>Firma Unvanı</span><i data-v="Örnek Mobilya Ltd. Şti."></i></div><div class="fs-alan"><span>Vergi Kimlik No</span><i data-v="1234567890"></i></div><div class="fs-alan"><span>NACE Kodu</span><i data-v="31.02"></i></div><div class="fs-alan"><span>Çalışan Sayısı</span><i data-v="12"></i></div><div class="fs-alan"><span>Telefon</span><i data-v="0362 555 12 34"></i></div><div class="fs-alan"><span>E-posta</span><i data-v="info@ornekmobilya.com.tr"></i></div><div class="fs-alan"><span>Adres</span><i data-v="Samsun Merkez OSB 12. Cadde No: 4, İlkadım"></i></div><div class="fs-alan fs-sifre"><span>Şifre</span><i>••••••</i></div></div></div><p class="fs-durum"><b>7</b> boş alan</p></div><p class="fs-alt">Kurumun online başvuru sayfasını her zamanki gibi açarsınız.</p></li>
+      <li class="fs-kart fs-k3"><p class="vk-et"><b>3</b> Eklenti alanları tanır</p><div class="fs-gorsel" aria-hidden="true"><div class="tar fs-tar"><div class="tar-ust"><span class="n"><i></i><i></i><i></i></span><span class="tar-adres">Kurumun başvuru sayfası</span><span class="tar-ek"></span></div><div class="fs-form"><div class="fs-alan tani"><span>Firma Unvanı</span><i data-v="Örnek Mobilya Ltd. Şti."></i></div><div class="fs-alan tani"><span>Vergi Kimlik No</span><i data-v="1234567890"></i></div><div class="fs-alan tani"><span>NACE Kodu</span><i data-v="31.02"></i></div><div class="fs-alan tani"><span>Çalışan Sayısı</span><i data-v="12"></i></div><div class="fs-alan tani"><span>Telefon</span><i data-v="0362 555 12 34"></i></div><div class="fs-alan tani"><span>E-posta</span><i data-v="info@ornekmobilya.com.tr"></i></div><div class="fs-alan tani"><span>Adres</span><i data-v="Samsun Merkez OSB 12. Cadde No: 4, İlkadım"></i></div><div class="fs-alan fs-sifre"><span>Şifre</span><i>••••••</i></div></div></div><p class="fs-durum">FonRota: <b class="fs-say">7</b> alan tanındı</p></div><p class="fs-alt">Eklenti alanları etiketlerinden tanır; şifre alanını atlar.</p></li>
+      <li class="fs-kart fs-k4"><p class="vk-et"><b>4</b> Bilgiler aktarılır</p><div class="fs-gorsel" aria-hidden="true"><div class="tar fs-tar"><div class="tar-ust"><span class="n"><i></i><i></i><i></i></span><span class="tar-adres">Kurumun başvuru sayfası</span><span class="tar-ek"></span></div><div class="fs-form"><div class="fs-alan dolu"><span>Firma Unvanı</span><i data-v="Örnek Mobilya Ltd. Şti.">Örnek Mobilya Ltd. Şti.</i></div><div class="fs-alan dolu"><span>Vergi Kimlik No</span><i data-v="1234567890">1234567890</i></div><div class="fs-alan dolu"><span>NACE Kodu</span><i data-v="31.02">31.02</i></div><div class="fs-alan dolu"><span>Çalışan Sayısı</span><i data-v="12">12</i></div><div class="fs-alan dolu"><span>Telefon</span><i data-v="0362 555 12 34">0362 555 12 34</i></div><div class="fs-alan dolu"><span>E-posta</span><i data-v="info@ornekmobilya.com.tr">info@ornekmobilya.com.tr</i></div><div class="fs-alan dolu"><span>Adres</span><i data-v="Samsun Merkez OSB 12. Cadde No: 4, İlkadım">Samsun Merkez OSB 12. Cadde No: 4, İlkadım</i></div><div class="fs-alan fs-sifre"><span>Şifre</span><i>••••••</i></div></div></div><p class="fs-durum">Aktarılıyor · <b class="fs-say">7</b> / 7</p></div><p class="fs-alt">Kayıtlı bilgiler doğru alanlara kendiliğinden yazılır.</p></li>
+      <li class="fs-kart fs-k5"><p class="vk-et"><b>5</b> Alanlar tamamlandı</p><div class="fs-gorsel" aria-hidden="true"><div class="tar fs-tar"><div class="tar-ust"><span class="n"><i></i><i></i><i></i></span><span class="tar-adres">Kurumun başvuru sayfası</span><span class="tar-ek"></span></div><div class="fs-form"><div class="fs-alan dolu"><span>Firma Unvanı</span><i data-v="Örnek Mobilya Ltd. Şti.">Örnek Mobilya Ltd. Şti.</i></div><div class="fs-alan dolu"><span>Vergi Kimlik No</span><i data-v="1234567890">1234567890</i></div><div class="fs-alan dolu"><span>NACE Kodu</span><i data-v="31.02">31.02</i></div><div class="fs-alan dolu"><span>Çalışan Sayısı</span><i data-v="12">12</i></div><div class="fs-alan dolu"><span>Telefon</span><i data-v="0362 555 12 34">0362 555 12 34</i></div><div class="fs-alan dolu"><span>E-posta</span><i data-v="info@ornekmobilya.com.tr">info@ornekmobilya.com.tr</i></div><div class="fs-alan dolu"><span>Adres</span><i data-v="Samsun Merkez OSB 12. Cadde No: 4, İlkadım">Samsun Merkez OSB 12. Cadde No: 4, İlkadım</i></div><div class="fs-alan fs-sifre"><span>Şifre</span><i>••••••</i></div></div></div><p class="fs-durum">✓ 7 alan dolduruldu</p></div><p class="fs-alt">Kontrol eder, Gönder düğmesine siz basarsınız.</p></li>
+      </ol>
+    </div>
+    <p class="ff-not">Kartlardaki form örnek görünümdür; değerler eklentinin bu etiketlere gerçekte yazdığıyla aynıdır. Eklenti tanımadığı alanı boş bırakır, şifre, imza ve onay kutularına dokunmaz, formu göndermez. <a href="deneme-formu.html">Deneme formunda kendiniz deneyin</a> · <a href="eklenti.html#nasil-calisir">gerçek KOSGEB formunda videoyu izleyin</a></p>
   </section>
   <section class="seffaf" id="seffaf" aria-labelledby="sf-baslik">
     <p class="fark-ust">Açık ve net</p>
@@ -289,17 +295,17 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     <details><summary>Bilgiler ne kadar güncel?</summary><p>Destek listesi her hafta resmi kaynaklardan yeniden taranır. Son başvuru tarihi geçen destekler “kapandı” olarak işaretlenir, yeni çıkanlar listeye eklenir.</p></details>
   </section>
   <section class="kapanis" aria-labelledby="kp-baslik">
-    <h2 id="kp-baslik">İşletmeniz için uygun destekleri keşfetmeye hazır mısınız?</h2>
-    <p>İki dakikalık test, hesap gerekmez.</p>
+    <h2 id="kp-baslik">FonRota ile doğru desteğe ulaşın</h2>
+    <p>İşletmenizin geleceği için ilk adımı atın. İki dakikalık test, hesap gerekmez.</p>
     <a class="btn seal" href="bul.html">Ücretsiz uygunluk testine başla →</a>
   </section>
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612161000"></script>
-<script src="assets/prompts.js?v=202612161000"></script>
-<script src="assets/core.js?v=202612161000"></script>
-<script src="assets/pages.js?v=202612161000"></script>
+<script src="config.js?v=202612161012"></script>
+<script src="assets/prompts.js?v=202612161012"></script>
+<script src="assets/core.js?v=202612161012"></script>
+<script src="assets/pages.js?v=202612161012"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
