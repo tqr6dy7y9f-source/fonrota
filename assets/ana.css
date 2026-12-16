@@ -148,7 +148,7 @@ html,body{overflow-x:clip}
 .yol-adim:nth-child(odd) .yol-bos{grid-column:1;align-items:flex-end;text-align:right}
 .yol-adim:nth-child(even) .yol-bos{grid-column:3;align-items:flex-start}
 .yb-no{font:700 clamp(64px,8vw,104px)/.9 "Bricolage Grotesque",sans-serif;color:transparent;-webkit-text-stroke:2px var(--seal);opacity:.55;letter-spacing:-.03em}
-.yb-ad{font:700 clamp(26px,3vw,34px)/1.1 "Bricolage Grotesque",sans-serif;color:var(--ink);margin-top:10px}
+.yb-eylem{font:700 clamp(26px,3vw,34px)/1.1 "Bricolage Grotesque",sans-serif;color:var(--ink);margin-top:10px}
 .yb-alt{font-size:16px;color:var(--muted);margin-top:6px}
 .js-acilis .yol-adim .yol-bos{opacity:0;transform:translateY(16px);transition:opacity .7s ease .15s,transform .7s ease .15s}
 .js-acilis .yol-adim.gor .yol-bos{opacity:1;transform:none}
@@ -1064,3 +1064,10 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 .hd.form-onde .hd-form[data-p="0"]{width:100%;transform:none}
 @media (max-width:520px){.hd{height:560px}.hd-kart{width:100%}.hd-form .hd-ic.hx-ekran{height:430px}
   .hd-kart[data-p="1"]{transform:translateY(14px) scale(.95)}.hd-kart[data-p="2"],.hd-kart[data-p="3"],.hd-kart[data-p="4"]{transform:translateY(28px) scale(.9)}}
+
+/* Deste yalnızca animasyon başlayınca (.hd-deste); başlamazsa beş kart yan yana, kaydırılabilir ve dolu görünür. Yükseklik sabit. */
+.hd:not(.hd-deste){display:flex;gap:14px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding:0 2px 12px;box-sizing:border-box;align-items:flex-start;scrollbar-width:thin}
+.hd:not(.hd-deste) .hd-kart{position:relative;flex:0 0 86%;width:auto;transform:none;opacity:1;filter:none;scroll-snap-align:start;box-shadow:0 14px 30px -22px rgba(18,52,59,.5)}
+.hd:not(.hd-deste) .hd-kart .hd-ic,.hd:not(.hd-deste) .hd-kart .hd-alt{opacity:1}
+.hd:focus-visible{outline:2px solid var(--seal);outline-offset:4px;border-radius:16px}
+@media (max-width:520px){.hd:not(.hd-deste) .hd-kart{flex-basis:92%}}
