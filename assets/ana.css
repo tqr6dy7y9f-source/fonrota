@@ -691,3 +691,33 @@ ul.df-kutu{padding-left:30px}ul.df-kutu li+li{margin-top:4px}
 .h4-form{width:60%;bottom:-70px}.h4-alan{font-size:12px;padding:4px 0}
 .h4-pencere{margin-bottom:76px}
 @media (max-width:900px){.hero3-gorsel{max-width:none;justify-self:stretch}.hero3-metin h1{font-size:clamp(32px,7.4vw,44px)}}
+
+/* Öne çıkan destekler */
+.one-cikan{padding-block:clamp(40px,6vw,72px) 0;text-align:center}
+.one-cikan h2{font-size:clamp(28px,3.4vw,40px);margin:4px 0 8px}
+.oc-haber{color:var(--muted);margin:0 auto 22px;max-width:60ch;font-size:15px}
+.oc-liste{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;text-align:left}
+.oc-kart{display:flex;flex-direction:column;gap:6px;height:100%;box-sizing:border-box;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-decoration:none;color:inherit;transition:transform .25s,box-shadow .25s,border-color .25s}
+.oc-kart:hover{transform:translateY(-4px);box-shadow:0 22px 44px -26px rgba(18,52,59,.45);border-color:var(--seal)}
+.oc-kurum{font-size:12.5px;font-weight:700;color:var(--seal-ink);letter-spacing:.02em}
+.oc-kart b{font-size:16px;line-height:1.35}
+.oc-alt{font-size:14px;color:var(--muted)}
+.oc-son{margin-top:auto;padding-top:8px;font-size:13.5px;color:var(--muted)}
+.oc-son em{font-style:normal;font-weight:700;color:var(--no);background:var(--no-soft);padding:2px 8px;border-radius:6px}
+.oc-tum{margin:16px 0 0}.oc-tum a{font-weight:600}
+@media (max-width:820px){.oc-liste{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.oc-kart:hover{transform:none}}
+/* Güven ve şeffaflık */
+.seffaf{padding-block:clamp(48px,7vw,88px) 0;text-align:center}
+.seffaf h2{font-size:clamp(26px,3.2vw,38px);margin:4px auto 22px;max-width:22ch;text-wrap:balance}
+.sf-izgara{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;text-align:left}
+.sf-kart{padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.sf-kart h3{margin:0 0 8px;font-size:18px}
+.sf-kart ul{margin:0 0 10px;padding-left:20px}.sf-kart li{margin:4px 0}
+.sf-kart p{margin:0;color:var(--muted);font-size:15px;line-height:1.55}
+@media (max-width:700px){.sf-izgara{grid-template-columns:1fr}}
+/* Kapanış */
+.kapanis{margin:clamp(48px,7vw,88px) 0 clamp(40px,6vw,72px);padding:clamp(32px,5vw,56px) 24px;border-radius:24px;text-align:center;background:var(--ink);color:var(--bg)}
+.kapanis h2{color:inherit;font-size:clamp(26px,3.4vw,40px);margin:0 auto 10px;max-width:22ch;text-wrap:balance}
+.kapanis p{margin:0 0 22px;opacity:.8}
+.kapanis .btn{font-size:clamp(17px,1.5vw,19px);padding:16px 30px}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612160719"><\/script><script src="assets/en.js?v=202612160719"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612160727"><\/script><script src="assets/en.js?v=202612160727"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,8 +24,8 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612160719">
-<link rel="stylesheet" href="assets/ana.css?v=202612160719">
+<link rel="stylesheet" href="assets/style.css?v=202612160727">
+<link rel="stylesheet" href="assets/ana.css?v=202612160727">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -219,6 +219,13 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     </div>
     <div class="yol-son"><a class="btn seal" href="bul.html">Uygunluk testine başla! →</a></div>
   </section>
+  <section class="one-cikan" id="one-cikan" aria-labelledby="oc-baslik">
+    <p class="fark-ust">Son başvurusu yaklaşanlar</p>
+    <h2 id="oc-baslik">Kaçırmadan bakın</h2>
+    <p class="oc-haber" id="oc-haber">Destek listesi her hafta resmi kaynaklardan yeniden taranır.</p>
+    <ul class="oc-liste" id="oc-liste"></ul>
+    <p class="oc-tum"><a href="destekler.html">Tüm destekleri gör →</a></p>
+  </section>
   <section class="fark" id="neden" aria-labelledby="fark-baslik">
     <p class="fark-ust">Neden FonRota?</p>
     <h2 id="fark-baslik">Daha kısa sürede, <span>daha kolay başvuru</span></h2>
@@ -253,7 +260,7 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
       </article>
       <article class="vitrin-kart">
         <div class="vitrin-metin">
-          <span class="vitrin-etiket">Bildirimler</span>
+          <span class="vitrin-etiket">Bildirimler · örnek görünüm</span>
           <h3>Size uyan yeni destek çıkınca ilk siz öğrenin</h3>
           <p>Destek listesi her hafta resmi kaynaklardan yeniden taranır. Profilinize uyan yeni bir program yayımlandığında ya da kaydettiğiniz bir desteğin son başvuru tarihi yaklaştığında haber veririz.</p>
           <a class="vitrin-link" href="hesap.html?sekme=kayit">Ücretsiz hesapla bildirimleri aç →</a>
@@ -268,6 +275,40 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
       </article>
     </div>
   </section>
+  <section class="seffaf" id="seffaf" aria-labelledby="sf-baslik">
+    <p class="fark-ust">Açık ve net</p>
+    <h2 id="sf-baslik">Neyi ücretsiz yapabilirsiniz, verileriniz ne olur?</h2>
+    <div class="sf-izgara">
+      <div class="sf-kart">
+        <h3>Hesap açmadan</h3>
+        <ul>
+          <li>Uygunluk testi ve sonuç sayısı</li>
+          <li>Tüm destekler listesi ve destek sayfaları</li>
+          <li>Sonuçlardan 2 desteğin ayrıntısı</li>
+          <li>Hibe hesaplayıcı ve deneme formu</li>
+        </ul>
+        <p>Bilgileriniz yalnızca bu tarayıcıda kalır.</p>
+      </div>
+      <div class="sf-kart">
+        <h3>Ücretsiz hesapla</h3>
+        <ul>
+          <li>Size uyan bütün destekler</li>
+          <li>Firma bilgileriniz her cihazda hazır</li>
+          <li>Bilgileriniz eklentiye kendiliğinden gelir</li>
+          <li>Başvuru takibi ve bildirimler</li>
+        </ul>
+        <p>Hiçbir özellik ücretli değildir.</p>
+      </div>
+      <div class="sf-kart">
+        <h3>Kurumlarla ilişkimiz</h3>
+        <p>FonRota bir TÜBİTAK 2209-A öğrenci projesidir; hiçbir kurumla resmî bağı yoktur. Destek bilgileri Sanayi ve Teknoloji Bakanlığı Destekler Platformu’ndan ve kurumların kendi sitelerinden alınır; her destek sayfasında kaynağı yazar.</p>
+      </div>
+      <div class="sf-kart">
+        <h3>Verileriniz</h3>
+        <p>Bilgileriniz yalnızca size uyan destekleri bulmak ve formlarınızı doldurmak için kullanılır; hiçbir kuruma gönderilmez. Başvuruyu ve formu gönderen her zaman sizsiniz. <a href="gizlilik.html">Gizlilik ve KVKK</a></p>
+      </div>
+    </div>
+  </section>
   <section class="sss" id="sss" aria-labelledby="sss-baslik">
     <h2 id="sss-baslik">Sık sorulan sorular</h2>
     <details><summary>FonRota ücretli mi?</summary><p>Hayır, tamamen ücretsiz. Uygunluk testini hesap açmadan yapabilirsiniz. Ücretsiz hesap açarsanız size uyan tüm destekleri görür, bilgilerinizi saklarsınız.</p></details>
@@ -275,15 +316,22 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     <details><summary>“Uygun” çıkarsa desteği kesin alır mıyım?</summary><p>Hayır. FonRota bir ön elemedir: ölçeğinize, sektörünüze, ilinize ve resmi “kimler yararlanabilir” bilgisine göre size uymayanları eler. Başvuruyu değerlendirip karar veren her zaman ilgili kurumdur. Başvurmadan önce desteğin resmi şartlarını mutlaka okuyun.</p></details>
     <details><summary>Başvuruyu siz mi yapıyorsunuz?</summary><p>Hayır, başvuruyu siz yaparsınız. Biz bilgilerinizle başvuru formunu doldururuz; siz kontrol eder, kurumun sitesinden kendiniz gönderirsiniz. Tarayıcı eklentisi de formu doldurur ama gönder tuşuna yine siz basarsınız.</p></details>
     <details><summary>Bilgilerim güvende mi?</summary><p>Hesap açmadan yaptığınız testte bilgileriniz yalnızca kendi tarayıcınızda kalır. Hesap açarsanız bilgileriniz yalnızca size uygun destekleri bulmak ve formlarınızı doldurmak için kullanılır. Şifre gibi alanlara eklenti hiç dokunmaz.</p></details>
+    <details><summary>Hangi kurumların destekleri var?</summary><p id="sss-kurumlar">KOSGEB, TÜBİTAK, bakanlıklar, kalkınma ajansları, SGK, İŞKUR, Eximbank ve bankaların destekleri. Tam listeyi <a href="destekler.html">Tüm destekler</a> sayfasında kuruma göre süzebilirsiniz.</p></details>
+    <details><summary>Eklenti hangi tarayıcılarda çalışır?</summary><p>Bilgisayarda Chrome ve Edge’de çalışır, ücretsizdir. Telefon tarayıcıları eklenti desteklemediği için telefonda siteyi kullanabilir, formları bilgisayarda doldurabilirsiniz. <a href="eklenti.html">Eklenti sayfası</a></p></details>
     <details><summary>Bilgiler ne kadar güncel?</summary><p>Destek listesi her hafta resmi kaynaklardan yeniden taranır. Son başvuru tarihi geçen destekler “kapandı” olarak işaretlenir, yeni çıkanlar listeye eklenir.</p></details>
+  </section>
+  <section class="kapanis" aria-labelledby="kp-baslik">
+    <h2 id="kp-baslik">İşletmeniz için uygun destekleri keşfetmeye hazır mısınız?</h2>
+    <p>İki dakikalık test, hesap gerekmez.</p>
+    <a class="btn seal" href="bul.html">Ücretsiz uygunluk testine başla →</a>
   </section>
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612160719"></script>
-<script src="assets/prompts.js?v=202612160719"></script>
-<script src="assets/core.js?v=202612160719"></script>
-<script src="assets/pages.js?v=202612160719"></script>
+<script src="config.js?v=202612160727"></script>
+<script src="assets/prompts.js?v=202612160727"></script>
+<script src="assets/core.js?v=202612160727"></script>
+<script src="assets/pages.js?v=202612160727"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;

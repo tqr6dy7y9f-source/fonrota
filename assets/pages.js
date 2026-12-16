@@ -446,12 +446,29 @@ P.index = async () => {
   if (await Store.user()) { const e = $("#eklenti-cta"); if (e) e.href = D.href ? D.href("eklenti") : "eklenti.html"; }
   const d = await D.data(); const kurum = new Set(d.destekler.map(x => x.kurum)).size;
   $("#stat").textContent = `${d.destekler.length} destek programı, ${kurum} kurum`;
+  oneCikanlar(d, kurum);
   // Ana video site açılır açılmaz kendiliğinden başlar ve sonsuz döngüde döner; durdurma düğmesi yok.
   // Ana video site açılınca kendiliğinden başlar ve sürekli döner (işletim sistemi animasyon ayarından bağımsız)
   if ($("#video")) { const pl = player($("#video"), { autoplay: true, dongu: true }); window.__player = pl; }
   kurBolumu();
 };
 
+/* Ana sayfa: son başvurusu en yakın 3 açık destek (veriden, her hafta kendiliğinden yenilenir) */
+function oneCikanlar(d, kurum) {
+  const ul = $("#oc-liste"); if (!ul) return;
+  const t = new Date(), bugun = `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, "0")}-${String(t.getDate()).padStart(2, "0")}`;
+  const acik = d.destekler.filter(x => x.son_basvuru && x.son_basvuru >= bugun).sort((a, b) => a.son_basvuru.localeCompare(b.son_basvuru)).slice(0, 3);
+  const gun = s => Math.max(0, Math.round((new Date(s + "T00:00:00") - new Date(bugun + "T00:00:00")) / 864e5));
+  ul.innerHTML = acik.map(x => `<li><a class="oc-kart" ${link("destek", "id=" + x.id)}>
+      <span class="oc-kurum">${esc(x.kurum)}</span>
+      <b>${esc(x.ad)}</b>
+      <span class="oc-alt">${esc(turMetni(x))}${x.ust_limit ? " · en fazla " + esc(short(x.ust_limit)) : ""}</span>
+      <span class="oc-son"><em>${gun(x.son_basvuru) ? gun(x.son_basvuru) + " gün kaldı" : "Bugün son gün"}</em> · son başvuru ${new Date(x.son_basvuru + "T12:00:00").toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" })}</span>
+    </a></li>`).join("");
+  const h = $("#oc-haber");
+  if (h && d.guncelleme) h.textContent = `Destek listesi ${new Date(d.guncelleme).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" })} tarihinde resmi kaynaklardan güncellendi · ${d.destekler.length} destek, ${kurum} kurum.`;
+  if (!acik.length) { const s = $("#one-cikan"); if (s) s.hidden = true; }
+}
 /* Telefona kurulum: Android/Chrome'da yükleme penceresi, iPhone'da Paylaş › Ana Ekrana Ekle yönergesi; masaüstünde QR kod */
 let kurIstemi = null;
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); kurIstemi = e; const b = document.getElementById("kur-btn"); if (b) b.hidden = false; });
