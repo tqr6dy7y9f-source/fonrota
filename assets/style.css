@@ -970,9 +970,10 @@ html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: tra
 .eklenti-sayfa #eklenti-not{text-align:center}
 .et-hesap{margin:10px 0 0;font-size:14px;color:var(--muted)}
 /* Sonuçlar: hesabı olmayanlara eklenti çağrısı */
-.res-head > div:first-child:has(#ekl-bas){display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
-.res-head > div:first-child:has(#ekl-bas) #profil{flex-basis:100%;margin-top:0}
-.ekl-bas{white-space:nowrap}
+.res-head:has(#ekl-bas){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:28px}
+.res-head:has(#ekl-bas) > #ekl-bas{grid-column:2;grid-row:1;white-space:nowrap}
+.res-head:has(#ekl-bas) > #view{grid-column:1/-1;justify-self:start}
+@media (max-width:760px){.res-head:has(#ekl-bas){grid-template-columns:1fr}.res-head:has(#ekl-bas) > #ekl-bas{grid-column:1;grid-row:auto;justify-self:start}}
 .ekl-alt{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;margin:22px 0 4px;padding:18px 20px;border:1px solid color-mix(in srgb,var(--seal) 45%,var(--line));border-radius:14px;background:var(--seal-soft)}
 .ekl-alt>div:first-child{flex:1 1 320px;min-width:0}
 .ekl-alt b{display:block;font-size:16.5px;margin-bottom:4px}
