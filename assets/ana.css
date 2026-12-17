@@ -1500,3 +1500,11 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 @media (max-width:520px){.mini-test{zoom:.5}}
 .hd-form .of-form .hy-tablo tr.uzun td i{white-space:normal;overflow:visible;text-overflow:clip}
 .mini-test .araliklar .aralik:last-child:nth-child(odd){grid-column:auto}
+/* İlk ekran: uzun ekranlarda sol sütunun altı boş kalmasın diye gerçek kurum şeridi */
+.kurum-serit{display:none}
+@media (min-width:901px) and (min-height:820px){
+  .kurum-serit{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}
+  .kurum-serit>span{flex-basis:100%;font-size:12.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  .kurum-serit i{font-style:normal;font-size:13.5px;font-weight:600;color:var(--ink);padding:6px 12px;border:1px solid var(--line);border-radius:99px;background:var(--surface)}
+  .kurum-serit em{font-style:normal;font-size:13.5px;color:var(--muted);padding-left:4px}
+}

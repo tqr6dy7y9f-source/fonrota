@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");setTimeout(function(){document.documentElement.classList.remove("en-bekle")},4000);document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612171916"><\/script><script src="assets/en.js?v=202612171916"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");setTimeout(function(){document.documentElement.classList.remove("en-bekle")},4000);document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612171924"><\/script><script src="assets/en.js?v=202612171924"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FonRota – Devlet destekleri</title>
 <meta property="og:type" content="website">
@@ -24,8 +24,8 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612171916">
-<link rel="stylesheet" href="assets/ana.css?v=202612171916">
+<link rel="stylesheet" href="assets/style.css?v=202612171924">
+<link rel="stylesheet" href="assets/ana.css?v=202612171924">
 </head>
 <body data-page="index">
 <header class="top" id="top"></header>
@@ -48,6 +48,7 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
         <li>Uygunluk testi ücretsiz, hesap gerekmez</li>
         <li id="guven-sayi">189 destek, 31 kurum</li>
       </ul>
+      <div class="kurum-serit" id="kurum-serit"><span>Destekler bu kurumlardan</span><i data-k="KOSGEB">KOSGEB</i><i data-k="TÜBİTAK">TÜBİTAK</i><i data-k="Ticaret Bakanlığı">Ticaret Bakanlığı</i><i data-k="Sanayi ve Teknoloji Bakanlığı">Sanayi ve Teknoloji Bakanlığı</i><i data-k="Tarım ve Orman Bakanlığı">Tarım ve Orman Bakanlığı</i><i data-k="Türk Eximbank">Türk Eximbank</i><i data-k="SGK">SGK</i><i data-k="İŞKUR">İŞKUR</i><em id="kurum-diger">ve 23 kurum daha</em></div>
       <p class="small muted" id="stat" hidden></p>
     </div>
     <div class="hero3-gorsel"><div class="hd" id="hd" role="region" tabindex="0" aria-label="FonRota üç aşamada: uygunluk testi, uygun destekler, başvuru formunun eklentiyle doldurulması"><div class="ekl-panel ekl-bitti" aria-hidden="true"><div class="ep-bas"><span class="es-logo"></span><b>FonRota</b><span class="ep-say"><b class="ekl-say">17</b>/17</span></div><p class="ep-durum"><span class="ep-akt">Bilgileriniz forma aktarılıyor…</span><span class="ep-tamam">Bilgileriniz forma aktarıldı</span></p><ul class="ep-liste"><li data-bolum="a" class="ok">Başvuru sahibi bilgileri</li><li data-bolum="b" class="ok">Destek programı bilgileri</li><li data-bolum="c" class="ok">Proje bilgileri</li><li class="siz">Profilde olmayan alanlar ve onaylar <em>siz doldurursunuz</em></li></ul><p class="ep-not">Bilgileri kontrol edin; başvuruyu siz gönderin.</p></div>
@@ -249,10 +250,10 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612171916"></script>
-<script src="assets/prompts.js?v=202612171916"></script>
-<script src="assets/core.js?v=202612171916"></script>
-<script src="assets/pages.js?v=202612171916"></script>
+<script src="config.js?v=202612171924"></script>
+<script src="assets/prompts.js?v=202612171924"></script>
+<script src="assets/core.js?v=202612171924"></script>
+<script src="assets/pages.js?v=202612171924"></script>
 <script>
 (function(){
   var azalt=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -337,6 +338,9 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     DB.data().then(function(d){
       var veri=d.destekler||[],kurum={};veri.forEach(function(x){kurum[x.kurum]=1});
       document.getElementById("guven-sayi").textContent=veri.length+" destek, "+Object.keys(kurum).length+" kurum";
+      // Kurum şeridi: veride olmayan kurum gösterilmez, "ve N kurum daha" gerçek sayıdan hesaplanır
+      var ks=[].slice.call(document.querySelectorAll("#kurum-serit i[data-k]")),gor=0;ks.forEach(function(i){if(kurum[i.dataset.k])gor++;else i.hidden=true});
+      var kd=document.getElementById("kurum-diger"),kalan=Object.keys(kurum).length-gor;if(kd){kd.textContent="ve "+kalan+" kurum daha";kd.hidden=kalan<1;}
       var ms=document.getElementById("madde-sayi");if(ms)ms.textContent=veri.length+" programı tek yerde inceleyin.";
     }).catch(function(){});
   }
