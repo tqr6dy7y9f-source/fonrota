@@ -1642,7 +1642,7 @@ P.eklenti = async () => {
     </ol>`;
   }
   const ua = navigator.userAgent, chromium = /Chrome\/|Edg\//.test(ua) && !/Mobile/.test(ua), telefon = /iPhone|iPad|Android|Mobile/.test(ua);
-  $("#eklenti-not").textContent = eklentiVar() ? `✓ Eklenti bu tarayıcıda kurulu (sürüm ${document.documentElement.dataset.fonrotaEklenti}).` : telefon ? "Eklenti bilgisayardaki Chrome veya Edge için. Bu sayfayı bilgisayarınızda açın." : !chromium ? "Bu tarayıcı eklentiyi desteklemiyor; Chrome veya Edge ile açın." : "Ücretsiz · Mağaza gerektirmez";
+  $("#eklenti-not").textContent = eklentiVar() ? `✓ Eklenti bu tarayıcıda kurulu (sürüm ${document.documentElement.dataset.fonrotaEklenti}).` : telefon ? "Eklenti bilgisayardaki Chrome, Edge ve Firefox için. Bu sayfayı bilgisayarınızda açın." : /Firefox\//.test(ua) ? "Firefox için aşağıdaki Firefox’a ekle düğmesini kullanın." : !chromium ? "Bu tarayıcı eklentiyi desteklemiyor; Chrome, Edge veya Firefox ile açın." : "Ücretsiz · Mağaza gerektirmez";
   eklentiSonSurum().then(son => { const n = $("#eklenti-not"); if (!son || !n) return; if (!eklentiVar()) n.textContent = `Sürüm ${son} · ` + n.textContent; });
   const dene = $("#dene");
   if (dene) dene.onclick = async e => {
