@@ -1629,13 +1629,13 @@ const KURULUM_SAHNE = [
 P.eklenti = async () => {
   // Kurulumun altında kısa "Kurduktan sonra" satırı: hesap / firma bilgisi durumu ve deneme formu
   const kutu = $("#eklenti-adimlar");
+  try { const ha = $("#hesap-adim"); if (ha && await Store.user()) { ha.classList.add("tamam"); ha.querySelector(".ey-no").textContent = "✓"; ha.querySelector("p").textContent = "Hesabınız açık; eklenti bilgilerinizi buradan alır."; ha.querySelector(".ekl-dugmeler").remove(); } } catch { /* giriş kütüphanesi yok */ }
   if (kutu) {
     const u = await Store.user(), pr = u ? (await Store.profile() || {}) : null, dl = pr ? D.profilDoluluk(pr) : null;
-    const durum = !u ? "Eklenti, formları FonRota hesabınızdaki firma bilgileriyle doldurur; önce ücretsiz hesap açın."
+    const durum = !u ? "Kurduysanız eklentiye FonRota hesabınızla giriş yapın; deneme formunda nasıl dolduğunu görebilirsiniz."
       : dl && dl.yuzde === 100 ? "Firma bilgileriniz eksiksiz; formlar eksiksiz dolacak."
       : `Profiliniz %${dl ? dl.yuzde : 0} dolu. Eksik alanlar kurumun formunda boş kalır${dl && dl.eksik.length ? ": " + esc(dl.eksik.slice(0, 5).join(", ")) + (dl.eksik.length > 5 ? "…" : "") : ""}.`;
-    const dugme = !u ? `<a class="btn sm seal" href="hesap.html?sekme=kayit&amp;sonra=eklenti">Hesap aç</a> <a class="btn sm ghost" href="hesap.html?sekme=giris&amp;sonra=eklenti">Giriş yap</a>`
-      : dl && dl.yuzde === 100 ? "" : `<a class="btn sm seal" ${link("hesap", "sekme=profil")}>Bilgilerimi tamamla</a>`;
+    const dugme = !u ? "" : dl && dl.yuzde === 100 ? "" : `<a class="btn sm seal" ${link("hesap", "sekme=profil")}>Bilgilerimi tamamla</a>`;
     kutu.innerHTML = `<p class="kur-tarayici"><b>Kurduktan sonra</b></p><p>${durum}</p><p class="ekl-sonra-dug">${dugme} <a class="btn sm ghost" href="deneme-formu.html" target="_blank" rel="noopener" id="dene">Deneme formunda deneyin</a></p>`;
   }
   const ua = navigator.userAgent, chromium = /Chrome\/|Edg\//.test(ua) && !/Mobile/.test(ua), telefon = /iPhone|iPad|Android|Mobile/.test(ua);

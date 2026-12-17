@@ -952,3 +952,20 @@ html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: tra
 .ekl-sonra{margin:20px 0 28px;padding-top:16px;border-top:1px solid var(--line)}
 .ekl-sonra p{margin:0 0 8px}.ekl-sonra .kur-tarayici{margin-top:0}
 .ekl-sonra-dug{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+/* Eklenti sayfası: ortalı üst bölüm, kalın başlıklar, hesap → kurulum adımları */
+.eklenti-sayfa .ekl-ust{padding-top:36px;text-align:center}
+.eklenti-sayfa .ekl-ust h1{font-weight:800;letter-spacing:-.015em}
+.eklenti-sayfa .ekl-ust .lead{max-width:62ch;margin-left:auto;margin-right:auto}
+.eklenti-sayfa > section > h2,.eklenti-sayfa .kurulum-video h2,.eklenti-sayfa .ekl-video-bolum h2{text-align:center;font-weight:800;letter-spacing:-.01em}
+.eklenti-sayfa .ekl-izin h2,.eklenti-sayfa .ekl-guncelle h2{font-weight:800}
+.eklenti-sayfa .kur-tarayici{font-size:17px}
+.eklenti-sayfa .ekl-ayrinti summary{font-size:16px}
+.ekl-yol{list-style:none;margin:22px auto 10px;padding:0;max-width:640px;display:grid;gap:12px;text-align:left}
+.ekl-yol li{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.ekl-yol .ey-no{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--seal);color:#1b1305;font-weight:800;font-size:14px}
+.ekl-yol li.tamam .ey-no{background:var(--ok);color:#fff}
+.ekl-yol b{display:block;font-size:17px;margin-bottom:2px}
+.ekl-yol p{margin:0;color:var(--muted)}
+.ekl-yol .ekl-dugmeler{margin:12px 0 0;justify-content:flex-start}
+.eklenti-sayfa #eklenti-not{text-align:center}
+.et-hesap{margin:10px 0 0;font-size:14px;color:var(--muted)}

@@ -44,7 +44,7 @@
     const frag = document.createDocumentFragment();
     for (const p of t.split(/(\{\d+(?:\|[^}]*)?\})/)) {
       const m = p.match(/^\{(\d+)(?:\|([^}]*))?\}$/);
-      if (m) { const k = kids[+m[1]]; if (k) { if (m[2] != null) { k.textContent = m[2]; k.__en = norm(m[2]); k.classList.add("notranslate"); } frag.appendChild(k); } }
+      if (m) { const k = kids[+m[1]]; if (k) { if (m[2] != null) { if (k.querySelector("input,select,textarea,button")) { const y = [...k.children].find(c => !c.matches("input,select,textarea,button") && norm(c.textContent)); if (y) { y.textContent = m[2]; y.__en = norm(m[2]); y.classList.add("notranslate"); } } else { k.textContent = m[2]; k.__en = norm(m[2]); k.classList.add("notranslate"); } } frag.appendChild(k); } }
       else if (p) frag.appendChild(document.createTextNode(p));
     }
     el.replaceChildren(frag); return true;
