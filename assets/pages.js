@@ -1095,6 +1095,15 @@ P.sonuclar = async () => {
   $$("#view button").forEach(b => { b.setAttribute("aria-pressed", b.dataset.v === view); b.onclick = () => go("sonuclar", "gorunum=" + b.dataset.v); });
   const all = [...fit, ...mid];
   const u = await Store.user(); const misafir = !u;
+  // Hesabı olmayanlara: hesap açınca eklentiyle bu desteklerin başvuru formlarını doldurabilirler (başlığın yanında ve sayfanın altında)
+  if (misafir) {
+    const kayitA = `${link("hesap", "sekme=kayit&sonra=eklenti")}`;
+    const bas = $("#baslik");
+    if (bas && !$("#ekl-bas")) bas.insertAdjacentHTML("afterend", `<a class="btn sm seal ekl-bas" id="ekl-bas" ${kayitA}>🧩 Hesap açın, eklentiyi indirin</a>`);
+    const alt = $("#res .actions");
+    if (alt && !$("#ekl-alt")) alt.insertAdjacentHTML("beforebegin", `<aside class="ekl-alt" id="ekl-alt"><div><b>🧩 Bu desteklerin başvuru formlarını eklentiyle doldurun</b><span>Ücretsiz hesap açtıktan sonra eklentiyi indirebilirsiniz; firma bilgileriniz kurumların online, PDF ve Word formlarına kendiliğinden yazılır.</span></div><div class="ekl-alt-dug"><a class="btn seal" ${kayitA}>Ücretsiz hesap açın →</a><a class="btn ghost" href="eklenti.html">Eklentiyi inceleyin</a></div></aside>`);
+    ["#ekl-bas", "#ekl-alt a.seal"].forEach(s => { const e = $(s); if (e) e.addEventListener("click", () => D.LS.set("geri", "sonuclar")); });
+  }
   if (!misafir) { const dl = D.profilDoluluk(p); if (dl.yuzde < 100) $("#profil").insertAdjacentHTML("beforeend", `<div class="doluluk"><div class="dol-bar"><i style="width:${dl.yuzde}%"></i></div><span>Profiliniz %${dl.yuzde} dolu. Eksikler hazırlık formuna boş geçer: ${esc(dl.eksik.slice(0, 3).join(", "))}${dl.eksik.length > 3 ? " ve " + (dl.eksik.length - 3) + " alan daha" : ""}. <a ${link("hesap", "sekme=profil")}>Tamamla</a></span></div>`); }
   // Neden elendi? (kayıtlı kullanıcıya elenen destekler ve sebepleri)
   const elenen = rows.filter(r => r.c.level === "no");
