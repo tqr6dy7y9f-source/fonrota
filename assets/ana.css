@@ -1357,3 +1357,15 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 @media (max-width:900px){.hd .ekl-panel{right:-6px}}
 @media (max-width:520px){.hd .ekl-panel{width:178px;right:-4px;bottom:22px;font-size:11.5px;padding:9px 10px}.ekl-panel .ep-not{display:none}}
 @media (prefers-reduced-motion:reduce){.hd .ekl-panel{transition:none}.ekl-panel .ep-liste li.suruyor::before{animation:none}}
+/* İlk ekran özellik kartları: sade, kurumsal, koyu lacivert (renkler temadan bağımsız; yalnızca #adimlar) */
+#adimlar .ozellik-kartlari{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#adimlar .ozellik-kartlari li{display:flex;flex-direction:column;gap:5px;padding:13px 15px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.08);background:#12343B;transition:background-color .2s,border-color .2s}
+#adimlar .ozellik-kartlari li:nth-child(2){background:#143a42}
+#adimlar .ozellik-kartlari li:nth-child(3){background:#163d45}
+#adimlar .ozellik-kartlari li:nth-child(4){background:#13373f}
+#adimlar .ozellik-kartlari li:hover{background:#18424a;border-color:rgba(224,174,87,.3)}
+#adimlar .ok-ikon{color:#E0AE57;line-height:0;margin-bottom:2px}
+#adimlar .ok-ikon svg{width:20px;height:20px}
+#adimlar .ozellik-kartlari b{font-size:15px;font-weight:600;color:#fff;line-height:1.3;letter-spacing:.005em}
+#adimlar .ozellik-kartlari p{margin:0;font-size:13px;line-height:1.5;color:#B7C6C1}
+@media (max-width:520px){#adimlar .ozellik-kartlari{grid-template-columns:1fr;gap:8px}#adimlar .ozellik-kartlari li{padding:14px}}
