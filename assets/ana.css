@@ -1435,30 +1435,25 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 }
 @media (prefers-reduced-motion:reduce){#adimlar .cta2 .btn.h4-ana{animation:none}}
 
-/* İlk ekran: sağdaki üç aşama kartı daha büyük ve yatay dikdörtgen (yalnızca geniş ekran) */
-@media (min-width:1200px){
-  #adimlar.hero3{column-gap:44px;grid-template-columns:minmax(0,520px) minmax(0,1fr)}
-  #adimlar .hero3-gorsel{max-width:none;width:auto;justify-self:stretch;margin-right:calc(-1 * clamp(0px, (100vw - 1160px) / 2 + 8px, 72px));margin-left:0}
-  #adimlar .hd,#adimlar .hd.hd-deste{height:446px}
-  #adimlar .hd-deste .hd-kart{width:100%}
-  #adimlar .hd-deste .hd-kart[data-p="1"],#adimlar .hd-deste .hd-kart[data-p="2"]{transform:translate(5%,46px) scale(.92) rotate(1.2deg)}
-  #adimlar .hd-ic.hx-ekran,#adimlar .hd-kart.kare .hd-ic.hx-ekran{height:342px}
-  #adimlar .hd-form.kare .hd-ic.hx-ekran{height:350px}
-  /* 1. ekran: alanlar tek sırada */
-  #adimlar .ut-ekran .hx-sektor{grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}
-  #adimlar .hd .ut-ekran .hx-sektor i{flex-direction:column;gap:5px;padding:9px 4px;font-size:13px}
-  #adimlar .ut-ilerleme{margin-bottom:10px}
-  #adimlar .ut-soru{margin:12px 0 7px}
-  #adimlar .ut-ekran .hd-baslik+.ut-ilerleme+.ut-soru{margin-top:0}
-  #adimlar .hx-olcek i{padding:10px 4px}
-  #adimlar .ut-alt{margin-top:12px}
-  /* 2. ekran: destekler 2×2 */
-  #adimlar .us-liste{grid-template-columns:repeat(2,minmax(0,1fr))}
-  #adimlar .us-ekran .hx-d p{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-  #adimlar .us-ekran .hx-sayi{margin-bottom:8px}
-  #adimlar .us-alt{margin-top:10px}
-  #adimlar .hx-d-ust{flex-wrap:wrap;gap:4px}
-  #adimlar .hd .us-ekran .hx-d b{flex:1 1 100%;white-space:normal;font-size:13.5px;line-height:1.3}
-  #adimlar .hd .us-ekran .hx-d em{order:-1;font-size:11px;padding:2px 8px}
-  #adimlar .hd .ekl-panel{right:-14px;bottom:10px}
-}
+
+/* Sağdaki kartlar: gerçek ekranların küçültülmüş kopyası (1 uygunluk testi, 3 online form) */
+#adimlar .mini-ekran{padding:0;overflow:hidden;background:var(--bg)}
+.mini-test{zoom:.72;padding:18px 24px 14px}
+.mini-test .progress{margin:0 0 8px}
+.mini-test .mt-adim{margin:0 0 10px;font-size:13px;color:var(--muted)}
+.mini-test .mt-baslik{margin:0 0 6px;font:700 34px/1.1 "Bricolage Grotesque",sans-serif;color:var(--ink);letter-spacing:-.01em}
+.mini-test .mt-alt{margin:0;font-size:15px;color:var(--muted)}
+.mini-test .secim-kartlar{grid-template-columns:repeat(2,minmax(0,1fr));margin:20px 0 10px}
+.mini-test .secim-kart{padding:14px 40px 14px 14px;min-height:0;cursor:default}
+.mini-test .secim-kart:hover{box-shadow:none;border-color:var(--line)}
+.mini-test .secim-kart[aria-pressed="true"]:hover{border-color:var(--seal)}
+.mini-test .mt-son{display:flex;justify-content:space-between;align-items:center;margin-top:4px}
+.mini-test .mt-say{font-size:14px;color:var(--muted);opacity:0;transition:opacity .3s}
+.hx-sec .mini-test .mt-say{opacity:1}
+.mini-test .mt-devam{padding:13px 22px;border-radius:10px;background:var(--seal);color:#1b1305;font-weight:700;font-size:16px;opacity:.45;transition:opacity .35s}
+.hx-bit .mini-test .mt-devam{opacity:1}
+#adimlar .hd-form .of-form{zoom:.7;margin:0}
+#adimlar .hd-form .hd-ic.hx-ekran{padding:12px 12px 12px}
+@media (max-width:520px){.mini-test{zoom:.56;padding:18px 18px 16px}#adimlar .hd-form .of-form{zoom:.56}}
+#adimlar #hd-k1 .hd-ic.hx-ekran{height:auto}
+@media (max-width:520px){#adimlar .hd-form .of-form .hy-tablo tbody{grid-template-columns:repeat(2,minmax(0,1fr))}}
