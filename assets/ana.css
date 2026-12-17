@@ -1508,3 +1508,5 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
   .kurum-serit i{font-style:normal;font-size:13.5px;font-weight:600;color:var(--ink);padding:6px 12px;border:1px solid var(--line);border-radius:99px;background:var(--surface)}
   .kurum-serit em{font-style:normal;font-size:13.5px;color:var(--muted);padding-left:4px}
 }
+/* İlk ekran: sağdaki aşama kartları oranları korunarak %9 büyük (geniş ekranlarda) */
+@media (min-width:1200px){#adimlar .hero3-gorsel{transform:scale(1.09);transform-origin:0 50%}}
