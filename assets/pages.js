@@ -1603,7 +1603,7 @@ const KURULUM_SAHNE = [
       <div class="kv-pen"><div class="kv-adres">fonrota · Ücretsiz hesap aç</div><div class="kv-ic kv-form">${[["Firma unvanı", "Örnek Mobilya Ltd. Şti."], ["Vergi no", "1234567890"], ["İl", "Samsun"], ["Çalışan sayısı", "12"]].map(([a, v]) => `<div><span>${a}</span><b data-v="${v}"></b></div>`).join("")}</div></div>`,
     tick(e, t) { $$("[data-v]", e).forEach((b, i) => { const v = b.dataset.v, n = Math.max(0, Math.floor((t - .8 - i * 1.3) * 18)); b.textContent = v.slice(0, n); }); } },
   { cap: "Eklenti sayfasındaki düğmeyle fonrota-eklenti.zip dosyasını indirin, çift tıklayıp açın; fonrota-eklenti klasörü çıkar.", html: `<div class="kv-no">Adım 3</div><div class="t1">Eklentiyi indirin ve açın</div>
-      <div class="kv-pen"><div class="kv-adres">fonrota · Eklenti</div><div class="kv-ic"><span class="kv-dug" data-a="1">⬇ Eklentiyi indir (Chrome ve Edge)</span>
+      <div class="kv-pen"><div class="kv-adres">fonrota · Eklenti</div><div class="kv-ic"><span class="kv-dug" data-a="1">⬇ Chrome ve Edge için indir</span>
       <div class="kv-indir" data-a="2"><span>📦 fonrota-eklenti.zip</span><em>✓ indirildi</em></div><div class="kv-indir" data-a="4"><span>📁 fonrota-eklenti</span><em>klasör açıldı</em></div></div></div>`,
     tick(e, t) { $$("[data-a]", e).forEach(x => x.classList.toggle("on", t > +x.dataset.a)); } },
   { cap: "Chrome’da adres çubuğuna chrome://extensions yazın (Edge’de edge://extensions).", html: `<div class="kv-no">Adım 4</div><div class="t1">Uzantılar sayfasını açın</div>
@@ -1627,22 +1627,19 @@ const KURULUM_SAHNE = [
 ];
 
 P.eklenti = async () => {
-  // En iyi kullanım için adımlar: hesap → firma bilgileri → kurulum → deneme (yapılanlar işaretlenir)
+  // Kurulumun altında kısa "Kurduktan sonra" satırı: hesap / firma bilgisi durumu ve deneme formu
   const kutu = $("#eklenti-adimlar");
   if (kutu) {
-    const u = await Store.user(), pr = u ? (await Store.profile() || {}) : null, dl = pr ? D.profilDoluluk(pr) : null, kurulu = eklentiVar();
-    const adim = (ok, no, baslik, metin, dugme) => `<li class="${ok ? "tamam" : ""}"><span class="ea-no" aria-hidden="true">${ok ? "✓" : no}</span><div><b>${baslik}</b><p>${metin}</p>${!ok && dugme ? dugme : ""}</div></li>`;
-    kutu.innerHTML = `<h2>Eklentiyi en iyi şekilde kullanmak için</h2><ol class="ea-liste">
-      ${adim(!!u, 1, "Ücretsiz hesap açın", u ? "Hesabınız açık." : "Eklenti, formları hesabınızdaki firma bilgileriyle doldurur.", `<a class="btn sm seal" href="hesap.html?sekme=kayit&amp;sonra=eklenti">Hesap aç</a> <a class="btn sm ghost" href="hesap.html?sekme=giris&amp;sonra=eklenti">Giriş yap</a>`)}
-      ${adim(!!dl && dl.yuzde === 100, 2, "Firma bilgilerinizi eksiksiz girin",
-        dl ? (dl.yuzde === 100 ? "Tüm bilgiler dolu; formlar eksiksiz dolacak." : `Profiliniz %${dl.yuzde} dolu. Eksik alanlar kurumun formunda boş kalır: ${esc(dl.eksik.slice(0, 5).join(", "))}${dl.eksik.length > 5 ? "…" : ""}.`) : "Unvan, vergi no, vergi dairesi, NACE kodu, çalışan sayısı, adres ve iletişim bilgileri. Ne kadar eksiksizse formlar o kadar dolu gelir.",
-        u ? `<a class="btn sm seal" ${link("hesap", "sekme=profil")}>Bilgilerimi tamamla</a>` : "")}
-      ${adim(kurulu, 3, "Eklentiyi indirip kurun", kurulu ? "Eklenti bu tarayıcıda kurulu." : "Chrome veya Edge’de bir dakikalık kurulum; adımlar aşağıda.", `<a class="btn sm seal" href="assets/fonrota-eklenti.zip" download id="indir">⬇ Eklentiyi indir (Chrome ve Edge)</a> <a class="btn sm ghost" href="#kurulum">Kurulum adımları</a>`)}
-      ${adim(false, 4, "Deneme formunda deneyin", "Örnek bir başvuru formunun bilgilerinizle nasıl dolduğunu görün; hiçbir yere gönderilmez.", `<a class="btn sm ghost" href="deneme-formu.html" target="_blank" rel="noopener" id="dene">Deneme formunu aç</a>`)}
-    </ol>`;
+    const u = await Store.user(), pr = u ? (await Store.profile() || {}) : null, dl = pr ? D.profilDoluluk(pr) : null;
+    const durum = !u ? "Eklenti, formları FonRota hesabınızdaki firma bilgileriyle doldurur; önce ücretsiz hesap açın."
+      : dl && dl.yuzde === 100 ? "Firma bilgileriniz eksiksiz; formlar eksiksiz dolacak."
+      : `Profiliniz %${dl ? dl.yuzde : 0} dolu. Eksik alanlar kurumun formunda boş kalır${dl && dl.eksik.length ? ": " + esc(dl.eksik.slice(0, 5).join(", ")) + (dl.eksik.length > 5 ? "…" : "") : ""}.`;
+    const dugme = !u ? `<a class="btn sm seal" href="hesap.html?sekme=kayit&amp;sonra=eklenti">Hesap aç</a> <a class="btn sm ghost" href="hesap.html?sekme=giris&amp;sonra=eklenti">Giriş yap</a>`
+      : dl && dl.yuzde === 100 ? "" : `<a class="btn sm seal" ${link("hesap", "sekme=profil")}>Bilgilerimi tamamla</a>`;
+    kutu.innerHTML = `<p class="kur-tarayici"><b>Kurduktan sonra</b></p><p>${durum}</p><p class="ekl-sonra-dug">${dugme} <a class="btn sm ghost" href="deneme-formu.html" target="_blank" rel="noopener" id="dene">Deneme formunda deneyin</a></p>`;
   }
   const ua = navigator.userAgent, chromium = /Chrome\/|Edg\//.test(ua) && !/Mobile/.test(ua), telefon = /iPhone|iPad|Android|Mobile/.test(ua);
-  $("#eklenti-not").textContent = eklentiVar() ? `✓ Eklenti bu tarayıcıda kurulu (sürüm ${document.documentElement.dataset.fonrotaEklenti}).` : telefon ? "Eklenti bilgisayardaki Chrome, Edge ve Firefox için. Bu sayfayı bilgisayarınızda açın." : /Firefox\//.test(ua) ? "Firefox için aşağıdaki Firefox’a ekle düğmesini kullanın." : !chromium ? "Bu tarayıcı eklentiyi desteklemiyor; Chrome, Edge veya Firefox ile açın." : "Ücretsiz · Mağaza gerektirmez";
+  $("#eklenti-not").textContent = eklentiVar() ? `✓ Eklenti bu tarayıcıda kurulu (sürüm ${document.documentElement.dataset.fonrotaEklenti}).` : telefon ? "Eklenti bilgisayardaki Chrome, Edge ve Firefox için. Bu sayfayı bilgisayarınızda açın." : /Firefox\//.test(ua) ? "Firefox’ta Firefox’a ekle düğmesine basın; Firefox kurulum iznini sorar, onaylayın." : !chromium ? "Bu tarayıcı eklentiyi desteklemiyor; Chrome, Edge veya Firefox ile açın." : "Ücretsiz · Mağaza gerektirmez";
   eklentiSonSurum().then(son => { const n = $("#eklenti-not"); if (!son || !n) return; if (!eklentiVar()) n.textContent = `Sürüm ${son} · ` + n.textContent; });
   const dene = $("#dene");
   if (dene) dene.onclick = async e => {

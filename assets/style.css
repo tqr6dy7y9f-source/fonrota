@@ -947,3 +947,8 @@ html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: tra
 .ekl-firefox{margin:28px 0;padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
 .ekl-firefox h2{margin:0 0 8px;font-size:clamp(20px,2.2vw,24px)}
 .ekl-firefox p{margin:0 0 12px}
+.kurulum-video .kur-tarayici{margin:18px 0 6px;font-size:15px}
+.kurulum-video .kur-ff{margin:0;color:var(--muted)}
+.ekl-sonra{margin:20px 0 28px;padding-top:16px;border-top:1px solid var(--line)}
+.ekl-sonra p{margin:0 0 8px}.ekl-sonra .kur-tarayici{margin-top:0}
+.ekl-sonra-dug{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}

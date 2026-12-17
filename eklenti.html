@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/* İngilizce: sitenin kendi çevirisi sayfa çizilmeden yüklenir; çeviri bitene kadar sayfa gizli kalır */
-if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");setTimeout(function(){document.documentElement.classList.remove("en-bekle")},4000);document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612171736"><\/script><script src="assets/en.js?v=202612171736"><\/script>');}</script>
+if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElement.classList.add("en-bekle");setTimeout(function(){document.documentElement.classList.remove("en-bekle")},4000);document.write('<style>html.en-bekle body{visibility:hidden}</style><script src="assets/en-sozluk.js?v=202612171749"><\/script><script src="assets/en.js?v=202612171749"><\/script>');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Eklenti – FonRota</title>
 <meta property="og:type" content="website">
@@ -24,7 +24,7 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
 <meta name="apple-mobile-web-app-title" content="FonRota">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612171736">
+<link rel="stylesheet" href="assets/style.css?v=202612171749">
 </head>
 <body data-page="eklenti">
 <header class="top" id="top"></header>
@@ -34,7 +34,7 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     <p class="ekl-rozet">FonRota eklentisi · Chrome, Edge ve Firefox · ücretsiz</p>
     <h1>Başvuru formlarını tekrar tekrar doldurmayın.</h1>
     <p class="lead">Eklenti kurumların online, PDF ve Word başvuru formlarını FonRota’daki firma ve proje bilgilerinizle doldurur. Kontrol eden ve gönderen her zaman sizsiniz.</p>
-    <div class="ekl-dugmeler"><a class="btn seal" href="assets/fonrota-eklenti.zip" download>⬇ Eklentiyi indir</a><a class="btn ghost" href="#nasil-calisir">Nasıl çalıştığını izle</a></div>
+    <div class="ekl-dugmeler"><a class="btn seal" href="assets/fonrota-eklenti.zip" download>⬇ Chrome ve Edge için indir</a><a class="btn seal" id="firefox" href="assets/fonrota-eklenti.xpi">Firefox’a ekle</a><a class="btn ghost" href="#nasil-calisir">Nasıl çalıştığını izle</a></div>
     <p class="small muted" id="eklenti-not"></p>
   </section>
 
@@ -48,19 +48,23 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     </figure>
   </section>
 
-  <section aria-labelledby="dort-baslik">
-    <h2 id="dort-baslik">4 adımda</h2>
-    <ol class="ekl-dort">
-      <li><b>Kurun</b><span>Eklentiyi indirip Chrome, Edge ya da Firefox’a ekleyin. Bir dakika sürer.</span></li>
-      <li><b>Bağlayın</b><span>FonRota’da giriş yapın; firma bilgileriniz eklentiye kendiliğinden gelir.</span></li>
-      <li><b>Formu açın</b><span>Kurumun başvuru sayfasını ya da PDF/Word formunu açın.</span></li>
-      <li><b>Doldurun, kontrol edin</b><span>Alanlar dolar ve altın renkle işaretlenir. Kontrol edip formu siz gönderirsiniz.</span></li>
+  <section class="kurulum-video" aria-labelledby="kv-baslik"><h2 id="kv-baslik">Kurulum (1 dakika)</h2>
+    <div class="player" id="kurulum-video"></div>
+    <p class="kur-tarayici"><b>Chrome ve Edge</b></p>
+    <ol class="how" id="kurulum">
+      <li><b>fonrota-eklenti.zip</b> dosyasını indirip açın; <b>fonrota-eklenti</b> klasörü çıkar. <a href="#" data-kurulum-rehberi>Adım adım rehberi aç</a></li>
+      <li>Adres çubuğuna <code>chrome://extensions</code> yazın (Edge’de <code>edge://extensions</code>).</li>
+      <li><b>Geliştirici modu</b>nu açın, <b>Paketlenmemiş öğe yükle</b>ye basıp klasörü seçin.</li>
+      <li>Yapboz simgesinden FonRota’yı <b>sabitleyin</b>.</li>
     </ol>
+    <p class="kur-tarayici"><b>Firefox</b></p>
+    <p class="kur-ff">Üstteki <b>Firefox’a ekle</b> düğmesine basın ve Firefox’un sorduğu kurulum iznini onaylayın; başka adım yok.</p>
+    <div class="ekl-sonra" id="eklenti-adimlar" aria-live="polite"></div>
   </section>
 
   <section class="ekl-izin" aria-labelledby="izin-baslik">
-    <h2 id="izin-baslik">Kurmadan önce: eklenti hangi izinleri istiyor, neden?</h2>
-    <p class="small muted">Chrome kurulumda bu izinleri gösterir. Her birinin ne için olduğu aşağıda.</p>
+    <h2 id="izin-baslik">Eklenti hangi izinleri istiyor, neden?</h2>
+    <p class="small muted">Tarayıcı kurulumda bu izinleri gösterir. Her birinin ne için olduğu aşağıda.</p>
     <dl>
       <dt>Kurum siteleri <span>(.gov.tr, .org.tr, .edu.tr, .bel.tr, .com.tr, Google Forms, Microsoft Forms)</span></dt>
       <dd>FonRota’dan açtığınız kurum sayfasındaki başvuru formunu kendiliğinden doldurmak için. Kamu kurumları, kalkınma ajansları, odalar, üniversiteler ve bankaların başvuru sayfaları bu uzantılarda. Eklenti bu sitelerde yalnızca form alanlarına yazar; sayfadaki bilgileri okuyup bir yere göndermez.</dd>
@@ -74,38 +78,10 @@ if(/(?:^|;\s*)googtrans=\/tr\/en/.test(document.cookie)){document.documentElemen
     <p class="small">Eklenti <b>formu göndermez</b>, <b>şifre alanlarına ve onay kutularına dokunmaz</b>. Kaynak kodu herkese açıktır.</p>
   </section>
 
-  <section class="eklenti-adimlar" id="eklenti-adimlar" aria-live="polite"></section>
 
-  <section class="kurulum-video" aria-labelledby="kv-baslik"><h2 id="kv-baslik">Kurulum (1 dakika)</h2>
-    <div class="player" id="kurulum-video"></div>
-    <ol class="how" id="kurulum">
-      <li><b>fonrota-eklenti.zip</b> dosyasını indirip açın; <b>fonrota-eklenti</b> klasörü çıkar. <a href="#" data-kurulum-rehberi>Adım adım rehberi aç</a></li>
-      <li>Adres çubuğuna <code>chrome://extensions</code> yazın (Edge’de <code>edge://extensions</code>).</li>
-      <li><b>Geliştirici modu</b>nu açın, <b>Paketlenmemiş öğe yükle</b>ye basıp klasörü seçin.</li>
-      <li>Yapboz simgesinden FonRota’yı <b>sabitleyin</b>.</li>
-    </ol>
-  </section>
 
-  <section class="ekl-firefox" id="firefox" aria-labelledby="ff-baslik">
-    <h2 id="ff-baslik">Firefox kullanıyorsanız</h2>
-    <div id="ff-imzali" hidden>
-      <p>Firefox sürümü Mozilla tarafından imzalandı. Düğmeye basın, Firefox’un sorduğu kurulum iznini onaylayın.</p>
-      <a class="btn seal" href="assets/fonrota-eklenti.xpi">Firefox’a ekle</a>
-    </div>
-    <div id="ff-deneme">
-      <p><b>Deneme sürümü.</b> Firefox paketi hazır, ancak Mozilla imzası tamamlanana kadar yalnızca geçici olarak kurulabilir: Firefox kapanınca eklenti kaldırılır.</p>
-      <ol class="how">
-        <li><a href="assets/fonrota-eklenti-firefox.xpi" download>fonrota-eklenti-firefox.xpi</a> dosyasını indirin (açmanıza gerek yok).</li>
-        <li>Adres çubuğuna <code>about:debugging#/runtime/this-firefox</code> yazın.</li>
-        <li><b>Geçici Eklenti Yükle…</b>ye basıp indirdiğiniz dosyayı seçin.</li>
-        <li>Firefox eklentiye kurum sitelerinde çalışma izni sorarsa onaylayın.</li>
-      </ol>
-    </div>
-  </section>
-<script>
-/* İmzalı Firefox paketi yayımlandıysa kalıcı kurulum düğmesi gösterilir */
-fetch("assets/fonrota-eklenti.xpi",{method:"HEAD",cache:"no-store"}).then(function(r){if(r.ok){document.getElementById("ff-imzali").hidden=false;document.getElementById("ff-deneme").hidden=true;}}).catch(function(){});
-</script>
+
+
 
   <details class="ekl-ayrinti">
     <summary>Online formlarda kullanım</summary>
@@ -135,20 +111,21 @@ fetch("assets/fonrota-eklenti.xpi",{method:"HEAD",cache:"no-store"}).then(functi
 
   <section class="ekl-guncelle" id="guncelle" aria-labelledby="gu-baslik">
     <h2 id="gu-baslik">Eklentiyi güncelleme</h2>
-    <p class="small muted">Eklenti geliştirici modunda kurulduğu için tarayıcı onu kendiliğinden güncellemez. Yeni sürüm çıktığında bu sayfanın üstünde ve eklenti penceresinde uyarı görürsünüz. Güncellemek bir dakika sürer; bilgileriniz silinmez.</p>
+    <p class="small muted">Chrome ve Edge’de eklenti geliştirici modunda kurulduğu için tarayıcı onu kendiliğinden güncellemez. Yeni sürüm çıktığında bu sayfanın üstünde ve eklenti penceresinde uyarı görürsünüz. Güncellemek bir dakika sürer; bilgileriniz silinmez.</p>
     <ol class="rh-alt">
-      <li>Bu sayfadaki <b>⬇ Eklentiyi indir</b> ile yeni dosyayı indirin ve açın. Çıkan <b>fonrota-eklenti</b> klasörünü, daha önce kurduğunuz klasörün <b>üzerine</b> kopyalayın (dosyaların değiştirilmesini onaylayın).</li>
+      <li>Bu sayfadaki <b>⬇ Chrome ve Edge için indir</b> ile yeni dosyayı indirin ve açın. Çıkan <b>fonrota-eklenti</b> klasörünü, daha önce kurduğunuz klasörün <b>üzerine</b> kopyalayın (dosyaların değiştirilmesini onaylayın).</li>
       <li>Tarayıcıda <b>chrome://extensions</b> (Edge’de <b>edge://extensions</b>) sayfasını açın ve FonRota kartındaki <b>↻ yenile</b> simgesine basın.</li>
       <li>Bu sayfayı yenileyin: üstte “Eklenti bu tarayıcıda kurulu” yazısının yanında yeni sürüm numarası görünür.</li>
     </ol>
     <p class="small muted">Eski klasörü sildiyseniz yeni klasörü <b>Paketlenmemiş öğe yükle</b> ile yeniden yükleyin; FonRota sitesinde giriş yapınca bilgileriniz eklentiye yeniden gelir.</p>
+    <p class="small muted"><b>Firefox’ta</b> yeni sürüm için üstteki <b>Firefox’a ekle</b> düğmesine yeniden basmanız yeterli; bilgileriniz silinmez.</p>
   </section>
 </div>
 </main>
 <footer class="site" id="footer"></footer>
-<script src="config.js?v=202612171736"></script>
-<script src="assets/prompts.js?v=202612171736"></script>
-<script src="assets/core.js?v=202612171736"></script>
-<script src="assets/pages.js?v=202612171736"></script>
+<script src="config.js?v=202612171749"></script>
+<script src="assets/prompts.js?v=202612171749"></script>
+<script src="assets/core.js?v=202612171749"></script>
+<script src="assets/pages.js?v=202612171749"></script>
 </body>
 </html>
