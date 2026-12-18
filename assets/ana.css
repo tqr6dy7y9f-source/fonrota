@@ -1458,8 +1458,8 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 
 /* 1. kart: uygunluk testinin dört adımı (gerçek ekranların küçültülmüş kopyası) */
 .mt-sayfalar{display:grid}
-.mt-sayfa{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
-.mini-test.a1 [data-a="1"],.mini-test.a2 [data-a="2"],.mini-test.a3 [data-a="3"],.mini-test.a4 [data-a="4"]{opacity:1;visibility:visible}
+.mt-sayfa{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
+.mini-test.a1 [data-a="1"],.mini-test.a2 [data-a="2"],.mini-test.a3 [data-a="3"],.mini-test.a4 [data-a="4"]{opacity:1;visibility:visible;transition:opacity .3s .2s,visibility 0s .2s}
 .mini-test .mt-not{font-size:14px;color:var(--muted);opacity:0;transition:opacity .3s}
 .mini-test.s1 .mt-not{opacity:1}
 .mini-test .mt-son{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
@@ -1509,7 +1509,7 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
   .kurum-serit em{font-style:normal;font-size:13.5px;color:var(--muted);padding-left:4px}
 }
 /* İlk ekran: sağdaki aşama kartları oranları korunarak %9 büyük (geniş ekranlarda) */
-@media (min-width:1200px){#adimlar .hero3-gorsel{transform:scale(1.09);transform-origin:0 50%}}
+@media (min-width:1200px){#adimlar .hero3-gorsel{zoom:1.09;max-width:none;width:calc(100% + 47px);margin-right:-47px;justify-self:start}}
 #adimlar .hero-asagi{margin-top:-34px}
 /* Nasıl çalışır 5. adım: gerçek başvuru formuna benzeyen, daha açık örnek */
 .d-form2{gap:10px;padding:20px 22px 18px}
