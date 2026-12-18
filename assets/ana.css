@@ -1547,3 +1547,24 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
   .d-form2 .df2-alan i{padding-top:8px;padding-bottom:8px}
 }
 .df2-izgara:not(.df2-bolum+.df2-izgara) .df2-alan:nth-child(6) i{transition-delay:.9s}.df2-izgara:not(.df2-bolum+.df2-izgara) .df2-alan:nth-child(7) i{transition-delay:1s}
+
+/* Nasıl çalışır: daha ince, yatay kartlar (geniş ekran) */
+@media (min-width:761px){
+  .yol-liste{max-width:960px}
+  .yol-liste .yol-adim{padding:16px 0 6px}
+  .yol-liste .yol-adim:nth-child(odd){grid-template-columns:minmax(0,1fr) 88%}
+  .yol-liste .yol-adim:nth-child(even){grid-template-columns:88% minmax(0,1fr)}
+  .yol-liste .yol-adim .yol-kutu{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:20px 24px;border-radius:16px}
+  .yol-liste .yol-no{width:46px;height:46px;font-size:20px}
+  .yol-liste .yol-adim:nth-child(odd) .yol-no{margin:-14px 0 0 -14px}
+  .yol-liste .yol-adim:nth-child(even) .yol-no{margin:-14px -14px 0 0}
+  .yol-kart h3{font-size:clamp(19px,1.7vw,22px);margin:0 0 6px}
+  .yol-kart p{font-size:15px;line-height:1.55;max-width:none}
+  .yol-liste .demo{padding:14px 16px;gap:8px;font-size:14px}
+  .yol-liste .d-kart{padding:7px 10px}
+  .yol-liste .yol-adim:has(.d-form2):nth-child(odd){grid-template-columns:minmax(0,1fr) 88%}
+  .yol-liste .yol-adim:has(.d-form2) .yol-kutu{gap:14px}
+  .d-form2 .df2-alan i{padding-top:6px;padding-bottom:6px;font-size:13px}
+  .d-form2 .df2-bas div>b{font-size:15px}
+  .yol-son{margin-top:28px}
+}
