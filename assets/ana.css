@@ -1511,3 +1511,25 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 /* İlk ekran: sağdaki aşama kartları oranları korunarak %9 büyük (geniş ekranlarda) */
 @media (min-width:1200px){#adimlar .hero3-gorsel{transform:scale(1.09);transform-origin:0 50%}}
 #adimlar .hero-asagi{margin-top:-18px}
+/* Nasıl çalışır 5. adım: gerçek başvuru formuna benzeyen, daha açık örnek */
+.d-form2{gap:10px;padding:20px 22px 18px}
+.df2-bas{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.df2-bas small{display:block;font-size:12px;font-weight:600;color:var(--muted)}
+.df2-bas div>b{display:block;font:700 17px/1.25 "Bricolage Grotesque",sans-serif;color:var(--ink);margin-top:2px}
+.df2-bolum{display:flex;align-items:center;gap:8px;margin:8px 0 0;font-weight:700;font-size:14px;color:var(--ink)}
+.df2-bolum span{width:20px;height:20px;border-radius:6px;display:grid;place-items:center;background:var(--ink);color:var(--surface);font-size:11.5px;font-weight:800}
+.df2-izgara{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}
+.df2-alan{display:flex;flex-direction:column;gap:4px;min-width:0}
+.df2-alan.genis{grid-column:1/-1}
+.df2-alan span{font-size:12px;font-weight:600;color:var(--muted)}
+.df2-alan i{position:relative;display:block;font-style:normal;font-weight:600;font-size:13.5px;color:var(--ink);padding:9px 30px 9px 11px;border:1px solid color-mix(in srgb,var(--ok) 55%,var(--line));border-radius:8px;background:var(--ok-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .4s,background .4s}
+.df2-alan i::after{content:"✓";position:absolute;right:10px;top:50%;transform:translateY(-50%);color:var(--ok);font-weight:800}
+.df2-alan.df2-sec i::after{content:"▾";color:var(--muted)}
+.df2-alt{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:4px;padding-top:10px;border-top:1px solid var(--line);font-size:13px;font-weight:700;color:var(--ok);transition:opacity .4s 2.2s}
+.df2-alt em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--seal-ink);background:var(--seal-soft);padding:2px 8px;border-radius:99px}
+.js-acilis .yol-adim:not(.gor) .df2-alan i{opacity:0;background:var(--surface)}
+.js-acilis .yol-adim:not(.gor) .df2-alt{opacity:0}
+.df2-izgara .df2-alan:nth-child(2) i{transition-delay:.2s}.df2-izgara .df2-alan:nth-child(3) i{transition-delay:.4s}.df2-izgara .df2-alan:nth-child(4) i{transition-delay:.6s}.df2-izgara .df2-alan:nth-child(5) i{transition-delay:.8s}
+.df2-izgara+.df2-bolum+.df2-izgara .df2-alan:nth-child(1) i{transition-delay:1.1s}.df2-izgara+.df2-bolum+.df2-izgara .df2-alan:nth-child(2) i{transition-delay:1.3s}.df2-izgara+.df2-bolum+.df2-izgara .df2-alan:nth-child(3) i{transition-delay:1.5s}.df2-izgara+.df2-bolum+.df2-izgara .df2-alan:nth-child(4) i{transition-delay:1.7s}
+.d-form2 .d-yuzde,.df2-alt em{white-space:nowrap;flex:none}
+@media (max-width:520px){.d-form2{padding:16px 14px}.df2-izgara{grid-template-columns:1fr}.df2-alan i{font-size:13px}}
