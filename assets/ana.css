@@ -1568,3 +1568,7 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
   .d-form2 .df2-bas div>b{font-size:15px}
   .yol-son{margin-top:28px}
 }
+/* İlk ekran: "Nasıl çalışır?" oku her ekran boyunda tamamen görünsün (üst boşluk ve ok aralığı kısaldı) */
+@media (min-width:901px){#adimlar.hero3{padding-top:22px}#adimlar .hero-asagi{margin-top:-52px}}
+@media (min-width:901px) and (min-height:820px){#adimlar .hero-asagi{margin-top:-18px}}
+@media (min-width:1200px) and (max-height:760px){#adimlar .hero3-gorsel{zoom:1;width:100%;margin-right:0}}
