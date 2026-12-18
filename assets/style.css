@@ -981,3 +981,20 @@ html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: tra
 .ekl-alt-dug{display:flex;flex-wrap:wrap;gap:8px}
 .sayfa-hata{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:18px auto;padding:14px 18px;border:1px solid color-mix(in srgb,var(--no) 40%,var(--line));border-radius:12px;background:var(--no-soft);color:var(--ink)}
 .sayfa-hata span{flex:1 1 260px;color:var(--muted)}
+
+/* Uygunluk testi 4. adım: sıkı aralıklar, kuruluş yılı uyarısı */
+#wizard .son4 .field,#wizard .son4 .alan{margin:0 0 12px}
+#wizard .son4 .alan>.field{margin:0}
+#wizard .son4 .row{margin-top:18px}
+#wizard .son4 .field>span{margin-bottom:5px}
+#wizard .son4 .nereden{margin-top:4px}
+#wizard .son4 .check{margin:6px 0}
+#wizard .son4 .input.hatali{border-color:var(--no)}
+#wizard .son4 .field>span,#wizard .son4 .son4-soru{font-family:"Bricolage Grotesque",Figtree,sans-serif;font-size:clamp(18px,2.2vw,20px);font-weight:700;color:var(--ink);margin:0 0 6px}
+#wizard .son4 .son4-soru{margin:16px 0 8px}
+#wizard .son4 .input{font-size:17px;padding:13px 14px;border-radius:10px}
+#wizard .son4 .check{font-size:17px;margin:12px 0;align-items:center}
+#wizard .son4 .check input{width:20px;height:20px}
+#wizard .son4 .chip{font-size:15.5px;padding:8px 16px}
+#wizard .son4 .chips{gap:8px}
+#wizard .son4 .nereden{font-size:14px;margin-top:5px}

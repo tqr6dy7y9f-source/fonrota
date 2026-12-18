@@ -730,19 +730,23 @@ P.bul = async () => {
   }
   if (adim === 4) {
     box.innerHTML = `<h1>Son birkaç bilgi</h1>
-      <p class="muted">Desteklerin çoğu yalnızca belirli kuruluşlara açık (ör. ihracatçılar, çiftçiler, işbirliği kuruluşları). Bu bilgilerle size uymayanları eleriz.</p>
-      <div class="row">${fieldHTML("il", draft.il, { req: true })}${fieldHTML("kurulusYili", draft.kurulusYili, { req: true })}</div>
+      <div class="son4"><div class="row">${fieldHTML("il", draft.il, { req: true })}${fieldHTML("kurulusYili", draft.kurulusYili, { req: true })}</div>
       ${fieldHTML("sirketTuru", draft.sirketTuru)}
-      <label class="field" for="f-tip"><span>Başvuruyu kim yapacak?</span><select class="input" id="f-tip">${[["sirket", "Şirket veya şahıs işletmesi"], ["ciftci", "Çiftçi / tarımsal üretici (ÇKS kayıtlı)"], ["kooperatif", "Kooperatif veya üretici birliği"], ["isbirligi", "Oda, borsa, ihracatçı birliği, OSB veya sektör derneği"], ["kamu", "Kamu kurumu, üniversite, dernek veya vakıf"]].map(([v, t]) => `<option value="${v}"${(draft.isletmeTipi || "sirket") === v ? " selected" : ""}>${t}</option>`).join("")}</select><small>Birçok desteğe yalnızca belirli kuruluşlar başvurabiliyor; buna göre eleriz.</small></label>
+      <label class="field" for="f-tip"><span>Başvuruyu kim yapacak?</span><select class="input" id="f-tip">${[["sirket", "Şirket veya şahıs işletmesi"], ["ciftci", "Çiftçi / tarımsal üretici (ÇKS kayıtlı)"], ["kooperatif", "Kooperatif veya üretici birliği"], ["isbirligi", "Oda, borsa, ihracatçı birliği, OSB veya sektör derneği"], ["kamu", "Kamu kurumu, üniversite, dernek veya vakıf"]].map(([v, t]) => `<option value="${v}"${(draft.isletmeTipi || "sirket") === v ? " selected" : ""}>${t}</option>`).join("")}</select></label>
       <label class="check"><input type="checkbox" id="ihracat" ${draft.ihracat ? "checked" : ""}> İhracat yapıyoruz veya bu yıl başlayacağız</label>
-      <p class="small muted" style="margin:16px 0 6px">Sizde hangileri var? (varsa işaretleyin)</p>
+      <p class="son4-soru">Sizde hangileri var? (varsa işaretleyin)</p>
       <div class="chips" id="ozel">${[["kadin", "Kadın girişimciyiz (sahibi, ortaklarının yarısı ya da yöneticisi kadın)"], ["serbest", "Serbest bölgede faaliyet"], ["argemerkezi", "Ar-Ge/tasarım merkezi veya teknoparktayız"], ["turizm", "Turizm belgeli işletme"], ["medya", "Film, medya, yayıncılık veya kültür"], ["muteahhit", "Yurt dışında müteahhitlik"], ["lojistik", "Uluslararası nakliyat/lojistik"], ["gemi", "Gemi/yat inşa"], ["dts", "Dış ticaret şirketiyiz (DTSŞ/SDTŞ)"]].map(([v, t]) => `<button type="button" class="chip" data-v="${v}" aria-pressed="${(draft.ozelDurum || []).includes(v)}">${t}</button>`).join("")}</div>
       <label class="check"><input type="checkbox" id="borcYok" ${draft.borcYok !== false ? "checked" : ""}> Vergi ve SGK borcumuz yok (veya yapılandırılmış)</label>
+      </div>
       <div class="nav-btns"><a class="btn ghost" ${link("bul", "adim=3")}>Geri</a><button class="btn seal" type="button" id="bitir">Uygun destekleri göster</button></div>`;
     $$("#ozel .chip").forEach(c => c.onclick = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"));
-    { const ky = $("#f-kurulusYili"), not = Object.assign(document.createElement("small"), { className: "yil-not", id: "yil-not" });
-      ky.closest("label").append(not); ky.setAttribute("aria-describedby", "yil-not");
-      const yaz = () => { not.textContent = yilMetni(ky.value); }; ky.addEventListener("input", yaz); yaz(); }
+    { // Kuruluş yılı: 1900'den önceki ya da gelecekteki yıl yazılınca ekranın altında uyarı çıkar
+      const ky = $("#f-kurulusYili"); ky.min = "1900"; ky.max = String(new Date().getFullYear()); let son = "";
+      const yaz = () => { const v = ky.value.trim(), y = num(v);
+        const m = v.length >= 4 && y < 1900 ? "1900’den önceki bir yıl yazılamaz." : y > new Date().getFullYear() ? "Gelecekteki bir yıl yazılamaz." : "";
+        ky.classList.toggle("hatali", !!m); ky.setAttribute("aria-invalid", m ? "true" : "false");
+        if (m && v !== son) toast(m); son = m ? v : ""; };
+      ky.addEventListener("input", yaz); ky.addEventListener("blur", () => { const v = ky.value.trim(); if (v && v.length < 4) { ky.classList.add("hatali"); toast("1900’den önceki bir yıl yazılamaz."); } }); }
     if ((draft.metindenAlinan || []).length) $("#wizard h1").insertAdjacentHTML("afterend", `<p class="small metin-not">✓ Anlattıklarınızdan bildiklerimizi seçtik; kontrol edip eksikleri tamamlayın.</p>`);
     $("#bitir").onclick = async () => {
       if (!$("#f-il").value) { toast("İlinizi seçin."); $("#f-il").focus(); return; }
