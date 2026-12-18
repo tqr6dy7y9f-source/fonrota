@@ -1535,3 +1535,15 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 @media (max-width:520px){.d-form2{padding:16px 14px}.df2-izgara{grid-template-columns:1fr}.df2-alan i{font-size:13px}}
 /* İlk ekran: sol sütun geniş ekranlarda bir tık sola (sağdaki kartlarla simetrik); kenar boşluğu kadar sınırlı */
 @media (min-width:1200px){#adimlar .hero3-metin{margin-left:calc(-1 * clamp(0px, (100vw - 1180px) / 2, 44px))}}
+
+/* Nasıl çalışır 5. adım: geniş ekranda yatay, daha kısa kart (başlık ve açıklama üstte, form altta 4 sütun) */
+@media (min-width:901px){
+  .yol-liste .yol-adim:has(.d-form2):nth-child(odd){grid-template-columns:minmax(0,1fr) 96%}
+  .yol-liste .yol-adim:has(.d-form2) .yol-kutu{grid-template-columns:1fr;gap:18px;align-items:start}
+  .yol-adim:has(.d-form2) .yol-kart h3{margin:0 0 6px}
+  .yol-adim:has(.d-form2) .yol-kart p{max-width:none;margin:0}
+  .d-form2 .df2-izgara{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 12px}
+  .d-form2 .df2-alan.genis{grid-column:span 2}
+  .d-form2 .df2-alan i{padding-top:8px;padding-bottom:8px}
+}
+.df2-izgara:not(.df2-bolum+.df2-izgara) .df2-alan:nth-child(6) i{transition-delay:.9s}.df2-izgara:not(.df2-bolum+.df2-izgara) .df2-alan:nth-child(7) i{transition-delay:1s}

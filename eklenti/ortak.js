@@ -44,4 +44,4 @@ async function profilYenile() {
   const p = (r[0] && r[0].data) || {}; if (!p.eposta) p.eposta = s.email; if (!p.yetkili && r[0] && r[0].ad) p.yetkili = r[0].ad;
   await depo.yaz("profil", { p, zaman: Date.now(), email: s.email }); return p;
 }
-async function cikis() { await depo.sil("oturum"); await depo.sil("profil"); }
+async function cikis() { await depo.sil("oturum"); await depo.sil("profil"); await depo.sil("basvuru"); }
