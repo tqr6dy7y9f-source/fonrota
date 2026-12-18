@@ -9,7 +9,7 @@ Mevcut şirketlerin ve KOBİ'lerin kendilerine uygun hibe, kredi ve teşvikleri 
 | `assets/core.js` | Veri, uygunluk, KOBİ ölçeği, yapay zekâ, PDF doldurma ve rapor |
 | `assets/pages.js` | Sayfaların davranışı, zihin haritası, tanıtım animasyonu |
 | `config.js` | Servis anahtarları ve KOBİ sınırları (7.8.2025 Resmî Gazete) |
-| `data.json` | Destekler (her sabah toplayıcı günceller) |
+| `data.json` | Destekler (toplayıcı her pazartesi günceller) |
 | `forms/` | İndirilen başvuru formları; `forms/maps/` alan eşlemeleri |
 | `scraper/` | `scrape.py` (toplayıcı), `notify.py` (bildirim), `sources.json` (kaynaklar) |
 | `api/ai.js` | Yapay zekâ uç noktası (Vercel) |

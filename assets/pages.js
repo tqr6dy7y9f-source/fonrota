@@ -1403,7 +1403,7 @@ P.basvuru = async () => {
     </div><aside class="panel sticky" id="act"></aside></form>`;
   const form = $("#vals");
   const persist = async (durum) => { Object.assign(values, formValues(form)); await Store.saveApp({ id: x.id, durum: durum || app.durum || "Hazırlanıyor", values: Object.fromEntries([...ozel, ...proje].map(k => [k, values[k]])) }); await Store.saveProfile(Object.fromEntries([...firma, ...(proje.includes("isletmeTarihcesi") ? ["isletmeTarihcesi"] : [])].map(k => [k, values[k]]))); };
-  let kayitZ; form.oninput = () => { Object.assign(values, formValues(form)); renderAct(); clearTimeout(kayitZ); kayitZ = setTimeout(() => persist().catch(() => {}), 1200); };
+  let kayitZ; form.oninput = () => { Object.assign(values, formValues(form)); renderAct(); clearTimeout(kayitZ); kayitZ = setTimeout(() => persist().catch(e => toast(e.message || "Kaydedilemedi.", 5000)), 1200); };
   const mode = x.basvuru.yontem;
   let pdfOk = mode === "pdf";
   const modeBox = () => {
@@ -1431,7 +1431,7 @@ P.basvuru = async () => {
       <label class="small muted" for="durum">Başvuru durumu</label>
       <select class="input" id="durum">${["Hazırlanıyor", "Form hazır", "Başvurdum", "Sonuçlandı"].map(s => `<option${s === (app.durum || "Hazırlanıyor") ? " selected" : ""}>${s}</option>`).join("")}</select>
       ${!pdfOk && mode !== "bilgi" ? `<h3 style="margin-top:22px">Hangi alana ne yazılacak</h3><ul class="copy-list">${x.alanlar.map(k => `<li><span>${esc(ALANLAR[k]?.e)}</span><span>${values[k] ? esc(values[k]) : '<span class="muted">Henüz girilmedi</span>'}</span>${values[k] ? `<button class="btn ghost sm" type="button" data-copy="${esc(values[k])}">Kopyala</button>` : "<span></span>"}</li>`).join("")}</ul>` : ""}`;
-    $("#durum").onchange = async e => { app.durum = e.target.value; await persist(e.target.value); toast("Durum kaydedildi."); };
+    $("#durum").onchange = async e => { app.durum = e.target.value; try { await persist(e.target.value); toast("Durum kaydedildi."); } catch (er) { toast(er.message || "Kaydedilemedi.", 5000); } };
     belgeKutusuBagla(x, async () => { await persist().catch(() => {}); return { ...p, ...Object.fromEntries(Object.entries(values).filter(([, v]) => v)) }; });
     $$("[data-copy]").forEach(b => b.onclick = async () => { try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Kopyalandı"; setTimeout(() => b.textContent = "Kopyala", 1500); } catch { toast("Kopyalanamadı; metni seçip kopyalayın."); } });
     if ($("#open-site")) $("#open-site").onclick = async e => {
@@ -1902,7 +1902,11 @@ async function run(page) {
     if (!Store.demo) { const u = await Store.user(); SART.hesap = u ? { ...(((await Store.profile()) || {}).sartlar || {}) } : null; }
     eklentiyeHesabiBildir();
     await (P[page] || P.index)();
-  } catch (e) { console.error(e); }
+  } catch (e) {
+    console.error(e);
+    // Sayfa kurulamadıysa boş ekran yerine açıklama ve yeniden deneme
+    const m = document.querySelector("main"); if (m && !m.querySelector(".sayfa-hata")) m.insertAdjacentHTML("afterbegin", `<div class="sayfa-hata wrap" role="alert"><b>Sayfa tam yüklenemedi.</b><span>İnternet bağlantınızı kontrol edip yeniden deneyin. Sorun sürerse Bize ulaşın sayfasından bildirin.</span><button type="button" class="btn sm seal" onclick="location.reload()">Yeniden dene</button></div>`);
+  }
   try { videolar(); } catch { /* video yok */ }
   eklentiGuncellemeUyarisi(page).catch(e => console.warn('ekl-guncel', e));
 }

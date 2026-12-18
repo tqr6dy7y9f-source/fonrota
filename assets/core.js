@@ -193,6 +193,13 @@ const sbHata = m => /not authorized|sending|confirmation email/i.test(m) ? "Onay
   : /rate limit|too many/i.test(m) ? "Çok fazla deneme yapıldı. Birkaç dakika sonra tekrar deneyin."
   : /invalid.*email|email.*invalid/i.test(m) ? "Bu e-posta adresi geçerli görünmüyor."
   : /network|fetch/i.test(m) ? "Sunucuya bağlanılamadı. İnternet bağlantınızı kontrol edin." : m;
+// Giriş sunucusu yapılandırılmış ama kütüphane yüklenemediyse (bağlantı, reklam engelleyici) hesap işlemleri durur; tarayıcıda hesap açılmaz
+const BAGLANTI_YOK = "Giriş sistemine şu an bağlanılamıyor (internet bağlantısı ya da reklam engelleyici). Biraz sonra tekrar deneyin; bu sürede hesap açmadan uygunluk testini kullanabilirsiniz.";
+// Yalnızca sunucusuz demo modunda: şifre tarayıcıya açık hâliyle değil, tek yönlü özet olarak yazılır
+async function sifreOzet(email, password) {
+  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(String(email).toLowerCase() + ":" + password));
+  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, "0")).join("");
+}
 const Store = {
   demo: !C.SUPABASE_URL,
   _pr: null,  // sayfa içi profil önbelleği (aynı sayfada tekrar tekrar sunucuya gitmemek için; tarayıcıya yazılmaz)
@@ -203,7 +210,8 @@ const Store = {
   },
   async signUp({ email, password, ad, profil }) {
     const s = await supa();
-    if (!s) { const accounts = LS.get("accounts", {}); if (accounts[email]) throw new Error("Bu e-posta ile zaten bir hesap var. Giriş yapın."); accounts[email] = { ad, password }; LS.set("accounts", accounts); LS.set("user", { email, ad, ...(yonetici(email) ? { rol: "admin" } : {}) }); await this.saveProfile(profil); return; }
+    if (!s && !this.demo) throw new Error(BAGLANTI_YOK);
+    if (!s) { const accounts = LS.get("accounts", {}); if (accounts[email]) throw new Error("Bu e-posta ile zaten bir hesap var. Giriş yapın."); accounts[email] = { ad, ozet: await sifreOzet(email, password) }; LS.set("accounts", accounts); LS.set("user", { email, ad, ...(yonetici(email) ? { rol: "admin" } : {}) }); await this.saveProfile(profil); return; }
     // Hesapsızken yapılan uygunluk testinin bilgileri ve şart cevapları da hesaba gider (e-posta onayı gerekse bile)
     const p = { ...profil, sartlar: { ...misafirSartlari(), ...(profil.sartlar || {}) } }; const c = classify(num(p.calisan), num(p.ciro), num(p.bilanco)); if (c) { p.olcek = c.olcek; p.olcekAdi = OLCEK[c.olcek]; }
     // Profil, kayıtla birlikte gönderilir; veritabanındaki tetikleyici hesabı ve profili birlikte kaydeder.
@@ -215,8 +223,9 @@ const Store = {
   },
   async signIn({ email, password }) {
     const s = await supa();
+    if (!s && !this.demo) throw new Error(BAGLANTI_YOK);
     if (!s) {
-      const a = LS.get("accounts", {})[email]; if (!a || a.password !== password) throw new Error("E-posta veya şifre hatalı.");
+      const a = LS.get("accounts", {})[email]; if (!a || a.ozet !== await sifreOzet(email, password)) throw new Error("E-posta veya şifre hatalı.");
       LS.set("user", { email, ad: a.ad, ...(yonetici(email) ? { rol: "admin" } : {}) });
       if (yonetici(email)) { const pr = LS.get("profile"); if (!pr || !pr.olcek) await this.saveProfile(TEST_PROFIL); }
       return;
@@ -235,12 +244,12 @@ const Store = {
   async testProfiliYukle() { return this.saveProfile(TEST_PROFIL, true); },
   // Şifre sıfırlama: Supabase bağlantı gönderir; bağlantı hesap.html?sekme=yeni-sifre adresine oturum açık döner
   async sifreSifirla(email) {
-    const s = await supa(); if (!s) throw new Error("Demo modunda şifre sıfırlama yok.");
+    const s = await supa(); if (!s) throw new Error(this.demo ? "Demo modunda şifre sıfırlama yok." : BAGLANTI_YOK);
     const { error } = await s.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname.replace(/[^/]*$/, "") + "hesap.html?sekme=yeni-sifre" });
     if (error) throw new Error(/rate|seconds/i.test(error.message) ? "Çok sık deneme yapıldı. Bir dakika sonra tekrar deneyin." : "Bağlantı gönderilemedi. Biraz sonra tekrar deneyin.");
   },
   async sifreDegistir(password) {
-    const s = await supa(); if (!s) throw new Error("Demo modunda şifre değiştirilemez.");
+    const s = await supa(); if (!s) throw new Error(this.demo ? "Demo modunda şifre değiştirilemez." : BAGLANTI_YOK);
     const { error } = await s.auth.updateUser({ password });
     if (error) throw new Error(/session|jwt|auth/i.test(error.message) ? "Bağlantının süresi dolmuş. Yeniden şifre sıfırlama isteyin." : /same|different/i.test(error.message) ? "Yeni şifre eskisiyle aynı olamaz." : "Şifre değiştirilemedi.");
   },
@@ -266,15 +275,15 @@ const Store = {
   },
   async list(k) {
     const s = await supa(); const u = s && await this.user();
-    if (u && k === "apps") { const { data: r } = await s.from("applications").select("*").eq("user_id", u.id); return (r || []).map(a => ({ id: a.program_id, durum: a.status, tarih: a.updated_at, values: a.values })); }
-    if (u && k === "notifs") { const { data: r } = await s.from("notifications").select("*").eq("user_id", u.id).order("created_at", { ascending: false }); return (r || []).map(n => ({ nid: n.id, id: n.program_id, tarih: n.created_at, read: n.read, tur: n.tur || "yeni" })); }
+    if (u && k === "apps") { const { data: r, error } = await s.from("applications").select("*").eq("user_id", u.id); if (error) { toast("Başvuru kayıtlarınız yüklenemedi. Bağlantınızı kontrol edip sayfayı yenileyin.", 6000); return []; } return (r || []).map(a => ({ id: a.program_id, durum: a.status, tarih: a.updated_at, values: a.values })); }
+    if (u && k === "notifs") { const { data: r, error } = await s.from("notifications").select("*").eq("user_id", u.id).order("created_at", { ascending: false }); if (error) { toast("Bildirimleriniz yüklenemedi. Bağlantınızı kontrol edip sayfayı yenileyin.", 6000); return []; } return (r || []).map(n => ({ nid: n.id, id: n.program_id, tarih: n.created_at, read: n.read, tur: n.tur || "yeni" })); }
     return LS.get(k, []);
   },
   async saveApp(a) {
     const s = await supa(); const u = s && await this.user();
     const apps = u ? await this.list("apps") : LS.get("apps", []); const i = apps.findIndex(x => x.id === a.id);
     const v = { ...(apps[i] || {}), ...a, tarih: new Date().toISOString() };
-    if (u) { await s.from("applications").upsert({ user_id: u.id, program_id: v.id, status: v.durum, values: v.values || {}, updated_at: v.tarih }, { onConflict: "user_id,program_id" }); return v; }
+    if (u) { const { error } = await s.from("applications").upsert({ user_id: u.id, program_id: v.id, status: v.durum, values: v.values || {}, updated_at: v.tarih }, { onConflict: "user_id,program_id" }); if (error) throw new Error("Başvurunuz kaydedilemedi. İnternet bağlantınızı kontrol edip tekrar deneyin."); return v; }
     if (i >= 0) apps[i] = v; else apps.push(v); LS.set("apps", apps);
     return v;
   },

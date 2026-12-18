@@ -1,4 +1,4 @@
-/*! FonRota — © 2026 [Ad Soyad]. Tüm hakları saklıdır. İzinsiz kopyalanamaz ve dağıtılamaz. */
+/*! FonRota — © 2026 FonRota proje ekibi. Tüm hakları saklıdır. İzinsiz kopyalanamaz ve dağıtılamaz. */
 :root{
   --bg:#F3F6F4; --surface:#FFFFFF; --ink:#12343B; --muted:#5B7068; --line:#D3DCD8; --soft:#E7EEEB;
   --seal:#B9832A; --seal-ink:#8A5F17; --seal-soft:#F4E7CF; --ok:#2F7D5B; --ok-soft:#DCEFE5; --mid:#A8641C; --mid-soft:#F5E6D4; --no:#8F3A3A; --no-soft:#F2DEDE;
@@ -979,3 +979,5 @@ html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: tra
 .ekl-alt b{display:block;font-size:16.5px;margin-bottom:4px}
 .ekl-alt span{color:var(--muted)}
 .ekl-alt-dug{display:flex;flex-wrap:wrap;gap:8px}
+.sayfa-hata{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:18px auto;padding:14px 18px;border:1px solid color-mix(in srgb,var(--no) 40%,var(--line));border-radius:12px;background:var(--no-soft);color:var(--ink)}
+.sayfa-hata span{flex:1 1 260px;color:var(--muted)}
