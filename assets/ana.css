@@ -1510,7 +1510,7 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 }
 /* İlk ekran: sağdaki aşama kartları oranları korunarak %9 büyük (geniş ekranlarda) */
 @media (min-width:1200px){#adimlar .hero3-gorsel{transform:scale(1.09);transform-origin:0 50%}}
-#adimlar .hero-asagi{margin-top:-18px}
+#adimlar .hero-asagi{margin-top:-34px}
 /* Nasıl çalışır 5. adım: gerçek başvuru formuna benzeyen, daha açık örnek */
 .d-form2{gap:10px;padding:20px 22px 18px}
 .df2-bas{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
