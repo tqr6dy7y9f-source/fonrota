@@ -1510,3 +1510,4 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 }
 /* İlk ekran: sağdaki aşama kartları oranları korunarak %9 büyük (geniş ekranlarda) */
 @media (min-width:1200px){#adimlar .hero3-gorsel{transform:scale(1.09);transform-origin:0 50%}}
+#adimlar .hero-asagi{margin-top:-18px}
