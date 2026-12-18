@@ -178,20 +178,28 @@ async function geriBildirimAc(id) {
     ${eksik ? `<h2>Eksik destek bildirin</h2>
     <p class="small muted">Listemizde olmayan bir hibe, kredi ya da teşvik biliyorsanız bize gönderin; kontrol edip siteye ekleyelim.</p>
     <input type="hidden" name="konu" value="Eksik destek">
-    <label class="field"><span>Desteğin adı</span><input class="input" name="ad" required placeholder="ör. Kadın Girişimci Destek Programı"></label>
-    <label class="field"><span>Veren kurum (biliyorsanız)</span><input class="input" name="kurum" placeholder="ör. ilinizdeki kalkınma ajansı"></label>
-    <label class="field"><span>Bağlantı (biliyorsanız)</span><input class="input" name="link" type="url" placeholder="https://"></label>
-    <label class="field"><span>Not (isteğe bağlı)</span><textarea class="input" name="mesaj" rows="3" placeholder="Nerede gördünüz, kimlere yönelik?"></textarea></label>` : `<h2>Geri bildirim</h2>
+    <label class="field"><span>Desteğin adı</span><input class="input" name="ad" required maxlength="200" placeholder="ör. Kadın Girişimci Destek Programı"></label>
+    <label class="field"><span>Veren kurum (biliyorsanız)</span><input class="input" name="kurum" maxlength="200" placeholder="ör. ilinizdeki kalkınma ajansı"></label>
+    <label class="field"><span>Bağlantı (biliyorsanız)</span><input class="input" name="link" type="url" maxlength="500" placeholder="https://"></label>
+    <label class="field"><span>Not (isteğe bağlı)</span><textarea class="input" name="mesaj" rows="3" maxlength="3500" placeholder="Nerede gördünüz, kimlere yönelik?"></textarea></label>` : `<h2>Geri bildirim</h2>
     <p class="small muted"><b>${esc(x.ad)}</b> (${esc(x.kurum)}). Bir bilgiyi yanlış ya da eksik yazdıysak bize bildirin, kontrol edip düzeltelim.</p>
     <fieldset><legend>Sorun ne?</legend>${GB_KONU.map((k, i) => `<label class="check"><input type="radio" name="konu" value="${esc(k)}"${i ? "" : " checked"}> ${esc(k)}</label>`).join("")}</fieldset>
-    <label class="field"><span>Açıklama</span><textarea class="input" name="mesaj" rows="4" required placeholder="Örneğin: Kurumun sitesinde son başvuru tarihi 15 Mart yazıyor."></textarea></label>`}
-    <label class="field"><span>E-posta (isteğe bağlı, size dönüş yapabilmemiz için)</span><input class="input" type="email" name="eposta" autocomplete="email"></label>
+    <label class="field"><span>Açıklama</span><textarea class="input" name="mesaj" rows="4" required maxlength="3500" placeholder="Örneğin: Kurumun sitesinde son başvuru tarihi 15 Mart yazıyor."></textarea></label>`}
+    <label class="field"><span>E-posta (isteğe bağlı, size dönüş yapabilmemiz için)</span><input class="input" type="email" name="eposta" autocomplete="email" maxlength="200"></label>
+    <label class="gb-tuzak" aria-hidden="true">Bu alanı boş bırakın<input name="web_adresi" tabindex="-1" autocomplete="off"></label>
     <div class="actions"><button type="submit" class="btn seal">Gönder</button><button type="button" class="btn ghost" data-kapat>Vazgeç</button></div>
     <p class="gb-durum small" role="status"></p></form>`;
-  const f = $("form", dl), durum = $(".gb-durum", dl);
+  const f = $("form", dl), durum = $(".gb-durum", dl), acilis = Date.now();
   $$(".g-kapat,[data-kapat]", dl).forEach(b => b.onclick = () => dl.close());
+  const tesekkur = () => { f.innerHTML = `<button type="button" class="g-kapat" aria-label="Kapat">×</button><h2>Teşekkürler</h2><p>Geri bildiriminiz bize ulaştı. Kontrol edip gerekiyorsa düzelteceğiz.</p><div class="actions"><button type="button" class="btn seal" data-kapat>Kapat</button></div>`;
+    $$(".g-kapat,[data-kapat]", dl).forEach(b => b.onclick = () => dl.close()); };
   f.onsubmit = async e => {
     e.preventDefault();
+    // Spam koruması: gizli alanı dolduran ya da formu 3 saniyeden kısa sürede gönderen bot sayılır (hiçbir yere gönderilmez);
+    // aynı tarayıcıdan bir dakika içinde ikinci bildirim gönderilemez
+    if (f.web_adresi.value || Date.now() - acilis < 3000) return tesekkur();
+    const gecen = Date.now() - (D.LS.get("gbSon", 0) || 0);
+    if (gecen < 60000) { durum.textContent = "Az önce bir bildirim gönderdiniz. Bir dakika sonra tekrar deneyin."; return; }
     const v = { program_id: x.id, program_ad: x.ad, konu: f.konu.value, mesaj: f.mesaj.value.trim(), eposta: f.eposta.value.trim() || null, sayfa: location.href.slice(0, 500) };
     if (eksik) {
       const ad = f.ad.value.trim(); if (!ad) { f.ad.focus(); return; }
@@ -205,8 +213,7 @@ async function geriBildirimAc(id) {
     const posta = D.ekibeGonder({ _subject: `FonRota ${eksik ? "eksik destek" : "geri bildirim"}: ${x.ad}`, ...(v.eposta ? { _replyto: v.eposta } : {}),
       "Tür": eksik ? "Eksik destek bildirimi" : "Geri bildirim", "Destek": `${x.ad} (${x.kurum})`, "Kimlik": x.id, "Konu": v.konu, "Mesaj": v.mesaj, "Gönderen e-posta": v.eposta || "-", "Sayfa": v.sayfa });
     tamam = (await Promise.all([kayit, posta])).some(Boolean);
-    if (tamam) { f.innerHTML = `<button type="button" class="g-kapat" aria-label="Kapat">×</button><h2>Teşekkürler</h2><p>Geri bildiriminiz bize ulaştı. Kontrol edip gerekiyorsa düzelteceğiz.</p><div class="actions"><button type="button" class="btn seal" data-kapat>Kapat</button></div>`;
-      $$(".g-kapat,[data-kapat]", dl).forEach(b => b.onclick = () => dl.close()); return; }
+    if (tamam) { D.LS.set("gbSon", Date.now()); return tesekkur(); }
     durum.textContent = "Bildiriminiz gönderilemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.";
     btn.disabled = false; btn.textContent = "Gönder";
   };

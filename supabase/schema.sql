@@ -80,6 +80,7 @@ create table if not exists geri_bildirimler (
 );
 alter table geri_bildirimler enable row level security;
 create policy "herkes geri bildirim gönderebilir" on geri_bildirimler for insert to anon, authenticated with check (true);
+-- Spam koruması (uzunluk ve hız sınırı, saklama süresi): supabase/geri_bildirim_sinir.sql dosyasını da çalıştırın.
 
 -- Son başvuru hatırlatmaları (supabase/hatirlatma.sql ile aynı)
 alter table notifications add column if not exists tur text not null default 'yeni';

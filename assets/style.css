@@ -998,3 +998,6 @@ html.sayfa-cikis main, html.sayfa-cikis footer.site { opacity: 0; transform: tra
 #wizard .son4 .chip{font-size:15.5px;padding:8px 16px}
 #wizard .son4 .chips{gap:8px}
 #wizard .son4 .nereden{font-size:14px;margin-top:5px}
+
+/* Geri bildirim: botlar için gizli alan (insanlar görmez) */
+.gb-tuzak{position:absolute!important;left:-10000px;width:1px;height:1px;overflow:hidden}
