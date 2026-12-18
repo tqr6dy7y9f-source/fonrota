@@ -1533,3 +1533,5 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 .df2-izgara+.df2-bolum+.df2-izgara .df2-alan:nth-child(1) i{transition-delay:1.1s}.df2-izgara+.df2-bolum+.df2-izgara .df2-alan:nth-child(2) i{transition-delay:1.3s}.df2-izgara+.df2-bolum+.df2-izgara .df2-alan:nth-child(3) i{transition-delay:1.5s}.df2-izgara+.df2-bolum+.df2-izgara .df2-alan:nth-child(4) i{transition-delay:1.7s}
 .d-form2 .d-yuzde,.df2-alt em{white-space:nowrap;flex:none}
 @media (max-width:520px){.d-form2{padding:16px 14px}.df2-izgara{grid-template-columns:1fr}.df2-alan i{font-size:13px}}
+/* İlk ekran: sol sütun geniş ekranlarda bir tık sola (sağdaki kartlarla simetrik); kenar boşluğu kadar sınırlı */
+@media (min-width:1200px){#adimlar .hero3-metin{margin-left:calc(-1 * clamp(0px, (100vw - 1180px) / 2, 44px))}}
