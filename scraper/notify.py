@@ -2,7 +2,8 @@
 GitHub Actions'ta scrape.py'den sonra çalışır. Gerekli gizli anahtarlar (Settings > Secrets > Actions):
 SUPABASE_URL, SUPABASE_SERVICE_KEY (Supabase › Project Settings › API Keys › Secret key, sb_secret_…), RESEND_API_KEY, MAIL_FROM, SITE_URL, VAPID_PRIVATE_KEY, VAPID_SUBJECT
 Eksik anahtar olan kanal atlanır."""
-import json, os
+import html, json, os
+from urllib.parse import quote
 from datetime import date
 from pathlib import Path
 import requests
@@ -29,10 +30,12 @@ def fits(x, p):
 
 def mail(to, items, konu=None, giris=None):
     if not ENV("RESEND_API_KEY") or not ENV("MAIL_FROM") or not to: return
-    rows = "".join(f'<li><a href="{SITE}/destek.html?id={x["id"]}">{x["ad"]}</a> – {x["kurum"]}{x.get("_not", "")}</li>' for x in items)
+    # Taranan metinler e-posta HTML'ine kaçışlanarak eklenir (kurum sitesinden gelen < > & " karakterleri etiket olamaz)
+    e = lambda v: html.escape(str(v or ""))
+    rows = "".join(f'<li><a href="{SITE}/destek.html?id={quote(str(x["id"]), safe="")}">{e(x["ad"])}</a> – {e(x["kurum"])}{e(x.get("_not", ""))}</li>' for x in items)
     requests.post("https://api.resend.com/emails", headers={"Authorization": f"Bearer {ENV('RESEND_API_KEY')}"}, json={
         "from": ENV("MAIL_FROM"), "to": [to], "subject": konu or f"Size uygun {len(items)} yeni destek",
-        "html": f"<p>Merhaba,</p><p>{giris or 'Profilinize uyan yeni destekler yayımlandı:'}</p><ul>{rows}</ul><p><a href='{SITE}/hesap.html?sekme=bildirimler'>Tümünü görün</a></p>"}, timeout=20)
+        "html": f"<p>Merhaba,</p><p>{e(giris or 'Profilinize uyan yeni destekler yayımlandı:')}</p><ul>{rows}</ul><p><a href='{SITE}/hesap.html?sekme=bildirimler'>Tümünü görün</a></p>"}, timeout=20)
 
 
 def push(user_id, items, baslik="Size uygun yeni destek"):
