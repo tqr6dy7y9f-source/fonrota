@@ -1572,3 +1572,11 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 @media (min-width:901px){#adimlar.hero3{padding-top:22px}#adimlar .hero-asagi{margin-top:-52px}}
 @media (min-width:901px) and (min-height:820px){#adimlar .hero-asagi{margin-top:-18px}}
 @media (min-width:1200px) and (max-height:760px){#adimlar .hero3-gorsel{zoom:1;width:100%;margin-right:0}}
+
+/* "Nasıl çalışır?": 1. adımın içindeki üç test sorusu */
+.yol-sorular{margin:10px 0 0;padding-left:20px;display:grid;gap:6px;line-height:1.5}
+.yol-sorular li::marker{color:var(--seal-ink);font-weight:700}
+/* Kullanım rehberi: adımların üstünde ana sayfadaki 3 aşamanın başlığı */
+.rh-asama{display:flex;align-items:center;gap:10px;margin:14px 0 -8px;font-family:"Bricolage Grotesque",Figtree,sans-serif;font-size:clamp(20px,2.4vw,24px);font-weight:700;color:var(--ink)}
+.rh-asama:first-child{margin-top:0}
+.rh-asama span{font-family:Figtree,sans-serif;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--seal-ink);background:var(--seal-soft);border-radius:999px;padding:4px 10px}
