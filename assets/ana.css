@@ -1583,3 +1583,8 @@ html[lang=en] .fs-k3 .fs-sifre i::after,html[lang=en] .fs-k5 .fs-sifre i::after{
 .yol-asama span{font-family:Figtree,sans-serif;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--seal-ink);background:var(--seal-soft);border-radius:999px;padding:5px 12px}
 .yol-asama::before{content:"";position:absolute;inset:-6px 30%;background:var(--bg);z-index:-1;border-radius:12px}
 .d-sehir .df2-izgara{margin:8px 0 10px}
+/* "Nasıl çalışır?": 4. ve 5. adımın ayrıntı maddeleri */
+.yol-madde{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.yol-madde li{position:relative;padding-left:24px;line-height:1.5;color:var(--ink)}
+.yol-madde li::before{content:"✓";position:absolute;left:2px;top:0;color:var(--ok);font-weight:800}
+@media (min-width:761px){.yol-adim:has(.d-form2) .yol-madde{grid-template-columns:1fr 1fr;column-gap:28px}}
